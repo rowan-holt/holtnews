@@ -2011,3 +2011,8 @@
 2026-11-28 17:49  chore(holt): 인사이트 기록 정정 — ISSUE noindex 되돌림
 2026-11-28 17:56  feat(holt): 사이트 평가 하락 구분 추적 — 새 글 발행 직후 노출을 발행 시기별 비교
 2026-11-28 19:23  chore(holt): 미국 회차 1128 — YMYL 3편 사후 재대조 이상 없음, 후보 없음으로 이월 정리
+2026-11-28 21:10  feat(holt): 사이트 뉴스 — 앤트로픽 상장과 지수 ETF, ECB 패시브 분석
+2026-11-28 21:10  feat(holt): HOLT ISSUE 시사상식 문제 — anthropic_ipo_index_funds
+2026-11-28 22:04  content(holt): 11/28 22시 DL그룹 회장 밤 10시 호출 [J]
+2026-11-28 22:45  content(holt): 네이버 블로그 5주 차 원고·대표 이미지 (12/09~15)
+2026-11-29 04:43  feat(holt): HOLT NEWS 영어판 표현 → HOLT ENGLISH — us_232_robotics_negotiation
