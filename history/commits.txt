@@ -2017,3 +2017,4 @@
 2026-11-28 22:45  content(holt): 네이버 블로그 5주 차 원고·대표 이미지 (12/09~15)
 2026-11-29 04:43  feat(holt): HOLT NEWS 영어판 표현 → HOLT ENGLISH — us_232_robotics_negotiation
 2026-11-29 05:21  content(holt): HOLT ENGLISH 쪽별 표현·퀴즈 3쪽 + 점검
+2026-11-29 05:32  chore(holt): 만들어진 기록 연표 자동 갱신 — 4개 추가
