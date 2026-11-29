@@ -1230,7 +1230,6 @@ main:has(.topband) .jf h3{font-size:19px;line-height:1.35;margin:0}
 .mk{display:flex;flex-direction:column;gap:3px;padding:16px 18px;border-left:1px solid #eee;border-top:1px solid #eee;scroll-margin-top:90px}
 .mk-grid[style*="--c:4"] .mk:nth-child(4n+1),.mk-grid[style*="--c:3"] .mk:nth-child(3n+1){border-left:0;padding-left:0}
 .mk-grid[style*="--c:4"] .mk:nth-child(-n+4),.mk-grid[style*="--c:3"] .mk:nth-child(-n+3){border-top:0}
-.mk:target{background:#fff8e6}
 .mk-n{display:flex;justify-content:space-between;align-items:center;gap:6px;font-size:13px;color:var(--ink2);min-height:20px}
 .mk-n em{font-style:normal;color:var(--gray);white-space:nowrap}
 .mk-chip{flex:none;font-style:normal;font-size:11.5px;line-height:1;padding:3px 6px;border:1px solid #d4d4d4;border-radius:3px;color:var(--ink2);white-space:nowrap}
