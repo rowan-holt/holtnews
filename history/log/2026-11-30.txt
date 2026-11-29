@@ -1,0 +1,20 @@
+# 홀트뉴스가 만들어진 기록 — 2026-11-30 대화 원문 (KST)
+
+=== 대화 Claude Code 세션 f873a08d ===
+[04:42] 예약 작업: [예약 작업 holt-news-vocab 실행 — 정해 둔 지시문으로 자동 시작]
+[04:42] AI: 대기열 첫 기사(미국 FAA 이륙 전면 중단)에서 표현 5개를 골라 파일을 쓰는 중이에요.
+[04:43] AI: 오늘은 `us_faa_ground_stop`(미국 전국 이륙 전면 중단) 기사 1편에서 표현 5개를 가져갔어요. 검사는 ✓, AI 티 경고는 없었고 커밋(fa19c1f)과 푸시까지 끝냈어요.
+
+- spill into: ~까지 번지다, 이어지다
+- case by case: 하나하나 따로, 사안별로
+- lie with: ~에게 있다, ~ 탓이다
+- another matter: 별개의 문제, 다른 이야기
+- within one's control: ~가 어떻게 할 수 있는, 책임 범위 안의
+
+- **새 쪽:** `spill-into`와 `within-ones-control` 쪽이 생겼어요. `spill-into` 쪽의 기사 링크가 holtnews.com/en/news/us_faa_ground_stop.html로 가는 것도 확인했어요. 나머지 세 쪽은 하루 새 쪽 한도(3개) 때문에 공개를 기다리는 178개 뒤에 줄 서 있어요.
+- **해석 빠진 문장:** 0개라 site_ko.json은 손대지 않았어요.
+- **남은 기사 대기:** 59편
+
+=== 대화 Claude Code 세션 7452bd72 ===
+[05:16] 예약 작업: [예약 작업 holt-english-site-sync 실행 — 정해 둔 지시문으로 자동 시작]
+[05:16] AI: No warnings in the report. Only 3 pages remain.
