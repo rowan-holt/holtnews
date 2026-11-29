@@ -1100,3 +1100,80 @@ PCE 물가와 일자리 수 타일을 경제 칸에 추가할까요? (추가해�
 === 대화 Claude Code 세션 d5d1b9a8 ===
 [21:32] AI: 먼저 띠 작업(끌기·세로 가운데 정렬)을 마무리하고, 유튜브 건은 이어서 처리할게요.
 [21:32] AI: 모든 칸이 띠 높이 가운데(18px)에 맞춰졌고, 마우스로 끌면 좌우로 움직이고 링크는 눌리지 않아요. 발행할게요.
+
+=== 대화 Claude Code 세션 a0a9d39a ===
+[21:58] AI: 곧 22:00이라 인스타 릴스부터 올리겠습니다.
+
+=== 대화 Claude Code 세션 f2ba750b ===
+[22:00] 사람: Task (from the session that started this one):
+Background (from the session that started this one):
+사이트는 `holt/news_build.py`가 `~/holtnews`(GitHub Pages, holtnews.com)로 빌드해요. 언어판은 ko·en·zh·ja·vi(PRE5, LANG5). 방금 이 세션에서 모든 쪽 맨 위에 흐르는 경제 지표 띠와 markets.html을 넣었으니(`holt/markets_build.py`) 그 부분은 건드리지 마세요. 답변·보고는 쉬운 한국어로 해 주세요. 사이트끼리 바꾸는 건 전 언어판 같이, 확인은 실제 화면으로, push는 묻지 않고 진행해요.
+
+Task:
+holtnews.com 기사 중 유튜브 영상이 들어간 기사는 지금 한국어판·영어판에만 영상이 있어요. 중국어(zh)·일본어(ja)·베트남어(vi)판 기사에도 같은 유튜브 영상을 넣어 주세요. 영어로 된 유튜브 영상이 있으면(예: 미국용 영어 채널 @holtnewskorea 롱폼·쇼츠, 또는 영어판에 쓰는 영상) 다른 언어판에는 영어 영상을 넣어 주세요.
+
+할 일:
+1. `holt/news_build.py`에서 한국어판·영어판 기사에 유튜브를 넣는 코드(유튜브 iframe·썸네일·링크 찾기: `youtube`, `yt_` 등으로 grep)와 영상 id를 어디서 읽는지 찾기(`holt/site_data/yt_long.json` 등).
+2. 중·일·베트남어 기사 쪽(`I18N`, `site_news_i18n/{lang}/`, 기사 쓰는 함수)에 같은 영상 칸을 넣기. 고를 영상은 영어 영상 우선, 없으면 한국어 영상.
+3. 사이트 화면 문구는 그 언어로. 사이트 푸시 검사 `holt/site_guard.py`에 걸리면 내 코드인지 확인하고 `python3 site_guard.py holtnews --approve`로 등록.
+4. `python3 news_build.py`로 빌드하고 zh·ja·vi 기사 몇 편을 내장 브라우저(로컬 서버)로 열어 영상이 보이는지 확인한 뒤 `python3 news_build.py --push`로 발행, 작업 repo(`~/Desktop/app launch`)에 커밋·푸시(git -C 사용).
+
+끝난 상태: 유튜브가 있는 기사는 다섯 언어판 모두 영상이 보이고, 다른 언어판에는 가능하면 영어 영상이 나옴.
+
+Shared notes folder for this group of sessions (outside the repo; read siblings' notes there, leave hand-over notes or large findings there instead of pasting them into messages): ~/Library/Application Support/Claude/side-session-notes/[가림:긴문자열]
+
+=== 대화 Claude Code 세션 d5d1b9a8 ===
+[22:00] AI: 이제 지표 띠를 마우스로 잡고 좌우로 끌 수 있어요. 버튼은 따로 없고 휴대폰에서 손으로 미는 것처럼 움직여요. 사이트에 발행했고 커밋·푸시도 했어요.
+- **끌기**: 끝까지 끌어도 줄이 이어져서 계속 움직여요. 끈 뒤 손을 떼도 링크는 눌리지 않아요.
+- **정렬**: 칸마다 위아래로 들쭉날쭉하던 것을 맞췄어요. 이름·값·▲▼·날짜·딱지가 모두 띠 높이의 가운데에 오고, 위아래 여백도 같아요. 화면에서 위치를 재서 확인했어요.
+- **괄호 날짜**: 발표한 날이 아니라 그 숫자가 어느 때의 값인지예요.
+  - 미 CPI (9월)는 9월 물가예요. 실제 발표는 10월에 났어요.
+  - 금리·환율처럼 매일 나오는 지표는 (11/27)처럼 그 값이 나온 날이에요.
+
+유튜브 영상을 중·일·베트남어판 기사에도 넣는 일은 [유튜브 영상 중·일·베트남어판 기사에도 넣기](#[가림:긴문자열]) 세션에서 하고 있어요. 영어 영상이 있으면 그걸 먼저 넣어요. 끝나면 결과를 확인해서 알려 드릴게요.
+
+=== 대화 Claude Code 세션 f2ba750b ===
+[22:00] AI: Now how are zh/ja/vi articles rendered?
+[22:01] AI: Busan 기사 하나만 지금 한·영 영상이 있어요. 영어 쇼츠(미국 채널)도 4개 기사에 맞는 게 있어서 그 출처를 확인 중이에요.
+[22:01] AI: 영어 쇼츠 4개가 실제로 공개됐는지 유튜브 공개 정보로 확인하고 있어요.
+[22:02] AI: Now write the unified code.
+[22:03] AI: Build time.
+
+=== 대화 Claude Code 세션 a0a9d39a ===
+[22:04] AI: 11/29(일) 22시 회차를 22:00:04에 올렸습니다. 인스타 캐러셀만 아직이고, 23시에 자동으로 게시됩니다.
+
+**주제:** 대통령 "핵심지 집값 수십억씩 떨어져", 그런데 서울 아파트값은 또 올랐다
+- 표지는 "대통령 "집값 뚝" / 서울은 또 올랐다"이고, 사진은 대치동 아파트 단지입니다(위키미디어 CC BY-SA 4.0).
+- 고른 이유: trends에서 많이 본 뉴스 '부동산' 17곳·'집값' 13곳·'하락' 9곳, 구글 '종합부동산세' 검색량 2000+로 가장 크게 떴습니다. 특검·한동훈 소송 같은 정치 공방은 뺐습니다.
+- 포맷: 순서상 다음은 C(콩글리시)였지만 이 뉴스에는 자연스러운 콩글리시가 없어서 기본 J(전체 화면 사진)로 만들었습니다. 최근 7일 시청 시간 상위가 모두 J입니다.
+- 내용의 반전: KB 상위 50개 단지 지수는 -1.06%로 3년 10개월 만에 가장 크게 내렸습니다. 그런데 같은 달 서울 아파트값은 +0.68%, 수도권 평균은 처음으로 9억 원을 넘었습니다.
+- 오늘의 표현: fire sale(급매)
+
+**교차확인 출처:**
+- 뉴시스: https://n.news.naver.com/mnews/article/003/[가림:숫자]
+- 경향신문: https://n.news.naver.com/mnews/article/032/[가림:숫자]
+- 동아일보: https://n.news.naver.com/mnews/article/020/[가림:숫자]
+- 서울신문: https://n.news.naver.com/mnews/article/021/[가림:숫자]
+
+**올린 링크:**
+- 인스타 릴스: https://www.instagram.com/reel/DgU4youOEem/
+- 페북 릴스: https://www.facebook.com/reel/[가림:숫자]
+- 인스타 스토리: https://www.instagram.com/stories/rowanholt_official/[가림:숫자]
+- 유튜브 쇼츠: https://youtube.com/shorts/LaAOLfXGYSA (비공개로 올렸고, 표지가 확인되면 yt-release가 공개합니다)
+- 스레드: https://www.threads.com/@[가림]/post/DgU48vSnzYc (규칙대로 인스타와 다른 뉴스인 대구 주유소 물 섞인 연료 이야기)
+
+**단계·판단:**
+- 2차 목표는 조회수 500회·팔로워 200명(11/30까지)인데, 지금 팔로워는 60명입니다.
+- 이번 collect에서 승급·쉼 같은 새 판정은 나오지 않았습니다.
+- 최근 7일 시청 시간 상위는 머스크·이재용 J(10.0초), 하위는 국민연금 202조 감소(2.0초)입니다.
+
+**기록:**
+- 오류는 없었습니다. 스토리 업로드 때 cloudflared 터널이 한 번 실패했지만 다시 시도해서 성공했습니다.
+- 아침 GTA6 회차 영어 문장 3개와 이번 회차 문장을 site_ko.json에 넣어, 해석이 빠진 문장은 0개입니다.
+- 커밋 da41dc1로 push까지 마쳤습니다.
+
+=== 대화 Claude Code 세션 f2ba750b ===
+[22:07] AI: 빌드에서 영상이 다섯 언어판에 들어갔어요(앤트로픽 쇼츠는 아직 비공개라 빠짐, 공개되면 다음 빌드에 자동 반영). 이제 실제 화면으로 확인할게요.
+[22:07] AI: 중국어판 부산 기사에 영어 롱폼 영상 칸이 잘 보여요. 밤이라 소리 나는 재생 버튼은 누르지 않고, 일본어·베트남어 쇼츠 기사 화면을 확인할게요.
+[22:08] AI: 일본어 설명 줄바꿈이 'HOLT / NEWS Korea'로 갈라져서, 채널 이름이 안 끊기게 고칠게요.
+[22:11] AI: 화면 확인 끝났어요. 이제 사이트 발행과 커밋을 진행할게요.
