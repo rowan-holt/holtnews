@@ -1206,5 +1206,42 @@ main:has(.topband) .jf h3{font-size:19px;line-height:1.35;margin:0}
 .tpage h2.thd{margin-top:56px}
 .tpage .thome h2{margin-top:0}   /* 1124 사용자: 무역 첫 화면 제목과 한국-그 나라 칸 사이 빈 공간(96px) 없앰 */
 }
+
+/* 1129 사용자: 맨 위 흐르는 지표 띠(서울경제 띠처럼) */
+.tk{position:relative;display:flex;align-items:center;margin-bottom:26px;background:#1b1b1d;color:#f2f2f2;font-size:13px;line-height:1;height:36px;overflow:hidden}
+.tk-row{flex:1;min-width:0;overflow-x:auto;scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,transparent,#000 24px,#000 calc(100% - 40px),transparent);mask-image:linear-gradient(90deg,transparent,#000 24px,#000 calc(100% - 40px),transparent)}
+.tk-row::-webkit-scrollbar{display:none}
+.tk-track,.tk-dup{display:flex;width:max-content}
+.tk-i{display:flex;align-items:baseline;gap:6px;padding:11px 16px;color:inherit;text-decoration:none;white-space:nowrap;border-right:1px solid #333}
+.tk-i:hover .tk-n{text-decoration:underline}
+.tk-n{color:#cfcfcf}.tk-v{font-weight:700;color:#fff;font-variant-numeric:tabular-nums}
+.tk-d{font-variant-numeric:tabular-nums;font-weight:600;color:#bbb}.tk-d.up{color:#ff5a5a}.tk-d.dn{color:#5aa2ff}
+.tk-w{color:#8d8d92;font-size:12px}
+.tk-c{font-style:normal;font-size:11px;padding:2px 5px;border:1px solid #55555a;border-radius:3px;color:#ddd}
+.tk .a11y-pause{position:absolute;left:-9999px}.tk .a11y-pause:focus{left:auto;right:6px;z-index:2}
+@media (max-width:640px){.tk{height:32px;font-size:12px;margin-bottom:10px}.tk-i{padding:9px 12px;gap:5px}.tk-w{font-size:11px}
+.tk-row{-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent)}}
+@media (prefers-reduced-motion:reduce){.tk-dup{display:none}}
+/* 경제 지표 쪽 */
+.mk-h1{margin-bottom:8px}.mk-lead{text-align:center;margin:0 0 4px;color:var(--ink2);font-size:15px;line-height:1.6}
+.mk-sec{margin-top:36px}
+.mk-grid{display:grid;grid-template-columns:repeat(var(--c),minmax(0,1fr));border-top:1px solid #e6e6e6;border-bottom:1px solid #e6e6e6}
+.mk{display:flex;flex-direction:column;gap:3px;padding:16px 18px;border-left:1px solid #eee;border-top:1px solid #eee;scroll-margin-top:90px}
+.mk-grid[style*="--c:4"] .mk:nth-child(4n+1),.mk-grid[style*="--c:3"] .mk:nth-child(3n+1){border-left:0;padding-left:0}
+.mk-grid[style*="--c:4"] .mk:nth-child(-n+4),.mk-grid[style*="--c:3"] .mk:nth-child(-n+3){border-top:0}
+.mk:target{background:#fff8e6}
+.mk-n{display:flex;justify-content:space-between;align-items:center;gap:6px;font-size:13px;color:var(--ink2);min-height:20px}
+.mk-n em{font-style:normal;color:var(--gray);white-space:nowrap}
+.mk-chip{flex:none;font-style:normal;font-size:11.5px;line-height:1;padding:3px 6px;border:1px solid #d4d4d4;border-radius:3px;color:var(--ink2);white-space:nowrap}
+.mk-v{font-size:24px;font-weight:800;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.mk-c{font-size:13px;color:var(--ink2);font-variant-numeric:tabular-nums}.mk-c .tk-d{color:var(--gray)}.mk-c .tk-d.up{color:#d6283c}.mk-c .tk-d.dn{color:#1f5fd1}
+.mk-g{display:block;width:100%;height:34px;margin-top:6px;overflow:visible}.mk-g path{fill:none;stroke:#2b2b2b;stroke-width:1.5;vector-effect:non-scaling-stroke}
+.mk-s{font-size:11px;color:var(--gray);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media (max-width:640px){.mk-lead{padding:0 16px;font-size:14px}}
+@media (max-width:900px){.mk-grid{grid-template-columns:repeat(var(--cm),minmax(0,1fr))}
+.mk-grid .mk{border-left:1px solid #eee!important;padding-left:14px!important;border-top:1px solid #eee!important}
+.mk-grid[style*="--cm:2"] .mk:nth-child(2n+1),.mk-grid[style*="--cm:3"] .mk:nth-child(3n+1){border-left:0!important;padding-left:0!important}
+.mk-grid[style*="--cm:2"] .mk:nth-child(-n+2),.mk-grid[style*="--cm:3"] .mk:nth-child(-n+3){border-top:0!important}
+.mk{padding:12px 10px}.mk-v{font-size:19px}.mk-n{font-size:12px}.mk-c{font-size:12px}.mk-chip{font-size:10.5px;padding:2px 4px}}
 html.in-app header.top .right{visibility:hidden}html.in-app .install{display:none!important}html.in-app .foot .brand,html.in-app footer.site .brand{display:none!important}html.in-app .foot,html.in-app footer.site{margin-top:40px!important;padding:20px 20px 22px!important;gap:6px 24px!important;line-height:1.6!important}html.in-app .foot nav+nav{margin-top:2px!important}@media (max-width:700px){html.in-app header.top{display:flex!important;justify-content:flex-start!important;align-items:flex-start!important;padding:10px 16px 0!important;height:58px!important;box-sizing:border-box!important}html.in-app header.top>span:first-child:empty{display:none!important}html.in-app header.top .right{display:none!important}html.in-app header.top .logo{font-family:Jost,sans-serif!important;font-weight:500!important;font-size:30px!important;letter-spacing:.05em!important;line-height:.92!important;display:flex!important;flex-direction:column!important;align-items:center!important;gap:2px!important;padding:0!important;margin:0!important}html.in-app header.top .logo>span:first-child{font:inherit!important;letter-spacing:inherit!important;line-height:inherit!important}html.in-app header.top .logo .tag,html.in-app header.top .logo .vv{font-size:10.8px!important;line-height:1!important;margin-top:0!important}}
 .foot .install{display:inline-block;margin-top:14px;color:#fff;border:1px solid #fff;padding:6px 16px;font-size:13px;line-height:1.4;text-decoration:none}.foot .install:hover{background:#fff;color:#000}html.in-app .foot .install{display:none}@media (display-mode: standalone){.foot .install{display:none}}

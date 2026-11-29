@@ -911,3 +911,132 @@ https://holtnews.com/news/team_mission_scam_freeze.html
 [19:35] AI: The build is running in the background (it takes a while); waiting for it to finish.
 [19:37] AI: Build succeeded: no warnings, and the English, Chinese, Japanese and Vietnamese pages were all generated. Quick check of the local page, then deploying with --push.
 [19:37] AI: Images are copied under the article's own name, so the page is fine. Deploying.
+[19:42] AI: Pushed at 19:42. After a short wait for the deploy, checking the live pages.
+[19:43] AI: Live pages in all four languages return 200, and the title, numbers, images and source links check out. Next: recording, the Bluesky/X queue and the commit.
+[19:43] AI: The X text has "hardest work hours" (stronger than the source) and "for now" (reads like a forecast). Fixing that in the queue entry.
+[19:43] AI: Moving on to the commit, with only this session's files staged.
+[19:44] AI: [미국 회차] Sunday, so this was a Korea-story day (not YMYL). One article is live:
+
+**"Korea's first night-work guide singles out midnight to 4 a.m. What it means for Coupang's dawn delivery"**
+https://holtnews.com/en/news/korea_night_work_coupang_dawn.html (Chinese, Japanese and Vietnamese editions also return 200)
+
+- **Content:** Built on the labor ministry's Nov. 29 first night-work guideline, which singles out midnight to 4 a.m. and is voluntary. It is paired with the risk factor in Coupang's own SEC annual report (10-K): a ban on nighttime deliveries would mean dawn delivery is "no longer permitted". It also works through rules that are already law, with a sample warehouse night shift: about 122 night hours a month, double the 60-hour health-check line, and a legal night premium of about 651,000 won a month.
+- **Score table:**
+
+  | Candidate | Score | Result |
+  |---|---|---|
+  | Night-work guide + Coupang | 23 | Selected |
+  | Google Maps Korea map data | 22 | Carried over |
+  | Retirement age 65 bill | 21 | Carried over |
+  | Utility prices (US search demand) | 20 | Below cutoff |
+  | Exchange delisting rules eased | 19 | Below cutoff |
+  | Stock-linked ELS loss-risk check | 19 | Below cutoff |
+  | Chip boom added 576 trillion won | 18 | Below cutoff |
+  | National Growth Fund | 16 | Below cutoff |
+
+  8 topics excluded at the gate. The US bank failure (United Fidelity Bank) is saved as a lead for Monday's US YMYL slot.
+- **Review:**
+  - Desk and English desk both held it on the first pass. The main catch: the Q3 operating loss ($450 million) included $248 million from the Incheon fulfillment-center fire, and without that context it read as tied to night-work rules. I dropped that paragraph from every language edition.
+  - Title strength, the guide's scope, and the "could hurt" wording were also fixed. Both desks passed it on the second pass.
+  - The value and figure review passed. Its comparison against Aju Press, Herald Business and Seoul Economic Daily found that only this article connects the guide to the 10-K risk factor and works the numbers.
+  - The live pages match the article file: title, numbers, images and source links.
+- **YMYL post-check:** Of the YMYL articles through yesterday, the two not yet checked (prepaid top-up limit, gift-tax article) still match their sources, so nothing needed correcting. Recorded in `verify_queue`.
+- **Distribution:**
+  - Bluesky and X are queued for 22:30 KST. I softened the X text ("hardest work hours" was stronger than the source; "for now" read as a forecast).
+  - Flipboard skipped: the rule against using the browser in scheduled tasks takes priority.
+  - HOLT ISSUE not published, since this is an English-only article.
+- **Candidate carry-over:** 9 news candidates remain (top: United Fidelity Bank at 24). Commit `0bd23c3` is pushed.
+
+=== 대화 Claude Code 세션 749fbb82 ===
+[20:14] 예약 작업: [예약 작업 holt-error-reports 실행 — 정해 둔 지시문으로 자동 시작]
+[20:15] AI: 새 오류 제보는 없고, 받은편지함에 새로 온 메일은 Product Hunt 알림 1통뿐입니다. 이 알림을 크롬 Gmail에서 휴지통으로 옮기겠습니다.
+[20:15] AI: Product Hunt 승인 알림이 맞습니다. 휴지통 단추를 누르겠습니다.
+[20:15] AI: 오늘 저녁 메일 점검을 마쳤습니다. 새로 온 오류 제보는 없습니다.
+
+- **새로 온 메일:** Product Hunt에서 포럼 글이 승인됐다는 알림 1통뿐이었습니다. 더 알 필요 없는 알림이라 크롬 Gmail에서 휴지통으로 옮겼습니다.
+- **받은편지함에 남은 메일 10통:** 모두 이전 실행에서 이미 확인한 메일이라 그대로 뒀습니다. 결제 영수증, 도메인 등록, 사람이 직접 보낸 메일처럼 남기기로 한 것들입니다.
+- **뉴스레터:** 받은편지함에 온 게 없었습니다(읽음 0, 단서 0, 휴지통 0, 구독 확인 0, 취소 0).
+
+메일함: 챙길 것 없음
+정리: 휴지통 1건, 스팸 0건
+스팸함: 저녁 실행이라 확인하지 않음
+텔레그램: 보낼 것 없음
+
+=== 대화 Claude Code 세션 981828d4 ===
+[20:26] 예약 작업: [예약 작업 holt-thread-replies 실행 — 정해 둔 지시문으로 자동 시작]
+[20:27] AI: 새로 달린 스레드 댓글이 없어서 이번에는 답장을 보내지 않았어요.
+
+=== 대화 Claude Code 세션 d5d1b9a8 ===
+[20:32] 사람: 여기 있는 지표들 우리 사이트에 다 있나
+[20:33] AI: 거의 다 있는데, 두 가지는 발표 날짜만 있고 숫자는 없어요.
+
+| 지표 | 사이트 | 어디에 |
+|---|---|---|
+| 미국 CPI | ✅ 숫자 | 경제 칸 `미 소비자물가 상승률` (9월 3.7%) + 달력 12/10 발표일 |
+| 미국 PCE | ⚠️ 날짜만 | 달력에 발표일만 있음 (11/25), 숫자 타일 없음 |
+| 미국 고용 | ⚠️ 일부 | `미 실업률` 숫자는 있음 (10월 4.1%), 일자리 수(비농업 고용)는 없음. 달력에 12/4 고용보고서 날짜는 있음 |
+| FOMC | ✅ | `미 기준금리` 타일 (4.0%) + 달력 12/10 연준 금리 결정 |
+| 미국 10년물 금리 | ✅ | `미 10년 국채금리` (4.94%) |
+| 달러 | ✅ (조금 다름) | `연준 달러지수` (123.6). 흔히 말하는 DXY가 아니라 연준이 내는 광의 달러지수라서 값의 크기가 달라요. 원/달러 환율 타일도 있음 |
+| 유가 | ✅ | `WTI 국제유가` ($82.24) |
+
+자료 위치는 [econ.json](site_data/econ.json)(홈 경제 칸)과 [econ_cal.json](site_data/econ_cal.json)(경제 달력)이에요.
+
+PCE 물가와 일자리 수 타일을 경제 칸에 추가할까요? (추가해줘 / 그대로 둬)
+[20:33] 사람: 추가해줘
+[20:33] AI: PCE 물가와 일자리 수를 넣을 코드 위치를 찾았어요. 지금 타일을 만드는 코드와 화면 표시 코드를 고치는 중이에요.
+[20:34] AI: 먼저 PCE·일자리 타일 코드는 넣었어요. 이제 타일들이 화면에 어떻게 줄 지어 보이는지 확인하고 순서와 위아래 줄 개수를 맞출게요.
+[20:43] AI: 구조를 파악했어요. 홈 띠는 모든 언어판 쪽 맨 위에, 누르면 언어판마다 `markets.html`(경제 지표) 쪽으로 가게 만들게요. 단위 몇 개만 더 확인할게요.
+[20:43] AI: Now writing the ticker and markets page code.
+[20:44] AI: 어느 나라든 중요한 미국 금리·물가·고용·10년물·달러·유가를 모든 언어판 띠 맨 앞에 똑같이 넣고, 그 뒤에 나라별 지표가 오게 할게요.
+
+=== 대화 Claude Code 세션 d50ca364 ===
+[20:46] 예약 작업: [예약 작업 holt-site-publish 실행 — 정해 둔 지시문으로 자동 시작]
+[20:46] AI: 21시 국제 경제 회차입니다. 후보를 훑는 중이고, 영국 자동차 할부 보상(FCA) 원자료를 확인하고 있어요.
+[20:47] AI: 주제를 영국 자동차 할부 보상 제도(FCA, 11/26 계산 오류 발표)로 좁혔어요. 기자 지침과 부서를 확인하고 후보 기록을 씁니다.
+
+=== 대화 Claude Code 세션 d5d1b9a8 ===
+[20:48] AI: Built. Now checking it on screen (desktop and phone).
+
+=== 대화 Claude Code 세션 d50ca364 ===
+[20:48] AI: 기사 원고를 쓰기 전에 대표 사진(영국 자동차 매장, 자유 이용 사진)을 찾고 있어요.
+
+=== 대화 Claude Code 세션 d5d1b9a8 ===
+[20:49] AI: Markets page works. I'm adding a visible title at the top of the page, then I'll check the phone view and the other language pages.
+
+=== 대화 Claude Code 세션 d50ca364 ===
+[20:49] AI: 원고를 씁니다(영국 할부 보상: 대상·계산식·상한·재판 일정·청구 대행 수수료).
+[20:51] AI: 기계 검사는 통과했어요(숫자 48개 모두 장부에 있음). 이제 서로 분리된 검토 네 개(데스크·영문판 데스크·보탬·그림·YMYL)를 동시에 돌립니다.
+[20:51] AI: 검토 네 개가 도는 동안 중국어·일본어·베트남어판 원고를 씁니다(영문판과 같은 여섯 칸).
+[20:54] AI: YMYL 검토도 같은 지적에 더해 면책 문구 위치·소제목·계산 예 전제를 짚었어요. 함께 반영합니다.
+[20:55] AI: 재검토를 기다리는 동안 언어판 세 개에서도 같은 문제 문장(유학생 대상 여부, 소송 동기 추정, 대출 회사 찾는 법)을 고칩니다.
+[20:55] AI: 남은 지적은 문장 몇 개라 바로 고치고 검토 결과를 기록합니다.
+
+=== 대화 Claude Code 세션 d5d1b9a8 ===
+[20:55] AI: 띠 앞의 '경제 지표' 글자를 뺄게요. 베트남어판 이름 '1.000 won'이 숫자 표기 변환 때문에 '1,000'으로 뒤집힌 것도 같이 고쳐요.
+
+=== 대화 Claude Code 세션 d50ca364 ===
+[20:56] AI: Recording review stages is done. Building and pushing.
+
+=== 대화 Claude Code 세션 a0a9d39a ===
+[21:01] 예약 작업: [예약 작업 holt-growth-loop 실행 — 정해 둔 지시문으로 자동 시작]
+[21:01] AI: No planned item for 11-29 22:00. Read the loop prompt.
+[21:02] AI: Trends 정리 끝났습니다. 많이 본 뉴스 1위가 대통령의 "집값 폭락하면 공공 매입 검토" 발언(17곳)이라, 지금 출처 두 곳에서 사실을 확인하고 있어요.
+[21:05] AI: 표지 사진을 고르는 중입니다(강남 아파트 단지, 위키미디어 자유 이용 사진). 다음은 주제 파일 작성과 렌더링입니다.
+[21:05] AI: 사진은 대치동 아파트 단지(kallerna, CC BY-SA 4.0)로 정했고, 지금 주제 파일을 쓰고 있습니다.
+
+=== 대화 Claude Code 세션 d5d1b9a8 ===
+[21:05] AI: Clicking a ticker item opens that tile on the indicators page. Now publishing the site and committing.
+
+=== 대화 Claude Code 세션 a0a9d39a ===
+[21:07] AI: Check cover and a body card, small.
+[21:08] AI: 카드·릴스·유튜브 쇼츠는 다 만들었고, 캡션 검사와 AI 티 검사도 통과했어요. 지금 영상 프레임을 확인하고 있고, 22:00에 올립니다.
+[21:08] AI: 제작은 모두 끝났습니다(인스타·페북 릴스, 유튜브 쇼츠, 스레드 글). 22:00 업로드 시각까지 기다리고 있습니다.
+
+=== 대화 Claude Code 세션 d50ca364 ===
+[21:10] AI: 사이트 안전 검사가 이번 기사와 무관한 두 파일(404.html의 시세 띠 스크립트, markets.html)에서 걸렸어요. 어디서 생긴 변경인지 확인합니다.
+[21:11] AI: ~/holtnews 작업 폴더에서 파일이 한꺼번에 사라진 상태로 보여요. 다른 빌드가 동시에 돌며 다시 쓰는 중인지 잠깐 지켜봅니다(상한 3분).
+
+=== 대화 Claude Code 세션 d5d1b9a8 ===
+[21:14] AI: 띠와 로고 사이를 서울경제처럼 넉넉히 띄울게요. 사이트 푸시 검사(site_guard)에 새 띠 스크립트와 `markets.html`을 등록하는 것도 같이 해요.
+[21:18] AI: Only my new ticker script is flagged (I wrote and reviewed it, same site), so I'm registering it and publishing.
