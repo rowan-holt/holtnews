@@ -885,3 +885,29 @@ https://holtnews.com/news/team_mission_scam_freeze.html
 === 대화 Claude Code 세션 94c097cf ===
 [17:26] 예약 작업: [예약 작업 holt-thread-replies 실행 — 정해 둔 지시문으로 자동 시작]
 [17:27] AI: 새 스레드 댓글이 없어서 이번에는 답장을 하나도 달지 않았어요.
+
+=== 대화 Claude Code 세션 26b1bd13 ===
+[19:19] 예약 작업: [예약 작업 holt-site-us 실행 — 정해 둔 지시문으로 자동 시작]
+[19:20] AI: 미국 회차 시작 전, 어제까지 나간 YMYL 글 사후 대조 대상을 확인하는 중입니다.
+[19:20] AI: Two YMYL articles from 11/28 (prepaid_pay_limit_500, econ_incentives) haven't been checked yet. Let me look at their numbers and sources.
+[19:21] AI: Both check out against sources and the live pages. Recording them.
+[19:22] AI: Sunday is a Korea-story day. I'm narrowing down candidates. Late-night delivery work guidance (Coupang angle) and Korea's eased delisting rules look strongest. Checking primary sources.
+[19:22] AI: Primary source (MOEL 11/29 press release) confirmed. Now checking Coupang's SEC filings (10-K) for the US-investor angle.
+[19:23] AI: Checking Coupang's Q3 10-Q numbers, then the style guides and a template article.
+[19:23] AI: Candidate scoring done: the night-work guideline + Coupang angle comes out on top (23 points). Reading the style guides and reporter roster.
+[19:24] AI: Found a CC BY-SA Coupang delivery truck photo on Wikimedia Commons to use as the cover. Checking which shot works.
+[19:25] AI: Writing the figure script now (timeline: legal night hours / ultra-late hours / dawn delivery window).
+[19:26] AI: Fixing the line overlapping the labels and the text running off the right edge.
+[19:26] AI: Figure is done. Checking the SECTION format and existing TOPICS vocabulary, then writing the article file.
+[19:28] AI: Fixing fact-check flags (minimum wage source, repeated phrasing, figure check), then sending it to the desk review agents.
+[19:28] AI: Recording the candidate scoring table first, then running three separate review agents (desk, English desk, value/figure) in parallel.
+[19:29] AI: While the reviews run: updating the carry-over candidates, including the US bank failure as a Monday YMYL lead.
+[19:29] AI: Next: the Chinese, Japanese and Vietnamese editions. Checking the format of an existing language file.
+[19:29] AI: While the reviews run, drafting the Chinese edition (5 section headings, same as the English).
+[19:31] AI: Fixes are in. Sending the revised file back to both desk reviewers to confirm.
+[19:31] AI: While they re-check: bringing the Chinese edition in line with the fixes (Q3 paragraph removed, scope sentences changed) and writing the Japanese and Vietnamese editions.
+[19:32] AI: Now adding the review records, then the Vietnamese edition.
+[19:33] AI: All three language editions are done. Building and checking.
+[19:35] AI: The build is running in the background (it takes a while); waiting for it to finish.
+[19:37] AI: Build succeeded: no warnings, and the English, Chinese, Japanese and Vietnamese pages were all generated. Quick check of the local page, then deploying with --push.
+[19:37] AI: Images are copied under the article's own name, so the page is fine. Deploying.
