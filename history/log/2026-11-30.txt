@@ -18,3 +18,14 @@
 === 대화 Claude Code 세션 7452bd72 ===
 [05:16] 예약 작업: [예약 작업 holt-english-site-sync 실행 — 정해 둔 지시문으로 자동 시작]
 [05:16] AI: No warnings in the report. Only 3 pages remain.
+[05:21] AI: Both sites are built and pushed. Committing the source files next.
+[05:21] AI: - **HOLT ENGLISH (english.holtnews.com):** the site now has 602 pages. The check found nothing to fix, with 0 part-of-speech fixes and 0 example sentences added.
+- **Per-page expressions and quizzes:** I filled the last 3 pages today (spill into, worth the wait, within one's control). That leaves 0 pages, so all 598 published pages now have them.
+- **HOLT NEWS:** I built 14 articles in Korean and English and pushed both sites.
+- **Commit:** the source changes are committed and pushed as 3336ce2.
+
+Starting tomorrow, the expressions-and-quiz step will only need to cover the 3 new pages published each day (178 more are waiting to be published).
+
+=== 대화 Claude Code 세션 162fb74c ===
+[05:27] 예약 작업: [예약 작업 holt-history-timeline 실행 — 정해 둔 지시문으로 자동 시작]
+[05:29] AI: 연표에 넣을 후보 5개를 골랐어요. 이제 연표에 넣는 중이에요.
