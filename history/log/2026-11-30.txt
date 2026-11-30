@@ -166,3 +166,4 @@ https://holtnews.com/news/drg_surgery_cost_2027.html
 === 대화 Claude Code 세션 416742e7 ===
 [09:35] AI: Now build (without push) and see what changes.
 [09:38] AI: 수정한 빌드 결과를 임시 서버로 띄웠고, 이제 실제 화면에서 시세 띠·날씨가 제대로 채워지는지 확인합니다.
+[09:44] AI: ENGLISH 발행 완료. 본 사이트 빌드가 끝났다는 알림이 와서 결과(안전 검사 통과 여부)를 확인합니다.
