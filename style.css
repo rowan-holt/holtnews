@@ -1156,6 +1156,11 @@ a:has(> .a11y-nw),.a11y-memo{position:relative}
 .ecg li.cat-trade{border-left-color:#0b6b3a}.ecg li.cat-realty{border-left-color:#b45309}
 .ecg li.off{display:none}
 .ecal-n{font-size:12.5px;color:var(--gray);margin:10px 0 0}
+.tools{max-width:760px}.tool-lead{color:var(--ink2);font-size:16px;line-height:1.7;margin:0 0 18px}
+.tool-toc{columns:2;column-gap:28px;margin:0 0 8px;padding:0 0 0 18px;font-size:15px;line-height:1.9}.tool-toc a{color:inherit;text-underline-offset:3px}
+.tool-g{margin-top:44px}.tool-g>h2{font-size:22px;border-top:2px solid var(--ink);padding-top:14px;margin:0 0 4px}
+.tool{scroll-margin-top:90px}.tool .calc{margin:22px 0 8px}.tool .calc h3{font-size:18px;margin:0 0 14px}.tool-a{margin:0 0 6px;font-size:14.5px;color:var(--ink2)}.tool-a a{color:inherit;text-underline-offset:3px}
+@media (max-width:640px){.tool-toc{columns:1}}
 .calc{border:1px solid var(--ink);padding:20px 22px;margin:34px 0}.calc h2{font-size:18px;margin:0 0 14px}
 .calc-in{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px 18px}
 .calc label{display:flex;flex-direction:column;gap:5px;font-size:13.5px;color:var(--ink2)}
