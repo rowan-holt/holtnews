@@ -3764,12 +3764,12 @@
   ]
  },
  "stats": {
-  "days": 45,
-  "messages": 15997,
-  "operator_messages": 3401,
-  "commits": 2105,
+  "days": 46,
+  "messages": 16202,
+  "operator_messages": 3467,
+  "commits": 2112,
   "first": "2026-06-17",
-  "last": "2026-11-30"
+  "last": "2026-12-01"
  },
  "logs": [
   {
@@ -4083,9 +4083,16 @@
   {
    "date": "2026-11-30",
    "file": "log/2026-11-30.txt",
-   "messages": 481,
-   "operator": 129,
-   "bytes": 342544
+   "messages": 669,
+   "operator": 194,
+   "bytes": 467450
+  },
+  {
+   "date": "2026-12-01",
+   "file": "log/2026-12-01.txt",
+   "messages": 17,
+   "operator": 1,
+   "bytes": 17815
   }
  ]
 }
