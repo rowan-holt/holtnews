@@ -3857,9 +3857,9 @@
  },
  "stats": {
   "days": 46,
-  "messages": 16207,
-  "operator_messages": 3467,
-  "commits": 2113,
+  "messages": 16313,
+  "operator_messages": 3493,
+  "commits": 2124,
   "first": "2026-06-17",
   "last": "2026-12-01"
  },
@@ -4182,9 +4182,9 @@
   {
    "date": "2026-12-01",
    "file": "log/2026-12-01.txt",
-   "messages": 22,
-   "operator": 1,
-   "bytes": 19122
+   "messages": 128,
+   "operator": 27,
+   "bytes": 87150
   }
  ]
 }
