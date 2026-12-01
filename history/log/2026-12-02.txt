@@ -231,3 +231,7 @@
 
 === 대화 Claude Code 세션 ac41cec3 ===
 [05:16] 예약 작업: [예약 작업 holt-english-site-sync 실행 — 정해 둔 지시문으로 자동 시작]
+
+=== 대화 Claude Code 세션 dcdde884 ===
+[05:27] 예약 작업: [예약 작업 holt-history-timeline 실행 — 정해 둔 지시문으로 자동 시작]
+[05:29] AI: Warnings are on older entries. Set last_reviewed to the log's last time, then build/push.
