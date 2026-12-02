@@ -1,8 +1,8 @@
 # 홀트뉴스가 만들어진 기록 — 2026-10-18 대화 원문 (KST)
 
 === 대화 claude.ai:영상 제작 가능성 ===
-[20:11] 사람: 너가 쇼츠를 만들수있어?
-[20:11] AI: ```
+사람: 너가 쇼츠를 만들수있어?
+AI: ```
 This block is not supported on your current device yet.
 ```
 
@@ -27,8 +27,8 @@ This block is not supported on your current device yet.
 - 유튜브 직접 업로드: 브라우저 연동으로 가능할 수도 있지만 확인하지 않았습니다. 하더라도 게시 전에 매번 허락을 받습니다.
 
 해보시려면 사진이나 영상 파일을 첨부하고 길이(예: 30초), 자막 내용, 분위기를 알려주세요.
-[20:12] 사람: 클로드 코드를 쓰면 더 많은걸 할 수 있나
-[20:12] AI: **쇼츠 제작에 한해서는 "Claude Code라서" 늘어나는 기능은 크지 않습니다. 차이는 프로그램이 아니라 작업하는 컴퓨터에서 생깁니다.**
+사람: 클로드 코드를 쓰면 더 많은걸 할 수 있나
+AI: **쇼츠 제작에 한해서는 "Claude Code라서" 늘어나는 기능은 크지 않습니다. 차이는 프로그램이 아니라 작업하는 컴퓨터에서 생깁니다.**
 
 근거: 아래 내용은 제가 받은 Anthropic 제품 설명과, 이번 대화에서 직접 확인한 작업 환경 상태를 바탕으로 했습니다. 공식 문서를 이번에 조회하지는 않았으므로 세부 사항은 바뀌었을 수 있습니다.
 
@@ -53,8 +53,8 @@ This block is not supported on your current device yet.
 **결론**
 - 편집 수준의 쇼츠(자르기, 크롭, 자막, 사진 슬라이드, 음악)는 지금 여기서 충분히 할 수 있습니다.
 - 자동 자막·AI 내레이션까지 필요하거나 같은 형식으로 대량 생산하려면, 본인 컴퓨터에서 쓰는 쪽이 유리할 가능성이 큽니다.
-[20:13] 사람: 영상을 만드는건 못해?
-[20:13] AI: ```
+사람: 영상을 만드는건 못해?
+AI: ```
 This block is not supported on your current device yet.
 ```
 
@@ -78,8 +78,8 @@ This block is not supported on your current device yet.
 - 실제 장면이 필요한 부분은 촬영본이나 사진이 있어야 합니다.
 
 용도와 길이를 알려주시면 샘플 하나를 만들어 보겠습니다. 예: 법률 상식 한 줄 정보를 담은 15초 텍스트 쇼츠.
-[20:14] 사람: 정보형 쇼츠, 카드뉴스형이면 돼. 그걸 해볼건데, 어떤 주제가 좋을까. 조회수가 많이 나올만한 주제를 찾아줄래? 지금 쇼츠나 릴스 중에 어떤게 조회수가 많은가
-[20:15] AI: ```
+사람: 정보형 쇼츠, 카드뉴스형이면 돼. 그걸 해볼건데, 어떤 주제가 좋을까. 조회수가 많이 나올만한 주제를 찾아줄래? 지금 쇼츠나 릴스 중에 어떤게 조회수가 많은가
+AI: ```
 This block is not supported on your current device yet.
 ```
 
@@ -162,7 +162,7 @@ This block is not supported on your current device yet.
 - [revid.ai – YouTube Shorts Statistics (Socialinsider 인용)](https://www.revid.ai/youtube-shorts-statistics)
 - [shortsintel – YouTube Shorts statistics (Socialinsider 인용)](https://www.shortsintel.com/statistics/youtube-shorts)
 - [shno.co – Short-form Video Statistics 2026](https://www.shno.co/marketing-statistics/short-form-video-statistics)
-[20:17] 사람: 뉴스시사정보로 하자. 3개를 하고 구조는
+사람: 뉴스시사정보로 하자. 3개를 하고 구조는
 
 1. 요약
 
@@ -172,7 +172,7 @@ This block is not supported on your current device yet.
 5. @아이디 넣는 곳
 
 이케 5장으로 만들고 이걸 게시물용으로 각각도 하고 릴스쇼츠용으로 영상으로도 하고 어때
-[20:18] AI: ```
+AI: ```
 This block is not supported on your current device yet.
 ```
 
@@ -204,8 +204,8 @@ This block is not supported on your current device yet.
 
 Sources:
 - [Metricool – Best Instagram Post Sizes Guide 2026](https://metricool.com/instagram-image-size/)
-[20:19] 사람: 너가 업로드까지 가능해?
-[20:19] AI: ```
+사람: 너가 업로드까지 가능해?
+AI: ```
 This block is not supported on your current device yet.
 ```
 
@@ -236,12 +236,12 @@ This block is not supported on your current device yet.
 정리하면 순서는 이렇습니다. 제가 제작 → [가림:이름]님이 결과물 확인 → 제가 업로드 화면까지 채움 → [가림:이름]님 승인 → 게시.
 
 앞에서 드린 두 질문(뉴스 3개를 제가 고를지, @아이디)에 답해 주시면 제작부터 시작하겠습니다.
-[20:22] 사람: 인스타는 holt_news 
+사람: 인스타는 holt_news 
 @holt_news 로 해줘
 
 업로드는 인스타 릴스+게시물, 유튜브 쇼츠
-[20:22] 사람: 핸들이 이름이야?
-[20:23] AI: ```
+사람: 핸들이 이름이야?
+AI: ```
 This block is not supported on your current device yet.
 ```
 
@@ -268,36 +268,8 @@ This block is not supported on your current device yet.
 ```
 This block is not supported on your current device yet.
 ```
-[20:23] 사람: 핸들을 멀로 해
-[20:25] AI: ```
-This block is not supported on your current device yet.
-```
-
-```
-This block is not supported on your current device yet.
-```
-
-```
-This block is not supported on your current device yet.
-```
-
-```
-This block is not supported on your current device yet.
-```
-
-```
-This block is not supported on your current device yet.
-```
-
-```
-This block is not supported on your current device yet.
-```
-
-```
-This block is not supported on your current device yet.
-```
-
-```
+사람: 핸들을 멀로 해
+AI: ```
 This block is not supported on your current device yet.
 ```
 
@@ -332,11 +304,39 @@ This block is not supported on your current device yet.
 ```
 This block is not supported on your current device yet.
 ```
-[20:25] 사람: @[가림]로 했어
+
+```
+This block is not supported on your current device yet.
+```
+
+```
+This block is not supported on your current device yet.
+```
+
+```
+This block is not supported on your current device yet.
+```
+
+```
+This block is not supported on your current device yet.
+```
+
+```
+This block is not supported on your current device yet.
+```
+
+```
+This block is not supported on your current device yet.
+```
+
+```
+This block is not supported on your current device yet.
+```
+사람: @[가림]로 했어
 
 그리고 이거 뉴스 영어로 해야해 한글로 하는것보다 영어가 조회수 높을거 아냐
-[20:25] 사람: 글로벌 타겟으로 할거야
-[20:25] AI: ```
+사람: 글로벌 타겟으로 할거야
+AI: ```
 This block is not supported on your current device yet.
 ```
 
@@ -347,20 +347,8 @@ This block is not supported on your current device yet.
 ```
 This block is not supported on your current device yet.
 ```
-[20:25] 사람: 아 그러면 나중에 광고 협찬을 받기 어려운가 타켓을 좁힐까
-[20:26] AI: ```
-This block is not supported on your current device yet.
-```
-
-```
-This block is not supported on your current device yet.
-```
-
-```
-This block is not supported on your current device yet.
-```
-
-```
+사람: 아 그러면 나중에 광고 협찬을 받기 어려운가 타켓을 좁힐까
+AI: ```
 This block is not supported on your current device yet.
 ```
 
@@ -391,8 +379,20 @@ This block is not supported on your current device yet.
 ```
 This block is not supported on your current device yet.
 ```
-[20:26] 사람: "한국 경제·산업 뉴스를 영어로하자
-[20:26] AI: Confirmed — continuing with that direction.
+
+```
+This block is not supported on your current device yet.
+```
+
+```
+This block is not supported on your current device yet.
+```
+
+```
+This block is not supported on your current device yet.
+```
+사람: "한국 경제·산업 뉴스를 영어로하자
+AI: Confirmed — continuing with that direction.
 ```
 This block is not supported on your current device yet.
 ```
@@ -404,8 +404,8 @@ This block is not supported on your current device yet.
 ```
 This block is not supported on your current device yet.
 ```
-[20:26] 사람: 그리고 이거 프로필 사진 이미지도 만들어줘
-[20:27] AI: ```
+사람: 그리고 이거 프로필 사진 이미지도 만들어줘
+AI: ```
 This block is not supported on your current device yet.
 ```
 
@@ -433,17 +433,17 @@ This block is not supported on your current device yet.
 ```
 This block is not supported on your current device yet.
 ```
-[20:27] 사람: 지금 디자인 너무ai 티나 좀더 심플하게 해줘 디자인 최소화
-[20:27] 사람: 배경은 18%그레이 글자는 흰색 또는 검정
-[20:27] AI: ```
+사람: 지금 디자인 너무ai 티나 좀더 심플하게 해줘 디자인 최소화
+사람: 배경은 18%그레이 글자는 흰색 또는 검정
+AI: ```
 This block is not supported on your current device yet.
 ```
 
 ```
 This block is not supported on your current device yet.
 ```
-[20:27] 사람: 디스플레이가 다크모드든 라이트모드든 편안하게 볼 수 있는 색으로 하자
-[20:28] AI: ```
+사람: 디스플레이가 다크모드든 라이트모드든 편안하게 볼 수 있는 색으로 하자
+AI: ```
 This block is not supported on your current device yet.
 ```
 
@@ -516,8 +516,8 @@ Sources:
 - [파이낸셜뉴스 – 금통위 폴](https://www.fnnews.com/news/[가림:숫자])
 - [SBS Biz – 다음주 경제: 한은 22일 금리 결정](https://biz.sbs.co.kr/article/[가림:숫자])
 - [CBC뉴스 – 기준금리 결정 전망](https://cbci.co.kr/news/articleView.html?idxno=616584)
-[20:28] 사람: 우리의 타켓은 뉴스를 영어로 보고 싶은 한국인이야. 그래서 한국뉴스를 영어로 보내주는데 영어공부까지 할 수 있게 영어단어나 숙어, 관용어구 설명하는 걸 캡션에서 해주는거야
-[20:29] AI: ```
+사람: 우리의 타켓은 뉴스를 영어로 보고 싶은 한국인이야. 그래서 한국뉴스를 영어로 보내주는데 영어공부까지 할 수 있게 영어단어나 숙어, 관용어구 설명하는 걸 캡션에서 해주는거야
+AI: ```
 This block is not supported on your current device yet.
 ```
 
@@ -551,8 +551,8 @@ This block is not supported on your current device yet.
 **확인할 것**
 - 상단 브랜드명을 "HOLT NEWS"로 그대로 둘지 알려주세요.
 - 문제가 없으면 업로드를 시작하겠습니다. 순서는 인스타그램 게시물 → 인스타그램 릴스 → 유튜브 쇼츠이고, 게시 버튼은 각각 확인을 받고 누릅니다.
-[20:29] 사람: 뉴스는 매일 뉴스로 하자 저녁에 올릴건데 언제가 효과적일지 사람들이 언제 sns 접속을 많이하는지 바바
-[20:30] AI: ```
+사람: 뉴스는 매일 뉴스로 하자 저녁에 올릴건데 언제가 효과적일지 사람들이 언제 sns 접속을 많이하는지 바바
+AI: ```
 This block is not supported on your current device yet.
 ```
 
@@ -617,9 +617,9 @@ Sources:
 - [이코노믹리뷰 – 일요일 밤 10시, 인스타그램 마케팅 골든타임 (NHN데이터)](https://www.econovill.com/news/articleView.html?idxno=702587)
 - [Metricool – Best Times to Post on Instagram 2026](https://metricool.com/best-time-to-post-instagram/)
 - [Buffer – Best Time to Post on Instagram in 2026](https://buffer.com/resources/[가림:긴문자열])
-[20:33] 사람: 홀트 뉴스 괜찮아
+사람: 홀트 뉴스 괜찮아
 매일 9시에 준비해서 9시 30분에 올리는걸로 하자
-[20:36] AI: ```
+AI: ```
 This block is not supported on your current device yet.
 ```
 
@@ -656,8 +656,8 @@ This block is not supported on your current device yet.
 - 실제 업로드는 아직 한 번도 시험하지 않았습니다. 첫 회에 문제가 생기면 원인을 그대로 알려드리겠습니다.
 
 오늘 만든 주간 버전(10월 12~18일)은 지금 업로드할까요, 아니면 내일 일간 첫 회부터 시작할까요?
-[20:37] 사람: 캡션에서 소개할 단어들 아무거나 하지말고 메인 키워드로 해줘야해 단어, 숙어, 관용어구 적절하게 하는데 개수를 몇개가 적당할지 얘기해줘바
-[20:37] AI: **5개를 제안합니다: 뉴스별 핵심 단어 3개 + 숙어 1개 + 관용어구 1개.** 이 개수는 데이터가 아니라 제 판단입니다. 캡션에서 소개하는 영어 표현의 적정 개수를 조사한 연구는 찾지 않았고, 알고 있는 것도 없습니다.
+사람: 캡션에서 소개할 단어들 아무거나 하지말고 메인 키워드로 해줘야해 단어, 숙어, 관용어구 적절하게 하는데 개수를 몇개가 적당할지 얘기해줘바
+AI: **5개를 제안합니다: 뉴스별 핵심 단어 3개 + 숙어 1개 + 관용어구 1개.** 이 개수는 데이터가 아니라 제 판단입니다. 캡션에서 소개하는 영어 표현의 적정 개수를 조사한 연구는 찾지 않았고, 알고 있는 것도 없습니다.
 
 **판단 근거**
 - **메인 키워드 원칙**: 뉴스 1개당 그 뉴스를 이해하는 데 꼭 필요한 단어 1개만 고릅니다. 예를 들어 금리 뉴스면 `hike`, 수출 뉴스면 `trade surplus`입니다. 그러면 카드 3장과 단어 3개가 1:1로 맞아서, 영상을 보고 캡션을 읽을 때 연결이 됩니다.
@@ -678,8 +678,8 @@ This block is not supported on your current device yet.
 5. 관용어구: `hold steady` (그대로 유지하다) – 카드 문구를 "Markets expect rates to hold steady"로 바꿀 경우
 
 이 기준(3+1+1, 관용어구는 자연스러울 때만)으로 확정하면 내일부터 적용되도록 예약 작업 지시문을 고치고, 오늘 캡션도 다시 써 드리겠습니다.
-[20:38] 사람: 그래 5개로 하자
-[20:40] AI: ```
+사람: 그래 5개로 하자
+AI: ```
 This block is not supported on your current device yet.
 ```
 
@@ -702,8 +702,8 @@ This block is not supported on your current device yet.
 ```
 This block is not supported on your current device yet.
 ```
-[20:40] 사람: 캡션제목은 한국어로 하자. 오늘의 뉴스. 영어로 배워볼게요. 뭐 이런건데 좀 느낌있고 세련되는 말 없나
-[20:41] AI: 제가 만든 문구 후보입니다. 기존에 이런 이름을 쓰는 채널이 있는지는 확인하지 않았습니다.
+사람: 캡션제목은 한국어로 하자. 오늘의 뉴스. 영어로 배워볼게요. 뭐 이런건데 좀 느낌있고 세련되는 말 없나
+AI: 제가 만든 문구 후보입니다. 기존에 이런 이름을 쓰는 채널이 있는지는 확인하지 않았습니다.
 
 1. **영어로 읽는 오늘의 경제** – 가장 담백하고, 무슨 콘텐츠인지 바로 알 수 있습니다.
 2. **하루 세 줄, 영어로 읽는 한국 경제** – "뉴스 3개" 포맷이 제목에 들어갑니다.
@@ -716,13 +716,13 @@ This block is not supported on your current device yet.
 고르시면 오늘 캡션과 매일 예약 작업의 캡션 형식(첫 줄 `📰 Korea's economy today, in English` 자리)에 반영하겠습니다.
 
 참고로 방금 예약 작업에 영어 표현 5개 규칙(단어 3 + 숙어 1 + 관용어구 1, 관용어구는 자연스러울 때만)을 반영했고, 오늘 캡션도 그 기준으로 다시 썼습니다. 3번 카드 문구는 관용어구가 들어가도록 "Markets expect rates to hold steady"로 바꿨습니다.
-[20:42] 사람: 틱톡도 할거야 . 아이디는 같아 
+사람: 틱톡도 할거야 . 아이디는 같아 
 rowanholt_officlal
 
 일단 프로필 부터 업데이트해줄래? 너가 할수있나 해줘바
 
 캡션 제목은 하루 세 줄, 영어로 읽는 한국 경제
-[20:42] AI: ```
+AI: ```
 This block is not supported on your current device yet.
 ```
 
@@ -737,8 +737,8 @@ This block is not supported on your current device yet.
 ```
 This block is not supported on your current device yet.
 ```
-[20:42] 사람: 인스타, 틱톡, 유튜브 말고 또 할만한 채널있음 추천해주라
-[20:43] AI: ```
+사람: 인스타, 틱톡, 유튜브 말고 또 할만한 채널있음 추천해주라
+AI: ```
 This block is not supported on your current device yet.
 ```
 
@@ -790,7 +790,7 @@ Korea's economy, 3 stories a day — in plain English.
 3. **네이버 블로그**: 캡션을 글로 올리면 "trade surplus 뜻" 같은 검색 유입을 기대할 수 있습니다. 영상 플랫폼과 달리 글이 검색에 오래 남습니다.
 
 채널이 늘면 매일 업로드할 곳도 늘어납니다(현재 4곳). 처음 2~3주는 지금 4곳으로 반응을 보고 추가하는 것을 권합니다.
-[20:45] 사람: 캡션 단어 소개하는거
+사람: 캡션 단어 소개하는거
 
 01 단어 
 
@@ -807,7 +807,7 @@ stake
 stake 지분
 
 이렇게 해주라
-[20:46] AI: ```
+AI: ```
 This block is not supported on your current device yet.
 ```
 
@@ -846,13 +846,13 @@ This block is not supported on your current device yet.
 - 틱톡을 매일 업로드 순서에 추가했습니다. 순서는 인스타 게시물 → 릴스 → 유튜브 → 틱톡입니다.
 
 **프로필 업데이트는 아직 대기 중입니다.** 바로 전 메시지의 프로필 안(이름, 소개 문구, 사진)으로 진행해도 될지, 그리고 틱톡 아이디가 `rowanholt_official`이 맞는지 답해 주시면 시작하겠습니다.
-[20:47] 사람: 반대말은 trade deficit (무역수지 적자)
+사람: 반대말은 trade deficit (무역수지 적자)
 
 굳이 괄호 쓸필요없잖아. 그냥 trade deficit 무역수지 적자
  이렇게 해주고
 
 stake : 지분 이케 전부 : 넣어줘 영어랑 뜻 사이에
-[20:52] AI: ```
+AI: ```
 This block is not supported on your current device yet.
 ```
 
@@ -881,9 +881,9 @@ This block is not supported on your current device yet.
 ```
 
 프로필 업데이트는 아직 승인을 기다리고 있습니다. 앞서 드린 프로필 안으로 진행할지, 틱톡 아이디가 `rowanholt_official`이 맞는지 알려주세요.
-[20:52] 사람: 네이버 클립도 하자 [가림:이메일]
+사람: 네이버 클립도 하자 [가림:이메일]
 스레드도 하고
-[20:53] AI: ```
+AI: ```
 This block is not supported on your current device yet.
 ```
 
@@ -914,24 +914,16 @@ This block is not supported on your current device yet.
 ```
 This block is not supported on your current device yet.
 ```
-[20:53] 사람: 틱톡 저거 수정안된다 너가 업로드할때 참고해
-[20:54] AI: ```
+사람: 틱톡 저거 수정안된다 너가 업로드할때 참고해
+AI: ```
 This block is not supported on your current device yet.
 ```
 
 ```
 This block is not supported on your current device yet.
 ```
-[20:54] 사람: 그리고 프로필 사진 바꿔달라고
-[20:54] AI: ```
-This block is not supported on your current device yet.
-```
-
-```
-This block is not supported on your current device yet.
-```
-
-```
+사람: 그리고 프로필 사진 바꿔달라고
+AI: ```
 This block is not supported on your current device yet.
 ```
 
@@ -942,8 +934,16 @@ This block is not supported on your current device yet.
 ```
 This block is not supported on your current device yet.
 ```
-[20:54] 사람: 유튜브 배너도 만들어줘
-[20:56] AI: ```
+
+```
+This block is not supported on your current device yet.
+```
+
+```
+This block is not supported on your current device yet.
+```
+사람: 유튜브 배너도 만들어줘
+AI: ```
 This block is not supported on your current device yet.
 ```
 
@@ -991,8 +991,8 @@ This block is not supported on your current device yet.
 ```
 This block is not supported on your current device yet.
 ```
-[20:56] 사람: 틱톡, 네이버, 스레드 모든 채널 다 프로필이랑 소개 꾸미는거 다 해달라
-[20:58] AI: ```
+사람: 틱톡, 네이버, 스레드 모든 채널 다 프로필이랑 소개 꾸미는거 다 해달라
+AI: ```
 This block is not supported on your current device yet.
 ```
 
@@ -1044,10 +1044,10 @@ This block is not supported on your current device yet.
 ```
 This block is not supported on your current device yet.
 ```
-[20:59] 사람: [Home / X](https://x.com/home)
+사람: [Home / X](https://x.com/home)
 
 x도 추가해줘
-[21:05] AI: ```
+AI: ```
 This block is not supported on your current device yet.
 ```
 
@@ -1144,10 +1144,10 @@ This block is not supported on your current device yet.
 - X: `@[가림]`
 
 매일 예약 작업에도 X와 스레드 업로드, 그리고 플랫폼별 글자 수 제한을 반영했습니다. 스레드는 글당 500자라 두 개로 나눕니다. X는 무료 계정 기준 280자이고 한글이 2자로 계산되는 것으로 알고 있는데, 이 부분은 확인하지 않아서 실제 입력창의 남은 글자 수를 보고 맞추도록 지시했습니다.
-[21:06] 사람: 그리고 프로필 사진에는 korea economy 빼자
+사람: 그리고 프로필 사진에는 korea economy 빼자
 
 holt news 만 써주고 뭔가 캐릭터가 있음 좋겠으니까 마인크래프트 캐릭터들 처럼 간단하게 픽셀 모양 캐릭터를 만들어주는데 뭘로 하면 좋을지 추천해줘
-[21:06] AI: 이렇게 하겠습니다. 프로필 사진에서 "Korea Economy"를 빼고 "HOLT NEWS"만 남깁니다. 캐릭터는 마인크래프트의 실제 캐릭터를 따라 그리지 않고, 네모난 픽셀로 그리는 방식만 빌린 HOLT NEWS 전용 캐릭터로 만듭니다.
+AI: 이렇게 하겠습니다. 프로필 사진에서 "Korea Economy"를 빼고 "HOLT NEWS"만 남깁니다. 캐릭터는 마인크래프트의 실제 캐릭터를 따라 그리지 않고, 네모난 픽셀로 그리는 방식만 빌린 HOLT NEWS 전용 캐릭터로 만듭니다.
 
 **후보** (제가 낸 아이디어입니다)
 
@@ -1172,16 +1172,12 @@ holt news 만 써주고 뭔가 캐릭터가 있음 좋겠으니까 마인크래�
 - 캐릭터 아래나 옆에 "HOLT NEWS"를 넣습니다.
 
 번호를 골라주시면 시안 2~3개를 그려 보여드리겠습니다. 정하기 어려우시면 1번과 2번을 하나씩 그려서 비교해 드릴 수도 있습니다.
-[21:07] 사람: 네이버 클립 스스로 못한단거지 그럼 패스
-[21:08] AI: ```
+사람: 네이버 클립 스스로 못한단거지 그럼 패스
+AI: ```
 This block is not supported on your current device yet.
 ```
-[21:08] 사람: 스레드는 로그인 함
-[21:09] AI: ```
-This block is not supported on your current device yet.
-```
-
-```
+사람: 스레드는 로그인 함
+AI: ```
 This block is not supported on your current device yet.
 ```
 
@@ -1196,8 +1192,12 @@ This block is not supported on your current device yet.
 ```
 This block is not supported on your current device yet.
 ```
-[21:09] 사람: horse랑 hop 이 둘다 떠오르는 캐릭터면 좋겠다. 홉을 뜯어먹는 말같은거
-[21:10] AI: ```
+
+```
+This block is not supported on your current device yet.
+```
+사람: horse랑 hop 이 둘다 떠오르는 캐릭터면 좋겠다. 홉을 뜯어먹는 말같은거
+AI: ```
 This block is not supported on your current device yet.
 ```
 
@@ -1236,10 +1236,10 @@ This block is not supported on your current device yet.
 - 홉 크기
 
 확정되면 인스타그램, 유튜브, 틱톡, X, 스레드의 프로필 사진을 모두 이 캐릭터로 바꾸겠습니다.
-[21:13] 사람: 틱톡 아이디 바꿨어 이걸로 하자
+사람: 틱톡 아이디 바꿨어 이걸로 하자
 
 아니 말이 주가 될 필요는 없음 원래 홀트뉴스 있었잖아. 오른쪽 사진(디자인은 너가 한대로해 위치만 봐) 빨간 동그라미 H 왼쪽 상단에 캐릭터가 있음 좋겠어
-[21:14] AI: ```
+AI: ```
 This block is not supported on your current device yet.
 ```
 
@@ -1254,8 +1254,8 @@ This block is not supported on your current device yet.
 ```
 This block is not supported on your current device yet.
 ```
-[21:15] 사람: holt 랑 news 가로길이 동일하게 해주라
-[21:15] AI: ```
+사람: holt 랑 news 가로길이 동일하게 해주라
+AI: ```
 This block is not supported on your current device yet.
 ```
 
@@ -1266,8 +1266,8 @@ This block is not supported on your current device yet.
 ```
 This block is not supported on your current device yet.
 ```
-[21:15] 사람: 이거 나쁘지 않긴하다. 근데 말 크기 약간 줄여볼래
-[21:15] AI: ```
+사람: 이거 나쁘지 않긴하다. 근데 말 크기 약간 줄여볼래
+AI: ```
 This block is not supported on your current device yet.
 ```
 
@@ -1290,8 +1290,8 @@ This block is not supported on your current device yet.
 - 틱톡 아이디가 `rowanholt_official`로 바뀐 것을 매일 예약 작업에 반영했습니다. 이제 틱톡도 인스타그램, 유튜브와 같은 영상을 씁니다. X만 핸들이 `@[가림]`이라 별도 영상을 만듭니다.
 
 크기가 괜찮은지, 두 구성 중 어느 쪽으로 할지 알려주시면 다섯 개 채널(인스타그램, 유튜브, 틱톡, X, 스레드)의 프로필 사진을 모두 이걸로 바꾸겠습니다. 스레드는 인스타그램 사진을 따라가므로 인스타그램만 바꾸면 됩니다.
-[21:16] 사람: 채널별로 두개 적절히 섞어봐 어떤게 나은지 나중에 결정하자
-[21:17] AI: ```
+사람: 채널별로 두개 적절히 섞어봐 어떤게 나은지 나중에 결정하자
+AI: ```
 This block is not supported on your current device yet.
 ```
 
@@ -1306,10 +1306,10 @@ This block is not supported on your current device yet.
 ```
 This block is not supported on your current device yet.
 ```
-[21:17] 사람: 컨텐츠 캡션에
+사람: 컨텐츠 캡션에
  
 각 주제 내용 한글로 먼저 쓰고 그다음에 영어표현 알아보게 하자
-[21:19] AI: ```
+AI: ```
 This block is not supported on your current device yet.
 ```
 
@@ -1352,11 +1352,11 @@ This block is not supported on your current device yet.
 ```
 This block is not supported on your current device yet.
 ```
-[21:19] 사람: 01 korea's pension fund sees its stocks drop by 182 trillion
+사람: 01 korea's pension fund sees its stocks drop by 182 trillion
 연기금이 주식이 1820조원 하락한것으로 본다
 
 이케 영어한줄 한글한줄 쓰고 밑에 영어표현 해석
-[21:22] AI: ```
+AI: ```
 This block is not supported on your current device yet.
 ```
 
@@ -1395,64 +1395,12 @@ This block is not supported on your current device yet.
 ```
 This block is not supported on your current device yet.
 ```
-[21:22] 사람: 소개글에 캡션에 핵심 영어표현 5개 문장은 빼줘
-[21:22] AI: ```
+사람: 소개글에 캡션에 핵심 영어표현 5개 문장은 빼줘
+AI: ```
 This block is not supported on your current device yet.
 ```
-[21:22] 사람: 매일 밤 9시 30분을 가장 상단에 쓰자
-[21:23] AI: ```
-This block is not supported on your current device yet.
-```
-
-```
-This block is not supported on your current device yet.
-```
-
-```
-This block is not supported on your current device yet.
-```
-
-```
-This block is not supported on your current device yet.
-```
-
-```
-This block is not supported on your current device yet.
-```
-
-```
-This block is not supported on your current device yet.
-```
-
-```
-This block is not supported on your current device yet.
-```
-
-```
-This block is not supported on your current device yet.
-```
-[21:23] 사람: 유튜브랑 x 배너에도 말 넣어줘 배너에는 말 holt news 왼편에 넣어주면 되겠다
-[21:24] AI: ```
-This block is not supported on your current device yet.
-```
-
-```
-This block is not supported on your current device yet.
-```
-
-```
-This block is not supported on your current device yet.
-```
-
-```
-This block is not supported on your current device yet.
-```
-[21:24] 사람: 대신 배너가 있는 유튜브, x는 프로필 사진에서 말 빼자
-[21:24] AI: ```
-This block is not supported on your current device yet.
-```
-[21:24] 사람: 스레드 프로필 안바꼇잖아. 바꿔줘. 인스타랑 다른걸로 해줘
-[21:26] AI: ```
+사람: 매일 밤 9시 30분을 가장 상단에 쓰자
+AI: ```
 This block is not supported on your current device yet.
 ```
 
@@ -1483,6 +1431,14 @@ This block is not supported on your current device yet.
 ```
 This block is not supported on your current device yet.
 ```
+사람: 유튜브랑 x 배너에도 말 넣어줘 배너에는 말 holt news 왼편에 넣어주면 되겠다
+AI: ```
+This block is not supported on your current device yet.
+```
+
+```
+This block is not supported on your current device yet.
+```
 
 ```
 This block is not supported on your current device yet.
@@ -1491,10 +1447,54 @@ This block is not supported on your current device yet.
 ```
 This block is not supported on your current device yet.
 ```
-[21:26] 사람: 30분되면 콘텐츠 일제히 업로드 하는거야
+사람: 대신 배너가 있는 유튜브, x는 프로필 사진에서 말 빼자
+AI: ```
+This block is not supported on your current device yet.
+```
+사람: 스레드 프로필 안바꼇잖아. 바꿔줘. 인스타랑 다른걸로 해줘
+AI: ```
+This block is not supported on your current device yet.
+```
+
+```
+This block is not supported on your current device yet.
+```
+
+```
+This block is not supported on your current device yet.
+```
+
+```
+This block is not supported on your current device yet.
+```
+
+```
+This block is not supported on your current device yet.
+```
+
+```
+This block is not supported on your current device yet.
+```
+
+```
+This block is not supported on your current device yet.
+```
+
+```
+This block is not supported on your current device yet.
+```
+
+```
+This block is not supported on your current device yet.
+```
+
+```
+This block is not supported on your current device yet.
+```
+사람: 30분되면 콘텐츠 일제히 업로드 하는거야
 
 캡션 수정해달란걸로 했어?
-[21:26] AI: ```
+AI: ```
 This block is not supported on your current device yet.
 ```
 
@@ -1513,28 +1513,8 @@ This block is not supported on your current device yet.
 ```
 This block is not supported on your current device yet.
 ```
-[21:26] 사람: 오늘거 보여줘바 이미지, 영상, 캡션(본문)
-[21:29] AI: ```
-This block is not supported on your current device yet.
-```
-
-```
-This block is not supported on your current device yet.
-```
-
-```
-This block is not supported on your current device yet.
-```
-
-```
-This block is not supported on your current device yet.
-```
-
-```
-This block is not supported on your current device yet.
-```
-
-```
+사람: 오늘거 보여줘바 이미지, 영상, 캡션(본문)
+AI: ```
 This block is not supported on your current device yet.
 ```
 
@@ -1565,10 +1545,30 @@ This block is not supported on your current device yet.
 ```
 This block is not supported on your current device yet.
 ```
-[21:29] 사람: 유튜브랑 x 배너에도 말 넣어줘 배너에는 말 holt news 왼편에 넣어주면 되겠다
+
+```
+This block is not supported on your current device yet.
+```
+
+```
+This block is not supported on your current device yet.
+```
+
+```
+This block is not supported on your current device yet.
+```
+
+```
+This block is not supported on your current device yet.
+```
+
+```
+This block is not supported on your current device yet.
+```
+사람: 유튜브랑 x 배너에도 말 넣어줘 배너에는 말 holt news 왼편에 넣어주면 되겠다
 
 대신 배너가 있는 유튜브, x는 프로필 사진에서 말 빼자
-[21:30] AI: ```
+AI: ```
 This block is not supported on your current device yet.
 ```
 
@@ -1600,8 +1600,8 @@ This block is not supported on your current device yet.
 오늘 올릴 최종본(게시물 5장, 영상 2종, caption.txt)은 바로 전에 보내드렸습니다.
 
 **오늘 주간판을 지금 6개 채널(인스타 게시물·릴스, 유튜브, 틱톡, 스레드, X)에 올릴까요?** "올려"라고 답하시면 순서대로 업로드 화면을 채우고, 각 채널의 게시 버튼은 누르기 직전에 확인을 받겠습니다.
-[21:30] 사람: 그리고 콘텐츠에 되도록 숫자는 쓰지마 문장으로만 해줘 이걸로 뭐 논문쓰거나 할거 아니잖아. 지금 2~4번 카드뉴스 보면 숫자가 먼저 보이는데 그러지말고 저기는 그냥 설명을 하는거야. 1번에서 헤드라인 던진거니까
-[21:31] AI: ```
+사람: 그리고 콘텐츠에 되도록 숫자는 쓰지마 문장으로만 해줘 이걸로 뭐 논문쓰거나 할거 아니잖아. 지금 2~4번 카드뉴스 보면 숫자가 먼저 보이는데 그러지말고 저기는 그냥 설명을 하는거야. 1번에서 헤드라인 던진거니까
+AI: ```
 This block is not supported on your current device yet.
 ```
 
@@ -1612,20 +1612,8 @@ This block is not supported on your current device yet.
 ```
 This block is not supported on your current device yet.
 ```
-[21:31] 사람: 그 헤드라인 뉴스에 대한 요약 3줄짜리로 하는거지
-[21:34] AI: ```
-This block is not supported on your current device yet.
-```
-
-```
-This block is not supported on your current device yet.
-```
-
-```
-This block is not supported on your current device yet.
-```
-
-```
+사람: 그 헤드라인 뉴스에 대한 요약 3줄짜리로 하는거지
+AI: ```
 This block is not supported on your current device yet.
 ```
 
@@ -1640,14 +1628,26 @@ This block is not supported on your current device yet.
 ```
 This block is not supported on your current device yet.
 ```
-[21:34] 사람: 날짜는 1번이미지에만 써줘
+
+```
+This block is not supported on your current device yet.
+```
+
+```
+This block is not supported on your current device yet.
+```
+
+```
+This block is not supported on your current device yet.
+```
+사람: 날짜는 1번이미지에만 써줘
 영상은 날짜 없애주고
 캡션 제목 옆에 날짜 달아줘
 5번째이미지 하루세줄 한국경제 그 영어 없애주고 영어표현정리 캡션그것도없애주고 맨밑에 투자권유 아니다 지워줘
 5번 이미지에는 @[가림] 만 남겨줘
 
 그리고 하단 중앙에 캐릭터 넣어주면 되겠다
-[21:36] AI: ```
+AI: ```
 This block is not supported on your current device yet.
 ```
 
@@ -1670,25 +1670,25 @@ This block is not supported on your current device yet.
 ```
 This block is not supported on your current device yet.
 ```
-[21:36] 사람: 유튜브 말 캐릭터 프로필로 옮겨줘. h 옆에 있는 그 디자인으로 하자
+사람: 유튜브 말 캐릭터 프로필로 옮겨줘. h 옆에 있는 그 디자인으로 하자
 x는 배너에 holtnews 그건 좀 크게 해주라 말은 작아도돼
-[21:36] AI: ```
+AI: ```
 This block is not supported on your current device yet.
 ```
 
 ```
 This block is not supported on your current device yet.
 ```
-[21:36] 사람: 카드뉴스 5번 이미지 말 크기 줄여줘 작아도 돼. holt news 글자 보다는 약간 크게 위치는 하단 중앙고정
-[21:37] AI: ```
+사람: 카드뉴스 5번 이미지 말 크기 줄여줘 작아도 돼. holt news 글자 보다는 약간 크게 위치는 하단 중앙고정
+AI: ```
 This block is not supported on your current device yet.
 ```
 
 ```
 This block is not supported on your current device yet.
 ```
-[21:37] 사람: 카드뉴스 1번이미지 korea economy today 해줘 this week 아니잖아
-[21:41] AI: ```
+사람: 카드뉴스 1번이미지 korea economy today 해줘 this week 아니잖아
+AI: ```
 This block is not supported on your current device yet.
 ```
 
@@ -1752,7 +1752,7 @@ This block is not supported on your current device yet.
 ```
 This block is not supported on your current device yet.
 ```
-[21:41] 사람: 2~4번 헤드라인 아래 세줄 요약 앞에 점(dot) 찍어줘
+사람: 2~4번 헤드라인 아래 세줄 요약 앞에 점(dot) 찍어줘
 금리결정한다는거는 언제인지는 써줘야지. 이번주 다음주 뭐 월요일 수요일 목요일 이케 숫자는 안쓰더라도 이번주 금요일 이렇겐 쓸수있잖아. 그거 해줘 (주 기준은 월~일)
 
 영상은 굳이 문장 하나씩 내놓을 필요없다. 헤드라인 > 내용 이케 두번만 효과주게 해줘
@@ -1763,7 +1763,7 @@ contact (다른 좋은거 있음 그걸로 해주고)
 [가림:이메일]
 
 이거 캡션(본문)에도 써달라
-[21:43] AI: ```
+AI: ```
 This block is not supported on your current device yet.
 ```
 
@@ -1814,7 +1814,7 @@ This block is not supported on your current device yet.
 
 **오늘 업로드**
 21시 30분이 지났습니다. 지금 최종본을 6개 채널(인스타 게시물·릴스, 유튜브, 틱톡, 스레드, X)에 올릴까요? "올려"라고 답하시면 시작하겠습니다. 게시 버튼은 채널마다 누르기 직전에 확인을 받습니다.
-[21:45] 사람: 📰 하루 세 줄, 영어로 읽는 한국 경제 · 10월 18일
+사람: 📰 하루 세 줄, 영어로 읽는 한국 경제 · 10월 18일
 
 📰 2026년 10월 18일. 하루 세 줄, 영어로 읽는 경제 신문
 
@@ -1825,7 +1825,7 @@ This block is not supported on your current device yet.
 * 투자 권유가 아닌 정보 제공 목적입니다. 문장 삭제
 * 인스타는 해시태그 삭제
 * 유튜브 배너에서 말 없애줘
-[21:47] AI: ```
+AI: ```
 This block is not supported on your current device yet.
 ```
 
@@ -1841,12 +1841,12 @@ This block is not supported on your current device yet.
 ```
 This block is not supported on your current device yet.
 ```
-[21:47] 사람: 5번 이미지 @[가림] 계정이름 삭제 contact도 삭제 그냥 이메일만 써줘
+사람: 5번 이미지 @[가림] 계정이름 삭제 contact도 삭제 그냥 이메일만 써줘
 
 캡션도 이메일만 컨택트 영어 삭제
 
 각 이미지에 소스 출처 삭제 캡션에만 달아줘
-[21:50] AI: ```
+AI: ```
 This block is not supported on your current device yet.
 ```
 
@@ -1881,8 +1881,8 @@ This block is not supported on your current device yet.
 ```
 This block is not supported on your current device yet.
 ```
-[21:50] 사람: 그리고 인스타는 게시물 올리면 스토리에도 게시물 올려주라 그 비행기표시 알지 그걸로 하는거
-[21:51] AI: ```
+사람: 그리고 인스타는 게시물 올리면 스토리에도 게시물 올려주라 그 비행기표시 알지 그걸로 하는거
+AI: ```
 This block is not supported on your current device yet.
 ```
 
@@ -1919,10 +1919,10 @@ This block is not supported on your current device yet.
 ```
 This block is not supported on your current device yet.
 ```
-[21:51] 사람: 그리고 캡션은 지금 1번이미지만 내용있잖아. 2~4번 이미지도 내용 설명해줘 각각 해설 붙여서.
+사람: 그리고 캡션은 지금 1번이미지만 내용있잖아. 2~4번 이미지도 내용 설명해줘 각각 해설 붙여서.
 
 이러면 양이 늘텐데 괜찮은지 의견줘바바 어떻게 할지
-[21:52] AI: ```
+AI: ```
 This block is not supported on your current device yet.
 ```
 
@@ -1958,10 +1958,10 @@ This block is not supported on your current device yet.
 2. 오늘 콘텐츠를 지금 올릴지 (21:30이 지났습니다)
 
 1번이 정해지면 오늘 캡션에 반영하고, 매일 돌아가는 예약 작업 지시문에도 넣겠습니다. 이번 수정 사항 전체를 넣은 지시문 초안은 만들어 두었고, 아직 적용하지는 않았습니다.
-[21:55] 사람: 캡션설명 01 Pension fund stocks lose value. 얘네도 해줘야지 01 02 03 문장은 번역 없다. 그리고 단어양도 늘려줘.  지금 있는건 1번이미지 단어만이잖아. 1~4번 이미지 전부에 대한 단어, 숙어, 관용어 표현 다 넣어줘
+사람: 캡션설명 01 Pension fund stocks lose value. 얘네도 해줘야지 01 02 03 문장은 번역 없다. 그리고 단어양도 늘려줘.  지금 있는건 1번이미지 단어만이잖아. 1~4번 이미지 전부에 대한 단어, 숙어, 관용어 표현 다 넣어줘
 
 이거한다음에 업로드 해보자
-[22:00] AI: ```
+AI: ```
 This block is not supported on your current device yet.
 ```
 
@@ -2067,12 +2067,12 @@ This block is not supported on your current device yet.
 **공유하기를 누를까요?** 게시가 끝나면 종이비행기 버튼으로 스토리에 추가하는 메뉴가 웹에 있는지 확인하고, 이어서 릴스를 준비하겠습니다.
 
 캡션 형식과 13개 표현 규칙은 매일 돌아가는 예약 작업에도 반영했습니다.
-[22:01] 사람: 1번 너가 추천하는대로 해줘. 
+사람: 1번 너가 추천하는대로 해줘. 
 지금 올려줘
 
 그리고 하루 세줄, 영어로 읽는 한국 경제로 된 배너나 소개글들 >> `하루 세 줄, 영어로 읽는 경제 신문`
 ` `으로 바꿔줘
-[22:08] AI: ```
+AI: ```
 This block is not supported on your current device yet.
 ```
 

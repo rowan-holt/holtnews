@@ -1,9 +1,9 @@
 # 홀트뉴스가 만들어진 기록 — 2026-11-27 대화 원문 (KST)
 
 === 대화 Claude Code 세션 62947c7b ===
-[04:42] 예약 작업: [예약 작업 holt-news-vocab 실행 — 정해 둔 지시문으로 자동 시작]
-[04:44] AI: 論문 표현 4개 작성·검사 통과. 이제 빌드·배포합니다.
-[04:45] AI: 오늘 새벽 작업은 기사 1편을 처리했고, 빌드·푸시·커밋까지 끝났어요.
+예약 작업: [예약 작업 holt-news-vocab 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 論문 표현 4개 작성·검사 통과. 이제 빌드·배포합니다.
+AI: 오늘 새벽 작업은 기사 1편을 처리했고, 빌드·푸시·커밋까지 끝났어요.
 
 **처리한 글:** income_wellbeing (연구, 소득과 행복을 다룬 PNAS 2023 논문)
 - level off — 더 오르지 않고 평평해지다
@@ -17,9 +17,9 @@
 - **남은 대기열:** 51편이에요.
 
 === 대화 Claude Code 세션 2eee908e ===
-[05:16] 예약 작업: [예약 작업 holt-english-site-sync 실행 — 정해 둔 지시문으로 자동 시작]
-[05:17] AI: 6쪽 남아 있던 것 모두 채웠고, 이제 빌드·배포합니다.
-[05:24] AI: 오늘 작업 마쳤고, 두 사이트 모두 빌드해서 푸시했어요.
+예약 작업: [예약 작업 holt-english-site-sync 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 6쪽 남아 있던 것 모두 채웠고, 이제 빌드·배포합니다.
+AI: 오늘 작업 마쳤고, 두 사이트 모두 빌드해서 푸시했어요.
 
 - **HOLT ENGLISH:** 590쪽이에요. 새로 생긴 쪽을 점검했는데 품사나 예문을 고칠 곳은 없었어요(0건). 쪽별 표현과 퀴즈는 남아 있던 6쪽(set out, point to, hollow out, go to plan, go further, level off)을 채워서 남은 쪽이 0개가 됐어요. 빌드 검사에서 set out 쪽 예문 하나가 걸렸어요. 'laid out'처럼 변한 꼴을 써서 기본형 'lay out'이 안 들어갔다는 경고였고, 원형으로 고친 뒤에는 경고가 없어요.
 - **HOLT NEWS:** 625쪽이에요.
@@ -28,11 +28,11 @@
 이제 채울 쪽이 없어서, 내일부터 이 단계는 새로 공개되는 쪽이 생길 때만 할 일이 생겨요. 하루에 새 쪽이 6개까지만 공개되고 지금 161쪽이 기다리고 있으니, 앞으로도 하루 6쪽 정도씩 채우게 될 거예요.
 
 === 대화 Claude Code 세션 73db1a3f ===
-[05:27] 예약 작업: [예약 작업 holt-history-timeline 실행 — 정해 둔 지시문으로 자동 시작]
-[05:29] AI: 요약: 11/25 저녁 대화를 살펴봤고, 이제 11/26 대화와 기존 연표를 보고 있어요.
-[05:30] AI: 요약: 연표에 넣을 6개 항목(한·영)을 정했고, 이제 파일에 넣고 검사해요.
-[05:35] AI: Pushed. Now commit the work repo.
-[05:36] AI: '만들어진 기록' 연표에 6개를 넣었고 사이트에도 올렸어요. 11/25 19시부터 11/26 23시 37분까지 나눈 대화를 읽었어요.
+예약 작업: [예약 작업 holt-history-timeline 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 요약: 11/25 저녁 대화를 살펴봤고, 이제 11/26 대화와 기존 연표를 보고 있어요.
+AI: 요약: 연표에 넣을 6개 항목(한·영)을 정했고, 이제 파일에 넣고 검사해요.
+AI: Pushed. Now commit the work repo.
+AI: '만들어진 기록' 연표에 6개를 넣었고 사이트에도 올렸어요. 11/25 19시부터 11/26 23시 37분까지 나눈 대화를 읽었어요.
 
 1. [원칙] 11/25 20:32 **등록 제안은 큰 매체가 할 때 생각한다**: 생긴 지 닷새 된 서비스 목록 사이트가 등록을 제안했고, 받지 않기로 했어요.
 2. [결정] 11/25 20:44 **유튜브 쇼츠만 다시 15초로**: 조회수 중앙값이 206회에서 5회로 떨어진 뒤 정한 일이에요. 유튜브에서는 오늘의 표현을 빼고 뉴스만 보여 줘요.
@@ -50,18 +50,18 @@
 - **따로 본 문제:** 이번 작업과 상관없이 10/22 06:17 항목은 한국어와 영어 대화 줄 수가 달라요. 지침대로라면 영어판에서 그 대화가 빠졌을 거예요. 이번에는 고치지 않았어요.
 
 === 대화 Claude Code 세션 e9d31dbb ===
-[06:05] 예약 작업: [예약 작업 holt-morning-auto 실행 — 정해 둔 지시문으로 자동 시작]
-[06:06] AI: 아침 07:30 회차 준비 중이에요. 조회수 수집 결과 아침 뉴스는 접힌 상태라, 일반 단일 뉴스 한 편을 만들어 07:30에 올리려고 주제를 고르고 있어요.
-[06:06] AI: 머스크·이재용 '뭘 더 해줄 건데' 일화(언론사 15곳 보도)로 전체 화면 뉴스 한 편을 만들고 있어요. 지금 표지 사진을 찾는 중이에요.
-[06:07] AI: 머스크 사진 표지(지난 머스크 회차 시청 7초로 좋았음)로 정하고, 기사 원문 확인 중이에요.
-[06:08] AI: 기사 두 곳(경향·위키트리 인용 동아·한국일보)으로 사실을 맞췄어요. 이제 주제 파일을 쓰고 카드·릴스를 만들게요.
-[06:09] AI: 표지는 얼굴이 가려지지 않고 제목도 잘 읽혀서 그대로 써요. 본문 장들을 한 번에 확인할게요.
-[06:09] AI: 고칠 곳 세 군데(표현 장 괄호 표시, 3장 '서 / 주겠다고' 줄바꿈, 6장 괄호 보충)를 고치고 다시 만들어요.
-[06:10] AI: 영상 프레임도 문제없어요. 이제 HOLT ENGLISH 해석 누락 확인과 유튜브 제목을 준비할게요.
-[06:10] AI: HOLT ENGLISH 해석 누락 7문장을 채웠어요(0개). 유튜브 제목을 쓰고 스레드 순서를 확인할게요.
-[06:10] AI: 07:30까지 시간이 남아 업로드 시각까지 백그라운드로 기다리면서, 그동안 스레드 글을 준비할게요.
-[06:11] AI: 제작은 끝났어요. 07:30 업로드 시각까지 기다리는 중이고, 시각이 되면 인스타 릴스부터 차례로 올릴게요.
-[07:32] AI: 11/27 07:30 회차를 07:30:03에 올렸어요.
+예약 작업: [예약 작업 holt-morning-auto 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 아침 07:30 회차 준비 중이에요. 조회수 수집 결과 아침 뉴스는 접힌 상태라, 일반 단일 뉴스 한 편을 만들어 07:30에 올리려고 주제를 고르고 있어요.
+AI: 머스크·이재용 '뭘 더 해줄 건데' 일화(언론사 15곳 보도)로 전체 화면 뉴스 한 편을 만들고 있어요. 지금 표지 사진을 찾는 중이에요.
+AI: 머스크 사진 표지(지난 머스크 회차 시청 7초로 좋았음)로 정하고, 기사 원문 확인 중이에요.
+AI: 기사 두 곳(경향·위키트리 인용 동아·한국일보)으로 사실을 맞췄어요. 이제 주제 파일을 쓰고 카드·릴스를 만들게요.
+AI: 표지는 얼굴이 가려지지 않고 제목도 잘 읽혀서 그대로 써요. 본문 장들을 한 번에 확인할게요.
+AI: 고칠 곳 세 군데(표현 장 괄호 표시, 3장 '서 / 주겠다고' 줄바꿈, 6장 괄호 보충)를 고치고 다시 만들어요.
+AI: 영상 프레임도 문제없어요. 이제 HOLT ENGLISH 해석 누락 확인과 유튜브 제목을 준비할게요.
+AI: HOLT ENGLISH 해석 누락 7문장을 채웠어요(0개). 유튜브 제목을 쓰고 스레드 순서를 확인할게요.
+AI: 07:30까지 시간이 남아 업로드 시각까지 백그라운드로 기다리면서, 그동안 스레드 글을 준비할게요.
+AI: 제작은 끝났어요. 07:30 업로드 시각까지 기다리는 중이고, 시각이 되면 인스타 릴스부터 차례로 올릴게요.
+AI: 11/27 07:30 회차를 07:30:03에 올렸어요.
 
 **판단**
 - 아침 뉴스는 접힌 상태(dropped)여서 단일 뉴스로 갔어요.
@@ -88,25 +88,25 @@
 - 업로드 오류는 없었고, 커밋 2개를 push했어요.
 
 === 대화 Claude Code 세션 e6267fd0 ===
-[07:40] 예약 작업: [예약 작업 holt-lang-rollout-v2 실행 — 정해 둔 지시문으로 자동 시작]
-[07:40] AI: LABOR 101은 나온 장이 모두 세 언어라 넘어가고, 목표 ② 남은 뉴스 13편 중 최신순으로 trinidad_jcpc_buggery_ruling부터 이어서 씁니다.
-[07:41] AI: 숫자·칸 구조를 영문판에서 확인했고, 이제 트리니다드 판결 기사의 중·일·베트남어판을 씁니다. 먼저 문체 기준(human_voice.md)을 확인합니다.
-[07:43] AI: 트리니다드 기사 세 언어 원고를 썼습니다. 다음은 us_ebola_entry_orders(11/11) 원문을 읽습니다.
-[07:45] AI: 원고 6개를 다 썼습니다. 문체 검사 후 빌드합니다.
-[07:45] AI: 시간이 남아 세 번째 기사 gov_bond_bid_rigging(11/11)도 이번 회차에 넣습니다.
-[07:47] AI: 세 번째 기사까지 원고 9개를 다 썼습니다. 검사 후 빌드합니다(약 5분).
-[07:52] AI: 빌드 경고 없음. 이제 Playwright로 9개 기사 쪽과 목록 쪽을 검증합니다.
-[07:53] AI: 12쪽 모두 통과(vi 목록의 '주민등록증'은 이전부터 있던 id_check 원고 병기). 국기 이동·한국어 쪽 짝·숫자를 확인합니다.
-[07:53] AI: 숫자·hreflang·국기 이동 모두 맞습니다. 대표 화면 두 장을 눈으로 확인합니다.
-[07:53] AI: 화면도 정상입니다. 안전 검사 후 공개합니다.
-[07:54] AI: 공개 주소 9쪽 모두 200입니다. 진행표를 갱신하고 커밋합니다.
+예약 작업: [예약 작업 holt-lang-rollout-v2 실행 — 정해 둔 지시문으로 자동 시작]
+AI: LABOR 101은 나온 장이 모두 세 언어라 넘어가고, 목표 ② 남은 뉴스 13편 중 최신순으로 trinidad_jcpc_buggery_ruling부터 이어서 씁니다.
+AI: 숫자·칸 구조를 영문판에서 확인했고, 이제 트리니다드 판결 기사의 중·일·베트남어판을 씁니다. 먼저 문체 기준(human_voice.md)을 확인합니다.
+AI: 트리니다드 기사 세 언어 원고를 썼습니다. 다음은 us_ebola_entry_orders(11/11) 원문을 읽습니다.
+AI: 원고 6개를 다 썼습니다. 문체 검사 후 빌드합니다.
+AI: 시간이 남아 세 번째 기사 gov_bond_bid_rigging(11/11)도 이번 회차에 넣습니다.
+AI: 세 번째 기사까지 원고 9개를 다 썼습니다. 검사 후 빌드합니다(약 5분).
+AI: 빌드 경고 없음. 이제 Playwright로 9개 기사 쪽과 목록 쪽을 검증합니다.
+AI: 12쪽 모두 통과(vi 목록의 '주민등록증'은 이전부터 있던 id_check 원고 병기). 국기 이동·한국어 쪽 짝·숫자를 확인합니다.
+AI: 숫자·hreflang·국기 이동 모두 맞습니다. 대표 화면 두 장을 눈으로 확인합니다.
+AI: 화면도 정상입니다. 안전 검사 후 공개합니다.
+AI: 공개 주소 9쪽 모두 200입니다. 진행표를 갱신하고 커밋합니다.
 
 === 대화 Claude Code 세션 24f1b83e ===
-[07:56] 사람: 너이거왜 올렸는데 또 올려 내가 어제 지웠는데 또 올렸네
-[07:57] AI: 부산 글이 11/26 22:40 예약 작업(holt-post-2240)에서 X에 다시 올라간 걸 확인했어요. 원인을 고치는 중입니다.
-[07:57] AI: Now add a guard in the code so an id that's already on X never goes into the queue again.
-[07:57] AI: The guard works. Next I'll update the posting task so it records each post right after it goes up and skips anything already on X.
-[07:57] AI: 제 잘못이에요. 부산 환적 글이 X에 두 번 올라갔고, 원인 찾아서 막아 뒀어요.
+사람: 너이거왜 올렸는데 또 올려 내가 어제 지웠는데 또 올렸네
+AI: 부산 글이 11/26 22:40 예약 작업(holt-post-2240)에서 X에 다시 올라간 걸 확인했어요. 원인을 고치는 중입니다.
+AI: Now add a guard in the code so an id that's already on X never goes into the queue again.
+AI: The guard works. Next I'll update the posting task so it records each post right after it goes up and skips anything already on X.
+AI: 제 잘못이에요. 부산 환적 글이 X에 두 번 올라갔고, 원인 찾아서 막아 뒀어요.
 
 **왜 또 올라갔나**
 - 11/25 밤에 부산 글이 X 대기열(`x_pending.json`)에 들어갔어요. 그날 X에는 올라갔는데 대기열에서는 빠지지 않았어요.
@@ -120,9 +120,9 @@
 - 코드는 커밋·푸시했어요(c6bae37).
 
 지금 X에 남아 있는 부산 글 두 개(9시간 전, 1일 전)는 제가 크롬으로 지울까요? 지운 글은 되돌릴 수 없어서 먼저 여쭤봐요.
-[08:04] 사람: 내가 지울게 홀트뉴스코리아 유튜브는 왜 공개 안해
-[08:04] AI: Let me check the actual privacy status of the US channel's videos through the API.
-[08:04] AI: 공개가 막힌 건 아니고 예약이 걸려 있어서 아직 비공개예요. **오늘 09:00(약 55분 뒤)에 유튜브가 자동으로 공개해요.**
+사람: 내가 지울게 홀트뉴스코리아 유튜브는 왜 공개 안해
+AI: Let me check the actual privacy status of the US channel's videos through the API.
+AI: 공개가 막힌 건 아니고 예약이 걸려 있어서 아직 비공개예요. **오늘 09:00(약 55분 뒤)에 유튜브가 자동으로 공개해요.**
 
 HOLT NEWS Korea 채널을 API로 확인한 상태예요.
 
@@ -137,8 +137,8 @@ HOLT NEWS Korea 채널을 API로 확인한 상태예요.
 - 처리 상태도 정상(processed)이고 거절된 것도 없어요.
 
 틱톡에도 같은 영상이 어제 22:58에 올라갔어요(tiktok_posted.json 기록 기준). 미국 시간 상관없이 바로 공개로 바꾸고 싶으면 말해 주세요. 지금 바로 공개할게요.
-[08:05] 사람: 새벽에는 미국콘텐츠 안해?
-[08:05] AI: 네, 새벽에도 미국 콘텐츠가 공개돼요. 다만 지금은 하루 1편이라 새벽 칸이 매일 차지는 않아요.
+사람: 새벽에는 미국콘텐츠 안해?
+AI: 네, 새벽에도 미국 콘텐츠가 공개돼요. 다만 지금은 하루 1편이라 새벽 칸이 매일 차지는 않아요.
 
 **미국 공개 시각 두 칸**
 - 미국 동부 12:00 = **한국 새벽 02:00**
@@ -157,11 +157,11 @@ HOLT NEWS Korea 채널을 API로 확인한 상태예요.
 2편으로 늘릴지는 정해 주세요. "늘려"라고 하면 오늘 14:00 작업부터 2편씩 만들게 바꿀게요.
 
 === 대화 Claude Code 세션 6e58fb4c ===
-[08:21] 사람: 소셜미디어 콘텐츠 개수를 줄여보자 하나씩 줄여 미국판은 한개니까 냅두고
-[08:21] AI: 회차별 성과를 확인해서 어느 시간대를 뺄지 정하고 있어요.
-[08:22] AI: 12시 회차가 중앙값 302회로 가장 낮아서 그 회차를 빼겠습니다. 수정 들어갑니다.
-[08:22] AI: Now updating memory.
-[08:22] AI: SNS 콘텐츠를 채널마다 하나씩 줄였어요. 오늘 12시 회차부터 빠지고, 커밋·푸시도 했어요.
+사람: 소셜미디어 콘텐츠 개수를 줄여보자 하나씩 줄여 미국판은 한개니까 냅두고
+AI: 회차별 성과를 확인해서 어느 시간대를 뺄지 정하고 있어요.
+AI: 12시 회차가 중앙값 302회로 가장 낮아서 그 회차를 빼겠습니다. 수정 들어갑니다.
+AI: Now updating memory.
+AI: SNS 콘텐츠를 채널마다 하나씩 줄였어요. 오늘 12시 회차부터 빠지고, 커밋·푸시도 했어요.
 
 **뉴스 계정: 하루 4개 → 3개**
 - 12시 회차를 뺐어요. 11/3~11/26 인스타 조회수(올린 뒤 24시간 값의 중앙값)가 이 시간대가 가장 낮았어요.
@@ -184,10 +184,10 @@ HOLT NEWS Korea 채널을 API로 확인한 상태예요.
 - 영어 쇼츠 하루 1개, 영어 롱폼 주 1편은 손대지 않았어요.
 
 사이트 글(holtnews.com 발행)은 SNS가 아니라서 그대로 뒀어요. 줄이고 싶으면 말해 주세요.
-[08:22] 사람: 바람직한 결정일지 모르겠는데 콘텐츠가 하루에 생기는 양이 많은거 같단 말이지 
+사람: 바람직한 결정일지 모르겠는데 콘텐츠가 하루에 생기는 양이 많은거 같단 말이지 
 어떤지 말해주고
 사이트는 안줄여도 괜찮은지도 말해줘
-[08:22] AI: 숫자를 보면 SNS보다 사이트 쪽 양이 문제예요. 아래는 최근 7일 기록이에요.
+AI: 숫자를 보면 SNS보다 사이트 쪽 양이 문제예요. 아래는 최근 7일 기록이에요.
 
 **SNS: 줄인 게 맞다고 봐요**
 - 4개 플랫폼 조회수를 합치면 7일 10,728회, 하루 900회 안팎이에요.
@@ -217,12 +217,12 @@ HOLT NEWS Korea 채널을 API로 확인한 상태예요.
 3. **한국어 뉴스:** 하루 2편 정도로 줄이고 글마다 깊이를 더해요. 미국 회차와 Korea Explained는 미국 독자 실험 중이라 12/07 성과 보고까지는 두는 게 좋아요.
 
 사이트는 여러 예약 작업에 걸친 변경이라, 말씀해 주시면 위 순서대로 바로 줄일게요.
-[08:24] 사람: 소셜미디어 하루 두개로 줄이고
+사람: 소셜미디어 하루 두개로 줄이고
 사이트 123 다 해
 
 사이트 2번은 뭐하는건지 말해주고
-[08:24] AI: Updating memory.
-[08:25] AI: 말씀하신 대로 다 줄였어요. 바뀐 시간표 확인과 커밋·푸시까지 끝났어요.
+AI: Updating memory.
+AI: 말씀하신 대로 다 줄였어요. 바뀐 시간표 확인과 커밋·푸시까지 끝났어요.
 
 **소셜미디어: 하루 2개**
 - 07:30 아침 회차와 22시 회차만 남겼어요. 18시는 조회수 중앙값 315회로 22시(354회)보다 낮아서 뺐어요.
@@ -245,8 +245,8 @@ HOLT NEWS Korea 채널을 API로 확인한 상태예요.
 - 지난 7일 동안 새로 생긴 세계 지도 쪽은 한국어·영어 각 200개였어요. 사이트 전체 새 쪽 중 가장 큰 덩어리라 같이 줄였어요.
 
 12/07 미국 성과 보고 때 방문 수와 편당 조회수가 어떻게 바뀌었는지 같이 보고 드릴게요.
-[08:29] 사람: 괜찮은 결정이지? 개수를 줄이면 품질도 올라가나
-[08:29] AI: 네, 괜찮은 결정이라고 봐요. 다만 개수를 줄인다고 품질이 저절로 올라가지는 않아요.
+사람: 괜찮은 결정이지? 개수를 줄이면 품질도 올라가나
+AI: 네, 괜찮은 결정이라고 봐요. 다만 개수를 줄인다고 품질이 저절로 올라가지는 않아요.
 
 **괜찮다고 보는 이유**
 - **사이트:** 이번 결정의 진짜 효과는 위험을 줄인 거예요. 읽는 사람은 거의 없는데 AI 글이 매일 수십 쪽씩 쌓이면 구글이 사이트 전체를 낮게 볼 수 있어요. 품질과 상관없이 양만으로 생기는 위험이에요. 이건 줄이는 순간 바로 효과가 나요.
@@ -265,14 +265,14 @@ HOLT NEWS Korea 채널을 API로 확인한 상태예요.
 남은 회차 지침을 이렇게 바꿀까요?
 
 === 대화 Claude Code 세션 84e9e20a ===
-[08:31] 사람: 틱톡 프로필이 주변이랑 안어울린다 바꿀 후보 몇개 줘바바
+사람: 틱톡 프로필이 주변이랑 안어울린다 바꿀 후보 몇개 줘바바
 
 === 대화 Claude Code 세션 6e58fb4c ===
-[08:32] 사람: x 미국판도 여러개 한번에 올리지마
-[08:32] AI: Each queue item needs the date it was added, so the 3-day expiry can be checked.
+사람: x 미국판도 여러개 한번에 올리지마
+AI: Each queue item needs the date it was added, so the 3-day expiry can be checked.
 
 === 대화 Claude Code 세션 84e9e20a ===
-[08:32] AI: 지금 틱톡 피드는 빛바랜 종이 지도에 이탤릭 세리프 글씨, 노란 라벨이 붙은 분위기예요. 프로필만 보라·분홍 그라데이션이라 혼자 떠 보이는 거라서, 피드 쪽 느낌에 맞춘 후보 4개를 만들었어요.
+AI: 지금 틱톡 피드는 빛바랜 종이 지도에 이탤릭 세리프 글씨, 노란 라벨이 붙은 분위기예요. 프로필만 보라·분홍 그라데이션이라 혼자 떠 보이는 거라서, 피드 쪽 느낌에 맞춘 후보 4개를 만들었어요.
 
 - **A 종이+테이프**: 지도 종이 바탕에 이탤릭 HOLT, 노란 테이프 위에 NEWS. 부산 지도 영상의 "NO·1" 라벨과 같은 느낌이에요.
 - **B 노랑 H**: 지도에 칠한 노란색을 바탕으로 쓰고 큰 H 한 글자만 넣었어요. 아이콘이 작게 보일 때 가장 눈에 잘 띄어요.
@@ -286,7 +286,7 @@ HOLT NEWS Korea 채널을 API로 확인한 상태예요.
 파일은 [holt/assets/brand/tiktok_profile_1127/](holt/assets/brand/tiktok_profile_1127/) 폴더에 있어요. 한 장짜리 원본(1000px)과 비교 시트가 같이 들어 있어요.
 
 === 대화 Claude Code 세션 6e58fb4c ===
-[08:32] AI: X에도 하루 한 개만 올라가게 바꿨어요. 실제로 하나만 올라가는지는 오늘 밤 22:40 첫 실행 때 확인돼요.
+AI: X에도 하루 한 개만 올라가게 바꿨어요. 실제로 하나만 올라가는지는 오늘 밤 22:40 첫 실행 때 확인돼요.
 
 - **하루 한 개:** 지금까지는 22:40에 대기 중인 글을 전부 연달아 올렸어요. 이제는 미국 독자에게 가장 급한 글 하나만 올려요. 마감일이나 발표일이 가까운 글이 먼저고, 같으면 가장 최근 기사예요.
 - **나머지는 다음 날로:** 남은 글은 대기열에 두고 다음 날 같은 방식으로 하나 골라요.
@@ -294,9 +294,9 @@ HOLT NEWS Korea 채널을 API로 확인한 상태예요.
 - **설명 글은 예외:** Korea Explained처럼 시간이 지나도 괜찮은 글은 7일까지 기다려요.
 
 블루스카이는 원래 하루 최대 2편까지만 올리게 되어 있어서 그대로 뒀어요. 블루스카이도 하루 1편으로 줄이길 원하면 말해 주세요.
-[08:32] 사람: 유투브 미국판 표지가 본문인데 바꿨는데 아직 반영 안된건가
-[08:33] AI: 표지가 다시 붙었고, 쇼츠 목록용 세로 표지도 생긴 걸 확인했어요. 같은 일이 다시 안 생기게 업로드 코드도 고칠게요.
-[08:34] AI: 네, 반영이 안 됐던 게 맞아요. 지금은 고쳤어요.
+사람: 유투브 미국판 표지가 본문인데 바꿨는데 아직 반영 안된건가
+AI: 표지가 다시 붙었고, 쇼츠 목록용 세로 표지도 생긴 걸 확인했어요. 같은 일이 다시 안 생기게 업로드 코드도 고칠게요.
+AI: 네, 반영이 안 됐던 게 맞아요. 지금은 고쳤어요.
 
 **원인**
 - 미국판 쇼츠를 올리는 명령에 표지 파일 지정이 빠져 있었어요. 표지 파일이 없으니 유튜브가 영상 속 본문 장면을 표지로 자동으로 골랐어요.
@@ -313,17 +313,17 @@ HOLT NEWS Korea 채널을 API로 확인한 상태예요.
 고친 코드는 커밋·푸시했어요.
 
 === 대화 Claude Code 세션 84e9e20a ===
-[08:34] 사람: G로 하자
-[08:34] AI: Still loading; let me wait and look again.
+사람: G로 하자
+AI: Still loading; let me wait and look again.
 
 === 대화 Claude Code 세션 6e58fb4c ===
-[08:35] 사람: x는 블루스카이랑 동일하게 가자 두개면 두개 한개면 한개
+사람: x는 블루스카이랑 동일하게 가자 두개면 두개 한개면 한개
 
 === 대화 Claude Code 세션 84e9e20a ===
-[08:35] AI: "프로필이 업데이트되었습니다" 알림이 떴어요. 바뀐 사진이 실제로 반영됐는지 확인하는 중이에요.
+AI: "프로필이 업데이트되었습니다" 알림이 떴어요. 바뀐 사진이 실제로 반영됐는지 확인하는 중이에요.
 
 === 대화 Claude Code 세션 6e58fb4c ===
-[08:35] AI: X를 블루스카이와 똑같이 맞췄어요. 오늘 22:40 실행부터 이렇게 올라가요.
+AI: X를 블루스카이와 똑같이 맞췄어요. 오늘 22:40 실행부터 이렇게 올라가요.
 
 - **같은 글, 같은 개수:** 22:30에 블루스카이에 올라간 글과 같은 글만 X에 올려요. 블루스카이가 2개면 X도 2개, 1개면 1개, 0개면 X도 안 올려요.
 - **남은 글은 버림:** X 대기열에 블루스카이에 안 올라간 글이나 지난 날 글이 남아 있으면 올리지 않고 빼요. 그래서 여러 날 치가 한꺼번에 몰려 올라가는 일은 없어요.
@@ -332,18 +332,18 @@ HOLT NEWS Korea 채널을 API로 확인한 상태예요.
 바로 전에 정했던 "X는 하루 한 개만" 규칙은 이걸로 바꿨어요.
 
 === 대화 Claude Code 세션 84e9e20a ===
-[08:35] AI: Applied — the background profile now shows "news.". Closing the dialog and tab.
-[08:35] AI: 틱톡 프로필 사진을 G(크림 바탕에 검은 `news.`, 주황 점)로 바꿨어요.
+AI: Applied — the background profile now shows "news.". Closing the dialog and tab.
+AI: 틱톡 프로필 사진을 G(크림 바탕에 검은 `news.`, 주황 점)로 바꿨어요.
 
 - 웹에서 저장하니 "프로필이 업데이트되었습니다" 알림이 떴어요. 프로필 편집 창을 다시 열어 봐도 새 사진으로 바뀌어 있었어요.
 - 다만 프로필 화면을 새로 고쳤을 때 큰 원은 아직 예전 보라색이었어요. 틱톡이 사진을 검토하거나 캐시를 새로 고치는 데 시간이 걸리는 것 같아요. 폰 앱에서도 잠시 예전 사진이 보일 수 있어요.
 
 바꾼 건 틱톡 하나뿐이고 다른 채널은 E(보라·분홍 그라데이션) 그대로예요. 메모에도 적어 뒀어요.
-[08:35] 사람: 스레드 답장 달렸는데 확인하고 있어?
+사람: 스레드 답장 달렸는데 확인하고 있어?
 
 === 대화 Claude Code 세션 6e58fb4c ===
-[08:37] 사람: 아니다 x랑 블루스카이랑 횟수는 같게 하되 내용을 다른걸로 할까 어떻게 생각해
-[08:37] AI: 저는 기사는 같은 걸로 두고, 문장만 플랫폼별로 다르게 쓰는 쪽을 권해요.
+사람: 아니다 x랑 블루스카이랑 횟수는 같게 하되 내용을 다른걸로 할까 어떻게 생각해
+AI: 저는 기사는 같은 걸로 두고, 문장만 플랫폼별로 다르게 쓰는 쪽을 권해요.
 
 **기사까지 다르게 하면 손해인 이유**
 - **보는 사람이 거의 안 겹쳐요.** X와 블루스카이를 둘 다 보면서 우리 글을 두 번 마주칠 사람은 드물어요. 같은 기사를 올려도 중복처럼 보일 일이 별로 없어요.
@@ -362,8 +362,8 @@ HOLT NEWS Korea 채널을 API로 확인한 상태예요.
 이렇게 바꿀까요?
 
 === 대화 Claude Code 세션 84e9e20a ===
-[08:37] AI: 답장 3개는 달았어요. 이제 다음부터 자동으로 확인하도록 예약 작업을 만드는 중이에요.
-[08:38] AI: 아니요, 확인하고 있지 않았어요. 글자 없는 댓글에 💕를 다는 건 10분마다 자동으로 돌지만, 말이 있는 댓글에 대화로 답하는 작업은 없었어요. 그래서 11/21부터 스레드 댓글 3개가 답 없이 쌓여 있었어요.
+AI: 답장 3개는 달았어요. 이제 다음부터 자동으로 확인하도록 예약 작업을 만드는 중이에요.
+AI: 아니요, 확인하고 있지 않았어요. 글자 없는 댓글에 💕를 다는 건 10분마다 자동으로 돌지만, 말이 있는 댓글에 대화로 답하는 작업은 없었어요. 그래서 11/21부터 스레드 댓글 3개가 답 없이 쌓여 있었어요.
 
 방금 그 3개에 직접 답장을 달았어요.
 - **@[가림]** (앤트로픽 상장 날 다우 하락 글): "그치, 새로 생긴 돈이 아니라 자리만 옮긴 돈이라 지수로 보면 빠질 수밖에 없었던 듯. 코스피까지 같이 밀린 게 더 아팠고"
@@ -377,14 +377,14 @@ HOLT NEWS Korea 채널을 API로 확인한 상태예요.
 유튜브에도 답 없는 댓글이 2개 있어요. 그런데 하나는 정치적인 의심을 던지는 댓글이고 다른 하나는 비꼬는 한마디라서 손대지 않았어요.
 
 === 대화 Claude Code 세션 6e58fb4c ===
-[08:38] 사람: 그래 그렇게 해. 다른 소셜미디어들(한국어 영어 다)도 그 채널에 맞는 문장으로 쓰고 있지?
-[08:38] AI: X 전용 문장을 따로 받을 수 있게 블루스카이 발행 도구를 고치고 있어요.
-[08:38] AI: Now updating publishing instructions to write the X sentence separately.
-[08:38] AI: Now comparing the actual text each channel got in the latest post.
+사람: 그래 그렇게 해. 다른 소셜미디어들(한국어 영어 다)도 그 채널에 맞는 문장으로 쓰고 있지?
+AI: X 전용 문장을 따로 받을 수 있게 블루스카이 발행 도구를 고치고 있어요.
+AI: Now updating publishing instructions to write the X sentence separately.
+AI: Now comparing the actual text each channel got in the latest post.
 
 === 대화 Claude Code 세션 84e9e20a ===
-[08:38] 사람: 자동으로 하라했었는데 왜 안하고 있었지
-[08:39] AI: 제 잘못이에요. 11/11에 자동으로 하라고 하셨을 때 구조를 이렇게 만들었어요.
+사람: 자동으로 하라했었는데 왜 안하고 있었지
+AI: 제 잘못이에요. 11/11에 자동으로 하라고 하셨을 때 구조를 이렇게 만들었어요.
 
 - **글자 없는 댓글(💕)**: 맥 스크립트가 10분마다 돌아요. 그래서 이건 계속 되고 있었어요.
 - **말 있는 댓글(대화 답장)**: 답장 글은 제가 써야 해요. 맥에는 혼자 글을 쓸 AI가 없어서, 하루 몇 번 저를 깨우는 예약 작업이 있어야 돌아가요.
@@ -404,10 +404,10 @@ open -e ~/.claude/settings.json
 ```
 
 저장하고 "넣었어"라고 해 주시면 바로 예약 작업을 만들게요. 하루 5번(08·11·14·17·20시) 스레드 댓글을 확인해서 대화 답장을 달아요. 앞으로 비슷하게 막히는 일이 생기면 메모만 하지 않고 그 자리에서 바로 말씀드릴게요.
-[08:39] 사람: 모든 권한 허용하니까 자동으로 해
+사람: 모든 권한 허용하니까 자동으로 해
 
 === 대화 Claude Code 세션 6e58fb4c ===
-[08:39] AI: X는 이제 블루스카이와 같은 기사·같은 개수로 올리고, 문장은 따로 써요. 다른 채널은 오늘 아침 07:30 게시물 기준으로 보면 일부만 채널에 맞게 쓰고 있어요.
+AI: X는 이제 블루스카이와 같은 기사·같은 개수로 올리고, 문장은 따로 써요. 다른 채널은 오늘 아침 07:30 게시물 기준으로 보면 일부만 채널에 맞게 쓰고 있어요.
 
 **X 문장 분리 (커밋·푸시 완료)**
 - 사이트 발행 작업과 Korea Explained 작업이 블루스카이 문장과 X 문장을 따로 쓰게 바꿨어요.
@@ -443,7 +443,7 @@ open -e ~/.claude/settings.json
 이 네 곳도 채널에 맞게 따로 쓰게 바꿀까요? 바꾸면 내일 07:30 회차부터 적용돼요.
 
 === 대화 Claude Code 세션 84e9e20a ===
-[08:39] AI: 스레드 댓글에 자동으로 답하는 예약 작업 `holt-thread-replies`를 만들었어요. 첫 실행은 오늘 11:17이에요.
+AI: 스레드 댓글에 자동으로 답하는 예약 작업 `holt-thread-replies`를 만들었어요. 첫 실행은 오늘 11:17이에요.
 
 - **시간**: 매일 08:17, 11:17, 14:17, 17:17, 20:17
 - **하는 일**: 답이 안 달린 스레드 댓글을 찾아요. 상대 말투에 맞춰 1~2문장으로 대화하듯 답하고, AI 티가 나는지 검사한 뒤 달아요. 감탄 한마디만 있는 댓글엔 💕를 달고, 스팸이나 시비는 넘겨요.
@@ -456,35 +456,35 @@ open -e ~/.claude/settings.json
 3. **Run now**를 한 번 눌러 주세요. 그때 뜨는 승인창에서 허용한 도구는 다음 실행부터 자동으로 적용돼요.
 
 예약 작업은 맥에서 Claude 앱이 켜져 있을 때 돌아요. 앱이 꺼져 있던 시간의 회차는 다음에 앱을 켤 때 실행돼요.
-[08:39] 사람: 맥 아닌데
-[08:39] AI: 죄송해요, 제가 또 틀리게 안내했어요. 따로 해 주실 건 없어요.
+사람: 맥 아닌데
+AI: 죄송해요, 제가 또 틀리게 안내했어요. 따로 해 주실 건 없어요.
 
 예약 작업은 사용자님 맥에서 돌아요. 이 폴더의 설정 파일(`.claude/settings.json`)에 기본 권한 모드가 bypass로 되어 있고, Bash와 Write도 허용돼 있는 걸 방금 확인했어요. 그래서 "모드가 저장되지 않았다"는 문구가 떠도 이 작업은 승인을 기다리며 멈추지 않아요. 예전 예약 작업도 같은 방식으로 승인창 없이 돌았어요.
 
 오늘 11:17 첫 실행부터 하루 5번 스레드 댓글에 자동으로 답해요. 이렇게 앱에서 뭘 누르라고 안내하지 않도록 메모에도 다시 적어 뒀어요.
-[08:39] 사람: 맥에서 꼭 해야하는거면 이따 일곱시반쯤 알람줄래
-[08:39] AI: 맥에서 하실 일은 없어서 알람은 따로 맞추지 않았어요.
+사람: 맥에서 꼭 해야하는거면 이따 일곱시반쯤 알람줄래
+AI: 맥에서 하실 일은 없어서 알람은 따로 맞추지 않았어요.
 
 이 작업은 맥 폴더 설정에 이미 들어 있는 자동 권한으로 돌아서 앱에서 누를 게 없어요. 예전 예약 작업도 같은 방식으로 멈추지 않고 돌았어요.
 
 오늘 11:17이 첫 실행이에요. 다만 그 실행 결과를 제가 자동으로 받아 보게 해 두지는 않았어요. 첫 실행 뒤에 답장이 실제로 달렸는지 확인해 드릴까요?
 
 === 대화 Claude Code 세션 362f89e3 ===
-[08:46] 예약 작업: [예약 작업 holt-site-publish 실행 — 정해 둔 지시문으로 자동 시작]
-[08:46] AI: Journal 회차(금 09시)로 진행 중입니다. 대기 후보 1위가 재택근무 무작위 시험(Bloom 2024 Nature)이라 그 쪽으로 형식을 확인하고 있어요.
-[08:48] AI: Bloom 2024 Nature 재택근무 무작위 시험으로 정했고, 원문 숫자와 반대 결과 연구를 확인하고 있어요.
-[08:50] AI: 후보 점수표를 채우고 있어요(분야 3개가 필요해 과학·의학 후보를 하나 더 확인 중).
-[08:52] AI: 표지 그림(주간 출근표 일러스트)과 원고를 쓰고 있어요.
-[08:52] AI: 원고 파일을 작성합니다(원문 숫자 확인 끝).
-[08:54] AI: Now launching the three independent reviewers (desk, English desk, value/figure) in parallel.
-[08:55] AI: Reviews are running; meanwhile I'm drafting the Chinese, Japanese and Vietnamese editions.
-[08:57] AI: Three reviews came back with holds on wording (treat as "allowed to work from home", equivalence bounds, the 4% being relative, the published IT study saying 8–19%). Rewriting both editions now.
-[09:00] AI: Now updating the figure (adds the managers row and "allowed" wording) and running the checks.
-[09:01] AI: While they re-check, I'm updating the three language editions to match the revised article.
-[09:02] AI: All three reviewers are down to wording only. Applying the final fixes across the article and the three language editions.
-[09:03] AI: fact_check passes. Recording review stages and building the site.
-[09:05] AI: ISSUE 문제 초안을 써 두었고, 사이트 빌드가 끝나기를 기다리는 중이에요. 그동안 ISSUE 문제를 독립 검토자에게 맡깁니다.
-[09:57] AI: 멈췄어요. 지금까지 된 것과 안 된 것을 정리합니다.
+예약 작업: [예약 작업 holt-site-publish 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Journal 회차(금 09시)로 진행 중입니다. 대기 후보 1위가 재택근무 무작위 시험(Bloom 2024 Nature)이라 그 쪽으로 형식을 확인하고 있어요.
+AI: Bloom 2024 Nature 재택근무 무작위 시험으로 정했고, 원문 숫자와 반대 결과 연구를 확인하고 있어요.
+AI: 후보 점수표를 채우고 있어요(분야 3개가 필요해 과학·의학 후보를 하나 더 확인 중).
+AI: 표지 그림(주간 출근표 일러스트)과 원고를 쓰고 있어요.
+AI: 원고 파일을 작성합니다(원문 숫자 확인 끝).
+AI: Now launching the three independent reviewers (desk, English desk, value/figure) in parallel.
+AI: Reviews are running; meanwhile I'm drafting the Chinese, Japanese and Vietnamese editions.
+AI: Three reviews came back with holds on wording (treat as "allowed to work from home", equivalence bounds, the 4% being relative, the published IT study saying 8–19%). Rewriting both editions now.
+AI: Now updating the figure (adds the managers row and "allowed" wording) and running the checks.
+AI: While they re-check, I'm updating the three language editions to match the revised article.
+AI: All three reviewers are down to wording only. Applying the final fixes across the article and the three language editions.
+AI: fact_check passes. Recording review stages and building the site.
+AI: ISSUE 문제 초안을 써 두었고, 사이트 빌드가 끝나기를 기다리는 중이에요. 그동안 ISSUE 문제를 독립 검토자에게 맡깁니다.
+AI: 멈췄어요. 지금까지 된 것과 안 된 것을 정리합니다.
 
 **된 것**
 - 회차는 금요일 09시 Journal 자리예요. 대기 후보 1위인 하이브리드 재택근무 무작위 시험(Bloom·Han·Liang 2024 Nature, 트립닷컴 직원 1,612명)을 골랐고, 후보 점수 기록(`site_report select`)도 남겼어요.
@@ -507,12 +507,12 @@ open -e ~/.claude/settings.json
 그래서 사이트에는 아직 아무것도 올라가지 않았어요.
 
 === 대화 Claude Code 세션 95519c9e ===
-[10:14] 예약 작업: [예약 작업 holt-error-reports 실행 — 정해 둔 지시문으로 자동 시작]
-[10:15] AI: SC 알림 확인 중입니다 — 기사 쪽에 noindex가 걸렸는지 보고 있어요.
-[10:15] AI: Now reading the 6 newsletters.
-[10:16] AI: Gmail에서 정리할 메일 13통을 묶어 휴지통으로 옮기는 중입니다.
-[10:16] AI: Trash icon at (122,72)·2 = (244,143).
-[10:17] AI: **오류 제보:** 새로 온 제보는 없어요.
+예약 작업: [예약 작업 holt-error-reports 실행 — 정해 둔 지시문으로 자동 시작]
+AI: SC 알림 확인 중입니다 — 기사 쪽에 noindex가 걸렸는지 보고 있어요.
+AI: Now reading the 6 newsletters.
+AI: Gmail에서 정리할 메일 13통을 묶어 휴지통으로 옮기는 중입니다.
+AI: Trash icon at (122,72)·2 = (244,143).
+AI: **오류 제보:** 새로 온 제보는 없어요.
 
 **서치콘솔 알림 5통:** 모두 문제없는 알림이었어요.
 - **'표준 태그가 있는 대체 페이지'로 빠진 쪽:** 같은 기사의 다른 언어판이나 링크 꼬리표가 붙은 주소라서 일부러 그렇게 한 거예요.
@@ -541,16 +541,16 @@ open -e ~/.claude/settings.json
 단서 노트와 확인한 메일 기록은 커밋하고 푸시까지 했어요.
 
 === 대화 Claude Code 세션 2896d09f ===
-[10:41] 예약 작업: [예약 작업 holt-issue-daily 실행 — 정해 둔 지시문으로 자동 시작]
-[10:42] AI: 기사 1편 이슈 파일을 다 써서 검사 중이에요.
-[10:42] AI: 분리 검토를 맡겨 두고 결과를 기다리고 있어요.
-[10:42] AI: 아직 끝나지 않았어요. 대기열에 있던 기사 1편(korea_overcapacity_tariff_15, 11/26)의 이슈 파일을 문제 3개로 썼어요.
+예약 작업: [예약 작업 holt-issue-daily 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 기사 1편 이슈 파일을 다 써서 검사 중이에요.
+AI: 분리 검토를 맡겨 두고 결과를 기다리고 있어요.
+AI: 아직 끝나지 않았어요. 대기열에 있던 기사 1편(korea_overcapacity_tariff_15, 11/26)의 이슈 파일을 문제 3개로 썼어요.
 
 - **검사:** 검토 기록만 빠져서 아직 ✗예요. AI 티 경고는 없어요.
 - **검토:** 분리된 검토를 맡겼고 결과를 기다리는 중이에요.
 - **배포:** 검토를 통과하면 그때 배포하고 커밋·푸시할게요. 아직은 올리지 않았어요.
-[10:44] AI: The first review held the issue back on four points. I fixed all four and sent the file back for a second review. Waiting on the result.
-[10:44] AI: I fixed the four points the first review held back and sent the file for a second review. I'll deploy and commit only after it passes, so nothing is published yet.
+AI: The first review held the issue back on four points. I fixed all four and sent the file back for a second review. Waiting on the result.
+AI: I fixed the four points the first review held back and sent the file for a second review. I'll deploy and commit only after it passes, so nothing is published yet.
 
 What I changed:
 - **25% option:** the explanations now say "read the same way". Before, they stated as fact that the 25% option is also a combined cap.
@@ -559,19 +559,19 @@ What I changed:
 - **Wording:** "Section 232 goods are left out" became "left out under the proposal". "Goods with high rates" became "goods already at 15% or more". I also used the term "최혜국 세율" (MFN rate) consistently.
 
 The note's "why" field went over the 200-character limit. To make it fit, I shortened the tariff line numbers there to "cosmetics line" and "cotton sweater line". The `--check` now flags only the missing review record.
-[10:44] AI: I published one article's issue to HOLT ISSUE today.
+AI: I published one article's issue to HOLT ISSUE today.
 
 - **Done:** korea_overcapacity_tariff_15 (published 2026-11-26), 3 questions. It passed the second review after I fixed what the first review flagged. Committed and pushed.
 - **Queue left:** 0 articles.
 - **Held:** hybrid_wfh_rct was not published because it has no passing review on record. I only report it here and did not approve it.
 
 === 대화 Claude Code 세션 584048a9 ===
-[10:55] 예약 작업: [예약 작업 holt-insights-action 실행 — 정해 둔 지시문으로 자동 시작]
-[10:55] AI: Index 상태를 칸별로 세는 중입니다.
-[10:56] AI: ISSUE 문제 쪽 몇 개를 구글 URL 검사로 직접 확인하는 중입니다.
-[10:57] AI: 고칠 문제는 없다고 판단했고, 이제 예약 작업 상태를 확인합니다.
-[10:58] AI: 이상 없음. 기록을 남깁니다.
-[10:58] AI: 오늘 인사이트에서 고칠 문제는 없어서 사이트와 코드는 그대로 두었습니다. 기록 파일 `insight_actions.md`에 오늘 칸과 색인 상태 표 줄을 더해 커밋·푸시했고, 퀘스트봇으로 "인사이트 이상 없음" 알림을 보냈습니다.
+예약 작업: [예약 작업 holt-insights-action 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Index 상태를 칸별로 세는 중입니다.
+AI: ISSUE 문제 쪽 몇 개를 구글 URL 검사로 직접 확인하는 중입니다.
+AI: 고칠 문제는 없다고 판단했고, 이제 예약 작업 상태를 확인합니다.
+AI: 이상 없음. 기록을 남깁니다.
+AI: 오늘 인사이트에서 고칠 문제는 없어서 사이트와 코드는 그대로 두었습니다. 기록 파일 `insight_actions.md`에 오늘 칸과 색인 상태 표 줄을 더해 커밋·푸시했고, 퀘스트봇으로 "인사이트 이상 없음" 알림을 보냈습니다.
 
 - **시사상식 사이트(ISSUE) 문제 쪽:** 구글이 둘러보고도 검색에 넣지 않은 쪽이 13개에서 17개로 늘어, 어제 정한 15개 기준을 넘었습니다. 그래서 다시 따져 봤습니다.
   - 11/17 이전에 만든 쪽은 41개 전부 검색에 잡혔고, 그 뒤에 만든 쪽은 하나도 안 잡혔습니다. 글 길이는 두 묶음이 비슷합니다(가운데값 1,612자 / 1,636자).
@@ -583,28 +583,28 @@ The note's "why" field went over the 200-character limit. To make it fit, I shor
 검색 노출은 서치콘솔 자료가 있는 11/24까지 하루 4~15회 수준이고, 최근 2~3일 값은 아직 덜 집계된 숫자입니다.
 
 === 대화 Claude Code 세션 a46bc21c ===
-[11:27] 예약 작업: [예약 작업 holt-thread-replies 실행 — 정해 둔 지시문으로 자동 시작]
-[11:27] AI: Homebrew 파이썬에 requests가 없어서, requests가 있는 /usr/bin/python3로 다시 조회합니다.
-[11:28] AI: 새 스레드 댓글은 없어서 이번에는 답장을 하나도 달지 않았습니다. 대기 중인 댓글 2개는 스레드가 아닌 다른 채널 것이라 그대로 뒀습니다.
+예약 작업: [예약 작업 holt-thread-replies 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Homebrew 파이썬에 requests가 없어서, requests가 있는 /usr/bin/python3로 다시 조회합니다.
+AI: 새 스레드 댓글은 없어서 이번에는 답장을 하나도 달지 않았습니다. 대기 중인 댓글 2개는 스레드가 아닌 다른 채널 것이라 그대로 뒀습니다.
 
 조회하다가 문제를 하나 고쳤습니다. 기본 `python3`(Homebrew 3.15)에 `requests` 패키지가 없어서 `heart_replies.py`가 시작하자마자 멈췄습니다. 그동안은 아무것도 출력하지 않아서 겉으로는 "댓글 없음"처럼 보였을 수 있습니다. 이번 조회는 `requests`가 있는 `/usr/bin/python3`로 돌렸고, Homebrew 파이썬에도 `requests`를 설치해 두었습니다. 다음 실행부터는 작업 지시 그대로 `python3`로 돌아갑니다. 같은 파이썬을 쓰는 다른 예약 작업도 이 문제로 멈춰 있었을 수 있습니다.
 
 === 대화 Claude Code 세션 f2bada07 ===
-[14:00] 예약 작업: [예약 작업 holt-us-shorts 실행 — 정해 둔 지시문으로 자동 시작]
-[14:00] AI: Tariff short candidate chosen (USTR 15% proposal on Korean goods). Now checking photos and output paths.
-[14:01] AI: Use /usr/bin/python3 (system 3.9 with Pillow).
-[14:01] AI: Now the topic file.
-[14:02] AI: Video is 23s; trimming to ~15s and shortening cover lines.
-[14:02] AI: Frames are clean (no clipping, no Korean). Uploading to YouTube.
-[14:03] AI: YouTube scheduled for 7 PM ET Nov 27 (KST 11/28 09:00), vertical thumbnail confirmed. Now TikTok.
+예약 작업: [예약 작업 holt-us-shorts 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Tariff short candidate chosen (USTR 15% proposal on Korean goods). Now checking photos and output paths.
+AI: Use /usr/bin/python3 (system 3.9 with Pillow).
+AI: Now the topic file.
+AI: Video is 23s; trimming to ~15s and shortening cover lines.
+AI: Frames are clean (no clipping, no Korean). Uploading to YouTube.
+AI: YouTube scheduled for 7 PM ET Nov 27 (KST 11/28 09:00), vertical thumbnail confirmed. Now TikTok.
 
 === 대화 Claude Code 세션 89265b52 ===
-[14:24] 예약 작업: [예약 작업 holt-world-enrich 실행 — 정해 둔 지시문으로 자동 시작]
-[14:24] AI: 덴마크(DNK)로 정해졌어요. 기존 글 형식을 확인했고, 이제 사실 확인 검색을 시작해요.
-[14:25] AI: 그린란드 협정, 2026년 총선, 유틀란디아호 같은 사실은 확인을 마쳤어요. 지금 한국어 글을 파일에 넣고 있어요.
-[14:26] AI: 한국어 칸은 AI 티 검사를 통과했어요. 이제 영어판을 써요.
-[14:26] AI: No gaps flagged. Committing and pushing.
-[14:27] AI: 오늘은 **덴마크(DNK)** 상세 해설을 썼어요. 한국어판과 영어판에 모두 넣었고, 커밋 f6a482e로 푸시까지 마쳤어요.
+예약 작업: [예약 작업 holt-world-enrich 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 덴마크(DNK)로 정해졌어요. 기존 글 형식을 확인했고, 이제 사실 확인 검색을 시작해요.
+AI: 그린란드 협정, 2026년 총선, 유틀란디아호 같은 사실은 확인을 마쳤어요. 지금 한국어 글을 파일에 넣고 있어요.
+AI: 한국어 칸은 AI 티 검사를 통과했어요. 이제 영어판을 써요.
+AI: No gaps flagged. Committing and pushing.
+AI: 오늘은 **덴마크(DNK)** 상세 해설을 썼어요. 한국어판과 영어판에 모두 넣었고, 커밋 f6a482e로 푸시까지 마쳤어요.
 
 - **정치 구도:** 국왕은 상징적 원수이고 의회는 179석이에요. 그 가운데 그린란드와 페로 제도 몫이 두 석씩 있어요. 2026년 3월 총선에서 사회민주당이 21.9%로 크게 줄었고, 69일 협상 끝에 6월 4당 소수 연정을 꾸렸어요. 좌파 정당이 엄격한 이민 정책을 이끌어 온 점과, 연금 받는 나이를 2040년까지 70세로 올린 점도 넣었어요.
 - **국제사회에서의 위치:** 덴마크 해협과 러시아 그림자 선단 유조선 검사, 유로를 쓰지 않는 크로네 이야기를 넣었어요. 그린란드 문제는 2026년 1월 미국의 관세 위협부터 9월 세 쪽 방위 협정 서명, 11월 19일 덴마크 의회 만장일치 비준까지 담았어요.
@@ -618,34 +618,34 @@ AI 티 검사와 영어 칸 누락 검사는 둘 다 경고가 없었어요. 190
 상세 해설이 필요한 나라는 **125곳** 남았어요.
 
 === 대화 Claude Code 세션 cee4bc91 ===
-[14:27] 예약 작업: [예약 작업 holt-thread-replies 실행 — 정해 둔 지시문으로 자동 시작]
-[14:27] AI: 새 스레드 댓글이 없어서 이번에는 답장을 하나도 달지 않았어요. 대기 목록에는 유튜브 댓글 2개만 있었고, 이 작업 범위가 아니라서 그대로 뒀어요.
+예약 작업: [예약 작업 holt-thread-replies 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 새 스레드 댓글이 없어서 이번에는 답장을 하나도 달지 않았어요. 대기 목록에는 유튜브 댓글 2개만 있었고, 이 작업 범위가 아니라서 그대로 뒀어요.
 
 === 대화 Claude Code 세션 42d966fd ===
-[14:48] 예약 작업: [예약 작업 holt-ph-comments 실행 — 정해 둔 지시문으로 자동 시작]
-[14:49] AI: 루리웹·벨로그는 새 댓글이 없어서, 이제 남은 사이트(PH·뽐뿌·디스콰이엇)를 브라우저로 읽어 보는 중이에요.
-[14:49] AI: PH 댓글 0. 이제 뽐뿌·디스콰이엇.
+예약 작업: [예약 작업 holt-ph-comments 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 루리웹·벨로그는 새 댓글이 없어서, 이제 남은 사이트(PH·뽐뿌·디스콰이엇)를 브라우저로 읽어 보는 중이에요.
+AI: PH 댓글 0. 이제 뽐뿌·디스콰이엇.
 
 === 대화 Claude Code 세션 f5abfba4 ===
-[14:51] 예약 작업: [예약 작업 holt-site-1440 실행 — 정해 둔 지시문으로 자동 시작]
-[14:51] AI: 발표일이 아니어서 14:40 회차는 진행하지 않았습니다. 확인 명령이 `skip`을 돌려줬고, 다른 파일은 읽거나 바꾸지 않았습니다.
+예약 작업: [예약 작업 holt-site-1440 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 발표일이 아니어서 14:40 회차는 진행하지 않았습니다. 확인 명령이 `skip`을 돌려줬고, 다른 파일은 읽거나 바꾸지 않았습니다.
 
 === 대화 Claude Code 세션 2a64f480 ===
-[15:09] 예약 작업: [예약 작업 holt-site-audit 실행 — 정해 둔 지시문으로 자동 시작]
-[15:09] AI: Use /usr/bin/python3.
-[15:09] AI: Five reviewers are running in the background. I'll wait for their results.
-[15:13] AI: Verification results are coming in (three of five groups are done). Now I'm checking the corrections against the primary sources and editing the articles.
-[15:13] AI: Edit figure script, then article.
-[15:15] AI: Freight and meat articles are fixed and their checks pass. Next I'm checking the follow-up reports on the microplastics study against the primary sources.
-[15:15] AI: Both research articles pass their checks. Next I'm checking the corrections to the two money articles (card points and illegal loans) myself.
-[15:16] AI: Apply the verified 보완 edits.
-[15:17] AI: Seven of twelve articles are recorded. I'm now editing the last three I verified (U.S. minimum wage, the tax-bracket explainer, the wrap-account disputes).
-[15:28] AI: The build is running in the background. I'll wait for it to finish.
-[15:30] AI: The site build and push are done. The Chinese, Japanese and Vietnamese editions of the microplastics article now have one source name too few, so I'm adding it.
-[15:30] AI: The first build was pushed just now and the second build is running. I'll wait for it to finish.
-[15:35] AI: Translation warning cleared. Wait briefly for Pages deploy, then check live pages (max ~5 min).
-[15:36] AI: All live pages show the fixes. Commit now.
-[15:36] AI: 🔎 정기 검증 11월 27일: 대상 12편 중 10편을 검증했어요. 9편을 보완했고 바로잡은 글은 없어요. 고친 내용은 배포해서 실제 쪽에 보이는 것까지 확인했고, 커밋·푸시와 텔레그램 보고까지 마쳤어요.
+예약 작업: [예약 작업 holt-site-audit 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Use /usr/bin/python3.
+AI: Five reviewers are running in the background. I'll wait for their results.
+AI: Verification results are coming in (three of five groups are done). Now I'm checking the corrections against the primary sources and editing the articles.
+AI: Edit figure script, then article.
+AI: Freight and meat articles are fixed and their checks pass. Next I'm checking the follow-up reports on the microplastics study against the primary sources.
+AI: Both research articles pass their checks. Next I'm checking the corrections to the two money articles (card points and illegal loans) myself.
+AI: Apply the verified 보완 edits.
+AI: Seven of twelve articles are recorded. I'm now editing the last three I verified (U.S. minimum wage, the tax-bracket explainer, the wrap-account disputes).
+AI: The build is running in the background. I'll wait for it to finish.
+AI: The site build and push are done. The Chinese, Japanese and Vietnamese editions of the microplastics article now have one source name too few, so I'm adding it.
+AI: The first build was pushed just now and the second build is running. I'll wait for it to finish.
+AI: Translation warning cleared. Wait briefly for Pages deploy, then check live pages (max ~5 min).
+AI: All live pages show the fixes. Commit now.
+AI: 🔎 정기 검증 11월 27일: 대상 12편 중 10편을 검증했어요. 9편을 보완했고 바로잡은 글은 없어요. 고친 내용은 배포해서 실제 쪽에 보이는 것까지 확인했고, 커밋·푸시와 텔레그램 보고까지 마쳤어요.
 
 · 이상 없음: 민망한 옷, 절반은 봤을 거라 짐작했지만 4명 중 1명도 못 알아챘다
   - 사이트 본문은 그대로예요. SNS용 문구의 '대여섯 명'만 예전에 사이트에서 고친 '대개 네댓 명'과 맞췄어요.
@@ -670,18 +670,18 @@ AI 티 검사와 영어 칸 누락 검사는 둘 다 경고가 없었어요. 190
 - 기본 `python3`에 numpy가 없어서 이번 회차는 `/usr/bin/python3`로 돌렸어요.
 
 === 대화 Claude Code 세션 0540c46c ===
-[15:40] 예약 작업: [예약 작업 holt-lang-rollout-v2 실행 — 정해 둔 지시문으로 자동 시작]
-[15:40] AI: 진행표 확인 끝 — 오늘 이어서 할 기사는 australia_ai_failure_to_prevent부터입니다. 이전 원고 형식을 보고 쓰겠습니다.
-[15:41] AI: 두 번째 기사(미국 10월 CPI) 영문판 내용을 뽑는 중입니다. numpy 없는 python이라 빌드에 쓰는 python으로 다시 합니다.
-[15:41] AI: Australia 기사 중국어판부터 씁니다.
-[15:44] AI: Australia 세 언어 끝. 이제 미국 10월 CPI 기사 세 언어를 씁니다.
-[15:45] AI: 원고 6개 완성. AI 티 검사와 문법 확인 뒤 빌드합니다.
-[15:46] AI: 빌드 중입니다. 오늘 10:58 Homebrew가 python3를 3.15로 바꿔 numpy가 없어져서, 패키지가 다 있는 시스템 python(/usr/bin/python3)으로 돌립니다.
-[15:51] AI: 빌드 통과, '⚠️ 번역 빠짐' 없음. Playwright로 9쪽 검증합니다.
-[15:51] AI: 일본어 제목이 '方|法'에서 갈려 제목을 고치고 다시 빌드합니다.
-[15:56] AI: 제목 줄바꿈 정상. 안전 검사 후 공개합니다.
-[15:58] AI: 공개 6쪽 200 확인. 진행표 갱신하고 커밋합니다.
-[15:58] AI: 이번 회차에는 뉴스 기사 2편을 중국어·일본어·베트남어로 새로 써서 공개했습니다(원고 6개). 오늘 Homebrew가 python3를 3.15로 바꾸면서 패키지가 없어져 `python3 news_build.py`가 실행되지 않습니다. 다른 예약 작업도 같은 명령을 쓰면 실패할 수 있습니다.
+예약 작업: [예약 작업 holt-lang-rollout-v2 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 진행표 확인 끝 — 오늘 이어서 할 기사는 australia_ai_failure_to_prevent부터입니다. 이전 원고 형식을 보고 쓰겠습니다.
+AI: 두 번째 기사(미국 10월 CPI) 영문판 내용을 뽑는 중입니다. numpy 없는 python이라 빌드에 쓰는 python으로 다시 합니다.
+AI: Australia 기사 중국어판부터 씁니다.
+AI: Australia 세 언어 끝. 이제 미국 10월 CPI 기사 세 언어를 씁니다.
+AI: 원고 6개 완성. AI 티 검사와 문법 확인 뒤 빌드합니다.
+AI: 빌드 중입니다. 오늘 10:58 Homebrew가 python3를 3.15로 바꿔 numpy가 없어져서, 패키지가 다 있는 시스템 python(/usr/bin/python3)으로 돌립니다.
+AI: 빌드 통과, '⚠️ 번역 빠짐' 없음. Playwright로 9쪽 검증합니다.
+AI: 일본어 제목이 '方|法'에서 갈려 제목을 고치고 다시 빌드합니다.
+AI: 제목 줄바꿈 정상. 안전 검사 후 공개합니다.
+AI: 공개 6쪽 200 확인. 진행표 갱신하고 커밋합니다.
+AI: 이번 회차에는 뉴스 기사 2편을 중국어·일본어·베트남어로 새로 써서 공개했습니다(원고 6개). 오늘 Homebrew가 python3를 3.15로 바꾸면서 패키지가 없어져 `python3 news_build.py`가 실행되지 않습니다. 다른 예약 작업도 같은 명령을 쓰면 실패할 수 있습니다.
 
 **공개한 기사**
 - **호주 AI 에이전트 사건**(australia_ai_failure_to_prevent): 각 언어 마지막 칸에 그 나라 AI 법을 한 문단씩 넣었습니다.
@@ -708,35 +708,35 @@ LABOR 101은 나온 장(1·2장)이 이미 세 언어로 다 나가 있어 넘�
 커밋 `bf3b8d3`을 push했습니다.
 
 === 대화 Claude Code 세션 ee54f87d ===
-[16:24] 예약 작업: [예약 작업 holt-community-devlog 실행 — 정해 둔 지시문으로 자동 시작]
-[16:25] AI: velog 최근 글 두 편을 읽고 말투를 맞추는 중입니다.
-[16:25] AI: velog 글 말투는 확인했고, 이제 크롬에서 디스콰이엇 최근 메이커로그를 읽어 보겠습니다.
-[16:26] AI: 두 커뮤니티 최근 글을 읽었고, 지금 velog 원고를 쓰고 있습니다.
+예약 작업: [예약 작업 holt-community-devlog 실행 — 정해 둔 지시문으로 자동 시작]
+AI: velog 최근 글 두 편을 읽고 말투를 맞추는 중입니다.
+AI: velog 글 말투는 확인했고, 이제 크롬에서 디스콰이엇 최근 메이커로그를 읽어 보겠습니다.
+AI: 두 커뮤니티 최근 글을 읽었고, 지금 velog 원고를 쓰고 있습니다.
 
 === 대화 Claude Code 세션 539a6add ===
-[16:31] 예약 작업: [예약 작업 holt-site-explained 실행 — 정해 둔 지시문으로 자동 시작]
-[16:32] AI: YMYL 사후 재대조할 글을 고르고 있어요. 이어서 Korea Explained 글을 씁니다.
-[16:32] AI: YMYL 두 편 재대조 끝(이상 없음). 기록 남기고 글 쓰기로 넘어갑니다.
-[16:33] AI: 건강보험 원자료(공단·법령)를 모으는 중이에요. 본인부담률을 시행령 원문에서 확인합니다.
-[16:34] AI: Text is split into CDATA chunks — join them.
-[16:34] AI: 미국 쪽 숫자(KFF) 확인 끝. 이제 기사 파일과 그림을 씁니다.
-[16:35] AI: 원자료 확인을 마쳤고, 지금 그림과 기사 본문을 쓰는 중이에요.
-[16:35] AI: Last label is clipped — shorten it.
-[16:37] AI: Writing selection record and running fact_check next.
-[16:38] AI: 기사 초안과 그림이 준비됐어요. 지금 검수 네 가지(데스크·영문판·보탬·YMYL 재계산)를 서로 분리된 검토자에게 동시에 맡깁니다.
-[16:38] AI: 네 검토가 동시에 돌고 있어요. 결과가 오면 고친 뒤 발행합니다.
-[16:39] AI: Applying these fixes now; waiting on the other three reviews.
-[16:39] AI: Waiting for the remaining three reviews.
-[16:40] AI: Mechanical checks clean. Waiting on the desk and YMYL reviews.
-[16:41] AI: Desk and English edition fixes are in. Waiting on the YMYL recalculation review.
-[16:42] AI: All three reviewers are rechecking the revised version.
-[16:42] AI: English edition passed. Waiting on desk and YMYL.
-[16:43] AI: Waiting on the desk's final check.
-[16:43] AI: zsh didn't split the variable — rerunning the records directly.
-[16:45] AI: Build is running; I'll push once it finishes.
-[16:56] AI: The live page and numbers check out. Now confirming the figure loads.
-[16:56] AI: Queued. Updating the topic list and committing.
-[16:56] AI: [Korea Explained] 건강보험 글을 영문판(EN_ONLY, YMYL)으로 발행했어요.
+예약 작업: [예약 작업 holt-site-explained 실행 — 정해 둔 지시문으로 자동 시작]
+AI: YMYL 사후 재대조할 글을 고르고 있어요. 이어서 Korea Explained 글을 씁니다.
+AI: YMYL 두 편 재대조 끝(이상 없음). 기록 남기고 글 쓰기로 넘어갑니다.
+AI: 건강보험 원자료(공단·법령)를 모으는 중이에요. 본인부담률을 시행령 원문에서 확인합니다.
+AI: Text is split into CDATA chunks — join them.
+AI: 미국 쪽 숫자(KFF) 확인 끝. 이제 기사 파일과 그림을 씁니다.
+AI: 원자료 확인을 마쳤고, 지금 그림과 기사 본문을 쓰는 중이에요.
+AI: Last label is clipped — shorten it.
+AI: Writing selection record and running fact_check next.
+AI: 기사 초안과 그림이 준비됐어요. 지금 검수 네 가지(데스크·영문판·보탬·YMYL 재계산)를 서로 분리된 검토자에게 동시에 맡깁니다.
+AI: 네 검토가 동시에 돌고 있어요. 결과가 오면 고친 뒤 발행합니다.
+AI: Applying these fixes now; waiting on the other three reviews.
+AI: Waiting for the remaining three reviews.
+AI: Mechanical checks clean. Waiting on the desk and YMYL reviews.
+AI: Desk and English edition fixes are in. Waiting on the YMYL recalculation review.
+AI: All three reviewers are rechecking the revised version.
+AI: English edition passed. Waiting on desk and YMYL.
+AI: Waiting on the desk's final check.
+AI: zsh didn't split the variable — rerunning the records directly.
+AI: Build is running; I'll push once it finishes.
+AI: The live page and numbers check out. Now confirming the figure loads.
+AI: Queued. Updating the topic list and committing.
+AI: [Korea Explained] 건강보험 글을 영문판(EN_ONLY, YMYL)으로 발행했어요.
 
 **발행한 글**
 - 제목: "Korea health insurance cost vs. the US: what workers and patients pay"
@@ -764,48 +764,48 @@ LABOR 101은 나온 장(1·2장)이 이미 세 언어로 다 나가 있어 넘�
 - EN_ONLY 글이라 HOLT ISSUE는 건너뛰었어요.
 
 === 대화 Claude Code 세션 434e406c ===
-[17:27] 예약 작업: [예약 작업 holt-thread-replies 실행 — 정해 둔 지시문으로 자동 시작]
-[17:27] AI: 새 스레드 댓글은 없어서 답장은 하나도 달지 않았습니다.
+예약 작업: [예약 작업 holt-thread-replies 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 새 스레드 댓글은 없어서 답장은 하나도 달지 않았습니다.
 
 === 대화 Claude Code 세션 42682346 ===
-[18:06] 사람: 너 이거 다 비교한거지? 이중에 내 맥에서 돌아가면서 성능이 뛰어난게 지금 선택한거 맞지
-[18:08] 사람: gpt-oss, Phi-4, DeepSeek 소형판 이건 왜 안돌려
+사람: 너 이거 다 비교한거지? 이중에 내 맥에서 돌아가면서 성능이 뛰어난게 지금 선택한거 맞지
+사람: gpt-oss, Phi-4, DeepSeek 소형판 이건 왜 안돌려
 
 저기 감마가 없는데 감마는 어디서 나온겨
-[18:09] 사람: 갠자나
-[18:09] AI: 네, 그럼 지금 구성(gemma4 12b, FLUX.2 klein 4B, Whisper small) 그대로 둘게요.
+사람: 갠자나
+AI: 네, 그럼 지금 구성(gemma4 12b, FLUX.2 klein 4B, Whisper small) 그대로 둘게요.
 
 === 대화 Claude Code 세션 95dc64b3 ===
-[19:20] 예약 작업: [예약 작업 holt-site-us 실행 — 정해 둔 지시문으로 자동 시작]
-[19:20] AI: Friday → 미국 순수 YMYL 요일.
-[19:24] AI: 사진 후보를 고르는 중입니다(첫 후보는 동전 선물 상자라 주제와 어긋나 버림). 기부 깔때기 사진을 확인합니다.
-[19:24] AI: 'DONATE' 동전 병 사진(픽사베이, 실사)을 표지로 정했습니다. 이제 본문 그림과 기사 파일을 씁니다.
-[19:24] AI: 기자는 경제부 윤슬(질문으로 여는 칸·구조 설명·위험 칸)로 정했습니다. 후보 점수 기록부터 남깁니다.
-[19:27] AI: 그림 규칙(항목 8개·이름 짧음 → 세로 막대)에 맞게 다시 그리고, 겹친 문장과 장부 빠짐을 고칩니다.
-[19:28] AI: 네 갈래 독립 검토(경제부 데스크·영문판 데스크·보탬·그림·YMYL 재계산)를 동시에 돌립니다.
-[19:29] AI: 검토 네 갈래가 도는 동안 언어판(중·일·베) 원고 형식을 확인합니다.
-[19:29] AI: Four independent reviews are now running on the article. Once all four finish, I'll apply their fixes, then write the Chinese, Japanese and Vietnamese editions and publish.
-[19:29] AI: The English desk passed the article, with no number errors. Its suggested fixes:
+예약 작업: [예약 작업 holt-site-us 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Friday → 미국 순수 YMYL 요일.
+AI: 사진 후보를 고르는 중입니다(첫 후보는 동전 선물 상자라 주제와 어긋나 버림). 기부 깔때기 사진을 확인합니다.
+AI: 'DONATE' 동전 병 사진(픽사베이, 실사)을 표지로 정했습니다. 이제 본문 그림과 기사 파일을 씁니다.
+AI: 기자는 경제부 윤슬(질문으로 여는 칸·구조 설명·위험 칸)로 정했습니다. 후보 점수 기록부터 남깁니다.
+AI: 그림 규칙(항목 8개·이름 짧음 → 세로 막대)에 맞게 다시 그리고, 겹친 문장과 장부 빠짐을 고칩니다.
+AI: 네 갈래 독립 검토(경제부 데스크·영문판 데스크·보탬·그림·YMYL 재계산)를 동시에 돌립니다.
+AI: 검토 네 갈래가 도는 동안 언어판(중·일·베) 원고 형식을 확인합니다.
+AI: Four independent reviews are now running on the article. Once all four finish, I'll apply their fixes, then write the Chinese, Japanese and Vietnamese editions and publish.
+AI: The English desk passed the article, with no number errors. Its suggested fixes:
 - put "charitable deduction" and "$1,000" in the title
 - add a line on the limit for married people filing separately
 - make the 0.5% floor in the dek precise (0.5% of adjusted gross income)
 - turn the instruction-like sentences into plain description
 
 I'll apply these together with the other three reviews once they're in.
-[19:30] AI: 보탬·그림 검토도 통과했습니다. 다만 표지 사진 설명의 'US coins'가 사실과 달라(미국 동전이 아님) 반드시 고쳐야 하고, 반복 문장 하나와 세율 구간 안내·연말 확인 사항 보완 권고가 있습니다. 나머지 두 검토(경제부 데스크·YMYL)를 기다린 뒤 한 번에 반영합니다.
-[19:31] AI: 경제부 데스크는 '보류'였습니다. 숫자는 모두 맞지만, 기부자 조언 기금(DAF)을 '증권사가 운영하는 계좌'로 쓴 오류가 있었고, '기록 규정은 그대로' 같은 근거 없는 단정, 공제받을 수 있는 단체·신고 유형 단서가 빠진 점도 지적받았습니다. 세 검토의 지적을 지금 한 번에 반영합니다.
-[19:33] AI: 재검토가 도는 동안 중국어·일본어·베트남어판 원고를 씁니다.
-[19:34] AI: 경제부 데스크와 YMYL 재검토 모두 '통과'입니다. 선택 수정 두 건(제목에 '최대·현금' 넣기, 37% 구간 문장 정밀화)도 반영하고 검수 기록을 적습니다.
-[19:34] AI: fact_check 통과. 이제 일본어·베트남어판을 마저 쓰고 빌드합니다.
-[19:38] AI: The site build is taking a while, so it moved to the background. While it runs, I'm adding this article to the language-edition log and the US-reader log.
-[19:38] AI: The build is still running. While I wait, I'm saving the two runner-up US topics (the IRS interest-rate rise and the final retirement-plan rules) to the candidate list for a later round.
-[19:38] AI: Candidate list cleaned up (expired items pruned, runners-up saved). The site build is still running in the background; I'll check the result and push once it finishes.
-[19:41] AI: The build came out clean: all four language pages were generated with images and the calculator, and there were no warnings about missing translations. Now I'm pushing to the live site.
-[19:49] AI: Bluesky and X posts are queued for 22:30 KST (both passed the AI-tone check). Next is the Flipboard submission.
-[19:49] AI: Adding the English article URL to the Flipboard magazine.
-[19:49] AI: Enter didn't submit it, so I'm pressing the '추가' (Add) button.
-[19:50] AI: The article is now first in the Flipboard magazine. Closing the tab and committing.
-[19:50] AI: [미국 회차] 오늘은 금요일이라 미국 순수 YMYL(돈·삶) 요일로 진행해, 미국 세금 글 한 편을 발행했습니다.
+AI: 보탬·그림 검토도 통과했습니다. 다만 표지 사진 설명의 'US coins'가 사실과 달라(미국 동전이 아님) 반드시 고쳐야 하고, 반복 문장 하나와 세율 구간 안내·연말 확인 사항 보완 권고가 있습니다. 나머지 두 검토(경제부 데스크·YMYL)를 기다린 뒤 한 번에 반영합니다.
+AI: 경제부 데스크는 '보류'였습니다. 숫자는 모두 맞지만, 기부자 조언 기금(DAF)을 '증권사가 운영하는 계좌'로 쓴 오류가 있었고, '기록 규정은 그대로' 같은 근거 없는 단정, 공제받을 수 있는 단체·신고 유형 단서가 빠진 점도 지적받았습니다. 세 검토의 지적을 지금 한 번에 반영합니다.
+AI: 재검토가 도는 동안 중국어·일본어·베트남어판 원고를 씁니다.
+AI: 경제부 데스크와 YMYL 재검토 모두 '통과'입니다. 선택 수정 두 건(제목에 '최대·현금' 넣기, 37% 구간 문장 정밀화)도 반영하고 검수 기록을 적습니다.
+AI: fact_check 통과. 이제 일본어·베트남어판을 마저 쓰고 빌드합니다.
+AI: The site build is taking a while, so it moved to the background. While it runs, I'm adding this article to the language-edition log and the US-reader log.
+AI: The build is still running. While I wait, I'm saving the two runner-up US topics (the IRS interest-rate rise and the final retirement-plan rules) to the candidate list for a later round.
+AI: Candidate list cleaned up (expired items pruned, runners-up saved). The site build is still running in the background; I'll check the result and push once it finishes.
+AI: The build came out clean: all four language pages were generated with images and the calculator, and there were no warnings about missing translations. Now I'm pushing to the live site.
+AI: Bluesky and X posts are queued for 22:30 KST (both passed the AI-tone check). Next is the Flipboard submission.
+AI: Adding the English article URL to the Flipboard magazine.
+AI: Enter didn't submit it, so I'm pressing the '추가' (Add) button.
+AI: The article is now first in the Flipboard magazine. Closing the tab and committing.
+AI: [미국 회차] 오늘은 금요일이라 미국 순수 YMYL(돈·삶) 요일로 진행해, 미국 세금 글 한 편을 발행했습니다.
 
 **어제까지 나간 YMYL 글 재대조:** 어제 나간 두 편(식대 비과세, 변동금리 대출)은 오늘 아침 회차에서 이미 '이상 없음'으로 기록돼 있어 다시 하지 않았습니다.
 
@@ -843,11 +843,11 @@ I'll apply these together with the other three reviews once they're in.
 **후보 정리:** 기준점을 넘은 남은 후보는 10편이고, 이번에 이월한 미국 후보 두 개는 12/4에 만료됩니다. 오늘 만료되는 금값·ECB 후보는 다음 정리 때 빠집니다.
 
 === 대화 Claude Code 세션 0616971a ===
-[20:15] 예약 작업: [예약 작업 holt-error-reports 실행 — 정해 둔 지시문으로 자동 시작]
-[20:15] AI: 메일함 확인 중이에요. 오류 제보는 없고, 새 메일은 뉴스레터 2통이라 단서를 기록한 뒤 휴지통으로 옮기겠습니다.
-[20:15] AI: Now trash the 2 newsletters via Chrome Gmail.
-[20:15] AI: Exactly the 2 newsletters. Select all and delete.
-[20:16] AI: 새 오류 제보는 없습니다. 오후 실행이라 스팸함은 보지 않았습니다.
+예약 작업: [예약 작업 holt-error-reports 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 메일함 확인 중이에요. 오류 제보는 없고, 새 메일은 뉴스레터 2통이라 단서를 기록한 뒤 휴지통으로 옮기겠습니다.
+AI: Now trash the 2 newsletters via Chrome Gmail.
+AI: Exactly the 2 newsletters. Select all and delete.
+AI: 새 오류 제보는 없습니다. 오후 실행이라 스팸함은 보지 않았습니다.
 
 **메일함**
 - 지난번 확인 뒤로 새로 온 메일은 2통이었습니다.
@@ -863,10 +863,10 @@ I'll apply these together with the other three reviews once they're in.
 텔레그램: 보낼 것 없음
 
 === 대화 Claude Code 세션 42d966fd ===
-[20:21] AI: 뽐뿌 댓글 0. 디스콰이엇 두 글 확인.
-[20:21] AI: Nothing new. Second disquiet post.
-[20:21] AI: All checked, no new comments. Update last_checked in log.
-[20:21] AI: 커뮤니티 소개 글 7개를 모두 확인했는데 새 댓글은 없었어요. 그래서 답글도 달지 않았고 텔레그램 알림도 보내지 않았어요.
+AI: 뽐뿌 댓글 0. 디스콰이엇 두 글 확인.
+AI: Nothing new. Second disquiet post.
+AI: All checked, no new comments. Update last_checked in log.
+AI: 커뮤니티 소개 글 7개를 모두 확인했는데 새 댓글은 없었어요. 그래서 답글도 달지 않았고 텔레그램 알림도 보내지 않았어요.
 
 - **Product Hunt, 뽐뿌, 디스콰이엇 11/21 글, 벨로그 2편:** 댓글이 아직 하나도 없어요.
 - **루리웹, 디스콰이엇 11/16 글:** 예전에 답한 댓글만 있고 새로 달린 건 없어요.
@@ -875,49 +875,49 @@ I'll apply these together with the other three reviews once they're in.
 `comment_log.json`에는 확인한 시각(11/27 20:21)만 새로 적었어요.
 
 === 대화 Claude Code 세션 4805a12d ===
-[20:27] 예약 작업: [예약 작업 holt-thread-replies 실행 — 정해 둔 지시문으로 자동 시작]
-[20:27] AI: 새 스레드 댓글이 없어서 이번 회차에는 답장을 하나도 달지 않았습니다.
+예약 작업: [예약 작업 holt-thread-replies 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 새 스레드 댓글이 없어서 이번 회차에는 답장을 하나도 달지 않았습니다.
 
 대기 목록에는 유튜브 댓글 2개(@[가림], @[가림])만 있었고, 이 작업은 스레드만 맡으니 건드리지 않았습니다.
 
 === 대화 Claude Code 세션 14b9ca46 ===
-[20:46] 예약 작업: [예약 작업 holt-site-publish 실행 — 정해 둔 지시문으로 자동 시작]
-[20:47] AI: UK 모기지 상환액 상승(영란은행 FPC 기록) 쪽이 유력해 원자료를 확인하고 있어요.
-[20:48] AI: 영국 원자료(금융안정보고서·대출금리) 확보, 한국 고정금리 비중을 ECOS에서 찾는 중입니다.
-[20:48] AI: 주제 정했어요(영국 고정금리 만기 650만 가구). 선정 기록 후 기사를 씁니다.
-[20:49] AI: 기사 원고를 쓰는 중이에요. 형식 확인 후 바로 작성합니다.
-[20:49] AI: 표지 사진 확보했어요. 이제 부동산부 양식으로 금리 그림을 만듭니다.
-[20:51] AI: 그림 완성. 환율을 확인하고 본문을 씁니다.
-[20:52] AI: 기사 초안 완성. 기계 검사를 돌립니다.
-[20:53] AI: 검수 서브에이전트 네 개(데스크·영문판 데스크·보탬·YMYL)를 동시에 돌립니다.
-[20:54] AI: 검수 서브에이전트들이 도는 동안 칸 구성 비교와 후보 정리를 합니다.
-[20:54] AI: Four review subagents are running. I'll make the fixes once their results are in.
-[20:54] AI: The English desk sent the edition back for fixes, and its findings check out against the source. I'll apply them together once the other three reviews are in.
-[20:55] AI: The property desk also sent it back. The numbers check out, but the headline is broader than the body and the units need fixing. I'm waiting on the value and YMYL reviews so I can fix everything in one pass.
-[20:55] AI: Cover-photo plate is blurred. Now rewriting headline, dek and body to cover all three reviews.
-[20:56] AI: Last review in. Remaining fixes: soften the hybrid-loan sentence, the subheadings, the buy-to-let exclusion and the chart alt text.
-[20:56] AI: All four reviewers are re-checking the revised version. Once they've passed it, I'll build and publish.
-[20:58] AI: The last fixes went in and three reviewers are doing a final check. The value review has already passed.
-[20:58] AI: 모든 검수가 통과했습니다. 마지막 표현 두 곳을 다듬고 빌드로 넘어갑니다.
-[20:58] AI: Now record the REVIEW fields and the review log.
-[20:59] AI: 사실 확인을 통과했어요. 중국어·일본어·베트남어판 원고를 씁니다.
-[21:00] AI: Three language editions done. Building and publishing.
+예약 작업: [예약 작업 holt-site-publish 실행 — 정해 둔 지시문으로 자동 시작]
+AI: UK 모기지 상환액 상승(영란은행 FPC 기록) 쪽이 유력해 원자료를 확인하고 있어요.
+AI: 영국 원자료(금융안정보고서·대출금리) 확보, 한국 고정금리 비중을 ECOS에서 찾는 중입니다.
+AI: 주제 정했어요(영국 고정금리 만기 650만 가구). 선정 기록 후 기사를 씁니다.
+AI: 기사 원고를 쓰는 중이에요. 형식 확인 후 바로 작성합니다.
+AI: 표지 사진 확보했어요. 이제 부동산부 양식으로 금리 그림을 만듭니다.
+AI: 그림 완성. 환율을 확인하고 본문을 씁니다.
+AI: 기사 초안 완성. 기계 검사를 돌립니다.
+AI: 검수 서브에이전트 네 개(데스크·영문판 데스크·보탬·YMYL)를 동시에 돌립니다.
+AI: 검수 서브에이전트들이 도는 동안 칸 구성 비교와 후보 정리를 합니다.
+AI: Four review subagents are running. I'll make the fixes once their results are in.
+AI: The English desk sent the edition back for fixes, and its findings check out against the source. I'll apply them together once the other three reviews are in.
+AI: The property desk also sent it back. The numbers check out, but the headline is broader than the body and the units need fixing. I'm waiting on the value and YMYL reviews so I can fix everything in one pass.
+AI: Cover-photo plate is blurred. Now rewriting headline, dek and body to cover all three reviews.
+AI: Last review in. Remaining fixes: soften the hybrid-loan sentence, the subheadings, the buy-to-let exclusion and the chart alt text.
+AI: All four reviewers are re-checking the revised version. Once they've passed it, I'll build and publish.
+AI: The last fixes went in and three reviewers are doing a final check. The value review has already passed.
+AI: 모든 검수가 통과했습니다. 마지막 표현 두 곳을 다듬고 빌드로 넘어갑니다.
+AI: Now record the REVIEW fields and the review log.
+AI: 사실 확인을 통과했어요. 중국어·일본어·베트남어판 원고를 씁니다.
+AI: Three language editions done. Building and publishing.
 
 === 대화 Claude Code 세션 f32d4365 ===
-[21:01] 예약 작업: [예약 작업 holt-growth-loop 실행 — 정해 둔 지시문으로 자동 시작]
-[21:02] AI: No planned item for 11-27 22:00. Read the experiment prompt.
-[21:03] AI: 대구 주유소 휘발유 사고(뉴스 10곳)로 22시 회차를 만들고 있어요. 지금은 사실을 확인하고 원고를 쓰는 중이에요.
-[21:03] AI: 주유 장면 영상 후보 4개를 받아 표지에 쓸 장면을 고르고 있어요.
-[21:03] AI: 영상 후보가 주유 장면이 아니어서, 이번엔 주유기 사진 후보를 찾고 있어요.
-[21:04] AI: 원고는 다 썼고 카드를 만들려는데, 파이썬에 이미지 라이브러리(PIL)가 없어 쓸 수 있는 파이썬을 찾고 있어요.
-[21:05] AI: 오늘 오전에 홈브루가 파이썬을 3.15로 올리면서 이미지 라이브러리가 빠졌어요. 다시 설치하고 카드를 만들었고, 지금은 릴스 영상을 만들고 있어요.
-[21:05] AI: 영상과 카드 확인을 마쳤어요. 유튜브 제목을 쓰고 22시 업로드를 준비하고 있어요.
-[21:06] AI: 스레드 글까지 준비를 마쳤어요. 22:00 업로드 시각까지 기다리는 중이에요.
+예약 작업: [예약 작업 holt-growth-loop 실행 — 정해 둔 지시문으로 자동 시작]
+AI: No planned item for 11-27 22:00. Read the experiment prompt.
+AI: 대구 주유소 휘발유 사고(뉴스 10곳)로 22시 회차를 만들고 있어요. 지금은 사실을 확인하고 원고를 쓰는 중이에요.
+AI: 주유 장면 영상 후보 4개를 받아 표지에 쓸 장면을 고르고 있어요.
+AI: 영상 후보가 주유 장면이 아니어서, 이번엔 주유기 사진 후보를 찾고 있어요.
+AI: 원고는 다 썼고 카드를 만들려는데, 파이썬에 이미지 라이브러리(PIL)가 없어 쓸 수 있는 파이썬을 찾고 있어요.
+AI: 오늘 오전에 홈브루가 파이썬을 3.15로 올리면서 이미지 라이브러리가 빠졌어요. 다시 설치하고 카드를 만들었고, 지금은 릴스 영상을 만들고 있어요.
+AI: 영상과 카드 확인을 마쳤어요. 유튜브 제목을 쓰고 22시 업로드를 준비하고 있어요.
+AI: 스레드 글까지 준비를 마쳤어요. 22:00 업로드 시각까지 기다리는 중이에요.
 
 === 대화 Claude Code 세션 14b9ca46 ===
-[21:13] AI: Pushed. Waiting briefly, then checking the live pages.
-[21:15] AI: Live checks passed. Now the translation log, the commit and HOLT ISSUE.
-[21:15] AI: The 21:00 international slot is published. Article: **"영국 주택담보대출 650만 건, 상환액 오를 전망"** ("6.5 million UK mortgages expected to face higher payments").
+AI: Pushed. Waiting briefly, then checking the live pages.
+AI: Live checks passed. Now the translation log, the commit and HOLT ISSUE.
+AI: The 21:00 international slot is published. Article: **"영국 주택담보대출 650만 건, 상환액 오를 전망"** ("6.5 million UK mortgages expected to face higher payments").
 
 - **Links:** https://holtnews.com/news/uk_mortgage_refix_2026.html · English edition https://holtnews.com/en/news/uk_mortgage_refix_2026.html. The Chinese, Japanese and Vietnamese editions are also up, and all five pages load.
 - **Content:**
@@ -932,12 +932,12 @@ I'll apply these together with the other three reviews once they're in.
 - **Not done:** HOLT ISSUE was not published because the 50-minute limit was exceeded. Tomorrow morning's task will publish it under today's date.
 
 === 대화 Claude Code 세션 f32d4365 ===
-[21:18] AI: kokoro(영어 TTS)는 파이썬 3.15에서 설치가 실패했어요. 보고에 남기고, 22:00 업로드 시각까지 기다릴게요.
-[21:19] AI: 22:00 업로드 시각까지 기다리고 있어요. 대기가 끝나면 이어서 올릴게요.
-[22:04] AI: Save a memory note about the Python upgrade issue.
+AI: kokoro(영어 TTS)는 파이썬 3.15에서 설치가 실패했어요. 보고에 남기고, 22:00 업로드 시각까지 기다릴게요.
+AI: 22:00 업로드 시각까지 기다리고 있어요. 대기가 끝나면 이어서 올릴게요.
+AI: Save a memory note about the Python upgrade issue.
 
 === 대화 Claude Code 세션 4f185101 ===
-[22:54] 예약 작업: [예약 작업 holt-post-2240 실행 — 정해 둔 지시문으로 자동 시작]
-[22:55] AI: 블루스카이는 22:30에 2건 올라간 것 확인했고, 지금 X에 같은 2건을 올리는 중이에요.
-[22:56] AI: X 입력창에 첫 글을 넣었고, 링크 카드가 30초 넘게 안 떠서 그대로 올리고 결과를 확인할게요.
-[22:56] AI: Sent, with the card attached. Recording it, then the second post.
+예약 작업: [예약 작업 holt-post-2240 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 블루스카이는 22:30에 2건 올라간 것 확인했고, 지금 X에 같은 2건을 올리는 중이에요.
+AI: X 입력창에 첫 글을 넣었고, 링크 카드가 30초 넘게 안 떠서 그대로 올리고 결과를 확인할게요.
+AI: Sent, with the card attached. Recording it, then the second post.
