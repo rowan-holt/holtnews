@@ -2121,3 +2121,4 @@
 2026-12-02  feat(holt): 22시 회차 — DL그룹 회장 심야 소집, 경찰 수사 착수 [K 릴스 15초 판 새 시도]
 2026-12-02  fix(holt): 버핏 별세 특집 — 12월 2일 개장 직후 주가 반영(5개 언어)
 2026-12-03  feat(holt): HOLT NEWS 영어판 표현 → HOLT ENGLISH — labor_employee_or_freelancer
+2026-12-03  content(holt): HOLT ENGLISH 쪽별 표현·퀴즈 3쪽 + 점검

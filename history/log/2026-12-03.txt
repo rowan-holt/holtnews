@@ -53,3 +53,14 @@ AI: `labor_employee_or_freelancer` 기사(프리랜서 계약이어도 실제로
 === 대화 Claude Code 세션 46787f5c ===
 예약 작업: [예약 작업 holt-english-site-sync 실행 — 정해 둔 지시문으로 자동 시작]
 AI: 3쪽 남은 것을 채웠고, 이제 diff 크기를 확인한 뒤 빌드·배포로 넘어갑니다.
+AI: 오늘 작업은 다 끝났고, 두 사이트 모두 GitHub에 올렸어요.
+
+- **HOLT ENGLISH:** 지금 611쪽이에요. 하루 새 쪽 한도가 3개라 194쪽은 다음 날부터 공개돼요. 새 쪽의 품사와 예문은 고칠 게 없었어요. put out a fire 쪽은 퀴즈가 없지만 지침대로 그대로 뒀어요.
+- **쪽별 표현·퀴즈:** 남은 쪽이 3개뿐이어서 그 3쪽만 채웠어요(pay up, pass away, ride on). 이제 공개된 607쪽 전부 채워져 남은 쪽은 0개예요. 빌드 출력에 경고(⚠)는 없었어요.
+- **HOLT NEWS:** 글 14편을 한국어와 영어로 반영했어요.
+- **커밋:** english_extra.json 하나만 바뀌었고, 커밋해서 푸시했어요.
+
+=== 대화 Claude Code 세션 e5fdf30f ===
+예약 작업: [예약 작업 holt-history-timeline 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Now read contexts for key trade lines.
+AI: Formats match. Adding entries now and running checks.
