@@ -27,3 +27,29 @@ AI: 사이트 반영 빌드가 아직 돌고 있어요. 끝나면 결과 확인�
 AI: 첫 빌드가 아직 돌고 있어서, 그동안 시각을 지우는 규칙을 예약 작업 지시문에도 넣었어요. 개발일지 영상에 시각이 찍히는지도 확인하고 있어요.
 AI: 첫 빌드가 끝나면 바뀐 규칙으로 기록을 다시 만들어 사이트에 한 번 더 올리고, 사이트에 시각이 안 보이는지까지 확인할게요.
 AI: Now rebuild and push the site with the new rules.
+AI: 빌드가 끝나면 사이트를 확인하고 커밋할게요.
+AI: Pushed; Pages deploying. Now commit the app launch repo.
+AI: Per CLAUDE.md, send the design html.
+AI: 사이트 반영 확인만 남았어요.
+
+=== 대화 Claude Code 세션 68427e1e ===
+예약 작업: [예약 작업 holt-news-vocab 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 새 기사 표현 파일을 만들었고, 그 문장들의 1:1 해석을 site_ko.json에 옮기는 중이에요.
+AI: `labor_employee_or_freelancer` 기사(프리랜서 계약이어도 실제로는 근로자로 인정돼 퇴직금을 받을 수 있다는 내용)를 처리했고, HOLT ENGLISH 빌드·푸시와 커밋·푸시까지 끝냈어요. 표현 검사도 통과했어요.
+
+**가져간 표현 5개**
+- ride on: ~에 걸려 있다, ~에 달려 있다
+- draw the line: 선을 긋다, 경계를 정하다
+- carry the burden: 부담을 지다, 책임을 지다
+- come due: 기한이 되다, 갚을 때가 되다
+- pay up: 돈을 다 갚다, 마지못해 내다
+
+**해석 채우기:** 해석이 없던 문장 11개를 site_ko.json에 넣었어요. DL그룹 기사 문장 3개와 이번 기사 문장 8개예요. 다시 확인해 보니 남은 건 0개예요.
+
+**공개 상태:** 하루 새 쪽 한도가 3개이고 공개를 기다리는 쪽이 194개라서, 오늘은 `ride-on`과 `pay-up` 두 쪽만 생겼어요. 두 쪽 모두 기사 링크가 holtnews.com/en/news/labor_employee_or_freelancer.html 로 맞게 걸려 있어요. 나머지 세 쪽은 다음 날부터 차례로 공개돼요.
+
+**남은 대기:** 66편.
+
+=== 대화 Claude Code 세션 46787f5c ===
+예약 작업: [예약 작업 holt-english-site-sync 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 3쪽 남은 것을 채웠고, 이제 diff 크기를 확인한 뒤 빌드·배포로 넘어갑니다.
