@@ -546,3 +546,9 @@ Fable의 통과를 받기 전에는 아무것도 올리지 않을게요. 지금 
 [08:50] AI: 숫자 계산을 마쳤어요. 기사 파일을 씁니다.
 [08:51] AI: Now launching the four independent reviewers (desk, English desk, YMYL, value/figure) in parallel.
 [08:52] AI: 검토자 넷이 돌아가는 동안 후보 이월과 칸 구성 비교를 처리할게요.
+[08:52] AI: 검토 결과를 기다리는 동안 중국어·일본어·베트남어판 초안을 씁니다.
+[08:54] AI: Now replacing the headline fields, KEY, BODY and CHECKS blocks with the corrected text.
+[08:55] AI: 고친 원고를 네 검토자에게 다시 보냅니다.
+[08:55] AI: 검토를 기다리며 세 언어판에도 같은 수정을 반영합니다.
+[08:56] AI: 보탬·그림 검토는 통과했고, 나머지 셋은 그림 속 7,602명 표시, 소제목의 '연락', 1월 작업반 시제 같은 남은 몇 곳을 짚었어요. 마저 고칩니다.
+[08:57] AI: Every review has passed. Writing the review records into the article file and running the build.
