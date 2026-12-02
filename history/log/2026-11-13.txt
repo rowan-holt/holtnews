@@ -79,27 +79,6 @@
 [00:04] AI: Now the Facebook intro text, in the 소개 section.
 [00:05] AI: 페이스북 소개글도 바뀌었어요. 링크가 저장됐는지 확인하고 마무리할게요.
 [00:05] AI: Facebook links saved. Closing the tab and recording this in memory.
-[00:06] AI: 인스타 빼고 모두 바꿔 두었어요.
-
-| 채널 | 원래 상태 | 바꾼 것 |
-|---|---|---|
-| 유튜브 | 소개글만 있고 링크 없음 | HOLT ENGLISH와 HOLT ISSUE 링크 추가 |
-| 스레드 | ENGLISH 링크와 인스타 링크 | HOLT ISSUE 링크 추가 |
-| 페이스북 | 예전 문구("하루 세 줄…"), 링크 없음 | 새 소개글, ENGLISH와 ISSUE 링크 추가 |
-| X | 예전 문구, 링크 없음 | 새 소개글, english.holtnews.com 추가 (링크는 하나만 가능) |
-| 틱톡 | 예전 문구, 이름 "rowan holt" | 새 소개글, 이름 "HOLT NEWS" |
-
-- **틱톡:** 팔로워 1,000명 전에는 링크 칸이 없어요. 그래서 소개글 셋째 줄에 "오늘 나온 표현 👉 english.holtnews.com"을 글자로만 넣었어요. 눌러도 이동하지는 않아요. 이름은 7일에 한 번만 바꿀 수 있어요.
-- **페이스북:** 페이지 이름이 "HOLT news"(소문자)로 남아 있어요. 이름을 바꾸려면 심사를 거쳐야 해서 그대로 뒀어요.
-
-**인스타에서 하실 것 (휴대폰 앱):**
-소개글과 HOLT ENGLISH 링크는 이미 들어가 있어요. HOLT ISSUE 링크 하나만 추가하면 돼요.
-1. 내 프로필 → **프로필 편집** → **링크** → **외부 링크 추가**
-2. URL: `https://issue.holtnews.com`
-3. 제목: `HOLT ISSUE 시사상식`
-4. 오른쪽 위 **완료**
-
-추가하면 프로필에 "english.holtnews.com 외 1개"로 보이고, 누르면 두 링크가 다 나와요.
 
 === 대화 Claude Code 세션 43497c2d ===
 [00:07] AI: 방문자 수가 지역 수와 안 맞는 이유를 GA 원자료로 확인했어요. 지역은 여러 개로 찍혔지만, 실제 사람(기기)은 2명이 맞아요.

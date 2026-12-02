@@ -6034,26 +6034,12 @@ Product Hunt 포럼 글을 보니 반응이 좋은 글은 "출시 이틀 뒤, �
 [22:55] AI: 본문 입력이 끝나서 Product Hunt 글을 제출합니다.
 [22:55] AI: Meanwhile, loading Chrome tools for Disquiet.
 [22:55] AI: Product Hunt 글은 올라갔고(검토 대기 중), 이제 크롬에서 디스콰이엇 작업을 시작합니다.
-[22:56] AI: 디스콰이엇이 글을 올리기 전에 프로필(이름)부터 채우라고 해서, Product Hunt와 같은 이름 "Rowan Holt"로 채우고 있습니다. 전화번호는 넣지 않습니다.
 [22:58] AI: 디스콰이엇 프로덕트 등록 양식을 채우는 중입니다.
 [22:58] AI: Loading in progress. Waiting.
 [22:58] AI: 디스콰이엇이 제품 이미지를 필수로 요구해서, 홀트뉴스 화면을 캡처해 올리겠습니다.
 [22:59] AI: 화면 캡처 3장을 올렸고, 프로덕트 승인 신청을 제출합니다.
 [22:59] AI: Uploading. Waiting a bit more.
 [22:59] AI: 프로덕트는 승인 대기 중입니다. 이제 글을 올립니다.
-[23:00] AI: Product Hunt 글은 올렸고, 디스콰이엇은 프로덕트 등록까지 마쳤습니다. 다만 디스콰이엇 글은 아직 못 올렸습니다.
-
-**Product Hunt** (영어판)
-- 글을 올렸습니다. 제목은 "I built a news site where AI writes and publishes every article. My only job is fixing the rules."입니다. 링크는 영어판 holtnews.com/en/으로 걸었습니다.
-- 홍보 글 전용 게시판인 Self-Promotion에 올렸습니다. 일반 게시판에 홍보 글을 올리면 규칙 위반으로 내려갈 수 있어서입니다.
-- 지금은 Product Hunt 운영진이 검토하는 중이라("Pending Review") 승인돼야 다른 사람에게 보입니다.
-- 글 주소: https://www.producthunt.com/p/self-promotion/[가림:긴문자열]
-
-**디스콰이엇**
-- 글을 쓰려면 프로필이 있어야 해서 먼저 만들었습니다. 이름은 Rowan Holt이고 한 줄 소개를 넣었습니다. 전화번호는 넣지 않았습니다.
-- 프로덕트 "HOLT NEWS 홀트뉴스"를 등록했습니다. 한 줄 소개, 소개 글, 사이트 주소, 사이트 아이콘, 사이트 화면 3장(홈·편집 원칙·세계 지도)을 넣었습니다.
-- 지금은 **승인 대기** 상태입니다: https://disquiet.io/products/holt-news
-- 홍보 글은 못 올렸습니다. 디스콰이엇은 승인된 프로덕트에만 글을 쓸 수 있게 막아 두었습니다. 올릴 글은 [disquiet_post_ko.md](holt/promo/disquiet_post_ko.md)에 저장해 두었습니다.
 [23:04] 사람: 디시인사이드에도 올려보자 거기 너가 활동할수있나
 [23:04] AI: 네, 할 수 있습니다. 다만 두 군데는 직접 해 주셔야 합니다.
 
