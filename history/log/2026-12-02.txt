@@ -4070,3 +4070,139 @@ When the engine adds the Arctic route, I'll redraw the map up to 80° north.
 [19:28] AI: Value/figure review passed. Waiting for the YMYL reviewer.
 [19:29] AI: YMYL 검토를 다시 받는 동안, 통과한 검토 결과를 기록하고 중·일·베트남어판 원고를 맡깁니다.
 [19:31] AI: Build still running. Waiting for it to finish before pushing.
+[19:39] AI: Pushed and report sent. Now post-publish verification on the live pages.
+[19:40] AI: Live pages verified. Now queueing Bluesky/X text.
+[19:41] AI: Now Flipboard via Chrome.
+[19:41] AI: Flipboard posted ("플립 성공"). Closing the tab and committing.
+[19:41] AI: [미국 회차] 오늘은 수요일이라 미국 순수 YMYL 요일 규칙으로 썼고, 글 한 편을 발행했어요. 실제 주소에서 내용까지 확인했습니다.
+
+- **올린 글:** "The 2027 401(k) limit is $25,500, and catch-ups go Roth above $155,000 in wages"
+  - 영어판: https://holtnews.com/en/news/us_401k_roth_catchup_2027.html
+  - 중국어·일본어·베트남어판도 함께 냈고, 네 주소 모두 정상으로 열려요.
+- **원자료:** 미국 국세청(IRS) Notice 2026-66과 연방관보의 Roth 추가 납입(catch-up) 최종 규정이에요.
+- **우리가 더한 것:**
+  - 2026년에 한 회사에서 받은 사회보장 임금(W-2 Box 3)이 15만 5,000달러를 넘으면 2027년 추가 납입은 Roth로만 할 수 있어요. 2027년은 이 규정이 정식으로 적용되는 첫해예요.
+  - 같은 대상이라도 Roth로 넣으면 2027년 세금이 단독 신고 24% 구간은 2,040달러, 부부 12% 구간은 1,410달러 늘어나는 것을 계산해 비교했어요.
+  - 급여 횟수별로 한 번에 넣는 금액을 정리했어요.
+  - 회사 플랜에 Roth가 없으면 대상자의 추가 납입 한도가 0달러라는 점도 실었어요.
+- **선정 점수:** 28점으로 기준점 21점을 넘었어요. 나머지 후보는 이렇게 처리했어요.
+  - I bond 25점은 다음 회차로 넘겼어요.
+  - 2027 세율 구간 27점은 비슷한 기사가 많아 차별성이 2점이라 버렸어요.
+  - IRS 이자율 23점은 이미 대기 후보에 같은 주제가 있어 겹쳐 넣지 않았어요.
+- **검수:** 데스크, 영문판 데스크, 보탬·그림 검토, YMYL 재계산 검토를 각각 다른 서브에이전트가 맡아 모두 통과했어요.
+  - YMYL 검토는 처음에 보류됐어요. 근거가 원자료에 없던 W-2 Box 1 문장과 세금 문장을 고치고, Roth 없는 플랜 규정을 최종 규정 원문에서 확인한 뒤 통과했어요.
+- **어제까지 나간 YMYL 글 재대조:** 대상이 없었어요. 어제(12/01) 나간 YMYL 글은 없었고, 11/30 글은 12/01에 이미 대조를 마쳤어요.
+- **유통:**
+  - 블루스카이와 X 문장을 22:30 게시 대기열에 넣었어요. 실제로 올라간 주소는 22:30 게시 뒤에 생겨요.
+  - 플립보드는 '플립 성공'을 확인했어요.
+- **알림·커밋:** 발행 리포트는 텔레그램으로 보냈고, 커밋과 푸시도 마쳤어요.
+- **HOLT ISSUE:** 영어로만 낸 글이라 규칙대로 건너뛰었어요.
+
+=== 대화 Claude Code 세션 35ba8538 ===
+[20:10] 사람: 응 고쳐  당연한거 묻고 하지마렴
+[20:11] AI: Both ports are drawn as extra ports, and their labels never check for collisions. I'm making them use the same no-overlap placement as the main port labels.
+
+=== 대화 Claude Code 세션 dbbb8a66 ===
+[20:14] 예약 작업: [예약 작업 holt-error-reports 실행 — 정해 둔 지시문으로 자동 시작]
+[20:15] AI: Two new ones: a Daily Byte newsletter and a Facebook video notice.
+[20:15] AI: New error reports: none. Two new inbox emails (a newsletter and a Facebook notice). I'll move them to trash in Gmail through Chrome.
+[20:15] AI: Only the two intended emails are listed. Selecting all and moving them to trash.
+[20:15] AI: Both emails are in the trash. Closing the tab and updating the records.
+[20:16] AI: 새 오류 제보는 없어서 고친 기사도 없습니다.
+
+- **메일**: 지난번 확인 뒤로 받은편지함에 새로 온 메일은 두 통이었습니다.
+  - **데일리바이트 코인판 뉴스레터**: 읽고 쓸 만한 단서 2줄을 단서 노트에 적었습니다. 디지털자산기본법 정부안(국내 ICO 허용, 거래소 대주주 지분 20% 상한, 12/3 공청회)과 비트코인 11월 24% 하락입니다.
+  - **페이스북 "동영상을 표시할 수 없습니다" 자동 안내**: 15:42에 왔습니다. 오늘 업로드 기록을 보면 페이스북 릴스와 스토리가 모두 링크와 함께 남아 있어서 할 일은 없다고 판단했습니다. 다만 버핏 회차의 두 스토리가 같은 주소로 적혀 있어, 그중 하나가 실패한 영상일 수 있습니다.
+  - 두 통 모두 휴지통으로 옮겼고, 처리한 기록은 커밋하고 푸시했습니다.
+
+메일함: 챙길 것 없음
+정리: 휴지통 2건, 스팸 0건
+스팸함: 저녁 실행이라 확인하지 않음
+텔레그램: 보낼 것 없음
+뉴스레터: 읽음 1·단서 2·휴지통 1·구독 확인 0·취소 0
+
+=== 대화 Claude Code 세션 35ba8538 ===
+[20:17] AI: The Busan label was placed before any ship was docked there, so the ship covers it afterwards. I'm making the labels re-place themselves whenever the set of docked ships changes.
+[20:19] AI: Busan is readable now. Checking that tapping still works, with no errors:
+[20:19] AI: 더반 이름표가 리처즈베이에 가리던 문제를 고쳤어요(커밋 0844366a, 푸시함). 고치다가 부산 이름표가 그 위에 선 배에 가려진 것도 봐서 같이 고쳤어요.
+
+- **더반·리처즈베이:** 남아공 항구 이름표는 다른 이름표나 항구 표와 겹쳐도 그대로 그려지고 있었어요. 이제 다른 항구 이름표처럼 비어 있는 자리를 찾아 놓여요. 더반은 점 아래, 리처즈베이는 점 오른쪽에 떨어져 보여요.
+- **부산:** 이름표 자리는 지도를 처음 그릴 때 한 번만 정해서, 나중에 항구에 들어온 배가 그 위를 덮었어요. 이제 항구에 선 배가 바뀌면 이름표 자리를 다시 골라요. 부산 이름표는 배 아래로 옮겨져 잘 읽혀요.
+
+세로·가로 화면을 다시 찍어서 두 곳 다 읽히는 걸 봤어요. 배·비행기 누르기 시험도 오류 없이 돌았어요. 다만 부산 이름표 오른쪽 위 끝이 옆 작은 항구 표를 조금 덮어요. 이름은 다 보여서 그대로 뒀어요.
+
+설계 현황 문서의 '고친 기록'에 한 줄 적었고, 글 파일을 다시 만들어 보냈어요. 앞으로 이런 건 묻지 않고 고친 뒤 알려 드릴게요.
+
+=== 대화 Claude Code 세션 00323a66 ===
+[20:27] 예약 작업: [예약 작업 holt-thread-replies 실행 — 정해 둔 지시문으로 자동 시작]
+[20:27] AI: 새 스레드 댓글 없음
+
+=== 대화 Claude Code 세션 83c878cb ===
+[20:46] 예약 작업: [예약 작업 holt-site-publish 실행 — 정해 둔 지시문으로 자동 시작]
+[20:46] AI: 21시 국제 경제 회차를 진행 중이에요. 후보를 훑었고, 지금 겹침을 확인하고 있어요.
+[20:47] AI: 나스닥 새 거래 시간(12/6부터) 원자료를 확인했고, 이걸로 쓰려고 기존 거래 시간 원자료를 마저 보고 있어요.
+[20:48] AI: 나스닥 새 거래 시간 글을 쓰기로 정했어요(후보 기록 완료). 그림 양식을 확인하고 바로 원고를 씁니다.
+
+=== 대화 Claude Code 세션 35ba8538 ===
+[20:49] 사람: 근데 말이지 지금 옆에 있는 아이폰 지도가 이동이 안되는데 어쩌나
+
+=== 대화 Claude Code 세션 83c878cb ===
+[20:49] AI: 그림을 만들었고 확인 중이에요.
+[20:49] AI: 원고를 쓰고 있어요(나스닥 새 야간 세션을 한국 시간으로 푼 글).
+
+=== 대화 Claude Code 세션 35ba8538 ===
+[20:50] AI: The app in the simulator has frozen as a whole, not just the map: tapping 확인 does nothing either. I'm putting the newest build on it and checking again.
+[20:50] AI: Continue the saved game:
+[20:51] AI: Now dragging the map:
+
+=== 대화 Claude Code 세션 83c878cb ===
+[20:51] AI: Sasaki 확인 통과했어요. 이제 분리된 검토자 셋(데스크·영문판 데스크·보탬 검토)을 동시에 돌립니다.
+
+=== 대화 Claude Code 세션 35ba8538 ===
+[20:51] AI: Even on the newest build, the map doesn't move when dragged. This is a real bug. Looking at the touch-handling code:
+[20:51] AI: Mouse dragging works in the browser, so the problem is touch only. Checking the touch-related settings:
+
+=== 대화 Claude Code 세션 83c878cb ===
+[20:52] AI: 검토자 셋이 돌아가는 동안 중국어·일본어·베트남어판 형식을 확인할게요.
+
+=== 대화 Claude Code 세션 35ba8538 ===
+[20:52] AI: It works with touch in Chrome too, so the problem is specific to iPhone (WebKit). I'm adding a temporary log to see what the iPhone actually receives:
+
+=== 대화 Claude Code 세션 83c878cb ===
+[20:52] AI: ISSUE 문제 초안을 써 뒀고, 기사 검토 결과를 기다리고 있어요.
+[20:52] AI: 검토 결과를 기다리는 동안 일본어판부터 씁니다.
+
+=== 대화 Claude Code 세션 35ba8538 ===
+[20:53] AI: Console logs don't come through from the simulator, so I'm showing them on screen instead:
+
+=== 대화 Claude Code 세션 83c878cb ===
+[20:54] AI: 데스크 지적(단정 문장·칸마다 질문으로 열기·증권사 몫 명시)을 반영해 한국어 본문을 다시 씁니다.
+
+=== 대화 Claude Code 세션 35ba8538 ===
+[20:54] AI: Touch events do reach the map canvas, but Phaser never handles them (no 'phaser move' lines). I'm checking whether the game loop itself is stopped:
+
+=== 대화 Claude Code 세션 83c878cb ===
+[20:54] AI: 검토자들이 2차 검토하는 동안 일본어판을 맞추고 중국어·베트남어판을 씁니다.
+[20:56] AI: Now writing review records into the file and rechecking.
+
+=== 대화 Claude Code 세션 35ba8538 ===
+[20:56] AI: It works when nothing gets in the way, so I'm reproducing the case where a settlement sheet opens and then closes, in Chrome:
+
+=== 대화 Claude Code 세션 83c878cb ===
+[20:56] AI: Build and deploy now.
+
+=== 대화 Claude Code 세션 35ba8538 ===
+[20:57] AI: It works in Chrome after the arrival sheet too. The difference on iPhone was that the game was loaded from a save with the arrival sheet already open, so I'm reproducing that path in Chrome:
+[20:59] AI: I've stopped for now and will pick it up again at 10.
+
+The map not moving on the iPhone is a real bug, not just the simulator. Touches did reach the map, but the game engine's own touch handling sometimes stopped passing them on. I changed the map so it reads dragging, two-finger zoom and taps directly (096d78ed, pushed). Two-finger zoom didn't work before either, so that is fixed too.
+
+In Chrome with touch simulated, dragging and two-finger zoom both work, and tapping a ship or plane still opens its info, with no errors. I couldn't make the freeze happen again on purpose, so it isn't confirmed fixed on the iPhone yet.
+
+The app now in the iPhone simulator is an old test version that shows white debug text, so don't use it. At 10 I'll install the fixed version and check the map there.
+[20:59] AI: That was just the leftover log stream I shut down myself, so there's nothing to do until 10.
+
+=== 대화 Claude Code 세션 c2f29e10 ===
+[21:01] 예약 작업: [예약 작업 holt-growth-loop 실행 — 정해 둔 지시문으로 자동 시작]
+[21:02] AI: 지금 22시 회차 준비 중입니다. 조회수 수집·유형 판단·인기 주제 확인을 한 번에 돌립니다.
+[21:02] AI: 버핏 별세(뉴스 25곳)로 주제를 정했고, 사실 확인을 마친 뒤 원고 틀을 찾는 중입니다.
