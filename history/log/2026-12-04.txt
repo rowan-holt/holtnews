@@ -209,3 +209,11 @@ AI: 오늘 새벽 작업을 끝냈어요. 기사 1편에서 표현 4개를 가�
 
 === 대화 Claude Code 세션 32ddd96d ===
 예약 작업: [예약 작업 holt-english-site-sync 실행 — 정해 둔 지시문으로 자동 시작]
+AI: No ⚠ from the extra check. Checking push status and committing now.
+AI: - **HOLT ENGLISH 사이트**: 공개된 쪽은 610개예요. 새 쪽은 하루 3개까지만 공개돼서 199쪽은 다음 날부터 차례로 공개돼요. 점검에서 품사나 예문을 고칠 곳은 없었어요. 'pass a budget' 한 쪽에 "⚠ 퀴즈 없음"이 떴지만 지침대로 그대로 뒀어요.
+- **쪽별 표현·퀴즈**: 오늘 draw the line, pass a budget, in the first place 3쪽을 채웠어요. 남은 쪽은 0개라서 공개된 610쪽이 모두 끝났어요. 빌드할 때 검수 경고(⚠)도 나오지 않았어요.
+- **HOLT NEWS와 푸시**: holtnews.com 저널 글은 15편이에요. 두 사이트 모두 푸시했고, IndexNow 제출도 됐어요. 원본 저장소에는 커밋 e78eb523으로 올렸어요.
+
+=== 대화 Claude Code 세션 2607f541 ===
+예약 작업: [예약 작업 holt-history-timeline 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Now writing the entries with a script.
