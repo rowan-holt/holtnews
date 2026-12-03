@@ -2122,3 +2122,4 @@
 2026-12-02  fix(holt): 버핏 별세 특집 — 12월 2일 개장 직후 주가 반영(5개 언어)
 2026-12-03  feat(holt): HOLT NEWS 영어판 표현 → HOLT ENGLISH — labor_employee_or_freelancer
 2026-12-03  content(holt): HOLT ENGLISH 쪽별 표현·퀴즈 3쪽 + 점검
+2026-12-03  feat(holt): 07:30 아침 회차 — 825조 내년 예산안 국회 통과, 정부안보다 4조 순증 [K 15초 판 두 번째]
