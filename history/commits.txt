@@ -2131,3 +2131,6 @@
 2026-12-03  chore(holt): 인사이트 조치 기록 12/03
 2026-12-03  content(holt): 세계 지도 나라 상세 해설 — 파나마
 2026-12-03  feat(holtnews): korea_only_pricier 중국어·일본어·베트남어판 발행(언어 확대 ②)
+2026-12-03  feat(holt): 사이트 뉴스 — I bond 2026년 11월 금리 5.51%, 고정금리 1.40% 20년 만
+2026-12-03  content(sns): 12-03 22시 비트코인 11% 급락, AI 암호 경고 뒤 [J]
+2026-12-04  feat(holt): HOLT NEWS 영어판 표현 → HOLT ENGLISH — meta_italy_gallery_fine
