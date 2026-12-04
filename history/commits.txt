@@ -2136,3 +2136,7 @@
 2026-12-04  feat(holt): HOLT NEWS 영어판 표현 → HOLT ENGLISH — meta_italy_gallery_fine
 2026-12-04  content(holt): HOLT ENGLISH 쪽별 표현·퀴즈 3쪽 + 점검
 2026-12-04  content(holt): 07:30 아시안게임 병역특례 제외 권고 [J] + 스레드 메타 이탈리아 과징금
+2026-12-04  feat(holt): 사이트 Journal — 카드값, 왜 딱 떨어지게 갚을까(카드 상환 어림수·최소결제액 연구, 한국 리볼빙 계산)
+2026-12-04  chore(holt): 메일함 정리 12/04 오전 — 뉴스레터 단서 8건, 스팸 1건
+2026-12-04  chore(gsc): 색인 요청 기록
+2026-12-04  feat(holt): HOLT ISSUE 시사상식 문제 — us_i_bond_fixed_rate_2026
