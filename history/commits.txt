@@ -2145,3 +2145,7 @@
 2026-12-04  content(holt): 세계 지도 영어판 네팔 여행경보 지역 문구
 2026-12-04  fix(holt): 정기 검증 2026-12-04 — 12편, 정정 2
 2026-12-04  content(holtnews): I bond 고정금리 기사 중·일·베트남어판 (언어 확대 목표 ②)
+2026-12-04  feat(holt): 사이트 뉴스 — AI 암호 성명보다 먼저 정해진 연방 암호 교체일(행정명령 14412, 납품업체 규칙안 12/19)
+2026-12-04  feat(holt): HOLT ISSUE 시사상식 문제 — ai_crypto_pqc_deadlines
+2026-12-04  content(holt): 12-04 22시 코스피 5% 급락 '검은 금요일' [C]
+2026-12-05  feat(holt): HOLT NEWS 영어판 표현 → HOLT ENGLISH — card_points_local_currency
