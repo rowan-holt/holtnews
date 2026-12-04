@@ -2135,3 +2135,4 @@
 2026-12-03  content(sns): 12-03 22시 비트코인 11% 급락, AI 암호 경고 뒤 [J]
 2026-12-04  feat(holt): HOLT NEWS 영어판 표현 → HOLT ENGLISH — meta_italy_gallery_fine
 2026-12-04  content(holt): HOLT ENGLISH 쪽별 표현·퀴즈 3쪽 + 점검
+2026-12-04  content(holt): 07:30 아시안게임 병역특례 제외 권고 [J] + 스레드 메타 이탈리아 과징금
