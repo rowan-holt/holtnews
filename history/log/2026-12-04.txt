@@ -433,3 +433,6 @@ AI: YMYL 검토 지적도 반영했어요. 데스크와 영문판 데스크 결�
 AI: Now apply the Korean desk's edits.
 AI: Four reviews applied; a final re-check is running before I record the review results and build.
 AI: Sources all verified and every review passes. Building and pushing the site now.
+AI: 기사가 실제 사이트에 올라간 것을 확인했어요. 중국어·일본어·베트남어판은 Sonnet 모델에 맡기고, 저는 HOLT ISSUE를 처리할게요.
+AI: Two background jobs are running: the language editions and the ISSUE review.
+AI: HOLT ISSUE is up with 3 questions. Waiting on the language editions before the final build and commit.
