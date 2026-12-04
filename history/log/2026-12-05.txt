@@ -20,3 +20,14 @@ AI: card_points_local_currency 기사(카드 포인트를 2027년부터 지역�
 
 === 대화 Claude Code 세션 d735280d ===
 예약 작업: [예약 작업 holt-english-site-sync 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 두 사이트 모두 빌드·푸시가 끝났어요. 이제 커밋합니다.
+AI: 오늘 HOLT ENGLISH와 HOLT NEWS 둘 다 갱신해서 푸시까지 끝냈어요.
+
+- **HOLT ENGLISH:** 공개된 쪽은 613쪽이에요. 오늘은 품사나 예문을 고칠 쪽이 없었어요. 퀴즈가 없다고 나온 2쪽(miss a target, pass a budget)은 지침대로 그대로 뒀어요.
+- **쪽별 표현·퀴즈:** 남은 3쪽(scrap, miss a target, lapse)을 채웠고 빌드 경고는 없었어요. 25쪽을 채울 차례였지만 남은 게 3쪽뿐이라 이제 남은 쪽은 0개예요. 하루 새 쪽 공개 한도 때문에 205쪽이 다음 날 공개를 기다리고 있어요.
+- **HOLT NEWS:** The HOLT Journal 글 15편을 한국어·영어 두 언어로 빌드해 반영했어요.
+- **푸시:** 두 사이트 모두 성공했어요. 고친 파일 `holt/site_data/english_extra.json`도 커밋(3a59b597)해서 푸시했어요.
+
+=== 대화 Claude Code 세션 b2f49f6f ===
+예약 작업: [예약 작업 holt-history-timeline 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Now writing the entries with a script.

@@ -2149,3 +2149,4 @@
 2026-12-04  feat(holt): HOLT ISSUE 시사상식 문제 — ai_crypto_pqc_deadlines
 2026-12-04  content(holt): 12-04 22시 코스피 5% 급락 '검은 금요일' [C]
 2026-12-05  feat(holt): HOLT NEWS 영어판 표현 → HOLT ENGLISH — card_points_local_currency
+2026-12-05  content(holt): HOLT ENGLISH 쪽별 표현·퀴즈 3쪽 + 점검
