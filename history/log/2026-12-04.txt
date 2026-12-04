@@ -824,3 +824,9 @@ AI: 빌드 정상입니다. 푸시합니다.
 
 === 대화 Claude Code 세션 9aff9292 ===
 AI: I'm fixing the JSON formatting I accidentally changed in site_ko.json.
+AI: The video is done and checked. Writing the Threads post next, then waiting until 22:00 to upload.
+AI: The content is ready: the KOSPI 5% crash, '검은 금요일' (Black Friday) piece. I'm waiting until 22:00 to upload.
+
+=== 대화 Claude Code 세션 627b0e39 ===
+AI: 발행 리포트까지 나갔습니다(지금 21:05). 시간이 남아 언어판 세 개도 씁니다. 먼저 형식 끝부분 확인.
+AI: Now push the language editions.
