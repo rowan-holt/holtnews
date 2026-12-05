@@ -2151,3 +2151,8 @@
 2026-12-05  feat(holt): HOLT NEWS 영어판 표현 → HOLT ENGLISH — card_points_local_currency
 2026-12-05  content(holt): HOLT ENGLISH 쪽별 표현·퀴즈 3쪽 + 점검
 2026-12-05  content(holt): 07:30 SK하이닉스 60조 뉴욕 공장 철회 (유형 J)
+2026-12-05  feat(holt): 사이트 뉴스 — 월세 세액공제 한도 1,400만 원, 누가 더 받나 (zh·ja·vi, ISSUE 3문제)
+2026-12-05  chore(holt): 월세 세액공제 기사 발행 후 1차 검증 기록
+2026-12-05  chore(gsc): 색인 요청 기록
+2026-12-05  chore(insights): 12-05 인사이트 기록
+2026-12-05  content(holt): 세계 지도 나라 상세 해설 — 지부티
