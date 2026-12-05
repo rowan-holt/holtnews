@@ -1506,3 +1506,4 @@ AI: **[US round]** Today is Saturday, so it was a Korea-story day (not a US YMYL
 AI: 원인 찾는 중이에요. 오늘 나온 '비교우위' 글이 무역 칸에 걸려 있어서, 그 글이 어떻게 분류됐는지 보고 있어요.
 AI: 기사 끝의 '무역 자료로 가기' 링크는 그대로 두고, 무역 쪽 목록(첫 화면·뉴스 더보기·품목·나라 쪽)에서만 연재 글을 빼게 고칠게요.
 AI: Site rebuild and push now.
+AI: 베트남 나라 쪽에는 세계 지도 쪽 연결로 한 번 더 들어와 있어서, 그 경로에서도 연재 글은 빼겠어요.
