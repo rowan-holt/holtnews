@@ -1482,3 +1482,27 @@ AI: The build is running. Meanwhile, logging the language editions.
 AI: I'll wait for the build to finish notifying.
 AI: The build is still running. I'll continue once it finishes.
 AI: The build is clean in all four languages. Pushing now.
+AI: It's pushed and the Telegram report went out. Next, checking the live page.
+AI: It's returning 404 right after the push, probably because the deploy hasn't propagated yet. Waiting until the page comes up.
+AI: Post-publish check passed. Queueing the Bluesky/X posts next.
+AI: Queued for 22:30. Now trying the Flipboard step in Chrome.
+AI: The Flipboard flip went through. Closing the tab, then updating the candidate list and committing.
+AI: **[US round]** Today is Saturday, so it was a Korea-story day (not a US YMYL day). I published one English article on holtnews.com, along with Chinese, Japanese and Vietnamese editions.
+
+- **Title:** "Uber's Delivery Hero deal would bring it Baemin, whose operator bought back more stock than it earned in two years"
+- **Link:** https://holtnews.com/en/news/uber_baemin_what_uber_buys.html (zh, ja and vi versions are also live)
+- **Angle:** English coverage stops at the 87% stake and the competition regulator's review. This piece goes into the 2025 audit report of Woowa Brothers (Baemin's operator), filed on Korea's DART disclosure system:
+  - Revenue was 5.28 trillion won, up 22.2%. Operating margin fell from 14.8% to 11.2%.
+  - Woowa spent 1.03 trillion won over two years buying back its own shares. That's more than its net profit of about 900 billion won for the same period. The related-party note in the report shows every share was bought from the parent, Woowa DH Asia, and then retired.
+  - The piece also covers the competition regulator's preliminary review (filed Sept. 22) with its monthly user counts, and the separate provisional fine of 331.1 billion won on Baemin.
+- **Yesterday's YMYL articles:** nothing to recheck. No YMYL articles went out yesterday, and the ones from Dec. 3 were rechecked on Dec. 4.
+- **Topic choice:** 6 candidates passed the screening, but only the Uber–Baemin piece reached the cutoff, scoring 23 (cutoff 21). 8 topics were excluded, for example the 65 retirement-age bill (no bill text yet) and the Nvidia testimony (US domestic news).
+- **Reviews:** the industry desk and the English desk each held it once, mainly for overstating that the deal was finished and for comparing the buybacks to a dividend. Both passed on the second pass after fixes. The value/figure review passed on the first try. The fact check passed with all 56 numbers in the article accounted for. The live page, the other language versions and the cover image all return 200.
+- **Distribution:** Bluesky and X posts are queued for 22:30 KST. Flipboard confirmed the article was added. The HOLT ISSUE step was skipped because this is an English-only article, so no issue was published.
+- **Telegram report:** sent. The commit is 301a18c0, pushed.
+
+=== 대화 Claude Code 세션 9460fb16 ===
+사람: 홀트뉴스 무역 뉴스에 왜 경제학원론이 들어가있어
+AI: 원인 찾는 중이에요. 오늘 나온 '비교우위' 글이 무역 칸에 걸려 있어서, 그 글이 어떻게 분류됐는지 보고 있어요.
+AI: 기사 끝의 '무역 자료로 가기' 링크는 그대로 두고, 무역 쪽 목록(첫 화면·뉴스 더보기·품목·나라 쪽)에서만 연재 글을 빼게 고칠게요.
+AI: Site rebuild and push now.
