@@ -2165,3 +2165,4 @@
 2026-12-05  holt: 12/05 22시 회차 '내신냥이' AI 커닝 수사(새 유형 L 인용 표지), 하이닉스 후속 건너뜀
 2026-12-06  fix(holtnews): 뉴스 목록 사진 칸 실사 먼저(그린 표지 4칸에 하나까지), 단 첫 칸도 실사 먼저, 그린 표지 발행 관문(COVER_DRAWN_WHY), 경제부 그림 양식을 분야별로(시장 남색·생활 금융 크림)
 2026-12-06  feat(holt): HOLT NEWS 영어판 표현 → HOLT ENGLISH — illegal_loan_void_60
+2026-12-06  content(holt): HOLT ENGLISH 쪽별 표현·퀴즈 3쪽 + 점검

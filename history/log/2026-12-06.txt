@@ -109,3 +109,15 @@ AI: 이번 새벽 HOLT ENGLISH 표현 작업을 마쳤어요. 빌드·푸시하�
 === 대화 Claude Code 세션 55ce1b86 ===
 예약 작업: [예약 작업 holt-english-site-sync 실행 — 정해 둔 지시문으로 자동 시작]
 AI: Fine. Step 2.
+AI: Both sites are pushed. I'm just collecting counts for the report.
+AI: 오늘 작업을 마쳤어요. 영어 사이트와 HOLT NEWS 모두 빌드해 푸시했어요.
+
+- **영어 사이트:** 공개된 쪽은 616쪽이에요. 하루 새 쪽 한도가 3개라서 209쪽이 다음 날 공개를 기다리고 있어요. 점검에서 고칠 품사·예문은 없었어요. "퀴즈 없음"이 1쪽(miss a target) 나왔는데, 지침대로 그대로 뒀어요.
+- **쪽별 표현·퀴즈:** 25쪽이 아니라 남은 3쪽(off the top, track down, work out to)만 채웠어요. 이제 남은 쪽은 0쪽이에요. 빌드 검수에서 걸린 항목은 없었어요.
+- **HOLT NEWS:** news 폴더에 글이 98개 있어요. 일본어·베트남어·중국어판에서 warren_buffett_dies_96 글의 영상 설명 번역 3개가 빠졌다는 경고가 나왔는데, 오늘 작업 범위가 아니라서 그대로 뒀어요.
+- **커밋:** english_extra.json을 커밋 ebdf41ec로 GitHub에 올렸어요.
+
+=== 대화 Claude Code 세션 6a7c1d83 ===
+예약 작업: [예약 작업 holt-history-timeline 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 로그 빌드가 아직 돌고 있어서, 끝나면 사이트 빌드와 푸시로 넘어갈게요.
+AI: 로그 빌드가 끝날 때까지 기다리는 중이에요(최대 10분).
