@@ -266,3 +266,15 @@ AI: `korea_backhaul_freight` 한 편을 처리했고, 배포와 push까지 끝�
 
 === 대화 Claude Code 세션 486266ee ===
 예약 작업: [예약 작업 holt-english-site-sync 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Irregular form: fix "wind up" example to use base form.
+AI: Rerun the build with the fixed entry, then commit.
+AI: HOLT ENGLISH 사이트는 공개된 619쪽 전부에 쪽별 표현·퀴즈를 채웠고, 빌드·푸시했습니다. 남은 쪽은 0개입니다.
+
+- **점검:** 품사·예문을 고친 건 0개입니다. 퀴즈가 없다고 뜬 쪽(lift a tariff)은 지침대로 그대로 뒀습니다.
+- **오늘 채운 쪽:** 3쪽(keep-out, end-up, settle-in)입니다. end-up은 "wind up" 예문이 검수에 걸려 문장을 고쳤습니다. 고친 뒤 영어 사이트 빌드에 ⚠가 남지 않았습니다.
+- **HOLT NEWS 글 수:** `news_build.py --push` 출력 끝부분에는 글 수 줄이 없어 확인하지 못했습니다.
+- **푸시:** `english_extra.json` 변경은 git commit과 push를 마쳤습니다. 영어 사이트 `--push`는 실패 메시지 없이 끝났습니다.
+
+=== 대화 Claude Code 세션 a19bbb46 ===
+예약 작업: [예약 작업 holt-history-timeline 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 다음 작업 중입니다. 12/7 새벽 대화에서 연표에 넣을 항목 3개를 추가하고, 영어판 번역과 빌드를 이어서 하겠습니다.
