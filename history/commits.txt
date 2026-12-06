@@ -2167,3 +2167,10 @@
 2026-12-06  feat(holt): HOLT NEWS 영어판 표현 → HOLT ENGLISH — illegal_loan_void_60
 2026-12-06  content(holt): HOLT ENGLISH 쪽별 표현·퀴즈 3쪽 + 점검
 2026-12-06  content(holt): 07:30 트럼프 '美 공장 안 지으면 300% 관세' 단일 뉴스 [L] 업로드
+2026-12-06  feat(holt): 사이트 뉴스 — 부양가족 기본공제 소득요건 300만 원, 공적연금 받는 부모 기준
+2026-12-06  feat(holt): HOLT ISSUE 시사상식 문제 — korea_dependent_income_300
+2026-12-06  chore(holt): 메일함 확인 — 세마포 뉴스레터 단서 2개
+2026-12-06  chore(gsc): 색인 요청 기록
+2026-12-06  feat(holt): HOLT ISSUE 시사상식 문제 — uber_baemin_what_uber_buys
+2026-12-06  chore(insights): 12/06 인사이트 기록
+2026-12-06  content(holt): 세계 지도 나라 상세 해설 — 룩셈부르크
