@@ -2176,3 +2176,4 @@
 2026-12-06  content(holt): 세계 지도 나라 상세 해설 — 룩셈부르크
 2026-12-06  feat(holt): 사이트 뉴스 — LABOR 101 29장 연차휴가와 연차수당
 2026-12-06  feat(holt): HOLT ISSUE 시사상식 문제 — labor_annual_leave
+2026-12-06  feat(holt): LABOR 101 29장 연차휴가 zh·ja·vi판 + 버핏 기사 영상 설명 세 언어
