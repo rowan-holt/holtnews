@@ -2177,3 +2177,5 @@
 2026-12-06  feat(holt): 사이트 뉴스 — LABOR 101 29장 연차휴가와 연차수당
 2026-12-06  feat(holt): HOLT ISSUE 시사상식 문제 — labor_annual_leave
 2026-12-06  feat(holt): LABOR 101 29장 연차휴가 zh·ja·vi판 + 버핏 기사 영상 설명 세 언어
+2026-12-06  feat(holt): 사이트 뉴스 — 한국 가구 평균 순자산과 부채 속 세입자 보증금 28%(미국 회차, EN_ONLY)
+2026-12-06  chore(holt): 메일함 정리 — KDI 뉴스레터 단서 기록
