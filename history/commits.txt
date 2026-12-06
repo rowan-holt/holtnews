@@ -2193,3 +2193,4 @@
 2026-12-07  fix(holtnews): 나스닥 SEC 기사 요약문, 나스닥이 무엇을 어떻게 판단했는지 분명히
 2026-12-07  fix(holtnews): 나스닥 SEC 기사 요약문, 제재 이유가 승인이 아니라 해석임을 분명히
 2026-12-07  fix(holtnews): 나스닥 글 '미국 동부 시간' 표기, 나라별 표 0·-100% 막기(나라 자료 마지막 달 기준), 국가 표 열 제목 명확히, 쇼츠는 기사 맨 끝
+2026-12-07  feat(holt): HOLT NEWS 영어판 표현 → HOLT ENGLISH — korea_backhaul_freight
