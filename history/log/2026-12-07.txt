@@ -850,3 +850,4 @@ AI: The push and the three language editions are running at the same time.
 AI: The Chinese edition is done. I'm waiting on the push and the other two languages.
 AI: The Japanese edition is done too. Still waiting on the Vietnamese edition and the push.
 AI: All three language editions are written. Waiting for the first push to finish before rebuilding with them.
+AI: Published. Now rebuild and push again with the three language editions, then verify the live page.
