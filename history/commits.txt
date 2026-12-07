@@ -2208,3 +2208,7 @@
 2026-12-07  content(holt): 세계 지도 나라 상세 해설 — 마셜제도
 2026-12-07  content(holt): 근로장려금 확대 기사 중·일·베트남어판 — 외국인 국적 요건(한국인 배우자·한국 국적 자녀 예외)을 앞에, 미국 고용 쇼츠 설명 세 언어
 2026-12-07  feat(holt): 사이트 뉴스 — 2027 Medicare Part B $209.40, IRMAA 구간 경계 1달러의 연간 비용 (미국 YMYL 회차, 영·중·일·베트남어)
+2026-12-07  feat(holt): 사이트 뉴스 — 중앙은행 37곳 중 22곳 2025년 말보다 금리 높아, 한미 금리차 0.75%p (BIS 직접 집계, 영·중·일·베트남어)
+2026-12-07  feat(holt): HOLT ISSUE 시사상식 문제 — global_rate_turn_2026
+2026-12-07  content(holt): 22시 회차 광장시장 바가지 발언 [유형 L 인용 표지]
+2026-12-08  feat(holt): HOLT NEWS 영어판 표현 → HOLT ENGLISH — korea_exports_1trillion

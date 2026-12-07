@@ -1,0 +1,33 @@
+# 홀트뉴스가 만들어진 기록 — 2026-12-08 대화 원문 (KST)
+
+=== 대화 Claude Code 세션 b6782951 ===
+AI: 상하이는 상자 오른쪽 끝을 항구 오른쪽 끝에, 부산은 상자 왼쪽 끝을 항구 왼쪽 끝에 맞출게요(둘 다 항구 아래).
+AI: Now version bump and APK build:
+AI: Quick check on the emulator before handing it over:
+AI: The app opens on the emulator at v4.0. Committing only the files this work touched:
+AI: Now the verification session, with the user's aesthetic criteria included in the brief.
+AI: APK를 다시 만들어 에뮬레이터에 설치했고 정상으로 떠요. 이제 보내요.
+
+=== 대화 Claude Code 세션 2a1168a0 ===
+예약 작업: [예약 작업 holt-news-vocab 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 기사 1편(한국 수출 1조 달러)의 표현 파일과 해석 3줄을 쓰는 중이에요.
+AI: 오늘 새벽 표현 가져오기를 마치고 HOLT ENGLISH에 배포했어요. 커밋·푸시까지 끝났어요.
+
+**처리한 기사:** korea_exports_1trillion (한국 수출 1조 달러, 다람쥐까지 팔던 시절)
+- far more — 훨씬 더 많이
+- fetch — (값에) 팔리다
+- make up — 차지하다, 이루다 (이미 있던 쪽이라 출처만 하나 더 붙었어요)
+- stretch to — ~까지 늘어나다
+- not only — ~만이 아닌
+
+**확인한 것**
+- 새 표현 쪽에서 'HOLT NEWS 영어판에서 기사 읽기' 링크를 열어 보니 holtnews.com/en/news/korea_exports_1trillion.html 기사로 맞게 가요.
+- 오늘 공개된 쪽은 stretch-to 하나예요. far-more·fetch·not-only 세 쪽은 아직 없어요. 사이트 빌드가 오늘 새 쪽 한도를 3개로 적용했고, 이미 220개가 기다리고 있어서 다음 날부터 차례로 공개돼요.
+- 해석이 없던 문장 3개(광장시장 바가지 카드)와 이번 기사 문장의 해석을 site_ko.json에 넣었어요. 다시 확인하니 해석 없는 문장은 0개예요.
+- 처음에 고른 dig up, hit hard는 검사기가 본문에서 찾지 못해 위 표현으로 바꿨어요. 본문에는 dug up, hit ... hard로 쓰여 있었어요.
+
+**남은 대기:** 76편
+
+=== 대화 Claude Code 세션 4893b5cb ===
+예약 작업: [예약 작업 holt-english-site-sync 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Nothing to fix in step 1. Now the extras.
