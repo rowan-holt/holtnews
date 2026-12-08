@@ -2228,3 +2228,4 @@
 2026-12-08  feat(holt): 사이트 뉴스 — 9개국 경기선행지수 비교·경제 지표 경기 체온계
 2026-12-08  fix(holt): 경제 지표 그룹 순서 환율·금리·물가고용성장·경기 체온계·무역, 체온계는 G7 먼저
 2026-12-09  feat(holt): HOLT NEWS 영어판 표현 → HOLT ENGLISH — cofix_new_vs_balance
+2026-12-09  content(holt): HOLT ENGLISH 쪽별 표현·퀴즈 3쪽 + 점검
