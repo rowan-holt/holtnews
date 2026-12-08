@@ -2214,3 +2214,11 @@
 2026-12-08  feat(holt): HOLT NEWS 영어판 표현 → HOLT ENGLISH — korea_exports_1trillion
 2026-12-08  content(holt): HOLT ENGLISH 쪽별 표현·퀴즈 3쪽 + 점검
 2026-12-08  content(holt): 07:30 테슬라·스페이스X 합병 무산 [유형 L], 후속 2건 건너뜀
+2026-12-08  feat(holt): 사이트 뉴스 — 코인 손실, 신고해야 3년 뒤까지 쓴다(가상자산 과세 2029 유예·결손금 이월공제)
+2026-12-08  feat(holt): HOLT ISSUE 시사상식 문제 — korea_crypto_tax_2029
+2026-12-08  chore(gsc): 색인 요청 기록
+2026-12-08  feat(holt): HOLT ISSUE 시사상식 문제 — us_medicare_irmaa_2027
+2026-12-08  chore(insights): 12/08 인사이트 기록 — 조치 없음
+2026-12-08  content(holt): 세계 지도 나라 상세 해설 — 코소보
+2026-12-08  feat(log): 개발일지 4편 SNS로 돈을 벌 수 있나(논쟁) 제작, 사이트 화면 장면(site_shots) 추가
+2026-12-08  chore(mail): 12/08 저녁 메일함 정리 — 뉴스레터 단서 1줄
