@@ -132,3 +132,5 @@ AI: holtnews 기사 한 쪽에는 광고가 **1개**뿐입니다. 최근 기사 
 
 === 대화 Claude Code 세션 cf934366 ===
 AI: Build looks right. Publishing.
+AI: Published; Telegram report sent. Recording yesterday's YMYL recheck while the CDN catches up.
+AI: Live checks pass. Writing the Japanese, Chinese and Vietnamese editions.
