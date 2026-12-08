@@ -1,0 +1,21 @@
+# 홀트뉴스가 만들어진 기록 — 2026-12-09 대화 원문 (KST)
+
+=== 대화 Claude Code 세션 37ded4f8 ===
+예약 작업: [예약 작업 holt-news-vocab 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 표현 파일 검사 중이에요. 'take out a loan'이 본문 꼴과 안 맞아 'take out'으로 고칩니다.
+AI: HOLT NEWS 영어판 기사 1편(cofix_new_vs_balance, 한국 코픽스 금리 기사)에서 표현 5개를 골라 HOLT ENGLISH에 올렸어요. 사이트 빌드와 푸시, 커밋과 push까지 끝났어요.
+
+- be tied to — ~에 연동되다, ~에 묶여 있다
+- pay down — 갚아서 줄이다
+- all at once — 한꺼번에, 갑자기
+- drift apart — 점점 벌어지다, 멀어지다
+- take out — 대출을 받다, 보험에 들다
+
+- **이미 있던 쪽:** pay down, take out은 원래 있던 표현 쪽이라 이 기사가 출처로 하나 더 붙었어요. 두 쪽 모두 링크가 holtnews.com/en/news/cofix_new_vs_balance.html 로 연결되는 것도 확인했어요.
+- **공개 대기:** 나머지 세 표현은 새 쪽이에요. 하루 새 쪽 한도가 3개인데 공개를 기다리는 쪽이 226개라 다음 날부터 차례로 공개돼요.
+- **해석:** 영어 문장 중 해석이 빠진 것은 없었어요(0개).
+- **남은 대기:** 78편이에요.
+
+=== 대화 Claude Code 세션 1b8a5e26 ===
+예약 작업: [예약 작업 holt-english-site-sync 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 남은 3쪽에 표현·퀴즈를 채웠고, 이제 빌드·배포합니다.
