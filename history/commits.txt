@@ -2213,3 +2213,4 @@
 2026-12-07  content(holt): 22시 회차 광장시장 바가지 발언 [유형 L 인용 표지]
 2026-12-08  feat(holt): HOLT NEWS 영어판 표현 → HOLT ENGLISH — korea_exports_1trillion
 2026-12-08  content(holt): HOLT ENGLISH 쪽별 표현·퀴즈 3쪽 + 점검
+2026-12-08  content(holt): 07:30 테슬라·스페이스X 합병 무산 [유형 L], 후속 2건 건너뜀

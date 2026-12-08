@@ -43,3 +43,92 @@ AI: 오늘 영어 사이트 점검과 갱신을 마치고 푸시까지 끝냈어
 예약 작업: [예약 작업 holt-history-timeline 실행 — 정해 둔 지시문으로 자동 시작]
 AI: Waiting for build to finish.
 AI: Now build and push.
+
+=== 대화 Claude Code 세션 1dff5397 ===
+예약 작업: [예약 작업 holt-morning-auto 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Need article bodies; I'll use the web-fetch agent for two sources.
+AI: 사실 확인을 끝내고(파이낸셜뉴스·아시아투데이·뉴스핌, 종가는 직접 확인) 이제 원고와 표지를 만들고 있습니다.
+AI: Now build cards and reel.
+AI: 표지와 릴스를 한 번 만들었고, 지금 표지 글자가 사진 속 인물을 가리는지 확인하고 있습니다.
+AI: 릴스 확인 뒤 07:30에 올리도록 예약할 예정입니다. 지금은 영상 프레임과 스레드 글 순서를 확인하고 있어요.
+AI: 원고·카드·릴스·스레드 글 준비를 마쳤습니다. 이제 07:30에 맞춰 올리는 백그라운드 작업을 걸어 둘게요.
+AI: 07:30 업로드 작업이 백그라운드에서 기다리는 중입니다. 끝나면 기록·커밋·푸시하고 보고하겠습니다.
+AI: The add failed because threads_en.txt is ignored; retry with the tracked files only.
+AI: 07:30 회차를 올리고 커밋·푸시까지 마쳤습니다. 아침 뉴스 형식은 접힌 상태(dropped)라 콘텐츠 회차 방식으로 만들었습니다.
+
+**주제:** 테슬라·스페이스X 합병 무산, 테슬라 하루 10% 급락
+- **유형:** L(인용 표지)
+- **표지:** "값 합의 못 했다" / 테슬라 하루 10% 급락
+- **나라:** 직전 두 회차가 독일·한국이라 이번은 미국입니다.
+- **고른 근거:** 많이 본 뉴스에 '테슬라'가 10곳, '테슬라 스페이스X 합병 무산'은 검색어(시그널)에 올랐습니다. 초대형 회사 주가가 ±5% 넘게 움직이면 경제 주제 상한의 예외가 됩니다.
+- **직접 확인한 숫자:** 종가 410.65달러에서 368.12달러로 −10.36%였습니다. 하루에 줄어든 시가총액은 약 1,680억달러로 계산했고, 2주 동안 오른 폭의 3분의 2를 하루에 잃었습니다.
+- **교차확인:** [파이낸셜뉴스](https://www.fnnews.com/news/[가림:숫자]), [아시아투데이](https://www.asiatoday.co.kr/kn/view.php?key=[가림:숫자]), [뉴스핌](https://www.newspim.com/news/view/[가림:숫자]), 종가는 야후 파이낸스에서 확인했습니다.
+- **후속 대기 2건(광장시장, 청와대 관저):** 새로 나온 사실이 없어 건너뛰었습니다.
+
+**올린 링크**
+- 인스타 릴스: https://www.instagram.com/reel/DgqgXaxtB0w/ (캐러셀은 08:30에 자동 게시)
+- 페북 릴스: https://www.facebook.com/reel/[가림:숫자]
+- 인스타 스토리: https://www.instagram.com/stories/rowanholt_official/[가림:숫자]
+- 유튜브 쇼츠: https://youtube.com/shorts/XHTb0tlN2tU (비공개로 올라갔고, 표지가 확인되면 yt-release가 공개로 바꿉니다)
+- 스레드(지침대로 인스타와 다른 뉴스인 청와대 관저 이야기): https://www.threads.com/@[가림]/post/DgqgfwsE4NM
+
+**오류와 상태**
+- 어젯밤 22시 회차의 캐러셀은 터널 연결에 실패해 올라가지 못했습니다(carousel.log).
+- 이번 회차는 모두 성공했습니다.
+- 지금 단계는 조회수 목표 500, 팔로워 60/200입니다. 2차 기한(11/30)을 넘겼다는 경고가 계속 나오고 있습니다.
+
+=== 대화 Claude Code 세션 10fcb596 ===
+예약 작업: [예약 작업 holt-thread-replies 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 새 스레드 댓글이 없어서 이번에는 답장을 보내지 않았어요.
+
+=== 대화 Claude Code 세션 cf934366 ===
+예약 작업: [예약 작업 holt-site-publish 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 9시 회차(화) 진행 중이에요. 이월 1위 후보 '가상자산 과세 2년 유예'로 쓰기 위해 원자료와 오늘 새 후보를 훑고 있어요.
+AI: 원자료(국회 재경위 의결 자료)를 이전 회차가 받아 둔 곳에서 찾는 중이에요.
+AI: 원자료(재경위 의결 자료·현행 소득세법·IRS) 확보했어요. 이제 후보 기록과 기사 쓰기로 넘어갑니다.
+AI: Five independent reviews now running in parallel (desk, English desk, value/figure, YMYL, figure inspection).
+AI: Meanwhile, re-checking yesterday's YMYL articles on the live site.
+AI: Desk and English desk asked for fixes (plenary-passage wording, "fourth delay" sourcing, data-submission wording, etc.); applying them now.
+AI: Re-review requests going back to the three reviewers that asked for changes.
+AI: All five reviews passed (YMYL with one condition about local tax timing). Applying that fix now, then building and publishing.
+AI: Now writing the REVIEW lines into the article file.
+AI: Fact check passes. Building the site.
+
+=== 대화 Claude Code 세션 1dedabb8 ===
+사람: 이거봐라. 한 기사에 광고가 몇개가 붙어있는거야 이정도 되야 돈을 많이 받나
+AI: 세 장면에서 보이는 것만 세어도 한 기사에 **12~15개** 정도 붙어 있습니다.
+
+| 위치 | 광고 |
+|---|---|
+| 맨 위 머리 | 하나금융그룹, SK하이닉스 (2개) |
+| 제목 위 | 가방 묶음 광고 |
+| 왼쪽·오른쪽 날개 | 정치 성향 테스트, 어도비 (스크롤해도 따라다님) |
+| 본문 안 | IQ 지도, Candlelight |
+| 오른쪽 열 | IQ 지도, Candlelight 2개, 가방 묶음 |
+| 댓글 아래 | Candlelight |
+
+**그런데 광고 수가 이만큼이라서 돈을 많이 버는 건 아닙니다.**
+
+1. **진짜 돈은 맨 위 두 개에서 나옵니다.** 하나금융과 SK하이닉스 배너는 애드센스가 아닙니다. 기업이 신문사와 직접 계약해 내는 광고비예요. 한국 인터넷 신문은 대부분 이런 기업 광고·협찬으로 먹고삽니다. 이 기사도 법무법인 보도자료를 거의 그대로 옮긴 것이라 같은 구조입니다. 나머지 10여 개는 남는 자리를 채우는 몫이에요.
+2. **광고를 늘리면 한 개당 단가가 떨어집니다.** 화면에 실제로 보인 광고에만 비싼 값이 붙습니다. 개수가 많으면 대부분 안 보인 채 지나가서 광고주가 낮게 부릅니다. Candlelight가 4번이나 나오는 건 그 자리를 두고 경쟁하는 광고주가 적다는 뜻입니다. IQ·정치 성향 테스트 같은 광고도 단가가 낮은 쪽입니다.
+3. **검색 노출이 떨어집니다.** 광고가 많으면 페이지가 느려지고 화면이 밀리는데, 구글은 이걸 순위에 반영합니다. 모바일에서는 광고 밀도가 너무 높으면 Better Ads 기준에도 걸립니다.
+
+수익은 대략 **방문 수 × 1,000회당 수익**입니다. 광고 개수를 2배로 늘려도 1,000회당 수익은 2배가 안 되고, 방문이 줄면 오히려 손해예요.
+
+holtnews는 지금 구글 노출이 11월 업데이트 뒤 하루 180회에서 5회로 줄어든 상태입니다. 그래서 광고를 더 다는 것보다 방문을 되살리는 쪽이 수익에 훨씬 큽니다. 지금 광고 단위 7개면 적은 편이 아닙니다.
+사람: 우리는 기사 1개에 광고가 몇갠데
+AI: 기사 페이지 몇 개를 더 열어서 광고 개수가 다 같은지 확인하는 중입니다.
+AI: holtnews 기사 한 쪽에는 광고가 **1개**뿐입니다. 최근 기사 6개를 열어 봤는데 전부 본문 속 애드센스 1칸만 있었어요. 크기가 화면에 맞춰지는 칸이고, 자동 광고도 꺼져 있습니다.
+
+| | holtnews | 공감신문 |
+|---|---|---|
+| 기사 한 쪽 | 1개 | 12~15개 |
+| 첫 화면·목록 쪽 | 3개 | 비슷하게 많음 |
+| 사이트 전체 광고 단위 | 7개 | 여러 종류 |
+
+그래서 한 쪽에 하나 정도는 더 넣어도 됩니다. 기사 끝, 다 읽은 뒤 나오는 자리가 무난해요. 본문을 끊거나 화면을 따라다니는 광고는 읽기 불편하고, 앞에서 말한 검색 노출에도 손해라 권하지 않습니다.
+
+다만 지금은 방문 자체가 적어서 1개를 2개로 늘려도 수익 차이는 작습니다. 원하시면 기사 끝 광고 1칸을 바로 넣겠습니다.
+
+=== 대화 Claude Code 세션 cf934366 ===
+AI: Build looks right. Publishing.
