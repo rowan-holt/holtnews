@@ -27,3 +27,60 @@ AI: 오늘은 기사 1편 `korea_meat_import_shares`(한국 닭·소·돼지고�
 
 === 대화 Claude Code 세션 a6e55388 ===
 예약 작업: [예약 작업 holt-english-site-sync 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Waiting for the background notification.
+AI: HOLT ENGLISH 사이트 갱신을 마쳤고, 푸시는 정상이었습니다.
+
+- **쪽 수:** 영어 사이트는 628쪽입니다.
+- **품사·예문:** 오늘 고친 품사와 예문은 0건입니다. 퀴즈가 없다고 뜬 쪽(pull a book)은 그대로 뒀습니다.
+- **쪽별 표현·퀴즈:** 오늘 3쪽(slip-from, unencrypted, use-up)을 채웠습니다. 남은 쪽은 0개이고, 빌드 출력에 english_extra ⚠는 없습니다.
+- **HOLT NEWS:** `news_build.py --push`도 끝까지 돌았습니다. 출력 끝부분만 확인해서 글 수는 따로 세지 못했습니다.
+
+고친 파일은 `holt/site_data/english_extra.json` 하나입니다. 이 파일을 "HOLT ENGLISH 쪽별 표현·퀴즈 3쪽 + 점검"으로 커밋해 푸시했습니다.
+
+=== 대화 Claude Code 세션 cdd482fb ===
+예약 작업: [예약 작업 holt-history-timeline 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 연표에 새로 넣은 항목은 없습니다. 지난 검토 시각(12-09 05:17) 이후 대화는 전부 예약 작업의 자동 회차였고, 사람이 말한 대화는 없었습니다. 자동 회차 로그에도 큰 오류나 사고는 없었습니다.
+
+`history_build.py`는 120초를 넘겨 백그라운드로 넘어갔고, 마지막으로 확인했을 때도 아직 돌고 있었습니다. 그 사이 12-09·12-10 시각 로그는 생성된 상태입니다.
+
+`auto_review.json`의 마지막 검토 시각만 2026-12-10 05:21로 고쳤습니다. 추가한 항목이 없어서 `news_build.py --push`, 커밋, 텔레그램 보고는 하지 않았습니다.
+AI: `history_build.py`가 정상 종료(exit 0)했습니다. 이번 회차에서 연표에 넣은 항목은 없고, 앞서 보고한 내용에서 달라진 것도 없습니다.
+
+=== 대화 Claude Code 세션 1c664eb7 ===
+예약 작업: [예약 작업 holt-morning-auto 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 진행 상황: 조회수 수집 결과 아침 뉴스는 '접힘' 상태라 07:30 자리에 단일 뉴스(유형 L, 인용 표지)를 만드는 중입니다. 이제 주제를 고릅니다.
+AI: 주제는 미국 연준 금리 인상으로 정했습니다(인용 표지: 워시 의장 발언). 지금 원고를 쓰고 표지 사진을 찾고 있습니다.
+AI: 표지 사진은 워시 의장 취임 선서 사진(백악관 공개, 퍼블릭 도메인)으로 정했고, 이제 주제 파일을 씁니다.
+AI: 표지 제목이 길고 인물을 가려서 고치는 중입니다.
+AI: 카드 8장 확인 끝났고, 캡션 검사와 업로드 준비 중입니다.
+AI: 준비 끝났습니다. 07:30까지 기다렸다가 올립니다. 그동안 업로드 명령을 확인합니다.
+AI: 스레드 글(테슬라·스페이스X 합병 무산, 177자)까지 준비했습니다. 07:30에 자동으로 올리도록 백그라운드로 걸어 둡니다.
+AI: Meanwhile, I'll commit the prepared files.
+AI: 07:30 업로드가 백그라운드에서 대기 중입니다. 끝나면 결과를 기록하고 푸시하겠습니다.
+AI: 07:30 회차를 07:30:25에 올렸고, 커밋·푸시까지 마쳤습니다.
+
+**상태:** 아침 뉴스는 계속 '접힘'이라 이번 회차는 콘텐츠 하나로 대신했습니다. 2차 기한(11/30)이 지났고 팔로워는 60/200입니다. collect_views가 "전략을 크게 바꿀 것"이라고 알렸는데, 이번 회차에서는 반영하지 않았습니다.
+
+**주제:** 미 연준, 트럼프 압박에도 금리 0.25%p 또 인상 (유형 L, 인용 표지)
+- 고른 근거: trends.py에서 구글 검색어 '금리'(500+), 시그널·네이트 검색어에 '기준금리 0.25%p 인상'이 떴습니다. 최근 3일 콘텐츠에 거시경제 주제가 없었고, 직전 두 회차가 한국 주제라 미국을 골랐습니다.
+- 표지: 첫 줄은 워시 의장 발언 "독립은 고립 아냐", 둘째 줄은 "트럼프 압박에도 인상"입니다. 사진은 백악관이 공개한 5월 취임 선서 사진(퍼블릭 도메인)입니다.
+- 특집은 고르지 않았습니다. 뉴스 평균 조회수 455가 Journal 274보다 높아서입니다.
+- 교차확인 출처: [CBS News](https://www.cbsnews.com/news/[가림:긴문자열]/), [CNBC](https://www.cnbc.com/2026/12/09/[가림:긴문자열].html), [StockTitan](https://www.stocktitan.net/articles/[가림:긴문자열]), [연준 발표](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm)
+- 오늘의 표현: cave to pressure (압박에 굴복하다)
+
+**올린 링크**
+- 인스타 릴스: https://www.instagram.com/reel/DgvqClYSHNL/ (캐러셀은 1시간 뒤 자동 게시)
+- 페북 릴스: https://www.facebook.com/reel/[가림:숫자]
+- 인스타 스토리: https://www.instagram.com/stories/rowanholt_official/[가림:숫자]
+- 유튜브 쇼츠: https://youtube.com/shorts/JWlrI0343Lc (지금은 비공개, 표지 확인 뒤 yt-release가 공개)
+- 스레드: https://www.threads.com/@[가림]/post/DgvqMC9E9RW (HOLT ENGLISH 쪽의 테슬라·스페이스X 합병 무산 글)
+
+**기타:** HOLT ENGLISH 해석이 빠진 영어 문장 8개(쇠고기·닭고기 수입 글)를 채워 0개로 맞췄습니다. 업로드 오류는 없었습니다. 업로드 전 carousel.log에는 이전 캐러셀의 터널 접근 실패 줄이 하나 있었습니다("다시 시도 (1/3)"로 끝남). 이 줄이 최종 실패였는지는 확인하지 않았습니다.
+
+=== 대화 Claude Code 세션 a54c44e8 ===
+사람: 새벽에 미국 기준금리 올렸는데 사이트에 반영했나
+AI: Source is `holt/site_news/global_rate_turn_2026.py`. Reading it to rewrite the Fed part with the result.
+AI: 기사 원본 파일은 찾았어요(`holt/site_news/global_rate_turn_2026.py`). 이제 연준 공식 발표문으로 결과를 확인하고 있어요.
+AI: 기사 업데이트 방식(SITE_MODIFIED 날짜)을 확인했어요. 한국어·영어 본문부터 고치고 있어요.
+AI: Now the figure and the Japanese, Vietnamese, and Chinese versions.
+AI: 5개 언어 본문과 그림을 다 고쳤어요. 그림을 확인한 다음 사이트를 빌드해요.

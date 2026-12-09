@@ -2242,3 +2242,6 @@
 2026-12-09  feat(holt): 사이트 뉴스 — Medicare 약값 협상 3차 13개 약, Part D·Part B 본인 부담 절감 차이(EN_ONLY·YMYL)
 2026-12-09  content(holt): 22시 회차 글항아리 AI 번역·가상 번역가 [유형 L]
 2026-12-10  feat(holt): HOLT NEWS 영어판 표현 → HOLT ENGLISH — korea_meat_import_shares
+2026-12-10  content(holt): HOLT ENGLISH 쪽별 표현·퀴즈 3쪽 + 점검
+2026-12-10  content(holt): 07:30 회차 미 연준 금리 인상·워시 인용 표지 [유형 L]
+2026-12-10  chore(holt): 07:30 연준 금리 인상 업로드 기록
