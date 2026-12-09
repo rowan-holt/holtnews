@@ -2239,3 +2239,6 @@
 2026-12-09  feat(holt): 경기선행지수 9개국 기사 zh·ja·vi판, 쇼츠 설명 번역 6건
 2026-12-09  feat(holt): 사이트 뉴스 — Saver's Match 2027 소득별 매칭 계산(미국 회차, EN_ONLY·YMYL)
 2026-12-09  chore(holt): 메일함 확인 12-09 저녁 — 뉴스레터 단서 2건
+2026-12-09  feat(holt): 사이트 뉴스 — Medicare 약값 협상 3차 13개 약, Part D·Part B 본인 부담 절감 차이(EN_ONLY·YMYL)
+2026-12-09  content(holt): 22시 회차 글항아리 AI 번역·가상 번역가 [유형 L]
+2026-12-10  feat(holt): HOLT NEWS 영어판 표현 → HOLT ENGLISH — korea_meat_import_shares

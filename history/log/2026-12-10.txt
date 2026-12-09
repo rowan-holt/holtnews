@@ -1,0 +1,29 @@
+# 홀트뉴스가 만들어진 기록 — 2026-12-10 대화 원문 (KST)
+
+=== 대화 Claude Code 세션 34857b0e ===
+예약 작업: [예약 작업 holt-news-vocab 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Fixing the example sentence for "lump together" (the check needs the exact phrase in the English example), then re-running the check.
+AI: Check passed. Next: build, push, and commit.
+AI: 오늘은 기사 1편 `korea_meat_import_shares`(한국 닭·소·돼지고기 수입 비중)에서 표현 5개를 가져왔어요. 빌드와 푸시, 커밋까지 끝났어요.
+
+**가져간 표현**
+- slip from — ~에서 내려앉다, 조금 떨어지다
+- play a part — 한몫하다, 영향을 주다
+- lump together — 한데 묶다, 뭉뚱그리다
+- use up — 다 쓰다, 소진하다
+- edge up — 조금 오르다
+
+**확인한 것**
+- `news_vocab.py check`는 통과했어요.
+- 가져온 표현 쪽 `slip-from.html`의 기사 링크가 holtnews.com/en/news/korea_meat_import_shares 주소로 걸린 것도 열어서 봤어요.
+
+**공개 상태**
+- 하루 새 쪽 한도(3개)에 걸려 오늘 만들어진 쪽은 `slip-from`, `use-up` 둘이에요. 나머지 3개(`play a part`, `lump together`, `edge up`)는 다음 날 공개돼요.
+- 대기 중인 새 쪽은 234개로 쌓여 있어요.
+
+**그 밖에**
+- 해석이 비어 있는 문장은 0개라 site_ko.json은 건드리지 않았어요.
+- 남은 대기는 80편이에요.
+
+=== 대화 Claude Code 세션 a6e55388 ===
+예약 작업: [예약 작업 holt-english-site-sync 실행 — 정해 둔 지시문으로 자동 시작]
