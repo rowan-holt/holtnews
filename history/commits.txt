@@ -2231,3 +2231,8 @@
 2026-12-09  content(holt): HOLT ENGLISH 쪽별 표현·퀴즈 3쪽 + 점검
 2026-12-09  chore(holt): 만들어진 기록 연표 자동 갱신 — 2개 추가
 2026-12-09  content(holt): 07:30 페이코 606만 명 유출 [유형 L] 업로드·기록
+2026-12-09  feat(holt): 사이트 뉴스 — 보험약관 개선방안, 하루 차이로 진단비 절반
+2026-12-09  chore(gsc): 색인 요청 기록
+2026-12-09  feat(holt): HOLT ISSUE 시사상식 문제 — world_business_cycle_2026
+2026-12-09  chore(holt): 인사이트 기록 12-09
+2026-12-09  content(holt): 세계 지도 나라 상세 해설 — 바티칸
