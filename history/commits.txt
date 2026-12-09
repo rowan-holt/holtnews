@@ -2236,3 +2236,4 @@
 2026-12-09  feat(holt): HOLT ISSUE 시사상식 문제 — world_business_cycle_2026
 2026-12-09  chore(holt): 인사이트 기록 12-09
 2026-12-09  content(holt): 세계 지도 나라 상세 해설 — 바티칸
+2026-12-09  feat(holt): 경기선행지수 9개국 기사 zh·ja·vi판, 쇼츠 설명 번역 6건
