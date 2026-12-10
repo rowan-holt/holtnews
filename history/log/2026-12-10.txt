@@ -364,3 +364,83 @@ AI: Meanwhile, recording the value and photo reviews (both passed) in the articl
 AI: Waiting for the two desk re-reviews to come back.
 AI: 'Oct. 1'과 'Michigan'은 합병계약서 정의 조항("consummated on October 1, 2026", "a Michigan corporation")에 실제로 있어 유지하고, 4천만 달러 문장만 완화합니다.
 AI: Every review has passed. Building and deploying now.
+AI: Deploy and live check are done. Now updating the translation log and the Bluesky queue, then committing.
+AI: [미국 회차] 오늘(목) 미국 회차 글은 **"Samsung to acquire Modexus, formerly Modine, for $267.35 a share; its Korean filings expect a Q3 2027 close"**로 발행했어요. 한국 이야기 요일이라 YMYL은 아니고 산업 분야 글이에요.
+- 영어 본판: https://holtnews.com/en/news/samsung_modexus_14b.html
+- 중국어·일본어·베트남어판도 같이 냈고 네 쪽 모두 200으로 열려요. 영어만 낸 글(EN_ONLY)이라 한국어판은 없어요.
+
+**YMYL 사후 대조:** 오늘 아침 회차가 이미 끝내 두었어요. 어제까지 나간 4편(Saver's Match, Medicare 약값, 보험 약관 개편, 코인 과세 유예) 모두 원자료와 대조해 '이상 없음'으로 기록돼 있어서 다시 하지 않았어요.
+
+**주제와 이 글에만 있는 것:**
+- **주제:** 위스콘신 라신의 데이터센터 냉각 회사 Modexus(옛 Modine)를 삼성이 주당 267.35달러, 약 145억 달러 현금으로 사는 건이에요.
+- **다른 영어 기사:** 열어 본 3곳은 가격·2027년 중반 종결·CFIUS 심사까지만 다뤘어요.
+- **한국 공시로 더한 것:** 삼성 DART 공시 3건을 읽었어요.
+  - 인수 금액 19.02조 원이 삼성 자기자본의 4.4%예요.
+  - 돈은 미국 자회사 Samsung Electronics America에 현금을 넣는 길로 가요.
+  - 종결은 '2027년 3분기 내 예정'이라, 미국 발표의 '2027년 중반'보다 늦게 잡혀 있어요.
+- **합병계약서로 더한 것:** 양쪽 위약금이 5.25억 달러예요. 위스콘신 법이라 반대 주주는 법원에 가격을 다시 정해 달라고 할 수 없어요(주식매수청구권 없음). 계약 종료일은 2027년 12월 8일이고, 조건에 따라 2028년 6월 8일로 늘어나요.
+
+**검수:**
+- 사실 확인(fact_check): 본문 숫자 33개가 모두 근거 장부와 맞았어요.
+- 산업부 데스크: 두 번 보류됐어요(공시 합계 4천만 달러 차이, 위약금 조건, Gentherm 분사 맥락, 제목의 '예정' 표현). 고친 뒤 통과했어요.
+- 영문판 데스크: 두 번 보류됐어요(제목 검색어, 출처에 없는 제품명). 고친 뒤 통과했어요.
+- 보탬·그림 검토와 그림 검수: 통과했어요. 표지는 CC0 데이터센터 옥상 냉각 설비 실사예요.
+- 발행 뒤 실제 쪽 1차 검증도 통과했어요.
+
+**후보 점수(미국 검색수요 기준, 기준점 21):**
+
+| 후보 | 점수 | 결과 |
+|---|---|---|
+| 삼성 Modexus 인수 | 26 | 선정 |
+| 미국 장학금 세액공제 FSTC | 24 | 금요일 YMYL 회차로 이월 |
+| 엔비디아 칩 중국 우회 반출 기소 | 21 | 이월 |
+| 문화비 소득공제 | 20 | 미달 |
+| 서울 전세 갱신 보증금 | 20 | 미달 |
+| 금감원 상품 설명 가이드라인 | 19 | 미달 |
+| 3분기 국민소득 | 18 | 미달 |
+
+정리한 뒤 이월 후보는 뉴스 9개, Journal 4개가 남았어요.
+
+**유통:**
+- **블루스카이·X:** 22:30 KST 발송 대기열에 넣었어요.
+- **플립보드:** 건너뛰었어요. 예약 작업에서는 브라우저를 쓰지 않는다는 멈춤 방지 규칙 때문이에요.
+- **HOLT ISSUE:** 영어로만 낸 글이라 규칙대로 내지 않았어요.
+
+**늦은 점:** 지침은 시작 후 50분 안에 발행하라고 하는데, 검수를 고치느라 그 시간을 넘겨 발행했어요.
+
+커밋 3809c9f2로 GitHub에 푸시까지 끝났어요.
+AI: A background re-check of the build just finished. It found no missing-translation or publish-hold warnings, and all four language pages still open. It reported the cover image as missing (404), but only because it checked the wrong address: the image the page actually uses (`/img/news/samsung_modexus_14b.jpg`) opened fine (200) when I checked it earlier. Nothing more to fix.
+
+=== 대화 Claude Code 세션 fc6f4495 ===
+예약 작업: [예약 작업 holt-error-reports 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Three new: Qiita (community promo → trash), KIEP, KDI newsletters (read).
+AI: Exactly 3 matching mails. Selecting all and trashing.
+AI: 새 제보는 없습니다.
+
+- **오류 제보:** 지난 3일 동안 들어온 제보가 없어서 고친 기사도 없습니다.
+- **뉴스레터:** 2통을 읽고 사이트·SNS에 쓸 만한 단서 2건을 `newsletter_notes.md`에 적은 뒤 휴지통으로 옮겼습니다. 구독 확인·취소한 곳은 없습니다.
+  - KDI 왓츠업: 주 52시간제 실증 연구입니다. 탄력적 근로시간제를 쓰는 사람은 5.02%, 선택적 근로시간제는 4.58%에 그칩니다. 노동 연재(LABOR 101)와 이어집니다.
+  - KIEP 오늘의 세계경제: 아시아 개도국의 재생에너지 교역을 다뤘습니다. 2015~24년 태양광·풍력 증설의 75.9%가 인도입니다. Korea Trade 단서로 적었습니다.
+- **메일함:** 새로 챙길 것은 없습니다. 받은편지함에 남은 12통은 모두 지난 실행에서 이미 보고 일부러 남겨 둔 것입니다(Cloudflare 청구·도메인 등록 기록, 애드센스 지급 보류, 보안 알림 등).
+- **정리:** 휴지통 3건(뉴스레터 2통과 Qiita 행사 안내 1통), 스팸 처리 0건입니다. 연 크롬 탭은 닫았습니다.
+- **스팸함:** 오전에만 보는 항목이라 이번 저녁 실행에서는 보지 않았습니다.
+- **텔레그램:** 알릴 것이 없어 보내지 않았습니다.
+
+처리 기록과 단서 노트는 커밋하고 푸시했습니다.
+
+=== 대화 Claude Code 세션 17f24ed8 ===
+예약 작업: [예약 작업 holt-thread-replies 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 새 스레드 댓글은 없습니다. 이번에는 아무 답도 달지 않았고, 대기 중인 유튜브 등 다른 플랫폼 댓글은 손대지 않았습니다.
+
+=== 대화 Claude Code 세션 2fdccad4 ===
+예약 작업: [예약 작업 holt-site-publish 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 21시 회차(국제 경제)입니다. 어젯밤 미 연준 금리 인상을 1순위 후보로 보고 원자료를 확인하고 있습니다.
+AI: 연준 원자료(성명·점도표·H.15·G.19)를 확인했고, 기사 형식을 참고 파일에서 보고 있습니다.
+AI: JPMorgan 프라임 금리 7.25%(12/10 적용)까지 원자료로 확인했습니다. 이제 후보 점수 기록과 기사 작성에 들어갑니다.
+AI: SNS 회차가 같은 사건을 '독립성' 각도로 다뤘음을 확인했고, 사이트는 '미국 가계 대출 이자 계산' 각도로 갑니다. 후보 점수를 기록합니다.
+AI: Now writing the article file.
+AI: Five independent reviewers launched in parallel (desk, English desk, value/figure, YMYL, figure check).
+AI: Reviewers running. Meanwhile I'm preparing the zh/ja/vi editions.
+AI: Desk and YMYL reviewers flagged real issues (HELOC falls outside the Reg Z exemption; "a year ago" date). Fixing now.
+AI: Main text fixed and passing the ledger check. Now carrying the same corrections into the zh/ja/vi editions, then sending the desk and YMYL reviewers back for a re-check.
+AI: All reviews passed. Building and pushing now.
