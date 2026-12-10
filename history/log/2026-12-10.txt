@@ -512,3 +512,25 @@ AI: The 12-10 22:00 slot is uploaded, committed and pushed. Instagram Reels fail
 
 **Housekeeping**
 - I added 6 missing translations to `site_ko.json`: 3 English sentences left over from the morning Fed slot plus 3 from this topic.
+
+=== 대화 Claude Code 세션 356fb657 ===
+예약 작업: [예약 작업 holt-post-2240 실행 — 정해 둔 지시문으로 자동 시작]
+AI: X 작성 화면을 열었어요. 이제 글을 넣습니다.
+AI: Waiting for link card to appear.
+AI: Link card hasn't shown after ~20s (circle is the character counter); posting now.
+AI: "Your post was sent" confirmed (a Premium upsell popped up; ignoring it). Recording and checking TikTok/YouTube.
+AI: X 게시는 끝났고, 이제 틱톡에 오늘 쇼츠(Saver's Match)를 12/11 02:00 예약으로 올립니다.
+AI: Now the schedule setting.
+AI: Set date to Dec 11.
+AI: Now minutes 00.
+AI: 2026-12-11 02:00 KST, 모두. Click 예약 button.
+AI: Scheduled for 12/11 02:00. Recording and closing.
+AI: 22:40 회차를 처리했어요. 블루스카이는 22:30에 이미 올라가 있었어요. X에는 samsung_modexus_14b 글을 1개 올렸어요("Your post was sent" 확인). 유튜브 대기열은 비어 있어서 올리지 않았어요. 틱톡에는 us_savers_match_short를 12/11 02:00 KST에 공개되도록 예약했어요. 유튜브 공개 시각과 같아요.
+
+- **X:** 링크 카드는 20초 넘게 기다려도 안 떠서 카드 없이 올렸어요. 링크는 글에 그대로 들어 있어요. x_log.json에 적었고 X 대기열은 이제 비어 있어요.
+- **틱톡:** 오후 2시 예약이 빠져 있던 영상이에요. 게시물 목록에 12월 11일 오전 2:00 예약으로 뜨는 걸 확인했고 tiktok_posted.json에 적었어요.
+- **기록:** x_send.log에 이번 회차 결과를 한 줄 남겼어요.
+
+=== 대화 Claude Code 세션 3ffe4a94 ===
+예약 작업: [예약 작업 holt-post-2240 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 이번 23:30 회차에는 아무것도 올리지 않았어요. 블루스카이 대기열이 비어 있어 이번 회차 글이 없었고, 그래서 X도 올리지 않았어요. X 대기열도 비어 있었어요. 유튜브와 틱톡은 22:40 회차 몫인데, 그 회차에 이미 끝냈어요(유튜브 대기 없음, 틱톡 us_savers_match_short는 12/11 02:00 예약). 결과는 x_send.log에 한 줄 적어 두었어요.
