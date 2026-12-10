@@ -444,3 +444,71 @@ AI: Reviewers running. Meanwhile I'm preparing the zh/ja/vi editions.
 AI: Desk and YMYL reviewers flagged real issues (HELOC falls outside the Reg Z exemption; "a year ago" date). Fixing now.
 AI: Main text fixed and passing the ledger check. Now carrying the same corrections into the zh/ja/vi editions, then sending the desk and YMYL reviewers back for a re-check.
 AI: All reviews passed. Building and pushing now.
+
+=== 대화 Claude Code 세션 1fe497d0 ===
+예약 작업: [예약 작업 holt-growth-loop 실행 — 정해 둔 지시문으로 자동 시작]
+
+=== 대화 Claude Code 세션 2fdccad4 ===
+AI: Live on all four language pages. Now updating carryover candidates, the language log, and committing.
+
+=== 대화 Claude Code 세션 1fe497d0 ===
+AI: 주제 파일을 다 썼고 AI 티 검사도 통과했습니다. 지금 카드와 릴스를 만드는 중입니다.
+
+=== 대화 Claude Code 세션 2fdccad4 ===
+AI: 21시 국제 회차 기사를 영문판 전용(EN_ONLY)으로 발행했어요. 중국어·일본어·베트남어판도 같이 올라갔고 네 쪽 모두 실제 주소에서 열리는 것을 확인했어요.
+
+- **글:** How much the Fed hike adds to credit card and HELOC interest
+  https://holtnews.com/en/news/fed_hike_card_heloc_2026.html
+- **내용:** 연준이 12월 9일 목표 범위를 4.00~4.25%로 올렸고, JPMorgan 프라임 금리는 10일부터 7.25%예요. 프라임 금리에 연동된 6,000달러 카드 잔액이면 이번 인상으로 1년 이자가 15달러, 2025년 말과 비교하면 30달러 늘어요. 점도표 2027년 중간값대로 두 번 더 오르면 60달러가 되고, 5만 달러 HELOC은 125·250·500달러예요. 고정금리 대출은 그대로라는 점과 계산기도 넣었어요.
+- **각도:** 같은 사건을 SNS 회차는 '연준 독립성' 쪽으로 다뤘고, 12/07 기사가 한미 금리차를 이미 다뤘어요. 그래서 이번 글은 미국 가계의 이자 계산으로 잡았어요.
+- **점수:** 선정 31점(기준 21)이었어요. 엔비디아 보수·중국 의혹 24점, 초가공식품 정의 22점, SECURE 2.0 21점, Megaspeed 기소 21점, 영국 토큰화 21점은 이월했어요.
+- **검수:** 경제부 데스크와 YMYL 재계산이 처음에 보류를 냈어요. HELOC은 Reg Z의 사전 통지 면제 대상이 아닌데 카드와 같은 것처럼 썼던 문장, 그리고 '1년 전'(실제로는 2025년 말 기준)을 고친 뒤 통과했어요. 영문판 데스크, 보탬·그림 검토, 그림 검수도 모두 통과했어요. 표지는 워시 의장 취임 선서 사진인데, 카드·HELOC 이자라는 내용과는 연결이 약하다는 의견이 남았어요.
+- **알림·커밋:** 텔레그램 발행 리포트가 나갔고 커밋·푸시도 끝냈어요.
+- **HOLT ISSUE:** 영어로만 낸 글이라 규칙대로 건너뛰었어요.
+
+=== 대화 Claude Code 세션 1fe497d0 ===
+AI: 표지·카드 확인 끝났습니다(성적통지표 사진에 '대학수학능력시험'이 보여 바로 알아볼 수 있음). 캡션 양식·사이트 연동 점검 후 22시에 올립니다.
+AI: 제작은 모두 끝났습니다. 22:00 업로드까지 기다렸다가 인스타·페북·스레드·유튜브 순서로 올리겠습니다.
+AI: Upload is scheduled for 22:00 and running in the background. I'll do the logging and commit as soon as the result comes in.
+AI: Waiting for the 22:00 upload to finish.
+AI: Instagram Reels failed because the tunnel didn't connect. It's a temporary problem with the connection, not a Meta block, so I'll try once more.
+AI: The 12-10 22:00 slot is uploaded, committed and pushed. Instagram Reels failed on the first try and went up on the retry at 22:08.
+
+**Stage and target**
+- Stage 2: target of 500 views and 200 followers. The 11/30 deadline has passed.
+- Followers are at 60. The script's call is to change strategy significantly.
+
+**Topic and format**
+- **Topic:** CSAT scoring results. English grade 1 went from 3.11% last year to 9.76%, more than 3x. 475 test-takers were excluded from scoring for cheating, and 4 got a perfect score.
+  - It appeared in 11 outlets in Naver's most-read news under "수능 만점자 4명" and in 4 outlets for cheating 475.
+- **Format:** L (quote cover). This is what `collect_views next` picked, and L also ranks first in insights (score 1.34, 6.8-second watch time).
+  - Cover: "수능 \"의도에 부합\" / 영어 1등급 3배로"
+  - Background: the 2022 CSAT score report photo (Wikimedia, CC BY-SA 4.0; name and registration number already blurred in the original)
+- **What I filtered out:**
+  - Chief Justice Jo Hee-dae impeachment passing (53 outlets): treated as politics, same as earlier slots.
+  - Han Jun-ho allegations: political back-and-forth.
+  - Celebrity and crime stories.
+- **Cross-check:** Korea Institute for Curriculum and Evaluation (KICE) briefing, as reported by Yonhap, KBS, MBC and Chosun. The 3.11% → 9.76% figure, KICE head Kim Moon-hee's quote "출제 의도에 부합" and the 475 vs 279 last year all match across sources. The previous KICE head resigned over last year's difficulty misjudgment, which several outlets confirm.
+- **Expression of the day:** "make or break"
+
+**Upload times and links**
+- Facebook Reels (22:01): https://www.facebook.com/reel/[가림:숫자]
+- Threads (22:01): https://www.threads.com/@[가림]/post/DgxOAoIH7ob
+  - Separate topic picked by threads-pick: Brazil now supplies 80% of imported frozen chicken. Topic tag "무역".
+- Instagram Story (~22:03): https://www.instagram.com/stories/rowanholt_official/[가림:숫자]
+- YouTube Shorts (~22:04): https://youtube.com/shorts/5JxvLJAbCd4
+  - Uploaded as private. yt-release makes it public once the thumbnail is confirmed.
+- Instagram Reels (22:08): https://www.instagram.com/reel/DgxOg3TPhdK/
+  - The carousel posts automatically 60 minutes later.
+
+**Errors**
+- On the first Instagram Reels attempt, the cloudflared tunnel failed to return a URL 3 times in a row. The retry at 22:08 succeeded, so Reels went up about 8 minutes late.
+- carousel.log had no failures and no 2207051 errors.
+
+**Insights**
+- Top: L (quote cover) at 1.34, "늘림" (increase).
+- Bottom: D (my-life question format) at 0.71, "줄임" (reduce).
+- Because it's Thursday, I added one line about this to the "지금까지 결론" (findings so far) section of `experiment_loop_prompt.md`.
+
+**Housekeeping**
+- I added 6 missing translations to `site_ko.json`: 3 English sentences left over from the morning Fed slot plus 3 from this topic.
