@@ -50,3 +50,25 @@ AI: 오늘 채울 쪽별 표현·퀴즈는 3쪽이 전부였습니다. 3쪽을 �
 - **채운 쪽:** swap-places, play-a-part, top-grade를 채웠습니다. 남은 쪽은 0개입니다. `site_build.py --push`와 `news_build.py --push`는 둘 다 끝까지 돌았지만, 빌드 출력의 ⚠ 경고가 없는지는 확인하지 못했습니다. 결과를 `grep`으로 걸렀는데 그 로그를 읽지 않았습니다. 마지막 로그의 맨 끝 몇 줄은 `us_savers_match_2027` 번역 알림이었고, 오류는 아니었습니다.
 - **점검:** 품사와 예문은 고친 게 없습니다. `pull a book`이 "퀴즈 없음"이라고 떴지만 지침대로 그대로 뒀습니다.
 - **커밋·푸시:** `8b68249a`로 커밋했습니다. 푸시 메시지에 오류는 없었습니다. HOLT NEWS 글 수와 영어 사이트 총 쪽 수는 이번에 따로 세지 않았습니다. 영어 사이트 공개 쪽은 631개입니다.
+
+=== 대화 Claude Code 세션 2c2ea92e ===
+예약 작업: [예약 작업 holt-thread-replies 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 새 스레드 댓글은 없어서 이번 실행에서는 답장을 보내지 않았습니다.
+
+=== 대화 Claude Code 세션 92a53d44 ===
+예약 작업: [예약 작업 holt-site-publish 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 12월 1~10일 수출입 잠정치 발표일(오늘 09:00)이라 Korea Trade 1차 해설을 준비하고 있습니다.
+AI: 관세청 발표(09:00)를 기다리며 자료 경로를 점검 중입니다.
+AI: As expected the pipe exited immediately; fixing the loop.
+AI: Waiting for the customs data (09:00); prep is done. I'll start pulling numbers as soon as the release lands.
+AI: Still waiting for the 09:00 customs release; the board poller will alert me when it posts.
+AI: 관세청이 09:00에 12월 1~10일 잠정치를 내면 바로 숫자를 받아 1차 해설을 쓰겠습니다. 지금은 발표를 기다리는 중입니다.
+AI: 발표가 아직 API·게시판에 안 올라왔습니다. 게시판 감시가 계속 돌고 있어 올라오면 바로 이어 갑니다.
+AI: 12월 1~10일 잠정치가 아직 관세청 API·보도자료 게시판 어디에도 없습니다. 둘 다 1분마다 확인하는 감시를 최대 15분 걸어 두었고, 올라오는 대로 이어서 쓰겠습니다.
+AI: Dec 1–10 data just landed in the API ($33.3bn exports). Pulling the full set now.
+AI: Got the numbers and a cover photo; checking the photo, then writing the article.
+AI: Writing the article file now.
+AI: Draft written and fact-check ledger passes; launching the four independent reviews (desk, English desk, value, figures) in parallel.
+AI: Pre-emptively softening two interpretive lines (Saudi/heating-fuel link, "money didn't spread") while reviews run.
+AI: 네 갈래 독립 검토(경제부 데스크·영문판 데스크·보탬·그림)가 돌고 있습니다. 결과가 오면 고칠 것을 반영하고 빌드·발행합니다.
+AI: Fact check passes. Building and pushing.
