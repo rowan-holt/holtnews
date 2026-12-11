@@ -401,3 +401,76 @@ AI: Translations look consistent. Waiting for the build to finish.
 AI: Build still running; I'll wait for its notification.
 AI: Meanwhile, updating the candidates file (remove chosen, keep others).
 AI: Waiting for the push to finish.
+AI: Pushed and report sent. Now the post-publish check on the live pages.
+AI: GitHub Pages가 아직 반영 중(404)이라, 그 사이 커밋합니다.
+AI: 발행 확인됨(영·중·일·베 4개 쪽 200). 대표 그림 확인 뒤 검수 기록·블루스카이 대기열을 넣습니다.
+AI: 플립보드에 영문판 주소를 넣습니다(지침의 Claude in Chrome 단계).
+AI: 플립보드 'URL 추가' 칸에 영문판 기사 주소를 넣는 중입니다.
+AI: 플립 성공. 탭 닫고 작업 기록을 커밋합니다.
+AI: [미국 회차] 금요일이라 미국 순수 YMYL 요일 규칙(이번에 바뀐 것, 원자료, 계산 예, 조언 없음)으로 썼습니다.
+
+- **올린 글:** "Federal scholarship tax credit 2027: 32 states opted in, a $1,700 cap and who qualifies"
+  - 영문판: https://holtnews.com/en/news/us_scholarship_tax_credit_2027.html
+  - 중국어·일본어·베트남어판도 같이 냈고, 네 쪽 모두 열리는 것을 확인했습니다.
+- **기사 내용:** 2027년 1월 1일부터 승인된 장학 단체에 내는 현금을 1인 최대 1,700달러까지 연방 소득세에서 빼 줍니다.
+  - 같은 1,700달러를 일반 기부로 공제받는 경우와 비교했습니다(24% 구간이면 줄어드는 세금 408달러).
+  - 세액보다 공제가 클 때 이월, 주 세액공제만큼 차감, 회사 매칭분 제외를 함께 넣었습니다.
+  - 참여 32개 주 명단(12월 8일 기준)과, 도시별로 4인 가족이 얼마까지 벌어도 장학금 대상인지(댈러스 363,300달러 등)도 실었습니다.
+- **검수:** 사실 확인, 경제부 데스크, 영문판 데스크, YMYL 재계산, 보탬 검토, 그림 검수를 모두 통과했습니다.
+  - 처음 쓴 계산 예에 '세금 5,000달러인데 24% 구간'이라는 모순이 있었습니다. 데스크와 YMYL 검토가 같이 잡아서 세금 20,000달러 예로 고쳤습니다.
+  - 그 밖에 미국 시민·거주자 조건, 군인·부족 가정 예외, 주 명단이 2월 15일까지 확정될 수 있다는 점을 보탰습니다.
+- **점수:** 후보 6개를 미국 검색 기준으로 매겼고, 이 주제가 29점으로 1위였습니다.
+  - 중요도 3, 실생활 연관성 5, 차별성 4, 광고단가 5, 검색수요 5, 수명 4, 반응 3입니다.
+  - 미국 자동완성에 'states', 'income limits', 'states opted in'이 떴습니다.
+  - 엔비디아 관련 두 건 등 나머지 후보는 이월했습니다.
+- **YMYL 사후 점검:** 어제 나간 YMYL 글 두 편(청년미래적금, 연준 금리·카드)은 오늘 이미 원자료로 다시 맞춰 본 기록이 있었습니다.
+- **유통:** 블루스카이와 X 문장은 22:30 대기열에 넣었고, 플립보드는 올렸습니다.
+- **HOLT ISSUE:** 영어로만 낸 글이라 건너뛰었습니다.
+
+=== 대화 Claude Code 세션 b8bc903b ===
+예약 작업: [예약 작업 holt-error-reports 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 새 제보는 없고, 받은편지함에도 새로 온 메일이 없습니다.
+
+- **오류 제보:** 최근 3일 동안 hello@holtnews.com 앞이나 '오류 제보'·'Error report' 제목으로 온 메일이 없습니다. 고친 기사도 없습니다.
+- **받은편지함:** 12건이 있는데, 전부 지난 실행에서 이미 본 메일입니다.
+  - 그대로 둔 것은 Cloudflare 청구서·도메인 등록 기록, 사람이 보낸 메일(검은망고·드림보트), 애드센스 지급 보류처럼 아직 처리할 일이 남은 메일입니다.
+  - 그 밖의 알림 메일도 지난 실행 판단대로 그대로 뒀습니다. 이번에 지운 것은 없습니다.
+
+메일함: 새로 챙길 것 없음
+정리: 휴지통 0건, 스팸 0건
+스팸함: 저녁 실행이라 확인하지 않음
+텔레그램: 보낼 것 없음
+뉴스레터: 읽음 0·단서 0·휴지통 0·구독 확인 0·취소 0
+
+=== 대화 Claude Code 세션 ac2b2d7f ===
+예약 작업: [예약 작업 holt-thread-replies 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 새 스레드 댓글이 없어서 답장을 달지 않았어요.
+
+=== 대화 Claude Code 세션 c14c4438 ===
+예약 작업: [예약 작업 holt-site-publish 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 지금은 21시 회차(오늘이 관세청 12월 1~10일 발표일이라 Korea Trade 3차 종합 해설 자리)입니다. 운임·컨테이너 자료를 보는 중입니다.
+AI: 주제는 '미국·유럽에서 한국으로 오는 배는 더 싸졌다(11월 운임 + 12월 1~10일 나라별 수출입 차)'로 정했고, 표지 사진을 찾는 중입니다.
+AI: 선정 기록을 마쳤고 이제 기사 원고를 씁니다.
+AI: 원고 파일을 쓰고 있습니다(영문판 본판, 한국어는 제목·요약만).
+AI: Now launching the separate review agents (desk, English desk, value, figure) in parallel.
+AI: 세 검토 의견(제목 '계속' 단정, 근거 없는 인과 문장, 10월 운임 수정값 등)을 반영해 영문 본문을 고칩니다.
+AI: While the re-reviews run, I'm recording the value/figure reviews and starting the zh/ja/vi drafts.
+AI: Reviews are done. Now writing the zh/ja/vi editions, then I'll build and push everything together.
+AI: The site build is running in the background; I'll check its output when it finishes.
+AI: Build is still running; waiting for the monitor.
+
+=== 대화 Claude Code 세션 2c8d5b4c ===
+예약 작업: [예약 작업 holt-growth-loop 실행 — 정해 둔 지시문으로 자동 시작]
+AI: No planned topic for today. Reading the loop prompt.
+AI: 오늘 22시 회차를 만드는 중이에요. 주제는 코스피 5.36% 급락(5,064)으로 정했고, 지금 사실을 확인하고 있어요.
+AI: 코스피 급락 원인인 'AI 데이터센터 빚 위기'와 머스크의 "이미 왔다" 발언을 인용형(L) 표지로 만들려고, 사진 출처를 확인하고 있어요.
+AI: 주제 원고를 다 썼고, 문장 검사를 하고 릴스를 만들고 있어요.
+AI: 표지를 확인하고 있어요.
+AI: 영어 해석 파일 형식을 원래대로 맞추고 있어요.
+AI: 릴스·캡션 준비를 끝냈어요. 22:00에 올릴 예정이고, 그 전에 스레드 글을 준비하고 있어요.
+AI: 22:00까지 기다렸다가 올릴게요.
+AI: 22:00 업로드를 기다리는 중이에요(백그라운드 대기).
+AI: 22:00이 되면 올릴게요.
+
+=== 대화 Claude Code 세션 c14c4438 ===
+AI: Build succeeded with no warnings and all four language pages generated. Pushing now.
