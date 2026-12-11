@@ -2275,3 +2275,4 @@
 2026-12-11  feat(holt): 사이트 뉴스 — LNG 9~11월 수입액 77%↑ 물량 2.6%↑(Korea Trade 2차 해설), 1차 해설 공식 숫자로 정정
 2026-12-11  feat(holt): HOLT ISSUE 시사상식 문제 — korea_lng_price_not_volume, korea_imports_dec10_suppliers 숫자 정정
 2026-12-11  fix(holt): 정기 검증 2026-12-11 — 3편, 정정 0 (보완 2)
+2026-12-11  feat(holt): 언어판 — ECON 101 2장 한계적으로 생각하기 zh·ja·vi, 세이버 매치 영상 설명·리비아 나라 이름 번역
