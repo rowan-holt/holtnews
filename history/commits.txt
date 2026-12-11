@@ -2271,3 +2271,4 @@
 2026-12-11  chore(gsc): 색인 요청 기록
 2026-12-11  feat(holt): HOLT ISSUE 시사상식 문제 — samsung_modexus_14b, fed_hike_card_heloc_2026
 2026-12-11  chore(holt): 인사이트 기록 12-11
+2026-12-11  content(holt): 세계 지도 나라 상세 해설 — 케냐
