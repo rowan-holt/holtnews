@@ -381,3 +381,23 @@ AI: 할 일이 남아 있지 않습니다. 빌드와 푸시는 이미 끝났습�
 === 대화 Claude Code 세션 ea9a4f70 ===
 예약 작업: [예약 작업 holt-thread-replies 실행 — 정해 둔 지시문으로 자동 시작]
 AI: 새 스레드 댓글 없음. 대기 중인 댓글 4개는 모두 유튜브 댓글이라 이번 작업에서는 손대지 않았습니다.
+
+=== 대화 Claude Code 세션 69eb4162 ===
+예약 작업: [예약 작업 holt-site-us 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Friday → 미국 순수 YMYL 요일.
+AI: 어제 나간 YMYL 글 두 편(청년 적금·연준 금리 카드)은 오늘 이미 재대조가 끝나 있었습니다. 지금 금요일 미국 YMYL 주제 후보를 고르는 중입니다.
+AI: IRS 원자료(참여 32개 주, 1,700달러 공제)를 확인했습니다. 계산 예에 필요한 '이중 혜택 금지·주 공제 차감' 조항을 원자료에서 찾는 중입니다.
+AI: 주제를 '미국 연방 장학금 세액공제(FSTC) 2027'로 정하고, 이전 미국 YMYL 글 형식을 보며 원고를 쓰기 시작합니다.
+AI: Transparent background turned black; compositing onto white.
+AI: 원고 파일을 작성합니다(표지는 IRS Rev. Proc. 2026-39 소득 기준표 실물 쪽).
+AI: 검색 수요 확인(‘federal scholarship tax credit states’, ‘income limits’ 자동완성) — 후보 점수를 기록합니다.
+AI: 기계 검사는 통과했고, 이제 서로 분리된 검토 서브에이전트 다섯(데스크·영문판 데스크·YMYL 재계산·보탬·그림 검수)을 동시에 돌립니다.
+AI: 검토가 돌아가는 동안 중국어·일본어·베트남어판 원고 형식을 확인합니다.
+AI: Waiting for the other three reviews (desk, English desk, YMYL).
+AI: 데스크 지적(예시 모순은 이미 고침, 조건 누락·면책 위치 등)을 반영하는 중입니다.
+AI: Meanwhile, recording passed review steps.
+AI: fact_check 통과. 빌드·배포합니다.
+AI: Translations look consistent. Waiting for the build to finish.
+AI: Build still running; I'll wait for its notification.
+AI: Meanwhile, updating the candidates file (remove chosen, keep others).
+AI: Waiting for the push to finish.
