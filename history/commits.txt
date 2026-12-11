@@ -2265,3 +2265,9 @@
 2026-12-11  content(holt): 07:30 회차 — 진에어 착륙 앞 조종실 몸싸움(유형 L) / site_ko 해석 9개
 2026-12-11  content(holt): HOLT ENGLISH 쪽별 표현·퀴즈 3쪽 + 점검
 2026-12-11  chore(holt): 07:30 진에어 회차 업로드 기록
+2026-12-11  feat(holt): 사이트 뉴스 — 12월 1~10일 수출입 1차 해설(한국은 미국·EU에서 덜 샀다) + 중·일·베 언어판
+2026-12-11  feat(holt): HOLT ISSUE 시사상식 문제 — korea_imports_dec10_suppliers
+2026-12-11  chore(holt): 메일함 정리 — 뉴스레터 단서 11건, 받은 메일 기록
+2026-12-11  chore(gsc): 색인 요청 기록
+2026-12-11  feat(holt): HOLT ISSUE 시사상식 문제 — samsung_modexus_14b, fed_hike_card_heloc_2026
+2026-12-11  chore(holt): 인사이트 기록 12-11
