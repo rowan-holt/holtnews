@@ -2272,3 +2272,4 @@
 2026-12-11  feat(holt): HOLT ISSUE 시사상식 문제 — samsung_modexus_14b, fed_hike_card_heloc_2026
 2026-12-11  chore(holt): 인사이트 기록 12-11
 2026-12-11  content(holt): 세계 지도 나라 상세 해설 — 케냐
+2026-12-11  feat(holt): 사이트 뉴스 — LNG 9~11월 수입액 77%↑ 물량 2.6%↑(Korea Trade 2차 해설), 1차 해설 공식 숫자로 정정
