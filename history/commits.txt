@@ -2300,3 +2300,4 @@
 2026-12-12  content(holt): 22시 회차 이재용 자녀 진로(장녀 구글·장남 UAE 파병) [유형 M 새 시도], 스레드 유가 상한
 2026-12-12  content(holt): 22시 회차 이재용 자녀 진로(장녀 구글·장남 UAE 파병) [유형 M 새 시도], 스레드 유가 상한
 2026-12-13  feat(holt): HOLT NEWS 영어판 표현 → HOLT ENGLISH — us_tariff_korea_vs_vietnam
+2026-12-13  content(holt): HOLT ENGLISH 쪽별 표현·퀴즈 3쪽 + 점검

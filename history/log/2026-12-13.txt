@@ -18,3 +18,17 @@ AI: HOLT NEWS 영어판 기사 1편(`us_tariff_korea_vs_vietnam`)에서 표현 5
 
 === 대화 Claude Code 세션 15f42407 ===
 예약 작업: [예약 작업 holt-english-site-sync 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Backslash-dot issue with the macOS sed; use Python.
+AI: HOLT ENGLISH 사이트는 공개된 637쪽을 모두 채웠고, 남은 쪽은 0개입니다.
+
+- **오늘 작업:** 쪽별 표현과 퀴즈를 3쪽(rely-on, pitch, take-effect) 채웠습니다. 품사와 예문은 고칠 게 없었습니다.
+- **⚠ 한 건:** rely-on 예문에 'on your own'이 안 쓰였다는 경고가 나와서 예문을 고쳤습니다. 고친 뒤 재빌드에서는 ⚠가 나오지 않았습니다.
+- **푸시:** 커밋과 푸시는 끝냈습니다.
+- **미확인:** `news_build.py --push`는 120초 제한에 걸려 백그라운드로 넘어갔고, 끝난 결과는 확인하지 못했습니다. 그래서 HOLT NEWS 글 수는 보고하지 못합니다.
+AI: 백그라운드로 넘어갔던 첫 빌드 명령이 끝났습니다. 그 출력에는 앞서 고친 rely-on 경고만 남아 있었습니다. `news_build.py --push`의 결과 줄은 거기서 확인하지 못했습니다. 그래서 HOLT NEWS 글 수는 여전히 모릅니다.
+
+영어 쪽 작업은 이미 푸시해서 끝났고, 이 알림으로 달라지는 건 없습니다.
+
+=== 대화 Claude Code 세션 1160d3c6 ===
+예약 작업: [예약 작업 holt-history-timeline 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 히스토리 로그는 만들어졌습니다. 이제 연표에 크레인 사진 원칙 항목을 넣습니다.
