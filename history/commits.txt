@@ -2291,3 +2291,4 @@
 2026-12-12  chore(gsc): 색인 요청 기록
 2026-12-12  feat(holt): HOLT ISSUE 시사상식 문제 — us_scholarship_tax_credit_2027, korea_trade_return_leg_dec10, korea_explained_year_end_tax
 2026-12-12  chore(insights): 12/12 인사이트 기록 — ENGLISH 거절 쪽 80개 검색 제외 반영
+2026-12-12  content(holt): 세계 지도 나라 상세 해설 — 미얀마
