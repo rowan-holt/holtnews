@@ -296,3 +296,24 @@ AI: Now the gate and the written rule.
 
 === 대화 Claude Code 세션 f5cb8c4d ===
 AI: 그래프가 깔끔해졌습니다. 고친 원고를 세 검토자에게 다시 보냅니다.
+AI: 검토가 도는 동안 세 언어판도 바뀐 본문에 맞춰 고칩니다.
+AI: 그림 검수는 통과했고, 남은 지적(하반기 비교 문구, 궐련 감소 기준 연도, 단위)을 고칩니다.
+AI: 세 검토자에게 2차 수정본을 보냈고, 그 사이 중·일어판에 같은 수정을 넣고 베트남어판을 다시 씁니다.
+AI: Now the Vietnamese edition update.
+AI: 데스크 마지막 지적(18.4% 분모 단정)을 그대로 고치고 검수 기록을 남깁니다.
+AI: 모든 관문 통과. 빌드·푸시합니다.
+AI: 빌드가 끝나기를 기다리는 동안 HOLT ISSUE 절차를 읽어 둡니다.
+AI: HOLT ISSUE 5장 문제 파일을 써 두었고, 사이트 빌드 결과를 확인합니다.
+
+=== 대화 Claude Code 세션 2efbac11 ===
+AI: 사이트 빌드·푸시가 끝났고, 실제 반영 확인 뒤 저장소 커밋과 기록만 남았어요.
+AI: 실제 사이트 반영은 확인했어요. 사이트 폴더에서 다른 빌드가 아직 도는 것처럼 보여서 그것만 마저 확인하고 있어요.
+
+=== 대화 Claude Code 세션 f5cb8c4d ===
+AI: The build and issue check are still running. I'll pick up when they finish.
+AI: Still waiting on both background jobs; the completion notification will resume work.
+AI: 빌드가 남긴 '번역 빠짐' 3건의 원인을 찾고 있습니다(자료처 이름 번역일 가능성).
+AI: Now push the site (captures full build output) and run the separate ISSUE review in parallel.
+AI: 사이트 푸시와 ISSUE 분리 검토가 동시에 돌고 있습니다. 끝나면 이어서 진행합니다.
+AI: Waiting on the push and the ISSUE re-review.
+AI: ISSUE 검토는 통과했습니다. 사이트 푸시와 ISSUE 검사 결과를 기다립니다.
