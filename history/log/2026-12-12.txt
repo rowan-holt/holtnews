@@ -409,3 +409,84 @@ AI: Now zh and vi drafts.
 AI: Build running in the background; waiting for it.
 AI: 빌드 문제 없음(번역 빠짐·발행 보류 경고 없음). 푸시합니다.
 AI: Waiting for the push to complete.
+AI: Pushed and reported. Now the post-publish check on the live pages.
+AI: 아직 배포 반영 전(404)이라 반영될 때까지 기다립니다.
+AI: 그동안 블루스카이·X 대기열에 넣을 문장을 준비합니다.
+AI: Committed and pushed. Waiting for the live page to come up for the post-publish check.
+AI: [미국 회차] 토요일이라 한국 이야기 요일로 진행했고, YMYL이 아닌 산업 분야 글을 썼습니다.
+
+- **발행한 글:** "Chinese parts in Korean cars? China supplied 54% of Korea's car parts imports this year as the US trade chief questions KORUS"
+  - 영문판: https://holtnews.com/en/news/korea_auto_parts_china_share.html
+  - 중국어·일본어·베트남어판도 같은 회차에 냈습니다(zh·ja·vi 쪽 모두 200 확인).
+  - 이 글은 영어판이 본판이라(EN_ONLY) 한국어판과 HOLT ISSUE는 내지 않았습니다.
+- **글 내용:** 미국 무역대표부 그리어 대표가 FT 기고에서 "한국 자동차 회사가 중국 부품을 세탁한다"고 했습니다.
+  - 관세청 자료로 보면 한국 자동차 부품(HS 8708) 수입에서 중국산 비중은 2019년 31%에서 올해 1~10월 54%로 올랐습니다.
+  - 한미 FTA 공제법 기준으로는 차 조정가격의 45%까지 두 나라 밖 부품을 쓸 수 있습니다. 이 두 가지를 엮어 그리어 주장이 어느 정도 크기인지 쟀습니다.
+- **선정 점수:** 24점(기준 21). 2위는 코스피 5% 급락 23점이었고, 이월 후보는 3개 더했습니다.
+- **검수:** 사실 확인은 통과했습니다.
+  - 산업부 데스크와 영문판 데스크는 처음에 보류를 냈습니다. 45%를 공제법 한정으로 밝히고, 제목을 HS 8708로 좁히고, 그리어 기고에 대한 단정을 낮춘 뒤 다시 보고 통과시켰습니다.
+  - 보탬 검토와 그림 검수는 한 번에 통과했습니다.
+  - 발행 뒤 실제 쪽에서 제목·숫자·그림·자료 칸이 맞는지, 홈과 목록에 올라왔는지 확인했습니다.
+  - 텔레그램 발행 리포트는 19:48에 나갔습니다.
+- **YMYL 사후 대조:** 12/11에 나간 두 편 모두 이상 없었습니다.
+  - us_scholarship_tax_credit_2027: IRS 참여 주가 여전히 32개이고, 1,700·3,400달러 계산도 맞습니다.
+  - korea_explained_year_end_tax: 소득세법으로 다시 계산한 결과(338.75만 원, 6.8%, 2,580달러)가 같습니다.
+- **유통:** 블루스카이·X 문장은 22:30 KST 대기열에 넣었습니다.
+  - 플립보드는 건너뛰었습니다. 예약 작업에서는 브라우저를 쓰지 않는 규칙 때문입니다.
+- **커밋:** 68b7223c, 7d1ca198 두 개를 푸시했습니다.
+
+=== 대화 Claude Code 세션 912b8416 ===
+예약 작업: [예약 작업 holt-error-reports 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Evening run, so no spam-folder check. I'm opening Gmail in Chrome to trash the 3 inbox items I've already checked.
+AI: The 3 items are selected, so I'm moving them to the trash now.
+AI: The 3 emails went to the trash. Next I'll close the tab and record them as seen.
+AI: No new error reports.
+
+**Inbox scan**
+- New this run: 2 emails, the Qiita update (a community notice) and our own weekly digest for 12/12. Last week's digest (12/5) was also still in the inbox.
+- I trashed all 3 from the Gmail screen in Chrome. They can be restored from the trash for 30 days.
+- 10 emails stay in the inbox. Earlier runs already reported them, so they are not new:
+  - The 검은망고 founding maker invitation.
+  - The TikTok app review rejection.
+  - The AdSense notice that payouts are on hold.
+  - The Cloudflare domain and invoice records.
+  - The 드림보트 email thread.
+  - The forwarded AWS email.
+  - Instagram and Facebook login and password=[가림]
+
+**Spam folder**: this was the evening run, so I didn't check it (morning runs only).
+
+**Newsletters**: read 0, leads 0, trashed 0, subscriptions confirmed 0, cancelled 0.
+
+**Inbox**: nothing new to handle.
+**Cleanup**: 3 trashed, 0 marked as spam.
+**Telegram**: nothing to send.
+
+=== 대화 Claude Code 세션 09111875 ===
+예약 작업: [예약 작업 holt-thread-replies 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 새 스레드 댓글 없음
+
+=== 대화 Claude Code 세션 e04a19cf ===
+예약 작업: [예약 작업 holt-site-publish 실행 — 정해 둔 지시문으로 자동 시작]
+AI: FOMC는 이미 12/10에 다뤘으니 그건 빼고, 21시 국제 경제 후보로 미국 은행 자본 규제 최종안(12/10)을 원자료로 확인하는 중입니다.
+AI: 미국 은행 자본 규제 최종안(연준·FDIC·OCC, 12/10)을 이번 21시 국제 경제 글로 정하고, 반대 의견과 숫자를 원자료에서 확인하고 있습니다.
+AI: 기사 형식을 확인하고 있습니다. 이어서 후보 기록 후 본문을 씁니다.
+AI: 원자료 확인을 마쳤고, 이제 기사 파일(한·영)을 씁니다.
+AI: 검수 네 갈래(데스크·영문 데스크·보탬·그림)를 따로 돌리는 동안, 작성자 기록과 언어판 준비를 합니다.
+AI: 검수 결과를 기다리는 중입니다(시작 5분째라 시간 여유 있음).
+AI: 다른 검토 세 건의 결과를 기다리고 있습니다.
+AI: 검토 결과가 오면 이어서 고치고 발행합니다.
+AI: 재검토를 기다리는 동안 중국어·일본어·베트남어판을 씁니다.
+AI: Status must be exactly "통과" in the file tuples.
+AI: 사실 확인 통과. 편집장 단계를 기록하고 빌드합니다.
+AI: Build is running; waiting for completion.
+
+=== 대화 Claude Code 세션 fbd262b1 ===
+예약 작업: [예약 작업 holt-growth-loop 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 22시 회차 주제를 고르는 중입니다. 지금 많이 찾는 뉴스부터 확인합니다.
+
+=== 대화 Claude Code 세션 e04a19cf ===
+AI: Build OK, no missing translations. Pushing.
+
+=== 대화 Claude Code 세션 fbd262b1 ===
+AI: The user hasn't heard from you in a while — say in a few words what you're doing, then continue.
