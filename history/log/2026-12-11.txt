@@ -474,3 +474,55 @@ AI: 22:00이 되면 올릴게요.
 
 === 대화 Claude Code 세션 c14c4438 ===
 AI: Build succeeded with no warnings and all four language pages generated. Pushing now.
+AI: Not live yet (deploy usually takes 1–3 minutes); waiting up to 8 minutes.
+AI: **[Korea Trade 3차 해설] 21시 회차 발행 완료**
+
+- **어떤 회차였나:** 오늘(12/11)은 관세청이 12월 1~10일 수출입 잠정치를 낸 날이라, 21시 자리를 3차 종합 해설로 썼습니다. 이미 나간 1차(수입 공급국)와 2차(LNG)와 겹치지 않게 새 내용만 넣었습니다.
+- **올린 글:** "South Korea's exports to the US hit 2.7 times imports in early December as US-to-Korea freight runs below last year"
+  - https://holtnews.com/en/news/korea_trade_return_leg_dec10.html
+  - 영어로만 냈습니다(한국어판 없음). 중국어·일본어·베트남어판은 같이 냈고, 언어마다 그 나라 항로 숫자를 앞에 두었습니다.
+- **글이 다룬 것:**
+  - 12월 1~10일 한국이 미국에 판 금액은 산 금액의 2.67배였습니다(1년 전 1.43배).
+  - 이번에 새로 나온 관세청 11월 신고 평균 운임으로, 한국에서 미국으로 가는 운임은 1년 전보다 약 95% 올랐고 미국에서 한국으로 오는 운임은 17~21% 내렸습니다.
+  - 10월에 미국에서 한국 항만에 들어온 컨테이너 가운데 30.4%가 빈 컨테이너였습니다.
+- **검수:**
+  - 기계 사실 확인은 통과했습니다.
+  - 데스크와 영문판 데스크는 처음에 보류였습니다. 지적은 제목의 "계속 싸진다" 단정, 근거 없는 인과 문장, 10월 운임이 고쳐진 값(82%가 아니라 79.7%)이었고, 고친 뒤 재검토에서 통과했습니다.
+  - 보탬·그림 검토와 그림 검수도 통과했습니다. 표지는 롱비치항 실사입니다.
+- **발행 뒤 확인:** 네 언어 쪽이 모두 열리고, 제목·숫자·대표 그림·자료 4개가 기사 파일과 같으며, 영문 홈과 뉴스 목록에도 보입니다. 텔레그램 발행 리포트도 갔습니다(21:16).
+- **HOLT ISSUE:** 영어로만 낸 글이라 규칙대로 건너뛰었습니다.
+
+=== 대화 Claude Code 세션 2c8d5b4c ===
+AI: **12/11 22시 회차를 올렸어요**
+
+- **목표 단계:** 2차 목표는 게시물당 조회수 500회·팔로워 200명이었는데, 기한 11/30을 넘겼어요. 지금 팔로워는 60명이에요. 다음 유형은 L(인용 표지)로 정해졌어요. L은 insights에서 점수 1.36·시청 7.4초로 '늘림' 판정이고, D(찬반형)는 0.71로 '줄임'이에요.
+- **주제:** 머스크 "부채 위기? 이미 왔다", AI 데이터센터 돈줄 공포에 코스피가 하루 5.36% 떨어져 5,064로 마감했어요.
+  - **고른 이유:** trends.py 많이 본 뉴스에서 '코스피'는 7곳, '급락'은 4곳(머스크 발언)이었어요. 한준호·조희대(정치), 약수역 돌진(개인 비극), 연예 소식은 기준대로 뺐어요.
+  - **상한 규칙:** 거시경제는 12/10 연준 회차가 3일 안이지만, 지수가 5% 넘게 빠진 건 헤드라인급이라 예외로 봤어요.
+  - **12/04 코스피 회차와 다른 새 사실:** 엔스케일이 데이터센터 공사를 멈췄고, 금요일 5%대 하락이 2주째 이어졌고, 12/3부터 8.2% 빠졌어요(직접 계산).
+- **확인한 곳:** 세계일보, MBC 뉴스데스크, 네이버 증권 일별 시세
+- **표지:** "빚 위기 이미 왔다" / "코스피 5% 폭락". 머스크 사진은 12/08 테슬라 회차와 같은 사진이에요. 만들 때 '제목이 주인공을 가림' 경고가 떴지만, 직접 보니 얼굴은 가리지 않아 그대로 썼어요.
+- **업로드 시각:** 22:00
+  - 인스타 릴스: https://www.instagram.com/reel/Dgzyht9NM6r/ (같은 내용 캐러셀은 23:00에 자동 게시)
+  - 페북 릴스: https://www.facebook.com/reel/[가림:숫자]
+  - 인스타 스토리: https://www.instagram.com/stories/rowanholt_official/[가림:숫자]
+  - 유튜브 쇼츠: https://youtube.com/shorts/dpSO9y_nqPM (지금은 비공개, 표지가 확인되면 자동으로 공개돼요)
+  - 스레드는 인스타와 다른 뉴스로 '중국산 열연 수입 77% 감소, 일본산 65%'를 올렸어요: https://www.threads.com/@[가림]/post/DgzyrhOn2kz
+- **기록:** collect_views에 L로 넣었고, 태그는 나라=한국이에요. HOLT ENGLISH용 영어 해석이 빠진 문장 6개를 채웠어요(아침 진에어 회차 3개 포함). 커밋 ea71a079로 푸시까지 했어요.
+- **오류:** 없어요. 업로드용 연결(cloudflared 터널)이 첫 시도에서 한 번 실패했지만, 다시 시도해서 올라갔어요.
+
+=== 대화 Claude Code 세션 b95bf54f ===
+예약 작업: [예약 작업 holt-post-2240 실행 — 정해 둔 지시문으로 자동 시작]
+AI: X 작성 화면을 열었어요. 글을 입력할게요.
+AI: Card still loading; wait more.
+AI: Circle is the character counter; card isn't showing in composer after ~20s. Posting.
+AI: Composer emptied; verifying on the profile.
+AI: The post went up with its link card. Now I'll record it, clear the queue and close the tab.
+AI: 2026-12-11 22:40 run: launchd had already posted the Bluesky item at 22:30. I posted one item to X myself (korea_explained_year_end_tax), and it shows on the profile with its link card. I wrote it to x_log and cleared the X queue. The YouTube queue was empty. There was no short folder for today, and yesterday's short was already scheduled on TikTok, so I skipped both.
+
+=== 대화 Claude Code 세션 f06a3b77 ===
+예약 작업: [예약 작업 holt-post-2240 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Post X via Chrome.
+AI: X에 글을 입력했고, 링크 카드가 뜨기를 기다리는 중입니다.
+AI: Sent, with card. Record and close.
+AI: 23:30 회차 X 글을 올렸어요(us_scholarship_tax_credit_2027, 링크 카드 포함). x_log에 적었고 대기열은 비었어요. 블루스카이는 23:30에 이미 올라가 있었고, 유튜브·틱톡은 22:40 회차에서 처리됐어요.
