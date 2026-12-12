@@ -2297,3 +2297,6 @@
 2026-12-12  feat(holt): 언어판 — ECON 101 3장 유인 zh·ja·vi, Fed 기사 영상 설명 세 언어
 2026-12-12  feat(holt): 사이트 뉴스 — 한국 자동차 부품 수입 중국산 54%, USTR '세탁' 주장과 한미 FTA 원산지 기준(미국 회차)
 2026-12-12  chore(holt): korea_auto_parts_china_share 발행 후 1차 검증 기록
+2026-12-12  content(holt): 22시 회차 이재용 자녀 진로(장녀 구글·장남 UAE 파병) [유형 M 새 시도], 스레드 유가 상한
+2026-12-12  content(holt): 22시 회차 이재용 자녀 진로(장녀 구글·장남 UAE 파병) [유형 M 새 시도], 스레드 유가 상한
+2026-12-13  feat(holt): HOLT NEWS 영어판 표현 → HOLT ENGLISH — us_tariff_korea_vs_vietnam
