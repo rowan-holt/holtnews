@@ -2285,3 +2285,9 @@
 2026-12-12  chore(holt): 만들어진 기록 연표 자동 갱신 — 0개 추가
 2026-12-12  content(holt): HOLT ENGLISH 쪽별 표현·퀴즈 3쪽 + 점검
 2026-12-12  content(holt): 07:30 회차 트럼프 '푸틴 연말연시 두 차례 휴전 동의' [유형 L], 스레드 수능 영어 1등급
+2026-12-12  feat(holt): 사이트 뉴스 — 1월 월급부터 국민연금이 더 빠져요(2027 보험료율 10%·군복무·둘째 출산 크레딧)
+2026-12-12  feat(holt): HOLT ISSUE 시사상식 문제 — korea_pension_jan2027
+2026-12-12  chore(holt): 메일함 정리 — 뉴스레터 단서 5줄, 확인한 메일 기록
+2026-12-12  chore(gsc): 색인 요청 기록
+2026-12-12  feat(holt): HOLT ISSUE 시사상식 문제 — us_scholarship_tax_credit_2027, korea_trade_return_leg_dec10, korea_explained_year_end_tax
+2026-12-12  chore(insights): 12/12 인사이트 기록 — ENGLISH 거절 쪽 80개 검색 제외 반영
