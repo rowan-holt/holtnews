@@ -2310,3 +2310,4 @@
 2026-12-13  feat(holt): 사이트 뉴스 — 미국 은행 자본 규제 최종안, 규모별 보통주 자본 요구 3.5~7.9% 감소(zh·ja·vi 포함)
 2026-12-13  feat(holt): HOLT ISSUE 시사상식 문제 — us_bank_capital_rules_2028
 2026-12-13  chore(issue): 네이버 서치어드바이저 소유확인 태그 교체
+2026-12-13  feat(holt): 사이트 뉴스 — 반도체 3배 ETF(SOXL) 음의 복리와 국내 레버리지 투자 문턱(zh·ja·vi 포함)

@@ -285,3 +285,27 @@ AI: issue.holtnews.com 첫 화면 `<head>`에 새 소유확인 태그를 넣었�
 
 - 실제 사이트에서 `content="[가림:긴문자열]"`가 나오는 걸 확인했어요(http 주소로 들어가도 같아요).
 - 예전에 들어가 있던 다른 확인 값은 새 값으로 바꿨어요. 고친 곳은 [issue_build.py:39](holt/issue_build.py:39)이고, 커밋하고 푸시까지 했어요.
+
+=== 대화 Claude Code 세션 be09e5bb ===
+사람: 사이트 글 미국인 타켓 글 비중을 좀 더 높여보자 미국 커뮤니티에서 미국인들이 관심갖는 조회수, 댓글, 좋아요 등 반응이 높은 경제금융보험법률 등 관련한 글 비중을 높여보자
+
+커뮤니티들 돌아다니면서 정보부터 찾아봐
+AI: Reddit은 curl도 막혀 있고 내장 브라우저에서도 접근이 막혀서, 다른 경로로 확인하는 중이에요.
+
+=== 대화 Claude Code 세션 a04d6cac ===
+AI: 네이버 화면 잘 봤어요. 등록은 돼 있고 수집도 11/27부터 되는데 색인이 0이고, 'title 요소 2개 이상' 68쪽이 걸려 있어서 그 원인을 찾는 중입니다.
+
+=== 대화 Claude Code 세션 db0a98e8 ===
+AI: 발행됐고 텔레그램 리포트도 나갔습니다. 실제 주소를 확인합니다.
+AI: 배포 반영 전이라 아직 404입니다. 최대 8분까지 반영을 기다립니다.
+AI: Meanwhile I'll commit the article files to the app repo.
+AI: 배포 반영 알림을 기다린 뒤 발행 후 검증을 하고 커밋하겠습니다.
+AI: Verified. Committing and pushing, then the ISSUE.
+AI: ISSUE 문제 3개에 대해 분리된 검토를 맡깁니다.
+AI: ISSUE 검토 결과를 기다리고 있습니다.
+
+=== 대화 Claude Code 세션 a04d6cac ===
+AI: 발행 작업의 빌드가 계속 돌고 있어서, 기다리지 않고 공개된 사이트에서 직접 title 중복을 확인합니다.
+
+=== 대화 Claude Code 세션 be09e5bb ===
+AI: Reddit 1년치 인기글 수집이 아직 돌고 있어요(30개 게시판, 막히지 않게 천천히). 그동안 Bogleheads 같은 다른 미국 금융 포럼도 봅니다.
