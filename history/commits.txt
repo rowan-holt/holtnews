@@ -2311,3 +2311,7 @@
 2026-12-13  feat(holt): HOLT ISSUE 시사상식 문제 — us_bank_capital_rules_2028
 2026-12-13  chore(issue): 네이버 서치어드바이저 소유확인 태그 교체
 2026-12-13  feat(holt): 사이트 뉴스 — 반도체 3배 ETF(SOXL) 음의 복리와 국내 레버리지 투자 문턱(zh·ja·vi 포함)
+2026-12-13  feat(holt): HOLT ISSUE 시사상식 문제 — us_3x_leveraged_etf_rules
+2026-12-13  fix(site): 쪽 수 줄이기 — 언어판 새 검색 공개 멈춤·미색인 언어판 쪽 noindex, ISSUE 거절 쪽 noindex, 지도 SVG title 중복 고침
+2026-12-13  docs(holt): 미국 독자 돈·법 주제 은행 — 레딧 24곳 반응 조사, 미국 회차 월~금 YMYL로 확대
+2026-12-13  feat(insights): 이름 검색 순위 확인 도구 gsc_brand.py — 사이트 전체 눌림이 풀리는지 매일 확인
