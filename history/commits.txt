@@ -2327,3 +2327,5 @@
 2026-12-13  feat(holt): 한국어 홈 제목을 '홀트뉴스(HOLT NEWS)'로 — 영문 이름 검색에도 걸리게
 2026-12-14  feat(holt): HOLT NEWS 영어판 표현 → HOLT ENGLISH — korea_china_fta_services
 2026-12-14  content(holt): HOLT ENGLISH 쪽별 표현·퀴즈 3쪽 + 점검
+2026-12-14  chore(holt): 만들어진 기록 연표 자동 갱신 — 6개 추가
+2026-12-14  content(holt): 07:30 상암 무인 자율주행택시 단일 뉴스(J) 업로드
