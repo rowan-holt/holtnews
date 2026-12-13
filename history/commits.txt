@@ -2325,3 +2325,4 @@
 2026-12-13  feat(holt): 22시 회차 — 엔비디아 칩 직접 임대 후속(칩 임대 회사 코어위브 이자 부담)
 2026-12-13  docs(holt): 같은 인물이어도 표지 사진은 최근 것과 다르게 쓰는 규칙 추가
 2026-12-13  feat(holt): 한국어 홈 제목을 '홀트뉴스(HOLT NEWS)'로 — 영문 이름 검색에도 걸리게
+2026-12-14  feat(holt): HOLT NEWS 영어판 표현 → HOLT ENGLISH — korea_china_fta_services
