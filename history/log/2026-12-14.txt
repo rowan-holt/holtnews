@@ -20,3 +20,9 @@ AI: HOLT NEWS 영어판 [한중 FTA 서비스 협정 기사](https://holtnews.co
 
 === 대화 Claude Code 세션 c221f649 ===
 예약 작업: [예약 작업 holt-english-site-sync 실행 — 정해 둔 지시문으로 자동 시작]
+
+=== 대화 Claude Code 세션 1d6e9cda ===
+예약 작업: [예약 작업 holt-history-timeline 실행 — 정해 둔 지시문으로 자동 시작]
+
+=== 대화 Claude Code 세션 c221f649 ===
+AI: 두 사이트 빌드와 푸시는 끝났고, 남은 변경 2개와 글 수를 확인한 뒤 커밋할게요.
