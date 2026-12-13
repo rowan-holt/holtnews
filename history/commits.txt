@@ -2302,3 +2302,11 @@
 2026-12-13  feat(holt): HOLT NEWS 영어판 표현 → HOLT ENGLISH — us_tariff_korea_vs_vietnam
 2026-12-13  content(holt): HOLT ENGLISH 쪽별 표현·퀴즈 3쪽 + 점검
 2026-12-13  chore(holt): 만들어진 기록 연표 자동 갱신 — 1개 추가
+2026-12-13  content(holt): 07:30 회차 엔비디아 AI 칩 판매→임대 전환 [유형 J], 스레드 코스피 AI 돈줄
+2026-12-13  chore(holt): 메일함 확인 — 뉴스레터 단서 1건
+2026-12-13  chore(gsc): 색인 요청 기록
+2026-12-13  feat(holt): HOLT ISSUE 시사상식 문제 — us_bank_capital_rules_2028, korea_auto_parts_china_share
+2026-12-13  chore(holt): 인사이트 확인 12/13 — 조치 없음, 발행 회차 멈춤 기록
+2026-12-13  feat(holt): 사이트 뉴스 — 미국 은행 자본 규제 최종안, 규모별 보통주 자본 요구 3.5~7.9% 감소(zh·ja·vi 포함)
+2026-12-13  feat(holt): HOLT ISSUE 시사상식 문제 — us_bank_capital_rules_2028
+2026-12-13  chore(issue): 네이버 서치어드바이저 소유확인 태그 교체
