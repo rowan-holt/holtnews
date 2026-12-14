@@ -2347,3 +2347,4 @@
 2026-12-14  holt: 22시 회차 법무부 K-ETA 해킹 외국인 1만2천명 정보 유출 [유형 L]
 2026-12-14  holt: 22:40 회차 X(ACA 세액공제 상환)·틱톡 은행 자본 쇼츠 예약 기록
 2026-12-15  feat(holt): HOLT NEWS 영어판 표현 → HOLT ENGLISH — korea_kbeauty_buyers
+2026-12-15  content(holt): HOLT ENGLISH 쪽별 표현·퀴즈 3쪽 + 점검

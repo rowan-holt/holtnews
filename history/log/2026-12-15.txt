@@ -21,3 +21,24 @@ AI: K뷰티 영어판 기사(korea_kbeauty_buyers) 1편을 처리해 HOLT ENGLIS
 
 === 대화 Claude Code 세션 4be506e2 ===
 예약 작업: [예약 작업 holt-english-site-sync 실행 — 정해 둔 지시문으로 자동 시작]
+
+=== 대화 Claude Code 세션 ac523b33 ===
+예약 작업: [예약 작업 holt-history-timeline 실행 — 정해 둔 지시문으로 자동 시작]
+
+=== 대화 Claude Code 세션 4be506e2 ===
+AI: Checking the leftover changes my verification rebuild left in the two site folders.
+AI: Those are only build stamps from my own verification run, so I'm restoring them and committing the data file.
+
+=== 대화 Claude Code 세션 ac523b33 ===
+AI: 새 대화(12월 14일 낮부터)를 읽으며 연표에 넣을 사건을 고르고 있어요.
+
+=== 대화 Claude Code 세션 4be506e2 ===
+AI: HOLT ENGLISH의 남은 3쪽(lead time, in effect, take it seriously)에 표현·퀴즈를 채워서 **643쪽이 모두 완료**됐어요. 남은 쪽과 얇은 하위 쪽은 0개이고, 빌드에서 항목 검수 ⚠는 없었어요.
+
+- **점검:** 품사와 예문은 고친 게 없어요.
+- **HOLT NEWS:** `news` 폴더의 HTML은 116개예요. 빌드 로그에 베트남어·중국어 영상 설명 번역이 빠졌다는 줄이 남아 있는데, 이번 작업에서는 손대지 않았어요.
+- **푸시:** 두 사이트와 앱 저장소 모두 올렸고, english.holtnews.com은 새 판이 뜨는 걸 확인했어요. holtnews.com 화면은 따로 확인하지 않았어요.
+- **정리:** 확인하려고 빌드를 한 번 더 돌리면서 생긴 버전 표시·사이트맵 변경은 되돌렸어요.
+
+=== 대화 Claude Code 세션 ac523b33 ===
+AI: 12월 14일 사건을 다 골랐고(연표 5개, 논쟁 1개), 지금 한국어·영어 항목을 써 넣고 있어요.
