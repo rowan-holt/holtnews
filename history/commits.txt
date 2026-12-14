@@ -2329,3 +2329,8 @@
 2026-12-14  content(holt): HOLT ENGLISH 쪽별 표현·퀴즈 3쪽 + 점검
 2026-12-14  chore(holt): 만들어진 기록 연표 자동 갱신 — 6개 추가
 2026-12-14  content(holt): 07:30 상암 무인 자율주행택시 단일 뉴스(J) 업로드
+2026-12-14  chore(gsc): 색인 요청 기록
+2026-12-14  HOLT NEWS Korea 롱폼 #4: 한국 옥수수 수입 5톤 중 4톤이 미국산(관세청 품목·국가별 2015~2026 재계산, 콩·밀·소고기 비교), 12/17 미 동부 18:00 예약
+2026-12-14  feat(holt): HOLT ISSUE 시사상식 문제 — korea_medical_expense_credit
+2026-12-14  fix(holt): 거절 쪽 목록 자료를 본 폴더에서도 찾기 — 자료 없는 사본 빌드가 ENGLISH 80쪽 noindex를 풀었던 문제
+2026-12-14  docs(holt): 인사이트 기록 12/14 — ENGLISH 거절 80쪽 noindex 복구, 발행 회차 승인 대기
