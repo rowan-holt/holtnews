@@ -1000,3 +1000,17 @@ AI: 계산기 쪽을 새로 구성해서 올렸어요. 폰에서 길이가 27,60
 사람: 미국 비행기 결항·지연, 환불 받는 선
 
 누가 제목을 이렇게 쓰나 다시 쓰렴
+
+=== 대화 Claude Code 세션 52c7184c ===
+사람: 돈 챙길 날이 뭐야 다시 쓰렴
+AI: I've renamed it in the code, and it's building and uploading now.
+
+- **Name:** "돈 챙길 날 2027" → **"2027 세금·신청 마감일"**. In English it's "2027 tax and filing deadlines".
+- **Page title:** "계산기와 돈 챙길 날" → **"계산기와 세금 마감일"**.
+- **Description:** "세금 신고·납부와 장려금·연금저축처럼 날짜를 넘기면 가산세를 물거나 받을 돈을 놓치는 마감일이에요. 휴대폰 달력에 넣으면 마감 3일 전에 알려 줘요."
+- **Phone calendar name:** the name shown when the dates are added to a phone calendar changes to "세금·신청 마감일" too.
+
+I'll confirm here once it's live.
+
+=== 대화 Claude Code 세션 a957a982 ===
+예약 작업: [예약 작업 holt-growth-loop 실행 — 정해 둔 지시문으로 자동 시작]
