@@ -1014,3 +1014,46 @@ I'll confirm here once it's live.
 
 === 대화 Claude Code 세션 a957a982 ===
 예약 작업: [예약 작업 holt-growth-loop 실행 — 정해 둔 지시문으로 자동 시작]
+
+=== 대화 Claude Code 세션 1d7062ab ===
+AI: 제목을 바꿔서 사이트에 올렸어요.
+
+- **전:** 미국 비행기 결항·지연, 환불 받는 선
+- **후:** **미국 항공편 결항·지연, 몇 시간부터 환불될까**
+
+독자가 가장 먼저 묻는 건 "몇 시간 늦어야 돈을 돌려받나"라서, 그 질문을 제목으로 썼어요. 답(국내선 3시간, 국제선 6시간)은 바로 아래 부제에 있어요. 길이는 22자라 홈 목록에서 한 줄에 들어가요.
+
+사이트에 올라간 최신 판에 새 제목이 들어간 것까지 확인했어요. 제목을 바꾼 기사 파일은 저장소에도 커밋하고 푸시했어요(`ce4c3770`). 영어 제목은 그대로 두었어요.
+
+확인할 때 사이트 폴더에서 파일이 수천 개 지워진 것처럼 보였어요. 다른 세션이 사이트를 다시 만드는 중이라 그렇게 보인 것이고, 올라간 판에는 문제가 없어요.
+
+=== 대화 Claude Code 세션 a957a982 ===
+AI: All set for the 22:00 slot (Ulleung ferry damage, type J). Waiting until upload time.
+AI: 22:00 회차 콘텐츠는 다 만들었어요. 주제는 울릉도 가는 큰 여객선이 부두에 묶여 있다가 부서진 사고이고, 유형은 전체 화면(J)이에요. 22:00에 올리려고 기다리는 중이에요.
+
+=== 대화 Claude Code 세션 52c7184c ===
+AI: I renamed it and it's live on the site.
+
+- **Section name:** "돈 챙길 날 2027" is now "2027 세금·신청 마감일" (English: "2027 tax and filing deadlines").
+- **Page title:** "계산기와 돈 챙길 날" is now "계산기와 세금 마감일".
+- **Description:** I rewrote it to say what happens if you miss a date: "세금 신고·납부와 장려금·연금저축처럼 날짜를 넘기면 가산세를 물거나 받을 돈을 놓치는 마감일이에요. 휴대폰 달력에 넣으면 마감 3일 전에 알려 줘요."
+- **Phone calendar name:** files added to a phone calendar now show up as "세금·신청 마감일 한국 2027".
+
+The site and the code are both committed and pushed.
+
+=== 대화 Claude Code 세션 a957a982 ===
+AI: 이미 다 끝난 일이라 이번에는 새로 한 게 없어요.
+
+- **업로드:** 22:00:10에 인스타 릴스, 페북 릴스, 스레드, 인스타 스토리, 유튜브 쇼츠에 모두 올렸어요.
+- **기록:** 조회수 기록에 등록하고, 커밋 3e9f8628을 푸시했어요.
+- **남은 자동 단계:** 인스타 캐러셀은 23:00에 자동으로 올라가요. 유튜브는 비공개로 올렸고, 표지가 확인되면 yt-release가 공개로 바꿔요.
+
+=== 대화 Claude Code 세션 6d7c6ab7 ===
+사람: 친구야, 너가 말을 쉽게 쓰려는 거 이해는 하겠는데 그러다 보니까 오히려 모호해지는 경우가 있단 말이지. 대표적인 얘기가 계산기 무슨 돈 챙길 날 이런 표현 쓰지 마렴. 그게 무슨 뜻이냐. 기사 제목들 중에서도 그런 것들이 있어요. 말을 쉽게 말을 쉽게 썼는데 오히려 무슨 말인지 모르는. 우리가 괜히 용어를 쓰는 게 아니잖아. 용어를 쓰는 건 좀 더 명확하게 바로 직관적으로 이해하기 위한 것인데 굳이 말을 풀어서 쉽게 쓰다 보니까 오히려 이해가 안 되는 그런 사태들이 발생한다. 그런 것들 점검해서 고치도록 해. 이건 모든 콘텐츠 다 마찬가지.
+AI: Add the rule to the guide files (they're the source of truth for future content across SNS and site).
+AI: Meanwhile, saving the memory.
+AI: Waiting for the four body-check results to come back.
+AI: The four body checks are still running. When they come back, I'll review the changes, then build and publish the site.
+AI: Group C is done: it fixed 6 spots across 5 files. Still waiting on the other three groups.
+AI: Group D is done too (it fixed about 25 files; I cleaned up one redundant phrase myself). Still waiting on groups A and B.
+AI: Now building and publishing the site.

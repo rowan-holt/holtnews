@@ -105,9 +105,9 @@ DTSTAMP:20261215T000000Z
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:자동차세 1기분 마감
-DESCRIPTION:2027-06-16 ~ 2027-06-30\n1월부터 6월까지 몫을 내요.
-  고지서는 납기 시작 5일 전까지 나와요\nhttps://www.wetax.
- go.kr
+DESCRIPTION:2027-06-16 ~ 2027-06-30\n1~6월분 자동차세를 내요. 
+ 고지서는 납기 시작 5일 전까지 나와요\nhttps://www.wetax.g
+ o.kr
 URL:https://www.wetax.go.kr
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -198,9 +198,10 @@ DTSTAMP:20261215T000000Z
 DTSTART;VALUE=DATE:20271130
 DTEND;VALUE=DATE:20271201
 SUMMARY:종합소득세 중간예납 마감
-DESCRIPTION:2027-11-01 ~ 2027-11-30\n상반기 몫 소득세를 미리 
- 내요. 실적이 전년 기준의 30%에 못 미치면 11월 중 직접
-  계산해 신고할 수 있어요\nhttps://www.hometax.go.kr
+DESCRIPTION:2027-11-01 ~ 2027-11-30\n직전 연도 소득세의 절반을
+  중간예납세액으로 미리 내요. 실적이 전년 기준의 30%
+ 에 못 미치면 11월 중 직접 계산해 신고할 수 있어요\nht
+ tps://www.hometax.go.kr
 URL:https://www.hometax.go.kr
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -230,8 +231,8 @@ DTSTAMP:20261215T000000Z
 DTSTART;VALUE=DATE:20271231
 DTEND;VALUE=DATE:20280101
 SUMMARY:자동차세 2기분 마감
-DESCRIPTION:2027-12-16 ~ 2027-12-31\n7월부터 12월까지 몫을 내요
- . 1월에 연납했다면 내지 않아요\nhttps://www.wetax.go.kr
+DESCRIPTION:2027-12-16 ~ 2027-12-31\n7~12월분 자동차세를 내요. 1
+ 월에 연납했다면 내지 않아요\nhttps://www.wetax.go.kr
 URL:https://www.wetax.go.kr
 BEGIN:VALARM
 ACTION:DISPLAY
