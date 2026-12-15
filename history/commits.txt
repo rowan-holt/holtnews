@@ -2369,3 +2369,5 @@
 2026-12-15  fix(holt): 쉽게 풀다 모호해진 말을 정식 용어로 — 기사 제목 31·계산기 이름 19·본문 92편·그림 5장
 2026-12-16  feat(holt): HOLT NEWS 영어판 표현 → HOLT ENGLISH — us_ai_datacenter_debt
 2026-12-16  content(holt): HOLT ENGLISH 쪽별 표현·퀴즈 3쪽 + 점검
+2026-12-16  chore(holt): 만들어진 기록 연표 자동 갱신 — 2개 추가
+2026-12-16  holt: 링크 이름표 yt_post(유튜브 게시물) 추가
