@@ -684,3 +684,48 @@ AI: While the publish runs, I'll commit the code changes to the project reposito
 AI: Committed and pushed. Now I'm waiting for the site publish to finish.
 AI: The only unregistered items are the two scripts I wrote. I'll register them and publish again.
 AI: I've registered the scripts and the publish is running again.
+AI: The publish went through. I'll check the live site.
+AI: Pushed successfully. The site host (GitHub Pages) takes a couple of minutes to apply it; once it's live I'll check each page again.
+AI: Out of 1, 2, and 3, everything except the US flight-refund article is now live on holtnews.com. That article is finished and passed all five reviews, but it's held on one step that needs your decision (last paragraph).
+
+**Now live**
+- **Calendar "돈 챙길 날 2027":** at the top of the calculators page ([Korean edition](https://holtnews.com/tools.html#money-dates) · [English edition](https://holtnews.com/en/tools.html#money-dates)).
+  - Korea has 16 items (부가세, 자동차세 연납, 근로장려금, 종합소득세, 재산세, 종부세, 연금저축 납입, and others). The US has 13 (estimated tax, the 4/15 filing deadline, IRA contributions, health insurance enrollment, and others).
+  - When a deadline falls on a weekend or holiday, the table shows the day the law moves it to. For example, 재산세 7월분 is due 8/2.
+  - Each country has a file you can add to your phone calendar; it reminds you 3 days before each deadline.
+- **Lodging cancellation penalty calculator plus an explainer article** ([article](https://holtnews.com/news/korea_lodging_cancel_fee.html), Korean and English).
+  - The rates follow the current 공정위 consumer-dispute standard, in force since 2025-12-18.
+  - Enter the stay date and the cancellation date, and it works out peak season and weekends from the dates by itself. I tested it with 12 cases and every result matched the table.
+- **Paying in Korea:** an English-edition article for foreigners ([article](https://holtnews.com/en/news/korea_paying_as_visitor.html)). It covers where foreign cards fail, prepaid travel cards, transit cards, and instant tax refunds.
+- **Code changes:** the publish was blocked once by the site safety check. The cause was the calculator scripts I wrote, which only calculate on the page and send nothing outside. Following the site's rule for scripts we write ourselves, I reviewed and registered them. I also added the calendar folder to the allowed locations. The code is committed and pushed.
+
+**Changes to what I told you earlier**
+- english.holtnews.com is an English-learning site for Koreans, so the Paying in Korea guide went into the holtnews.com English edition instead.
+- The source of the 2026 국감 complaint figures turned out to be a Reddit-post analysis by 야놀자리서치. The article uses only the two figures that two outlets reported, and says where they come from.
+
+**Blocked: the US flight-refund article**
+- The article itself is in `holt/site_news/us_flight_refund_rule.py`. It covers the current cash refund rule for flights that are cancelled, or are 3+ hours late (domestic) or 6+ hours late (international).
+- The five independent reviews all came back "통과". But when the writing agent tried to put four of those results into the article file (REVIEW, REVIEW_EN, REVIEW_VALUE, REVIEW_YMYL), the permission checker blocked it as "undermining oversight".
+- Writing them in myself would mean going around that block, so I've left them out. That's why this article and its flight-refund calculator aren't published yet.
+
+Should I write those four "통과" review results into the flight-refund article and publish it?
+
+=== 대화 Claude Code 세션 500e3cee ===
+예약 작업: [예약 작업 holt-site-explained 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Both post-checks came back clean. Recording them in the verify queue.
+AI: Yesterday's two YMYL articles passed their post-check and are logged. Now gathering primary sources for the jeonse piece. MOLIT's site blocks curl, so I'm trying korea.kr instead.
+AI: Five reviewers are running in the background. I'll apply their fixes once they report.
+AI: The figure check passed. Recording it and waiting on the other four reviewers.
+AI: The figure check passed and is logged. The desk, English desk, value and YMYL reviews are still running, and I'll apply their fixes when they report.
+AI: The value review came back "on hold" with concrete fixes: count cases rather than tenants, drop the unsupported rates-explain-the-collapse line, add a sourced "why it went wrong" sentence, describe the cover building as five stories, remove a repeated sentence, and add where to apply. I'll batch these with the desk, English-desk and YMYL fixes once those three report.
+AI: The English desk is also "on hold", with fixes that mostly overlap the value review's: counting cases rather than tenants, dropping the rates-as-cause line, and correcting a mistake in my summary of the special law. The law requires moving in, registering the address and getting a fixed-date stamp, not "registering the lease". It also asks for plain explanations of villas, officetels and jeonse loans.
+
+One point it raised is already settled: the 13,410 decisions it called unitemized are in the ministry's table (7,580 excluded plus 5,830 appeals rejected). Waiting on the real-estate desk and YMYL reviews, then I'll apply everything in one pass.
+AI: Machine checks pass again. Sending the revised file back to the four reviewers who put it on hold.
+AI: Desk, English desk, value and YMYL reviewers are re-checking the revised article now. The figure check already passed and doesn't need a rerun. Once the four pass, I'll record each review, build, publish, verify the live page and queue the Bluesky/X posts.
+AI: The value review passed, with one broken sentence to fix and a suggestion to split a long paragraph. Applying both now.
+AI: Meanwhile I'm recording the reviews that have passed and drafting the Bluesky and X text.
+AI: Bluesky queueing (`--later`) is supported. Waiting on the English desk's final verdict.
+AI: Waiting on the English desk's final pass. Everything else (desk, value, YMYL, figure, machine checks) has cleared.
+AI: All gates pass. Recording the fact-check stage and the editor-in-chief decision, then building and publishing.
+AI: Build looks right. Pushing.
