@@ -1,0 +1,258 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//HOLT NEWS//Money dates//KO
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:돈 챙길 날 한국 2027
+BEGIN:VEVENT
+UID:KR-2027-01-25-vat-final-return-for-h2-2026@holtnews.com
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:부가가치세 확정신고 (2026년 하반기) 마감
+DESCRIPTION:2027-01-01 ~ 2027-01-25\n과세기간이 끝나고 25일 안
+ 에 신고하고 세금을 내야 해요\nhttps://www.hometax.go.kr
+URL:https://www.hometax.go.kr
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:부가가치세 확정신고 (2026년 하반기)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:KR-2027-02-01-annual-car-tax-prepayment@holtnews.com
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:자동차세 연납 신청 마감
+DESCRIPTION:2027-01-16 ~ 2027-02-01\n1년 치 자동차세를 한 번에 
+ 내면 연 5% 이자율로 남은 기간만큼 빼 줘서 약 4.6% 덜 
+ 내요\nhttps://www.wetax.go.kr
+URL:https://www.wetax.go.kr
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:자동차세 연납 신청
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:KR-2027-03-15-earned-income-credit-half-year-claim-h2-@holtnews.com
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:근로장려금 반기 신청 (2026년 하반기분) 마감
+DESCRIPTION:2027-03-01 ~ 2027-03-15\n지난해 9월에 상반기분을 
+ 신청하면서 원했다면 하반기분도 신청한 것으로 봐요\
+ nhttps://www.hometax.go.kr
+URL:https://www.hometax.go.kr
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:근로장려금 반기 신청 (2026년 하반기분)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:KR-2027-05-31-korean-income-tax-return@holtnews.com
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:종합소득세 신고와 납부 마감
+DESCRIPTION:2027-05-01 ~ 2027-05-31\n과세표준이 없거나 결손이 
+ 났어도 종합소득금액이 있으면 신고해야 해요\nhttps://w
+ ww.hometax.go.kr
+URL:https://www.hometax.go.kr
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:종합소득세 신고와 납부
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:KR-2027-05-31-earned-income-and-child-tax-credit-claim@holtnews.com
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:근로장려금과 자녀장려금 신청 마감
+DESCRIPTION:2027-05-01 ~ 2027-05-31\n놓치면 6개월 안에 늦게 신
+ 청할 수 있지만 근로장려금은 계산한 금액의 95%만 받
+ 아요\nhttps://www.hometax.go.kr
+URL:https://www.hometax.go.kr
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:근로장려금과 자녀장려금 신청
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:KR-2027-06-30-income-tax-return-with-certified-review@holtnews.com
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:성실신고확인 대상 종합소득세 신고 마감
+DESCRIPTION:2027-05-01 ~ 2027-06-30\n세무사 등의 성실신고확인
+ 서를 붙이면 신고 기한이 6월 30일까지예요\nhttps://www.ho
+ metax.go.kr
+URL:https://www.hometax.go.kr
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:성실신고확인 대상 종합소득세 신고
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:KR-2027-06-30-car-tax-first-half@holtnews.com
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:자동차세 1기분 마감
+DESCRIPTION:2027-06-16 ~ 2027-06-30\n1월부터 6월까지 몫을 내요.
+  고지서는 납기 시작 5일 전까지 나와요\nhttps://www.wetax.
+ go.kr
+URL:https://www.wetax.go.kr
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:자동차세 1기분
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:KR-2027-07-26-vat-final-return-for-h1-2027@holtnews.com
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270726
+DTEND;VALUE=DATE:20270727
+SUMMARY:부가가치세 확정신고 (2027년 상반기) 마감
+DESCRIPTION:2027-07-01 ~ 2027-07-26\n상반기 과세기간이 끝나고 
+ 25일 안에 신고하고 세금을 내야 해요\nhttps://www.hometax.g
+ o.kr
+URL:https://www.hometax.go.kr
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:부가가치세 확정신고 (2027년 상반기)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:KR-2027-08-02-property-tax-july-installment@holtnews.com
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270803
+SUMMARY:재산세 (주택 절반과 건물) 마감
+DESCRIPTION:2027-07-16 ~ 2027-08-02\n주택은 1년 세액의 절반을 
+ 내요. 주택 세액이 20만 원 이하면 조례에 따라 이때 한
+ 꺼번에 낼 수 있어요\nhttps://www.wetax.go.kr
+URL:https://www.wetax.go.kr
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:재산세 (주택 절반과 건물)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:KR-2027-08-31-resident-tax-per-person@holtnews.com
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+SUMMARY:주민세 개인분 마감
+DESCRIPTION:2027-08-16 ~ 2027-08-31\n구청이나 시청에서 고지서
+ 를 보내는 세금이에요\nhttps://www.wetax.go.kr
+URL:https://www.wetax.go.kr
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:주민세 개인분
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:KR-2027-09-17-earned-income-credit-half-year-claim-h1-@holtnews.com
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270917
+DTEND;VALUE=DATE:20270918
+SUMMARY:근로장려금 반기 신청 (2027년 상반기분) 마감
+DESCRIPTION:2027-09-01 ~ 2027-09-17\n이때 신청하면 원할 경우 
+ 하반기분도 신청한 것으로 봐요\nhttps://www.hometax.go.kr
+URL:https://www.hometax.go.kr
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:근로장려금 반기 신청 (2027년 상반기분)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:KR-2027-09-30-property-tax-september-installment@holtnews.com
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:재산세 (주택 나머지 절반과 토지) 마감
+DESCRIPTION:2027-09-16 ~ 2027-09-30\n주택 세액의 나머지 절반과
+  토지분을 내요\nhttps://www.wetax.go.kr
+URL:https://www.wetax.go.kr
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:재산세 (주택 나머지 절반과 토지)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:KR-2027-11-30-income-tax-interim-prepayment@holtnews.com
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
+SUMMARY:종합소득세 중간예납 마감
+DESCRIPTION:2027-11-01 ~ 2027-11-30\n상반기 몫 소득세를 미리 
+ 내요. 실적이 전년 기준의 30%에 못 미치면 11월 중 직접
+  계산해 신고할 수 있어요\nhttps://www.hometax.go.kr
+URL:https://www.hometax.go.kr
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:종합소득세 중간예납
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:KR-2027-12-15-comprehensive-real-estate-tax@holtnews.com
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271216
+SUMMARY:종합부동산세 마감
+DESCRIPTION:2027-12-01 ~ 2027-12-15\n세무서가 고지서를 보내고\
+ , 원하면 같은 기간에 직접 신고하고 낼 수도 있어요\nh
+ ttps://www.hometax.go.kr
+URL:https://www.hometax.go.kr
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:종합부동산세
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:KR-2027-12-31-car-tax-second-half@holtnews.com
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:자동차세 2기분 마감
+DESCRIPTION:2027-12-16 ~ 2027-12-31\n7월부터 12월까지 몫을 내요
+ . 1월에 연납했다면 내지 않아요\nhttps://www.wetax.go.kr
+URL:https://www.wetax.go.kr
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:자동차세 2기분
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:KR-2027-12-31-pension-savings-and-irp-tax-credit-cutof@holtnews.com
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:연금저축과 IRP 세액공제 납입
+DESCRIPTION:그해에 넣은 돈만 그해 공제돼요. 연금저축 600
+ 만 원\, IRP와 합쳐 900만 원까지 12%(총급여 5\,500만 원 이
+ 하 근로자 등은 15%)예요\nhttps://100lifeplan.fss.or.kr
+URL:https://100lifeplan.fss.or.kr
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:연금저축과 IRP 세액공제 납입
+END:VALARM
+END:VEVENT
+END:VCALENDAR

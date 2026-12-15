@@ -1,0 +1,214 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//HOLT NEWS//Money dates//KO
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:돈 챙길 날 미국 2027
+BEGIN:VEVENT
+UID:US-2027-01-15-q4-2026-estimated-tax@holtnews.com
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:2026년 4분기 예정세 납부
+DESCRIPTION:2026년 마지막 분납이에요. 2월 1일까지 신고하
+ 고 다 내면 이 납부는 건너뛰어도 돼요\nhttps://www.irs.gov
+ /payments
+URL:https://www.irs.gov/payments
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:2026년 4분기 예정세 납부
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:US-2027-02-01-give-employees-form-w-2@holtnews.com
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:직원에게 W-2 발급
+DESCRIPTION:2026년 급여 명세(W-2)를 직원에게 줘야 해요. 직
+ 원은 이걸로 세금 신고를 해요\nhttps://www.irs.gov/forms-pubs
+ /about-form-w-2
+URL:https://www.irs.gov/forms-pubs/about-form-w-2
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:직원에게 W-2 발급
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:US-2027-02-01-form-1099-nec-to-contractors-and-irs@holtnews.com
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:프리랜서 대금 1099-NEC 제출
+DESCRIPTION:받는 사람에게 주고 IRS에도 같은 날까지 내야 
+ 해요\nhttps://www.irs.gov/forms-pubs/about-form-1099-nec
+URL:https://www.irs.gov/forms-pubs/about-form-1099-nec
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:프리랜서 대금 1099-NEC 제출
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:US-2027-02-16-renew-w-4-withholding-exemption@holtnews.com
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:원천징수 면제 W-4 다시 제출
+DESCRIPTION:새 W-4를 내야 올해도 면제가 이어져요\nhttps://w
+ ww.irs.gov/forms-pubs/about-form-w-4
+URL:https://www.irs.gov/forms-pubs/about-form-w-4
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:원천징수 면제 W-4 다시 제출
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:US-2027-04-15-2026-federal-tax-return@holtnews.com
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:2026년 소득세 신고와 납부
+DESCRIPTION:Form 4868로 10월 15일까지 신고를 미룰 수 있지만
+  벌과금과 이자를 피하려면 세금은 이날까지 내야 해
+ 요\nhttps://www.irs.gov/filing
+URL:https://www.irs.gov/filing
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:2026년 소득세 신고와 납부
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:US-2027-04-15-last-day-for-2026-ira-and-hsa-contributi@holtnews.com
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:2026년분 IRA와 HSA 납입 마감
+DESCRIPTION:2026년 몫으로 넣을 수 있는 마지막 날이에요. 
+ 신고 연장을 해도 이 날짜는 늦춰지지 않아요\nhttps://ww
+ w.irs.gov/retirement-plans/individual-retirement-arrangements-iras
+URL:https://www.irs.gov/retirement-plans/individual-retirement-arrangemen
+ ts-iras
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:2026년분 IRA와 HSA 납입 마감
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:US-2027-04-15-q1-2027-estimated-tax@holtnews.com
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:2027년 1분기 예정세 납부
+DESCRIPTION:2027년 예정세 첫 분납이에요\nhttps://www.irs.gov/pa
+ yments
+URL:https://www.irs.gov/payments
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:2027년 1분기 예정세 납부
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:US-2027-06-15-q2-2027-estimated-tax@holtnews.com
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:2027년 2분기 예정세 납부
+DESCRIPTION:2027년 예정세 두 번째 분납이에요. 해외 거주 
+ 미국인의 신고 마감도 이날이에요\nhttps://www.irs.gov/payme
+ nts
+URL:https://www.irs.gov/payments
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:2027년 2분기 예정세 납부
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:US-2027-09-15-q3-2027-estimated-tax@holtnews.com
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY:2027년 3분기 예정세 납부
+DESCRIPTION:2027년 예정세 세 번째 분납이에요\nhttps://www.irs
+ .gov/payments
+URL:https://www.irs.gov/payments
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:2027년 3분기 예정세 납부
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:US-2027-10-15-extended-2026-tax-return@holtnews.com
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271016
+SUMMARY:연장한 2026년 소득세 신고
+DESCRIPTION:연장 기한 마지막 날이에요. 남은 세금과 벌과
+ 금\, 이자도 함께 내요\nhttps://www.irs.gov/filing
+URL:https://www.irs.gov/filing
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:연장한 2026년 소득세 신고
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:US-2027-12-07-medicare-open-enrollment@holtnews.com
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20271207
+DTEND;VALUE=DATE:20271208
+SUMMARY:메디케어 연간 가입 변경 마감
+DESCRIPTION:2027-10-15 ~ 2027-12-07\n메디케어 어드밴티지나 약 
+ 보험을 바꿀 수 있고\, 12월 7일까지 접수되면 1월 1일부
+ 터 적용돼요\nhttps://www.medicare.gov/plan-compare/
+URL:https://www.medicare.gov/plan-compare/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:메디케어 연간 가입 변경
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:US-2027-12-15-marketplace-enrollment-for-jan-1-coverag@holtnews.com
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271216
+SUMMARY:ACA 건강보험 가입 (1월 1일 적용분) 마감
+DESCRIPTION:2027-11-01 ~ 2027-12-15\n12월 15일까지 가입하거나 
+ 바꿔야 1월 1일부터 보장돼요. 2028년 가입 기간은 아직 
+ 발표 전이라 현재 HealthCare.gov 기준 날짜예요\nhttps://www.
+ healthcare.gov
+URL:https://www.healthcare.gov
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:ACA 건강보험 가입 (1월 1일 적용분)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:US-2027-12-31-required-minimum-distribution@holtnews.com
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:은퇴계좌 최소 인출(RMD)
+DESCRIPTION:첫 해가 아니면 매년 12월 31일까지 꺼내야 해
+ 요. 덜 꺼내면 모자란 금액의 25%(2년 안에 고치면 10%)를
+  세금으로 내요\nhttps://www.irs.gov/retirement-plans/plan-particip
+ ant-employee/retirement-topics-required-minimum-distributions-rmds
+URL:https://www.irs.gov/retirement-plans/plan-participant-employee/retire
+ ment-topics-required-minimum-distributions-rmds
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:은퇴계좌 최소 인출(RMD)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

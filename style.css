@@ -1163,6 +1163,15 @@ a:has(> .a11y-nw),.a11y-memo{position:relative}
 .tool-g{margin-top:44px}.tool-g>h2{font-size:22px;border-top:2px solid var(--ink);padding-top:14px;margin:0 0 4px}
 .tool{scroll-margin-top:90px}.tool .calc{margin:22px 0 8px}.tool .calc h3{font-size:18px;margin:0 0 14px}.tool-a{margin:0 0 6px;font-size:14.5px;color:var(--ink2)}.tool-a a{color:inherit;text-underline-offset:3px}
 @media (max-width:640px){.tool-toc{columns:1}}
+.calc-in.c2{grid-template-columns:repeat(2,1fr)}.calc-in.c3{grid-template-columns:repeat(3,1fr)}.calc-in.c2,.calc-in.c3{align-items:end}.calc-in.c2 input[type=text],.calc-in.c2 select,.calc-in.c3 input[type=text],.calc-in.c3 select{box-sizing:border-box;height:46px}.calc-in+.calc-in{margin-top:12px}
+.calc label.off{opacity:.4}.calc .calc-ck{flex-direction:row;align-items:center;gap:8px;margin:14px 0 0;font-size:14px;color:var(--ink)}.calc .calc-ck input{width:18px;height:18px;margin:0;padding:0}
+@media (max-width:640px){.calc-in.c2,.calc-in.c3{grid-template-columns:1fr}}
+.md-c{margin:22px 0 6px}.md-c summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:8px;margin:0 0 8px}.md-c summary::-webkit-details-marker{display:none}
+.md-c summary::after{content:"+";font-size:20px;line-height:1}.md-c[open] summary::after{content:"2"}.md-c h3{font-size:18px;margin:0}
+.md-t{width:100%;border-collapse:collapse;font-size:15px;table-layout:fixed}.md-t .md-wc{width:11.5em}.md-t td{border-top:1px solid #ddd;padding:10px 8px 10px 0;vertical-align:top}
+.md-t .md-w{white-space:nowrap;font-weight:600}.md-t b{font-weight:600}.md-t b a{color:inherit;text-underline-offset:3px}.md-t span{display:block;font-size:13.5px;color:var(--ink2);margin-top:3px}
+.md-t .md-n{color:var(--gray)}.md-ics{margin:10px 0 0;font-size:14.5px}.md-ics a{color:inherit;text-underline-offset:3px}
+@media (max-width:640px){.md-t .md-wc{width:6.5em}.md-t .md-w{white-space:normal}}
 .calc{border:1px solid var(--ink);padding:20px 22px;margin:34px 0}.calc h2{font-size:18px;margin:0 0 14px}
 .calc-in{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px 18px}
 .calc label{display:flex;flex-direction:column;gap:5px;font-size:13.5px;color:var(--ink2)}

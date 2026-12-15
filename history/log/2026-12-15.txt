@@ -175,3 +175,512 @@ AI: 12/15 인사이트 회차를 마쳤어요. 오늘은 고친 게 없어요. �
 === 대화 Claude Code 세션 72d92bce ===
 예약 작업: [예약 작업 holt-thread-replies 실행 — 정해 둔 지시문으로 자동 시작]
 AI: 새 스레드 댓글이 없어서 이번에는 답장을 하나도 달지 않았습니다.
+
+=== 대화 Claude Code 세션 6a488666 ===
+예약 작업: [예약 작업 holt-us-shorts 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Now the topic format and an existing short topic file.
+AI: Article URL confirmed. Now rendering the video.
+AI: The video is 20.9 seconds, and the frames show no clipped text and no Korean mixed in. Uploading to YouTube now.
+AI: YouTube is done (scheduled for 02:00 KST, vertical thumbnail confirmed). Now scheduling on TikTok.
+
+=== 대화 Claude Code 세션 52c7184c ===
+사람: 국내외 사람들이 어떤 서비스나 제품이 필요한지 인터넷에 검색해볼래? 이런거 있음 좋겠다. 이런점이 불편하다 하는거 찾아봐바
+AI: 인터넷에서 찾아본 걸 불편이 큰 순서로 정리했어요. 다만 근거 수준이 고르지 않아요. 1번은 정부·국감 자료와 기사가 근거라 가장 믿을 만하고, 3·4번은 업체 조사가 많아 숫자는 참고만 하세요. 2번의 9,300건 분석은 개인이 블로그에 올린 집계라 세는 방법을 확인할 수 없어요.
+
+## 국내
+
+**1. 외국인 관광객: "한국은 로그인부터 막힌다"** (근거가 가장 강함)
+- 2026년 국감 자료를 보면 외국인 관광 불편은 앱 가입·본인인증 13.1%, 결제 11.5%, 앱 오류 10.4%, 길찾기 10.3% 순이에요. 불편을 말한 비율은 일본의 1.6배였어요.
+- 가입할 때 한국 휴대폰 번호를 요구하는 곳이 많아요. 해외 카드는 전통시장이나 개인 식당에서 결제가 자주 거절되고, 애플페이가 안 되는 곳도 있어요.
+- 네이버 지도가 6월에 여권 인증을 넣어 번호 없이 예약·결제가 되게 했어요. 하지만 지원 언어가 적어서 빈틈이 아직 남아 있어요.
+
+**2. 앱이 너무 많아서 피곤함**
+- "앱 켜서 옮기고, 중복 확인하고, 어디에 적었는지 찾느라 정작 일은 못 한다"는 글이 꾸준히 나와요.
+- 칫솔 교체나 머리 자를 때처럼 주기적으로 할 일을 알려 주는 앱을 바라는 오래된 글도 있어요.
+
+**3. 혼자 사는 노인과 그 가족**
+- 1인 가구는 824만으로 역대 최대예요. 늘어난 몫의 약 60%가 70세 이상이에요.
+- 혼자 사는 사람의 46%가 속마음을 나눌 상대가 적다고 답했어요.
+- 은퇴 뒤 가게를 연 혼자 사는 노인의 빚이 늘고 있어요. 장사가 안 되면 곧바로 생활고로 이어져요.
+
+## 해외
+
+**1. 구독 피로**
+- 미국 성인 40%가 구독을 유지하고 싶었는데 일시정지나 무료 요금제로 바꾸는 방법이 없어서 해지했다고 답했어요.
+- Z세대의 87%가 구독 피로를 느낀다고 했어요.
+- "I wish there was an app" 글 9,300건을 분석한 블로그 글에서는 요청의 약 7%가 구독 없이 내 기기에서만 도는, 인터넷 없이도 되는 앱이었어요.
+
+**2. AI 상담원에 대한 짜증**
+- 미국·영국·캐나다 성인의 29%가 가장 짜증 나는 고객 응대로 AI 상담을 꼽았어요. 통화 대기 바로 다음이에요.
+- 55%는 자동 상담에서 3분 안에 포기한다고 했어요.
+- 사람들이 원하는 건 "사람에게 바로 연결"이에요.
+
+**3. 부모 돌봄을 형제끼리 나누기**
+- 미국 AARP 보고서에서 돌보는 사람의 1/3이 일정·정보 조율을 어렵다고 했어요.
+- 단체 대화방은 금방 엉망이 되고, 정보가 한 형제에게만 쌓이는 게 흔한 불만이에요.
+
+**4. 작은 가게·프리랜서의 자잘한 도구**
+- 손님에게 지금 영업 상태를 보여 주는 화면, 계약서 양식, 행사 일정 관리 같은 단순한 도구 요청이 많아요.
+
+## 지금 하는 일과 가장 맞닿는 것
+
+Korea Trade나 holtnews 영어·중국어판으로 외국 독자를 이미 모으고 있잖아요. 그래서 1번이 가장 잘 이어져요. 예를 들면 "한국 번호 없이 되는 앱·가게 목록"이나 "해외 카드가 되는 곳과 안 되는 곳" 같은 영어 안내예요. 불편이 공식 숫자로 확인됐고, 네이버가 막 손대기 시작한 분야라 경쟁도 아직 적어요.
+
+물어보신 거라 조사만 했고, 만들지는 않았어요.
+
+Sources:
+- [머니투데이: 외국인 결제 멘붕](https://www.mt.co.kr/living/2026/05/24/[가림:숫자])
+- [스트레이트뉴스: 2026 국감 외국인 관광 불편](https://www.straightnews.co.kr/news/articleView.html?idxno=313888)
+- [네이트뉴스: 한국 여행은 로그인부터 막힌다](https://news.nate.com/view/20261025n[가림:번호])
+- [디지털 인사이트: 네이버 여권 인증](https://ditoday.com/%EB%84%A4%EC%9D%B4%EB%B2%84-%EC%99%B8%EA%B5%AD%EC%9D%B8-%EC%97%AC%EA%B6%8C-%EC%9D%B8%EC%A6%9D%EC%9C%BC%EB%A1%9C-%ED%95%9C%EA%B5%AD-%EC%97%AC%ED%96%89-%ED%8E%B8%EC%9D%98%EC%84%B1/)
+- [블라인드: 이런 앱 있으면 좋겠다](https://www.teamblind.com/kr/post/%EC%9D%B4%EB%9F%B0-%EC%95%B1app-%EC%9E%88%EC%9C%BC%EB%A9%B4-%EC%A2%8B%EA%B2%A0%EB%8B%A4-%EC%83%9D%EA%B0%81%ED%95%B4%EB%B3%B8%EC%A0%81-%EC%9E%88%EB%8A%94-%EC%82%AC%EB%9E%8C-JuxXyWRj)
+- [클리앙: 이런 앱이 있었으면](https://www.clien.net/service/board/cm_iphonien/5559554)
+- [이코노믹포스트: 1인 가구 824만](https://www.economicpost.co.kr/186629)
+- [연합뉴스: 1인 가구 46% 속마음 나눌 상대 적어](https://yonhapnews.info/2026/09/22/1%EC%9D%B8-%EA%B0%80%EA%B5%AC-46-%EC%86%8D%EB%A7%88%EC%9D%8C-%EB%82%98%EB%88%8C-%EC%83%81%EB%8C%80-%EC%A0%81%EC%96%B4%EB%8B%A4%EC%9D%B8%EA%B0%80%EA%B5%AC%EB%B3%B4%EB%8B%A4-18p%E2%86%91/)
+- [1코노미뉴스: 고령 1인 가구 빚](https://www.1conomynews.co.kr/news/articleView.html?idxno=49068)
+- [Medium: 9,300 I wish there was an app 분석](https://medium.com/write-a-catalyst/[가림:긴문자열])
+- [kurl.top: 같은 분석 요약](https://kurl.top/en/posts/micro-saas-reddit-9300-analysis/)
+- [Readless: 구독 피로 통계](https://www.readless.app/blog/[가림:긴문자열])
+- [Forbes: AI 상담 짜증](https://www.forbes.com/councils/forbesbusinesscouncil/2026/02/19/[가림:긴문자열]/)
+- [Parloa Consumer Patience Index](https://go.parloa.com/consumer-patience-index)
+- [AARP Caregiving in the U.S.](https://www.caregivingintheus.org/wp-content/uploads/2026/03/caregiving-in-us-2025.doi_.10.26419-2fppi.[가림:번호].001.pdf)
+- [PMC: CareMobi 평가](https://pmc.ncbi.nlm.nih.gov/articles/PMC13613198)
+사람: 그러한 제품이나 서비스들이 현재 있는건지 파악해볼래
+AI: 대부분 이미 나와 있어요. 다만 분야마다 빈틈이 남은 곳이 달라요.
+
+## 외국인 한국 여행: 꽤 붐비는 분야
+
+**이미 있는 것**
+- **번호 없이 쓰는 앱**
+  - 택시·교통: 카카오 T는 이메일이나 해외 번호로 가입해 탈 수 있어요. 외국인 전용 택시 앱 K-RIDE는 해외 카드로 결제돼요.
+  - 한 앱에서 다 하기: LACHA는 택시·KTX·고속버스·공항철도 예약을 한국 계정 없이 한 앱에서 한다고 내세워요.
+  - 식당: 캐치테이블 글로벌은 구글·애플로 가입하고 해외 카드로 결제해요. 네이버 지도는 6월부터 여권 인증으로 예약·결제가 돼요.
+  - 배달: SHUTTLE이 외국인 전용이에요.
+- **결제**
+  - 와우패스는 환전·결제·교통 선불카드예요. 2025년에 197만 명이 썼어요.
+  - 그 밖에 네이버페이 Npay 커넥트, 신한 Trip.PASS, BC카드 여권 연동 결제가 있어요. 업계에서는 연 30조 원 시장으로 보고 경쟁이 붙었어요.
+- **"번호 없이 되는 서비스 목록" 같은 안내 글**: LACHA, KOncierge, Korea Sorted 같은 곳에 이미 많이 있어요.
+
+**남은 빈틈**
+- 전통시장이나 개인 식당에서 해외 카드가 실제로 되는지 가게별로 알려 주는 정보는 못 찾았어요. 큰 회사들은 결제 수단을 만들 뿐, "이 가게에서 되나"를 확인해 주지는 않아요.
+- 그래서 앞에서 제안한 영어 안내는 일반 목록으로는 늦었어요. 가게 단위 확인 정보로 좁혀야 의미가 있어요.
+
+## 구독 관리: 이미 가득함
+
+- Rocket Money는 대신 해지까지 해 줘요. Hiatus, Treasury, ReSubs 같은 비슷한 앱도 많아요.
+- 은행 연동 없이 직접 적는 앱(Bobby, Subby)도 이미 있어요.
+- 다만 이 앱들은 거의 미국 은행 기준이에요. 한국 구독(쿠팡, 넷플릭스, 통신사 부가서비스 등)을 대신 찾아 주고 해지까지 해 주는 앱은 이번 검색에서는 못 찾았어요. 따로 확인이 더 필요해요.
+
+## AI 상담원 피하기: 큰 회사가 들어옴
+
+- GetHuman.com은 회사별로 사람에게 바로 가는 번호 누르는 순서를 정리해 둬요.
+- 픽셀폰은 Gemini가 대신 ARS 메뉴를 넘기고 대기해 준다고 해요. 이 기능은 독립적으로 확인되지 않았어요.
+- 구글 같은 휴대폰 회사가 직접 들어오는 분야라 작게 끼어들기 어려워요.
+
+## 혼자 사는 노인 안부 확인: 한국에도 여러 개
+
+- NHN 와플랫 AI 생활지원사: 24시간 움직임이 없으면 알림과 확인 전화를 하고, 48시간 넘으면 보안업체가 출동해요. 38개 지자체가 쓰고 있어요.
+- 서울 중랑구: AI가 전화로 안부를 물어요.
+- '오늘어때?': 대구의 60대 개발자가 만든 앱이에요. 부모와 자녀가 함께 쓰고, 보호자 최대 10명에게 알림이 가요.
+- 대부분 지자체에 파는 방식이에요. 형제끼리 부모님 병원 일정과 약을 나눠 맡는 한국어 공유 앱은 이번 검색에서 확인하지 못했어요. 미국에는 Caring Village, CircleCare 같은 앱이 있어요.
+
+## 주기적으로 할 일 알림: 있지만 작음
+
+- 칫솔 교체 알림처럼 한 가지만 하는 앱(Toothbrush Tracker 등)은 있어요. 다만 영어 앱이에요.
+- "칫솔·필터·머리 자르기·이불 빨래"를 한 번에 알려 주는 한국어 생활 주기 앱은 이번 검색에서 못 찾았어요. 그래도 휴대폰 캘린더의 반복 일정으로 대신할 수 있어서 돈을 내고 쓸 수요는 약해 보여요.
+
+## 정리
+
+| 분야 | 이미 있나 | 남은 틈 |
+|---|---|---|
+| 외국인 여행 앱·결제 | 많음, 큰 회사들이 경쟁 중 | 가게별로 해외 카드 되는지 확인 정보 |
+| 구독 관리 | 많음(미국) | 한국 구독 전용 앱은 못 찾음 |
+| 사람 상담원 연결 | 있음, 구글도 들어옴 | 거의 없음 |
+| 노인 안부 확인 | 한국에도 여러 개 | 형제끼리 부모님 돌봄 나누는 앱은 못 찾음 |
+| 생활 주기 알림 | 단일 기능 앱만 | 수요가 약함 |
+
+빈틈이 비교적 뚜렷한 곳은 세 가지예요. 형제끼리 부모님 돌봄을 나누는 한국어 앱, 한국 구독 전용 관리, 외국인용 가게별 결제 확인 정보예요. 다만 이번 조사는 검색 결과만 본 거라, 앱스토어를 직접 다 뒤진 건 아니에요.
+
+Sources:
+- [LACHA: 한국 번호 없이 쓰는 서비스](https://lacha.co.kr/korea-guide/en/[가림:긴문자열]/)
+- [LACHA: 카카오 T 외국인 가이드](https://lacha.co.kr/korea-guide/en/kakao-t-foreigner-guide/)
+- [KOncierge: 번호 없이 식당 예약](https://koncierge.kr/en/community/blog/[가림:긴문자열])
+- [Korea Sorted: 외국인 배달 앱](https://koreasorted.com/food-delivery-korea-foreigners/)
+- [이코노미스트: 외국인 결제 30조 시장](https://economist.co.kr/article/view/ecn202604010061)
+- [CB Insights: 오렌지스퀘어](https://www.cbinsights.com/company/orange-square)
+- [WalletHub: 구독 관리 앱](https://wallethub.com/best-subscription-manager-apps)
+- [Treasury: Rocket Money 대안](https://treasury.sh/alternatives/rocket-money)
+- [ReSubs: Rocket Money 대안](https://resubs.app/resources/best-rocket-money-alternatives)
+- [Komando: 사람 상담원 연결](https://www.komando.com/tips/[가림:긴문자열]/)
+- [ConsumerPro: ARS 넘기기](https://consumerpro.net/reviews/[가림:긴문자열]/)
+- [매일신문: 오늘어때?](https://www.imaeil.com/page/view/[가림:숫자])
+- [아주경제: NHN 와플랫 AI 돌봄](https://www.ajunews.com/view/[가림:숫자])
+- [경향신문: 중랑구 AI 안부 전화](https://www.khan.co.kr/article/[가림:숫자])
+- [CircleCare: 부모 돌봄 앱](https://circlecare.app/blog/[가림:긴문자열]/)
+- [Caring Village: 돌봄 앱](https://caringvillage.com/blog/caregiver-tech/[가림:긴문자열]/)
+- [Toothbrush Tracker](https://apps.apple.com/us/app/toothbrush-tracker/id1523695388)
+사람: 내가 지금하는 프로젝트와 무관한 질문이야.광범위한 영역에서 찾아봐
+AI: 분야를 넓혀서 다시 찾아봤어요. 보는 순서는 "사람들이 불편해하는 것 → 이미 나와 있는 것 → 남은 빈틈"이에요. 숫자는 업체가 직접 낸 조사가 많아서 방향만 보는 게 좋아요.
+
+## 해외
+
+**1. 병원비·진료 대기 (미국)**
+- **불편:** 3명 중 1명이 가격 때문에 진료를 미뤘어요. 94%가 "의료가 너무 복잡하다"고 답했어요. 노인의 35%가 예약 지연을 겪었고, 그중 59%는 4주 넘게 기다렸어요.
+- **이미 있는 것:** 청구서를 사진으로 찍으면 오류를 찾고 이의 제기 편지를 써 주는 앱이 많아요(IQBill, MedAdvocate, FairMedBill). Claimable은 1년 만에 환자 몫으로 약 2천만 달러를 돌려받았다고 밝혔어요.
+- **빈틈:** 병원 가는 길, 주차, 서류 작성처럼 진료 전에 겪는 번거로움은 아직 덜 다뤄졌어요.
+
+**2. 반려동물 병원비**
+- **불편:** 46%가 비용 때문에 진료를 미루거나 건너뛰었어요. 92%는 기본 진료비를 실제보다 낮게 알고 있어요. 미국 동물병원 중 홈페이지에 가격을 올린 곳은 1.9%뿐이에요.
+- **이미 있는 것:** 영국은 가격 공개가 법으로 정해져 있어서 비교 사이트가 있어요(VetHelpDirect 1,600곳 이상). 미국도 비교 서비스가 이제 막 나오기 시작했어요.
+- **빈틈:** 미국·한국에는 동물병원 가격 비교가 사실상 없어요.
+
+**3. 아이 키우는 집의 일정 관리**
+- **불편:** 시간 관리가 가장 큰 어려움이라는 답이 57%예요. 한 사람(주로 엄마)이 모든 일정을 머릿속에 들고 다녀요. 격주 등교처럼 불규칙한 일정은 보통 캘린더 앱으로 다루기 어려워요.
+- **이미 있는 것:** 이혼 가정용 공동 양육 앱은 넘칠 만큼 많아요(OurFamilyWizard, KidCal 등 10개 이상).
+- **빈틈:** 평범한 가정의 "일정 짐"을 덜어 주는 쪽은 상대적으로 비어 있어요. 엄마들의 11%만 할 일 앱을 쓰고, 손이 덜 가는 것을 원한다는 답이 많았어요. 다만 이 조사는 93명 규모예요.
+
+**4. 세입자**
+- **불편:** 수리 문제가 가장 큰 스트레스예요. 수리 자체보다 늦어지는 이유를 모르고 계속 독촉해야 하는 과정이 더 문제예요. 보증금 돌려받기도 큰 불만이에요.
+- **이미 있는 것:** RentCheck는 입주 사진에 날짜를 찍어 보증금 다툼을 줄여요. Zently는 채팅으로 수리를 요청하는 도구예요.
+- **빈틈:** 모두 집주인 쪽에서 쓰는 도구예요. 세입자 편에서 기록을 남기고 대응을 돕는 도구는 약해요.
+
+**5. 작은 가게 주인**
+- **불편:** AI 도구를 평균 5개씩 따로 구독하는 게 1위 불만이에요. 그다음은 손님 모으기, 고르지 않은 현금 흐름이에요.
+- **빈틈:** 도구가 너무 많다는 게 문제라서, 해결책은 "도구를 줄여 주는 것"이 돼야 해요.
+
+**6. 그 밖의 공통 흐름**
+- 구독 피로, AI 상담원에 대한 짜증이 있어요(앞에서 정리한 대로예요).
+- 건강 분야에서는 수면, 정신 건강, 소음 속에서 말 알아듣기가 채워지지 않은 수요로 나와요. 소음 속 대화는 에어팟 프로 보청기 기능이 이미 들어왔어요. 그래서 이 영역은 큰 회사 몫이에요.
+
+## 국내
+
+**1. 중고거래 사기**
+- **불편:** 직거래 사기 피해가 한 해 8,741억 원으로 3배 넘게 늘었어요. 가짜 안전결제 링크 수법이 가장 흔해요. 문제가 생기면 플랫폼은 당사자끼리 해결하라고 해요.
+- **이미 있는 것:** 번개장터·중고나라는 안전결제를 의무로 했어요. 더치트에서 계좌를 조회할 수 있어요. 정부도 가이드라인을 만들고 있어요.
+- **빈틈:** 당근은 안전결제를 의무로 하지 않아요. 그래서 대면 직거래의 안전을 지키는 장치가 남은 빈틈이에요.
+
+**2. 온라인 숙박 예약 피해**
+- **불편:** 피해구제 신청의 65%가 취소 위약금 다툼이에요. 아고다가 37.8%로 가장 많아요. 소비자원 신청은 한 해 7만 건에 이를 것으로 보이고, 처리 대기는 평균 31일이에요.
+- **빈틈:** 피해구제 대기가 길어지면서 혼자서 분쟁을 해결하도록 돕는 도구가 비어 있어요. 증거를 모으고, 문서를 쓰고, 카드사에 결제 취소를 요청하는 일이에요.
+
+**3. 소아과 예약**
+- **불편:** 똑닥 유료화 이후 "앱으로만 받는 병원"이 진료 거부 논란이 됐어요. 다만 찾은 기사는 2023년 것이고, 2026년 현재 상황은 확인하지 못했어요.
+
+**4. 반려동물**
+- **흐름:** 집으로 찾아오는 미용이 허용될 예정이에요. 명절·여행 때 맡기는 수요도 늘고 있어요.
+- **빈틈:** 한국도 동물병원 진료비 비교는 사실상 없어요.
+
+**5. 혼자 사는 노인·외국인 관광객:** 앞에서 정리한 대로예요.
+
+## 빈틈이 비교적 뚜렷한 곳
+
+| 분야 | 이유 |
+|---|---|
+| 동물병원 가격 비교(한국·미국) | 영국에만 있고, 다른 곳은 정보 자체가 없음 |
+| 혼자서 하는 소비자 분쟁 도우미(한국) | 피해구제 7만 건, 대기 31일 |
+| 세입자 편 수리·보증금 기록 도구 | 기존 도구는 모두 집주인용 |
+| 평범한 가정의 일정 짐 덜기 | 이혼 가정용만 넘치고 일반 가정용은 약함 |
+| 대면 직거래 안전장치 | 당근은 안전결제 의무가 아님 |
+
+반대로 구독 관리, AI 상담원 피하기, 소음 속 청력, 외국인 결제는 이미 붐비거나 큰 회사가 들어온 분야예요.
+
+이번에도 검색 결과로만 본 거예요. 각 빈틈에 경쟁 서비스가 정말 없는지는 앱스토어와 업계 기사를 따로 더 찾아봐야 확실해요.
+
+Sources:
+- [McKinsey 웰니스 조사(NutraIngredients)](https://www.nutraingredients.com/Article/2026/11/10/[가림:긴문자열]/)
+- [HearingTracker 2026 조사](https://www.hearingtracker.com/pro-news/[가림:긴문자열])
+- [SBE Council: 소상공인 AI 도구](https://topnotchaitools.com/[가림:긴문자열]/)
+- [Inolab: 소상공인 문제 2026](https://inolab.id/en/articles/small-business-problems-2026)
+- [New America 2026 부모 조사](https://www.newamerica.org/insights/2026-national-parent-survey/)
+- [Domistiq: 가족 일정 앱 불만 분석](https://domistiq.com/blog/2026/05/16/[가림:긴문자열])
+- [KidCal](https://apps.apple.com/us/app/-/id1450930204)
+- [OurFamilyWizard](https://apps.apple.com/us/app/id497405393)
+- [Buildium 2026 세입자 보고서](https://www.buildium.com/resource/2026-renters-report/)
+- [WRIF: 디트로이트 보증금](https://wrif.com/2026/10/29/[가림:긴문자열]/)
+- [TechCrunch: Zently](https://techcrunch.com/?p=1467996)
+- [Managed Healthcare Executive: 의료 접근성](https://www.managedhealthcareexecutive.com/view/[가림:긴문자열])
+- [TechTarget: 예약·청구 복잡](https://www.techtarget.com/patientengagement/news/366642762/[가림:긴문자열])
+- [노인 진료 대기 조사](https://healthtechnologynet.com/2026/11/30/[가림:긴문자열]/)
+- [GoZio 환자 기대 조사](https://www.goziohealth.com/patient-research-2026)
+- [IQBill](https://apps.apple.com/us/app/-/id6757212060)
+- [FairMedBill](https://www.pr.com/press-release/961336)
+- [The Star: 챗봇으로 병원비 다투기](https://www.thestar.com.my/tech/tech-news/2026/04/09/[가림:긴문자열])
+- [Money.com: 동물병원비](https://money.com/[가림:긴문자열]/)
+- [MyVetCandy: 진료 미루는 이유](https://www.myvetcandy.com/news/2026/7/13/[가림:긴문자열])
+- [Vet Times: 영국 동물병원 가격 비교](https://www.vettimes.com/news/business/digital/[가림:긴문자열])
+- [VetHelpDirect 가격 비교](https://vethelpdirect.com/?p=38399)
+- [HearingTracker: 에어팟 프로 3 보청기](https://www.hearingtracker.com/hearing-aids/[가림:긴문자열])
+- [데일리안: 중고거래 피해구제](https://www.dailian.co.kr/news/view/1694715/2026-%EA%B5%AD%EA%B0%90-%EC%A4%91%EA%B3%A0%EA%B1%B0%EB%9E%98-%ED%94%BC%ED%95%B4%EA%B5%AC%EC%A0%9C-3%EB%85%84-2026)
+- [네이트뉴스: 1조원대 중고거래 사기](https://news.nate.com/view/20260407n[가림:번호])
+- [전자신문: 중고거래 가이드라인](https://www.etnews.com/[가림:숫자])
+- [더퍼블릭: 아고다 피해구제 1위](https://www.thepublic.kr/news/articleView.html?idxno=323897)
+- [스트레이트뉴스: 피해구제 대기](https://www.straightnews.co.kr/news/articleView.html?idxno=312018)
+- [스트레이트뉴스: 알리 피해구제](https://www.straightnews.co.kr/news/articleView.html?idxno=312709)
+- [뉴시스: 똑닥 오픈런](https://mobile.newsis.com/view.html?ar_id=NISX20231205_0002546750)
+- [이투데이: 똑닥 진료거부](https://www.etoday.co.kr/news/view/2310811)
+- [서플: 가정방문 미용](https://supple.kr/news/cmxky7h52jqtxvrxh3im3ygce)
+- [서플: 펫 돌봄 수요](https://supple.kr/news/cmuer174f000xhw2gcucdy49l)
+사람: 커뮤니티를 돌면서 찾아바바 조사나 뉴스같은거 외에
+AI: 이번에는 조사나 뉴스는 빼고, 사람들이 직접 올린 글만 모았어요. 레딧은 이 환경에서 막혀 있어서(검색·접속 모두 거부) 못 봤어요. 해외는 해커뉴스 댓글과 Quora·Product Hunt, 국내는 클리앙·블라인드·82쿡·인스티즈·스레드 글을 봤어요.
+
+## 해외 (해커뉴스 "있었으면 하는 것" 글, 2025~2026)
+
+**돈을 내겠다는 말까지 나온 것**
+- **해외 사는 미국인의 세금 신고:** 미국 투자 소득을 사는 나라와 미국 양쪽에 신고해야 해요. 한 사람은 "TurboTax 수준이면 1년에 1~2천 달러 내겠다"고 했고, 두 글에 같은 내용이 올라왔어요.
+- **AI로 만든 글·영상 걸러내기:** 비슷한 글이 여러 개였어요. "유튜브 추천 절반이 AI 쓰레기, 걸러 주면 프리미엄보다 더 내겠다", "AI 글과 가짜 리뷰를 걸러 주는 확장 프로그램", "AI 상담원이 나한테 말 거는 걸 막는 도구라면 돈 내겠다" 같은 글이에요.
+- **배송비까지 합친 최저가 찾기:** 같은 물건을 배송비 포함 총액으로 비교해 주면 돈을 내겠다는 글이에요.
+- **대신 협상해 주는 서비스:** 통신·전기 요금 같은 계약을 대신 협상하고 챙겨 주면 돈을 내겠다는 글이에요.
+- **구독 말고 한 번 사는 앱, 개인정보를 덜 주는 결제:** "구독이면 안 산다", "전화번호 인증 없으면 유튜브 프리미엄 내겠다" 같은 글이에요.
+
+**생활 속 불편**
+- **상황에 맞춰 알려 주는 집안일 알림:** "비 예보 → 홈통 확인", "내일 가족 온다 → 청소", "어제 빨래했으니 오늘은 건너뛰기"처럼 정해진 시간이 아니라 날씨·일정에 따라 알려 주는 것이에요.
+- **집 물건 위치 기록:** 상자에 NFC 태그를 붙여 두고, 물건을 찍으면 "이 상자 안에 있음"으로 기록되는 것이에요.
+- **자전거 길 지도:** 자전거 타는 사람들이 위키처럼 직접 고칠 수 있는 지도예요. "이 구간은 죽음의 길"이라고 표시할 수 있어야 한다는 거예요.
+- **잡음 메일을 거르는 중요 메일 주소:** 해킹 알림처럼 꼭 봐야 할 메일만 받는 전용 주소예요.
+- **빚 갚는 순서를 보여 주는 화면:** 빚을 겁나지 않게 정리해서 보여 주는 것이에요.
+- **사진 찍으면 할 일이 되는 목록:** 요리책을 찍으면 재료가 장보기 목록에 들어가는 식이에요.
+- **휴대폰 덜 보게 하는 앱:** "많이 있지만 나한테는 안 통한다"는 글이에요.
+- **빨래 개는 로봇, 마당 잡초 뽑는 로봇**
+
+## 국내 (클리앙·블라인드·82쿡·스레드)
+
+- **주기적으로 할 일 알림:** 머리 자르기, 칫솔 바꾸기, 이불 빨기를 알려 주는 것이에요. 블라인드에 올라왔고, 해커뉴스의 집안일 알림과 같은 이야기예요.
+- **여러 앱 오가며 옮기는 피로:** "앱 켜서 옮기고, 중복 확인하고, 어디 적었는지 찾느라 정작 일은 안 함"이라는 글이에요(스레드).
+- **도서관 통합 검색:** 동네 도서관을 따로따로 검색해야 해서 직접 만들었다는 글이에요. 댓글에는 회원증 있는 도서관만 모아 보고 싶다는 바람도 있었어요(클리앙).
+- **노인·장애인에게 어려운 앱:** 배달 앱 음성 안내가 메뉴를 제대로 읽어 주지 않아 시각장애인이 쓸 수 없다는 글이에요. "노년층에게 스마트폰은 계륵"이라는 글도 있었어요(클리앙).
+- **국내 사이트 보안문자:** 쓰는 사람은 불편한데 봇은 못 막는다는 글이에요.
+- **물건 자체의 불편(82쿡):** 샴푸가 통 바닥까지 안 나오는 것, 빨래 개는 기계, 칫솔·치실·워터픽을 다 써도 남는 치석 같은 이야기예요.
+- **아빠가 들어갈 육아 커뮤니티가 없음:** 맘카페는 대부분 여성만 가입할 수 있어요.
+- **직접 만들어 올린 것:** 지하철 빈자리 공유 앱, 사진을 장소별로 모으는 일기 앱, 걸어갈 수 있는 식당을 무작위로 골라 주는 웹 등 불편을 겪은 사람이 직접 만든 사례가 꽤 보였어요.
+
+## 겹쳐서 여러 번 나온 것
+
+1. **AI가 만든 글·영상 걸러내기:** 해외에서 가장 강하고, 돈을 내겠다는 말도 함께 나와요.
+2. **상황에 맞춰 알려 주는 집안일·생활 주기 알림:** 국내외 모두에서 나와요.
+3. **구독 거부감:** 한 번 사는 앱, 개인정보를 덜 받는 앱을 원해요.
+4. **여러 앱·사이트를 한곳에 모아 주기:** 도서관, 메모, 최저가 같은 것들이에요.
+
+## 한계
+
+- 국내 커뮤니티 글은 검색에 걸린 게 대부분 몇 년 된 글이에요. 최근 글은 스레드 쪽에서만 조금 나왔어요.
+- 더쿠·82쿡 같은 곳은 검색으로 잘 안 걸려서, 사이트 안에서 직접 뒤져야 더 나올 거예요. 원하시면 브라우저로 직접 들어가서 최근 글을 더 모아 볼게요.
+
+Sources:
+- [Ask HN: What do you wish existed? (2025-10)](https://news.ycombinator.com/item?id=45500937)
+- [Ask HN: What could I build to make your life a little easier?](https://news.ycombinator.com/item?id=44618822)
+- [Ask HN: What software product do you wish existed](https://news.ycombinator.com/item?id=42599446)
+- [Is there anything you wish existed? (2026-07)](https://news.ycombinator.com/item?id=49068565)
+- [Ask HN: What is some software that you wish existed? (2026-08)](https://news.ycombinator.com/item?id=49259602)
+- [Ask HN: What apps or services do you wish existed (AI age)](https://news.ycombinator.com/item?id=50428804)
+- [Product Hunt: App Wish List](https://www.producthunt.com/p/general/[가림:긴문자열])
+- [Quora: What app do you want that doesn't exist](https://www.quora.com/[가림:긴문자열])
+- [블라인드: 이런 앱 있으면 좋겠다](https://www.teamblind.com/kr/post/%EC%9D%B4%EB%9F%B0-%EC%95%B1app-%EC%9E%88%EC%9C%BC%EB%A9%B4-%EC%A2%8B%EA%B2%A0%EB%8B%A4-%EC%83%9D%EA%B0%81%ED%95%B4%EB%B3%B8%EC%A0%81-%EC%9E%88%EB%8A%94-%EC%82%AC%EB%9E%8C-JuxXyWRj)
+- [클리앙: 도서관 검색 불편해서 개발한 썰](https://www.clien.net/service/board/park/18787101)
+- [클리앙: 배민, 장애인·고령자가 쓰기 불편한 앱](https://www.clien.net/service/board/news/16557395)
+- [클리앙: reCAPTCHA 도입 기원](https://www.clien.net/service/board/park/12040415)
+- [클리앙: 이런 앱 있었으면](https://www.clien.net/service/board/cm_iphonien/5559554)
+- [82쿡: 일상생활 중 불편한 거](https://www.82cook.com/entiz/read.php?bn=15&num=3183618&page=1)
+- [인스티즈: 이런 앱 있었으면](https://www.instiz.net/name/7866670)
+- [스레드: 이런 서비스 있으면 좋겠다](https://www.threads.com/@[가림]/post/DXYJ06ggT3U/%EC%9D%B4%EB%9F%B0-%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%9E%88%EC%9C%BC%EB%A9%B4-%EC%A2%8B%EA%B2%A0%EB%8B%A4-%ED%96%88%EB%8A%94%EB%8D%B0-%EB%A7%8C%EB%93%A4%EC%96%B4%EC%A4%AC%EA%B5%AC%EB%82%98-%EA%B3%A0%EB%AF%B8%EC%9B%8C-%EC%95%B1%EC%8A%A4%ED%86%A0%EC%96%B4-%EC%B6%9C%EC%8B%9C%EB%90%98%EB%A9%B4-%EC%95%8C%EB%A0%A4%EC%A4%98-%EA%BC%AD?hl=ko)
+- [스레드: 지하철 빈자리 공유 앱](https://www.threads.com/@[가림])
+- [머니투데이: 금남의 땅 맘카페](https://www.mt.co.kr/society/2025/04/26/[가림:숫자])
+
+=== 대화 Claude Code 세션 b23ced6d ===
+예약 작업: [예약 작업 holt-world-enrich 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Angola(앙골라)의 한국어·영어 해설을 모두 넣었고, 문법 검사와 영어 빠짐 검사를 통과했어요. 이제 커밋하고 푸시해요.
+AI: 오늘은 앙골라 1곳에 상세 해설을 썼어요. 한국어판과 영어판에 같이 넣었고, 문법 검사와 영어 빠짐 검사를 통과했어요. 커밋 c26d587b로 푸시까지 끝났어요. 사이트 빌드는 하지 않았고, 정기 발행 작업 때 반영돼요.
+
+넣은 핵심 내용은 이래요.
+- **정치:** 1975년 독립 뒤 MPLA가 계속 집권하고 있어요. 대통령은 따로 뽑지 않고, 총선에서 이긴 정당의 명부 1번이 맡아요. 2022년 총선은 51% 대 44%로 독립 뒤 가장 근소했어요. 대통령 임기 제한 때문에 MPLA가 2026년 12월 새 후보를 정했어요. 2025년 7월에는 연료값이 올라 폭동이 일어났고, 정부 집계로 20명 넘게 숨졌어요.
+- **국제 위치:** 2024년 1월 생산 할당량 다툼 끝에 OPEC에서 나왔어요. 아프리카에서 중국에 빚이 가장 많은 나라로 꼽혀요. 미국이 돈을 대는 로비토 철도는 콩고민주공화국과 잠비아의 광물이 대서양으로 나가는 길이에요. 콩고민주공화국과 르완다 분쟁을 중재하다 그만뒀고, 2025년에는 아프리카연합 의장국이었어요.
+- **한국 관계:** 1992년 1월 수교했어요. 대우조선해양이 토탈의 파즈플로르, 클로브 유전에서 쓰는 FPSO를 지었어요. 2024년 4월 앙골라 대통령이 한국을 공식 방문해 EDCF 차관을 비롯한 협정에 서명했어요. 2026년 5월 호르무즈 해협이 막혔을 때 주한 앙골라 대사가 한국에 원유를 우선 공급할 뜻을 밝혔어요.
+- **경제:** 깊은 바다 석유, 다이아몬드, 광물이 지나는 철도, 약점의 네 칸이에요. 대표 기업은 소낭골, 아줄레 에너지, 엔디아마, 소디암, 카토카, 우니텔, TAAG 7곳을 넣었어요.
+
+출처 두 곳이 서로 맞지 않은 내용은 넣지 않았어요. 대통령 방한이 처음인지, 파즈플로르 설비가 언제 완성됐는지 같은 것들이에요. 커피 수출 이야기도 확인하지 못해서 뺐어요. 지도 칸의 짧은 경제 글은 고칠 곳이 없어 그대로 뒀어요.
+
+남은 '상세 해설 필요'는 108곳에서 1곳 줄어 107곳이에요.
+
+출처:
+- [한국 외교부 앙골라 수교 정보](https://mar.mofa.go.kr/eng/nation/m_4902/view.do?seq=131)
+- [알자지라: 2022년 총선 결과](https://www.aljazeera.com/news/2022/8/29/[가림:긴문자열])
+- [알자지라: 2025년 연료값 시위](https://www.aljazeera.com/news/2025/7/30/[가림:긴문자열])
+- [알자지라: OPEC 탈퇴](https://www.aljazeera.com/news/2023/12/21/[가림:긴문자열])
+- [Times Live: MPLA 2027년 후보 선출](https://www.timeslive.co.za/news/africa/[가림:긴문자열]/)
+- [DFC: 로비토 철도 대출](https://dfc.gov/media/press-releases/[가림:긴문자열])
+- [IMF: 석유 의존과 경제 다각화](https://imf.org/en/Publications/selected-issues-papers/Issues/2025/05/13/[가림:긴문자열])
+- [Businessfront: 중국 석유 담보 차관](https://businessfront.com/energy/news/[가림:긴문자열]/)
+- [Africanews: 분쟁 중재를 그만둠](https://www.africanews.com/2025/03/24/[가림:긴문자열])
+- [Outlook India: 아프리카연합 의장국 교대](https://www.outlookindia.com/international/[가림:긴문자열])
+- [Offshore Energy: 클로브 FPSO](https://www.offshore-energy.biz/?p=175266)
+- [gCaptain: 파즈플로르 FPSO](https://gcaptain.com/daewoo-shipbuilding-completes)
+- [Korea Times: 원유 우선 공급](https://www.koreatimes.co.kr/amp/foreignaffairs/20260520/[가림:긴문자열])
+- [Daum: 2024년 4월 정상회담](https://v.daum.net/v/[가림:숫자]?f=p)
+- [Mining.com: 드비어스 복귀](https://www.mining.com/[가림:긴문자열]/)
+- [World Oil: 원유 생산량](https://worldoil.com/news/2025/9/22/[가림:긴문자열]/)
+
+=== 대화 Claude Code 세션 39be0d7e ===
+예약 작업: [예약 작업 holt-thread-replies 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 새로 달린 스레드 댓글은 없어서 보낸 답글도 없어요.
+
+=== 대화 Claude Code 세션 52c7184c ===
+사람: 지금까지 나온것들을 사업화할만한지 검토해봐
+AI: 지금까지 나온 아이디어를 다섯 가지 기준으로 봤어요: 수요가 실제로 확인되는지, 돈을 내겠다는 사람이 있는지, 경쟁이 얼마나 있는지, 법·데이터 장벽이 있는지, 혼자(+AI)서 만들 수 있는지. 결론부터 말하면 **해 볼 만한 건 2~3개, 나머지는 접는 게 맞아요.**
+
+## 해 볼 만한 것
+
+**1. 상황에 맞춰 알려 주는 생활 알림 앱**
+- **수요:** 해외(해커뉴스)와 국내(블라인드) 양쪽에서 따로 나왔어요. 칫솔·필터·이불 빨래 같은 주기 알림에, 비 예보면 빨래 걷기, 손님 오기 전날 청소처럼 날씨·일정에 따라 알려 주는 것이에요.
+- **경쟁:** 집안일 앱(Cozi·OurHome), 날씨 알림 앱, 칫솔 알림 앱이 각각 따로 있어요. 이걸 합친 앱은 이번 검색에서 못 찾았어요.
+- **장점:** 법이나 데이터 장벽이 없어요. 혼자 만들기 가장 쉽고, 날씨 API 정도면 충분해요.
+- **약점:** 돈을 내려는 마음이 약하고, "캘린더로 하면 되지"라는 반응이 나와요. 구독은 거부감이 커서 한 번 사는 유료 앱(몇천 원)이나 무료+광고가 현실적이에요.
+- **판단:** 큰돈보다는 작게 꾸준히 버는 앱이에요. 실패해도 비용이 적어요.
+
+**2. 혼자서 하는 소비자 분쟁 도우미 (한국)**
+- **수요:** 가장 커요. 소비자원 피해구제가 한 해 약 7만 건이고 대기는 평균 31일이에요. 숙박 취소 위약금, 해외 직구, 중고거래 분쟁이 계속 늘고 있어요.
+- **법 문제:** 2026년 대법원은 빈칸 채우기식 문서 자동 작성은 합법으로 봤어요. 하지만 생성형 AI로 사람마다 맞춤 판단을 넣거나, 유료 변호사 검토와 연결하면 변호사법 위반 소지가 있어요.
+- **현실적인 형태:** 법 판단이 아니라 절차와 양식만 다뤄요. 분야별 체크리스트, 증거 모으는 순서, 카드사 결제 취소 요청 양식, 소비자원 신청서 작성 안내 같은 것들이에요.
+- **약점:** 양식만으로는 차별성이 약하고, 리걸테크 회사들이 이미 같은 영역에 들어와 있어요.
+- **판단:** 수요는 확실하지만 규제가 정해지는 걸 보며 가야 해요. 돈을 받는 앱보다는 무료 안내 사이트+광고가 안전해요.
+
+**3. 외국인용 "이 가게 해외 카드 되나요" 정보**
+- **수요:** 국감 자료로 확인됐어요. 전통시장·개인 식당에서 해외 카드 결제가 자주 거절돼요.
+- **경쟁:** 결제 회사(와우패스·네이버페이 등)는 결제 수단을 팔 뿐, 가게마다 되는지 알려 주지는 않아요.
+- **약점:** 가게별 정보를 누가 모으느냐가 가장 큰 문제예요(처음엔 데이터가 없음). 결국 이용자 제보에 기대야 하고, 수익은 광고·제휴뿐이에요.
+- **판단:** 빈틈은 진짜인데 데이터 모으기가 어려워요. 처음부터 전국 말고 명동·광장시장처럼 한 지역에 집중하면 해 볼 만해요.
+
+## 조건이 맞으면
+
+**4. 형제끼리 부모님 돌봄 나누는 앱 (한국어)**
+- 미국에는 많지만 한국어 앱은 못 찾았어요. 고령화로 수요는 늘어요.
+- 하지만 가족이 함께 깔아야 쓸 수 있어서 퍼지기 어렵고, 돈을 내려는 마음도 약해요.
+- 장기요양기관에 파는 쪽(B2B)으로 가면 달라지지만, 그건 영업이 필요한 사업이에요.
+
+**5. 세입자용 입주·퇴거 기록 앱**
+- 집 상태 사진에 날짜를 박고, 수리 요청 기록과 보증금 분쟁 자료를 남기는 것이에요.
+- 만들기는 쉬워요. 하지만 이사할 때만 쓰는 앱이라 다시 쓰는 사람이 없어요.
+- 단독 사업보다는 2번 분쟁 도우미의 한 기능으로 넣는 게 맞아요.
+
+## 접는 게 맞는 것
+
+| 아이디어 | 이유 |
+|---|---|
+| AI 글·영상 걸러내기 | 수요는 가장 강했지만 크롬 확장이 이미 6개 넘게 있어요(AI Slop Blocker, No AI Slop, ByeAI, Slopless 등). 플랫폼이 바뀌면 바로 망가져요 |
+| 동물병원 진료비 비교(한국) | 진료비 게시가 의무이고 정부가 공개 중이에요. 펫트라슈 플러스가 영수증 10만 건 넘게 모아 11월에 나왔어요 |
+| 가족 일정 앱 | TimeTree(음력·제사까지)와 Moa(가정통신문 사진 등록)가 이미 있어요 |
+| 해외 사는 미국인 세금 | 미국 쪽 신고는 Expatfile·MyExpatTaxes가 있어요. 사는 나라 신고는 나라마다 세법 전문성이 필요하고 세무 대리 규제도 있어 혼자서는 불가능해요 |
+| 구독 관리 | 미국은 Rocket Money 등이 꽉 찼어요. 한국은 토스·뱅크샐러드 같은 금융 앱이 정기결제를 보여 주는 걸로 알고 있지만, 이번에 확인하지는 않았어요 |
+| 사람 상담원 연결, 소음 속 청력 | 구글과 애플이 이미 들어왔어요 |
+| 직거래 안전, 소아과 예약 | 당근·똑닥 같은 플랫폼이 정할 일이에요. 밖에서 끼어들 틈이 없어요 |
+| 외국인 앱 목록 안내 | LACHA, KOncierge 등이 이미 하고 있어요 |
+
+## 정리
+
+- **가장 안전한 시작:** 1번 생활 알림 앱이에요. 작게 만들어 반응을 볼 수 있어요.
+- **가장 큰 시장:** 2번 분쟁 도우미예요. 다만 규제 때문에 "안내형"으로만 가야 해요.
+- **빈틈이 가장 확실한 곳:** 3번 외국인 결제 정보예요. 데이터를 모으는 방법이 정해져야 시작할 수 있어요.
+
+이번 판단은 검색 결과를 바탕으로 한 거예요. 앱스토어 전체를 훑거나 실제 사용자 인터뷰를 한 건 아니라서, 하나를 고르면 그것만 경쟁 앱과 수익 숫자를 더 깊게 확인해 보는 게 좋아요.
+
+Sources:
+- [Chrome: AI Slop Blocker](https://chromewebstore.google.com/detail/ai-slop-blocker/[가림:긴문자열])
+- [Chrome: No AI Slop](https://chromewebstore.google.com/detail/no-ai-slop-block-ai-video/[가림:긴문자열])
+- [Slopless](https://useslopless.com/)
+- [데일리벳: 진료비 홈페이지 게시 의무화](https://www.dailyvet.co.kr/news/policy/250597)
+- [서울경제TV: 펫트라슈 플러스 출시](https://www.sentv.co.kr/article/view/sentv202611100173)
+- [YourGreenPal: 집안일 자동화 가이드](https://www.yourgreenpal.com/blog/[가림:긴문자열])
+- [Weather Reminder 앱](https://apps.apple.com/us/app/-/id6742926507)
+- [법률방송뉴스: 대법 자동작성 합법, 생성형 AI는 위법 소지](https://www.ltn.kr/news/articleView.html?idxno=50750)
+- [한국경제: 내용증명 5분 AI 변호사](https://www.hankyung.com/article/[가림:숫자])
+- [Expatfile](https://expatfile.tax/)
+- [MyExpatTaxes](https://www.myexpattaxes.com/do-it-yourself/)
+- [TimeTree](https://apps.apple.com/KR/app/id952578473)
+- [스트레이트뉴스: 피해구제 대기](https://www.straightnews.co.kr/news/articleView.html?idxno=312018)
+- [스트레이트뉴스: 외국인 관광 불편 국감](https://www.straightnews.co.kr/news/articleView.html?idxno=313888)
+
+=== 대화 Claude Code 세션 08a047e7 ===
+예약 작업: [예약 작업 holt-ph-comments 실행 — 정해 둔 지시문으로 자동 시작]
+AI: OKKY에 새 댓글 1개(록히드매튜, 어제 14:58)를 찾았어요. velog·dev.to·루리웹은 새 댓글이 없어요. 이제 브라우저로 PH·디스콰이엇·뽐뿌·Hashnode를 봅니다.
+AI: Now Chrome: 뽐뿌·디스콰이엇·Hashnode.
+AI: No comments. Next 27377, then disquiet×3, hashnode.
+AI: Submit button at zoom (1030,190) → page ≈ (325+1030*810/1098, 560+190*150/202) ≈ (1085, 701).
+AI: OKKY 답글이 붙었어요. 디스콰이엇 덧글은 같은 시각에 몰아 달지 않도록 다음 회차로 미룹니다.
+
+=== 대화 Claude Code 세션 c306c2e5 ===
+예약 작업: [예약 작업 holt-site-1440 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 오늘은 발표일이 아니어서 14:40 회차는 발행하지 않았습니다. 텔레그램으로 같은 알림을 보냈고, 명령은 오류 없이 끝났습니다.
+
+=== 대화 Claude Code 세션 52c7184c ===
+사람: 우리 사이트랑 연계할수있는것있는지 찾아봐
+AI: 우리 사이트에 붙일 만한 건 3개, 조건부 2개예요. 사이트에 이미 계산기 모음(퇴직금·주휴수당·최저임금·대출 이자), LABOR 101의 법령 조회, 생활 금융 분야, 영어판, 환율·여행경보가 있어서, 새 앱을 만들 필요 없이 이것들을 넓히는 방식이 맞아요.
+
+## 바로 붙일 만한 것
+
+**1. 분쟁 도우미 → 계산기 모음과 생활 금융에 넣기 (가장 잘 맞음)**
+- 앞서 수요가 가장 컸던 아이디어예요. 법 문제도 "법 판단은 하지 않고 정해진 기준표에 숫자만 넣는 계산기"로 만들면 비켜 갈 수 있어요.
+- 예시:
+  - 숙박·여행 취소 위약금 계산기 (공정위 소비자분쟁해결기준을 그대로 적용)
+  - 해외 결제 카드 취소(차지백) 신청 순서
+  - 중고거래 사기 대처 순서
+  - 임금체불 진정 순서 (LABOR 101과 바로 연결)
+- 지금 있는 퇴직금·주휴수당 계산기와 같은 틀이라 만들기 쉽고, "위약금 얼마"처럼 검색이 꾸준히 들어오는 주제예요. 구글 노출이 줄어든 지금 검색 유입을 되살리는 데도 맞아요.
+
+**2. 생활 알림 → '돈 챙길 날' 달력**
+- 앞서 나온 주기 알림 앱 아이디어를 돈 쪽으로 좁힌 거예요. 사이트에는 이미 경제 달력과 지표 발표 감시가 있어요.
+- 담을 날짜: 자동차세 연납(1월), 연말정산(1~2월), 종합소득세(5월), 재산세(7·9월), 근로장려금 신청, 청년 지원금 마감 같은 것들이에요.
+- 휴대폰 캘린더에 구독(ics 파일)으로 넣을 수 있게 하면 앱 없이도 알림이 가요. 그리고 날짜마다 관련 계산기로 이어져요.
+
+**3. 외국인 결제 불편 → 영어판의 'Paying in Korea' 안내 한 쪽**
+- 가게마다 해외 카드가 되는지 모으는 건 어렵다고 했죠. 대신 영어판(english.holtnews.com)에 결제 방법 정리 한 쪽만 두는 건 쉬워요.
+- 담을 내용: 해외 카드가 잘 안 되는 곳, 대안(와우패스·충전식 카드·간편결제 외국인 등록), 앱 가입 막힐 때.
+- 미국 방문자 늘리기 목표와도 맞아요. 사이트에 있는 환율 자료를 같이 보여 줄 수 있어요.
+
+## 조건부
+
+- **부모 돌봄:** 앱 대신 "장기요양 등급별 본인부담금 계산기" 하나는 생활 금융에 맞아요. 돌봄 앱 자체는 사이트와 맞지 않아요.
+- **세입자 기록:** 전월세 전환율 계산기나 중개보수 계산기는 계산기 모음에 맞아요. 다만 부동산은 쪽 수를 늘리지 않는 방향이라 계산기 1~2개까지만 하는 게 좋아요.
+
+## 맞지 않는 것
+
+AI 글 걸러내기, 동물병원 진료비, 가족 일정, 구독 관리, 해외 사는 미국인 세금이에요. 사이트의 경제·생활 금융 성격과 거리가 멀거나 이미 다른 곳이 잘하고 있어요.
+
+## 추천 순서
+
+1번 분쟁·위약금 계산기 → 2번 돈 챙길 날 달력 → 3번 영어판 결제 안내 순서예요. 모두 새 쪽을 많이 만들지 않고 계산기 모음과 기존 칸에 붙이는 방식이라, 쪽 수를 줄이는 방향과도 부딪히지 않아요.
+사람: 응 해봐. 1번2번은 한국미국 것 다 해보자
+AI: Next is the calendar section. Once the data file is ready it will render automatically.
+AI: Now I'll test that the calculators actually work in a browser.
+AI: Now I'm waiting on the three articles and the calendar dates. I'll check each result as it comes in.
+AI: 아직 진행 중이에요. 지금까지 된 것과 남은 것을 정리하면:
+
+**끝난 것**
+- **숙박 취소 위약금 계산기:**
+  - 숙박일과 취소일만 넣으면 성수기·비수기, 주말·주중을 날짜로 알아서 판단해요.
+  - 내 사정인지 숙소 사정인지, 예약 후 24시간 안에 취소했는지도 반영해요.
+  - 위약금 비율은 공정위 소비자분쟁해결기준(2025-12-18 시행) 표 그대로예요. 12가지 경우를 넣어 표와 같게 나오는 걸 확인했어요.
+- **미국 항공 환불 판정기:**
+  - 결항, 3시간(국제선 6시간) 이상 지연, 공항 변경 등에서 현금 환불 대상인지 판정해요.
+  - 환불 금액과 환불 기한(카드 영업일 7일, 그 밖 20일)도 보여 줘요.
+  - 수하물이 12·15·30시간 넘게 늦게 오면 수하물 요금 환불까지 계산해요.
+  - 미국 연방규정 원문으로 확인했고, 9가지 경우를 넣어 확인했어요.
+- **계산기 모음 쪽 정리:** '분쟁과 환불' 묶음을 새로 만들었어요. 맨 위에는 '돈 챙길 날 2027' 칸이 들어갈 자리를 만들었어요. 한국판은 한국이 먼저, 영문판은 미국이 먼저 나와요. 휴대폰 캘린더에 넣는 파일(마감 3일 전 알림)도 같이 만들어져요.
+- **정렬:** 데스크톱과 휴대폰 모두 칸이 줄에 맞게 정렬된 걸 확인했어요.
+
+**진행 중 (하위 에이전트 4개)**
+- 숙박 위약금 해설 기사(한국어·영어)
+- 미국 항공 환불 해설 기사(영어·한국어)
+- 외국인용 'Paying in Korea' 기사(영문판)
+- 2027년 한국·미국 '돈 챙길 날' 날짜 확인(공휴일 때문에 미뤄지는 날짜까지)
+
+넷이 끝나면 결과를 검토하고, 사이트를 빌드해서 실제 화면으로 확인한 뒤 올릴게요.
+AI: The calendar data is ready. As soon as the three articles finish, I'll build the site and check the result on screen.
+AI: The US flight-refund article is written and its fact ledger passed. It still needs the follow-up independent reviews to clear before it can go up, so I've asked the agent to finish them. I'll wait for the other articles too.
+AI: The US flight-refund article passed all five independent reviews, but one step is stuck. When the agent tried to write the review results into the article file, the permission checker blocked it as "undermining oversight." Doing the same thing myself in its place would mean going around that block, so I've left it alone. Once the other two articles are done, I'll ask you about it all at once.
+AI: The lodging article is finished and has passed every check. Before building, I'll read the article myself to check it.
+AI: The article checks out. I'll build locally, without publishing, and look at the result on screen.
+AI: The Paying in Korea article is written. It's waiting on its second round of review results, so I'll hold on that while the build finishes.
+AI: The Paying in Korea article passed every check too. The English title is about 125 characters, which is too long, so I'll shorten it while the build runs.
+AI: I shortened the title to "Can I use my credit card in Korea? Where foreign cards fail and what tourists use instead". Now I'm waiting for the build to finish.
+AI: While the publish runs, I'll commit the code changes to the project repository.
+AI: Committed and pushed. Now I'm waiting for the site publish to finish.
+AI: The only unregistered items are the two scripts I wrote. I'll register them and publish again.
+AI: I've registered the scripts and the publish is running again.

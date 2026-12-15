@@ -1,0 +1,207 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//HOLT NEWS//Money dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Money deadlines US 2027
+BEGIN:VEVENT
+UID:US-2027-01-15-q4-2026-estimated-tax@holtnews.com
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Q4 2026 estimated tax
+DESCRIPTION:Last 2026 installment\; skip it if you file your 2026 return 
+ and pay in full by Feb 1\nhttps://www.irs.gov/payments
+URL:https://www.irs.gov/payments
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Q4 2026 estimated tax
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:US-2027-02-01-give-employees-form-w-2@holtnews.com
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Give employees Form W-2
+DESCRIPTION:Employees need their 2026 W-2 to file\nhttps://www.irs.gov/fo
+ rms-pubs/about-form-w-2
+URL:https://www.irs.gov/forms-pubs/about-form-w-2
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Give employees Form W-2
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:US-2027-02-01-form-1099-nec-to-contractors-and-irs@holtnews.com
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Form 1099-NEC to contractors and IRS
+DESCRIPTION:Due to both the recipient and the IRS by this date\nhttps://w
+ ww.irs.gov/forms-pubs/about-form-1099-nec
+URL:https://www.irs.gov/forms-pubs/about-form-1099-nec
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Form 1099-NEC to contractors and IRS
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:US-2027-02-16-renew-w-4-withholding-exemption@holtnews.com
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Renew W-4 withholding exemption
+DESCRIPTION:File a new W-4 to keep the exemption for another year\nhttps:
+ //www.irs.gov/forms-pubs/about-form-w-4
+URL:https://www.irs.gov/forms-pubs/about-form-w-4
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Renew W-4 withholding exemption
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:US-2027-04-15-2026-federal-tax-return@holtnews.com
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:2026 federal tax return
+DESCRIPTION:Form 4868 extends filing to Oct 15\, but pay your estimated t
+ ax by today to avoid penalties and interest\nhttps://www.irs.gov/filing
+URL:https://www.irs.gov/filing
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:2026 federal tax return
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:US-2027-04-15-last-day-for-2026-ira-and-hsa-contributi@holtnews.com
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Last day for 2026 IRA and HSA contributions
+DESCRIPTION:Last day to contribute for 2026\; a filing extension does not
+  move it\nhttps://www.irs.gov/retirement-plans/individual-retirement-arr
+ angements-iras
+URL:https://www.irs.gov/retirement-plans/individual-retirement-arrangemen
+ ts-iras
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Last day for 2026 IRA and HSA contributions
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:US-2027-04-15-q1-2027-estimated-tax@holtnews.com
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Q1 2027 estimated tax
+DESCRIPTION:First 2027 installment\nhttps://www.irs.gov/payments
+URL:https://www.irs.gov/payments
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Q1 2027 estimated tax
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:US-2027-06-15-q2-2027-estimated-tax@holtnews.com
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:Q2 2027 estimated tax
+DESCRIPTION:Second 2027 installment\; also the filing date for US citizen
+ s living abroad\nhttps://www.irs.gov/payments
+URL:https://www.irs.gov/payments
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Q2 2027 estimated tax
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:US-2027-09-15-q3-2027-estimated-tax@holtnews.com
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY:Q3 2027 estimated tax
+DESCRIPTION:Third 2027 installment\nhttps://www.irs.gov/payments
+URL:https://www.irs.gov/payments
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Q3 2027 estimated tax
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:US-2027-10-15-extended-2026-tax-return@holtnews.com
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271016
+SUMMARY:Extended 2026 tax return
+DESCRIPTION:Final day to file\; pay any tax\, interest and penalties due\
+ nhttps://www.irs.gov/filing
+URL:https://www.irs.gov/filing
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Extended 2026 tax return
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:US-2027-12-07-medicare-open-enrollment@holtnews.com
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20271207
+DTEND;VALUE=DATE:20271208
+SUMMARY:Medicare Open Enrollment deadline
+DESCRIPTION:2027-10-15 to 2027-12-07\nJoin\, switch or drop Medicare Adva
+ ntage or drug plans\; changes received by Dec 7 start Jan 1\nhttps://www
+ .medicare.gov/plan-compare/
+URL:https://www.medicare.gov/plan-compare/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Medicare Open Enrollment
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:US-2027-12-15-marketplace-enrollment-for-jan-1-coverag@holtnews.com
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271216
+SUMMARY:Marketplace enrollment for Jan 1 coverage deadline
+DESCRIPTION:2027-11-01 to 2027-12-15\nEnroll or change by Dec 15 for cove
+ rage from Jan 1. 2028 dates are not announced yet\; these follow the cur
+ rent HealthCare.gov schedule\nhttps://www.healthcare.gov
+URL:https://www.healthcare.gov
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Marketplace enrollment for Jan 1 coverage
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:US-2027-12-31-required-minimum-distribution@holtnews.com
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:Required minimum distribution
+DESCRIPTION:After the first year\, take it by Dec 31\; a shortfall can co
+ st a 25% excise tax (10% if fixed within 2 years)\nhttps://www.irs.gov/r
+ etirement-plans/plan-participant-employee/retirement-topics-required-min
+ imum-distributions-rmds
+URL:https://www.irs.gov/retirement-plans/plan-participant-employee/retire
+ ment-topics-required-minimum-distributions-rmds
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Required minimum distribution
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,253 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//HOLT NEWS//Money dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Money deadlines Korea 2027
+BEGIN:VEVENT
+UID:KR-2027-01-25-vat-final-return-for-h2-2026@holtnews.com
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:VAT final return for H2 2026 deadline
+DESCRIPTION:2027-01-01 to 2027-01-25\nFile and pay within 25 days after t
+ he tax period ends\nhttps://www.hometax.go.kr
+URL:https://www.hometax.go.kr
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:VAT final return for H2 2026
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:KR-2027-02-01-annual-car-tax-prepayment@holtnews.com
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Annual car tax prepayment deadline
+DESCRIPTION:2027-01-16 to 2027-02-01\nPay the whole year's car tax at onc
+ e and you get a deduction at 5% a year for the remaining months\, about 
+ 4.6% off\nhttps://www.wetax.go.kr
+URL:https://www.wetax.go.kr
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Annual car tax prepayment
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:KR-2027-03-15-earned-income-credit-half-year-claim-h2-@holtnews.com
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Earned income credit\, half-year claim (H2 2026) deadline
+DESCRIPTION:2027-03-01 to 2027-03-15\nIf you claimed for H1 in September\
+ , it can count as your H2 claim too if you chose so\nhttps://www.hometax
+ .go.kr
+URL:https://www.hometax.go.kr
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Earned income credit\, half-year claim (H2 2026)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:KR-2027-05-31-korean-income-tax-return@holtnews.com
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:Korean income tax return deadline
+DESCRIPTION:2027-05-01 to 2027-05-31\nYou must file even with no taxable 
+ base or a loss\nhttps://www.hometax.go.kr
+URL:https://www.hometax.go.kr
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Korean income tax return
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:KR-2027-05-31-earned-income-and-child-tax-credit-claim@holtnews.com
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:Earned income and child tax credit claim deadline
+DESCRIPTION:2027-05-01 to 2027-05-31\nMiss it and you can still apply wit
+ hin 6 months\, but the earned income credit is cut to 95%\nhttps://www.h
+ ometax.go.kr
+URL:https://www.hometax.go.kr
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Earned income and child tax credit claim
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:KR-2027-06-30-income-tax-return-with-certified-review@holtnews.com
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:Income tax return with certified review deadline
+DESCRIPTION:2027-05-01 to 2027-06-30\nFiling with a tax agent's review ce
+ rtificate gives you until June 30\nhttps://www.hometax.go.kr
+URL:https://www.hometax.go.kr
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Income tax return with certified review
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:KR-2027-06-30-car-tax-first-half@holtnews.com
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:Car tax\, first half deadline
+DESCRIPTION:2027-06-16 to 2027-06-30\nCovers January to June\; the bill a
+ rrives at least 5 days before the window opens\nhttps://www.wetax.go.kr
+URL:https://www.wetax.go.kr
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Car tax\, first half
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:KR-2027-07-26-vat-final-return-for-h1-2027@holtnews.com
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270726
+DTEND;VALUE=DATE:20270727
+SUMMARY:VAT final return for H1 2027 deadline
+DESCRIPTION:2027-07-01 to 2027-07-26\nFile and pay within 25 days after t
+ he half-year ends\nhttps://www.hometax.go.kr
+URL:https://www.hometax.go.kr
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:VAT final return for H1 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:KR-2027-08-02-property-tax-july-installment@holtnews.com
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270803
+SUMMARY:Property tax\, July installment deadline
+DESCRIPTION:2027-07-16 to 2027-08-02\nHomes pay half the year's tax now\;
+  if the home tax is 200\,000 won or less\, local rules may bill it all a
+ t once\nhttps://www.wetax.go.kr
+URL:https://www.wetax.go.kr
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Property tax\, July installment
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:KR-2027-08-31-resident-tax-per-person@holtnews.com
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+SUMMARY:Resident tax (per person) deadline
+DESCRIPTION:2027-08-16 to 2027-08-31\nA local tax billed by your city or 
+ district office\nhttps://www.wetax.go.kr
+URL:https://www.wetax.go.kr
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Resident tax (per person)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:KR-2027-09-17-earned-income-credit-half-year-claim-h1-@holtnews.com
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270917
+DTEND;VALUE=DATE:20270918
+SUMMARY:Earned income credit\, half-year claim (H1 2027) deadline
+DESCRIPTION:2027-09-01 to 2027-09-17\nClaiming now can also count as your
+  H2 claim if you choose\nhttps://www.hometax.go.kr
+URL:https://www.hometax.go.kr
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Earned income credit\, half-year claim (H1 2027)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:KR-2027-09-30-property-tax-september-installment@holtnews.com
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:Property tax\, September installment deadline
+DESCRIPTION:2027-09-16 to 2027-09-30\nThe other half of the home tax\, pl
+ us tax on land\nhttps://www.wetax.go.kr
+URL:https://www.wetax.go.kr
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Property tax\, September installment
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:KR-2027-11-30-income-tax-interim-prepayment@holtnews.com
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
+SUMMARY:Income tax interim prepayment deadline
+DESCRIPTION:2027-11-01 to 2027-11-30\nPrepay part of this year's income t
+ ax\; if earnings are under 30% of the base\, you may file your own estim
+ ate in November\nhttps://www.hometax.go.kr
+URL:https://www.hometax.go.kr
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Income tax interim prepayment
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:KR-2027-12-15-comprehensive-real-estate-tax@holtnews.com
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271216
+SUMMARY:Comprehensive real estate tax deadline
+DESCRIPTION:2027-12-01 to 2027-12-15\nThe tax office bills you\, or you c
+ an file and pay yourself in the same window\nhttps://www.hometax.go.kr
+URL:https://www.hometax.go.kr
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Comprehensive real estate tax
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:KR-2027-12-31-car-tax-second-half@holtnews.com
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:Car tax\, second half deadline
+DESCRIPTION:2027-12-16 to 2027-12-31\nCovers July to December\; skip it i
+ f you prepaid in January\nhttps://www.wetax.go.kr
+URL:https://www.wetax.go.kr
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Car tax\, second half
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:KR-2027-12-31-pension-savings-and-irp-tax-credit-cutof@holtnews.com
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:Pension savings and IRP tax credit cutoff
+DESCRIPTION:Only money paid in during the year counts: up to 6 million wo
+ n in pension savings and 9 million with IRP\, credited at 12% (15% if pa
+ y is 55 million won or less)\nhttps://100lifeplan.fss.or.kr
+URL:https://100lifeplan.fss.or.kr
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Pension savings and IRP tax credit cutoff
+END:VALARM
+END:VEVENT
+END:VCALENDAR
