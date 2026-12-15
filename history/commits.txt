@@ -2356,3 +2356,5 @@
 2026-12-15  chore(insights): 12-15 인사이트 기록
 2026-12-15  content(holt): 세계 지도 나라 상세 해설 — 앙골라
 2026-12-15  feat(holt): 분쟁·환불 계산기(숙박 위약금·미국 항공 환불)와 돈 챙길 날 2027 달력, 관련 기사 3편
+2026-12-15  feat(holt): Korea Explained — What is jeonse in Korea? 법정 전환율 상한·전세사기 42,511건
+2026-12-15  chore(holt): site_guard에 cal/ 경로·.ics 허용, 계산기 스크립트 등록

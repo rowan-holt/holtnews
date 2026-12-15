@@ -729,3 +729,39 @@ AI: Bluesky queueing (`--later`) is supported. Waiting on the English desk's fin
 AI: Waiting on the English desk's final pass. Everything else (desk, value, YMYL, figure, machine checks) has cleared.
 AI: All gates pass. Recording the fact-check stage and the editor-in-chief decision, then building and publishing.
 AI: Build looks right. Pushing.
+AI: Pushed, and the Telegram publish report went out. Checking the live page now.
+AI: The live page returns 404. Checking whether the push reached the site repo or the deploy is still running.
+AI: The GitHub Pages deploy only started 18 seconds ago. Waiting for the page to come up, capped at 5 minutes.
+AI: Live and matching the file. One check: the sources section shows only one law.go.kr link when the file lists three.
+AI: All three law links are there (they sit on one line, so grep counted one). Recording the post-publish check and queuing the Bluesky/X posts.
+AI: The Bluesky text is 286 characters, over the 280 limit in the guide. Shortening it in the queue.
+AI: Queued for 22:30 KST (Bluesky 266 chars, X 142 chars, both pass the AI-tell check). Updating the topic list and committing.
+AI: [Korea Explained] Today's jeonse explainer is live on the English edition only, and posts are queued for Bluesky and X.
+
+- **Article:** "What is jeonse in Korea? How the lump-sum deposit lease works, and how jeonse scams hit tenants", https://holtnews.com/en/news/korea_explained_jeonse.html
+  - The live page shows the same title and numbers as the file.
+  - Both images load, and the article appears on the English home page and news list.
+- **Topic choice:** jeonse was the next general-concept topic on the list. Google's US suggestions confirm people search "what is jeonse in korea", "how does jeonse work" and "jeonse scam".
+  - Because it covers rental deposits and the law, I treated it as a YMYL (money and life) article and ran the extra YMYL review.
+- **What it covers:**
+  - **Rent-conversion cap:** the law caps the monthly rent a landlord can charge when turning a deposit into rent, at the lower of 10% or the base rate plus 2 points. I recalculated it from the Bank of Korea base rate. For 100 million won of deposit, the cap rose from 208,333 won a month in July 2021 to 458,333 won in January 2023 (2.2 times). It is 437,500 won now.
+  - **Fraud cases:** 42,511 cases approved as of Nov. 30, with a breakdown by deposit size, age and type of home.
+  - **Who qualifies:** the special law only covers tenants whose first lease was signed on or before May 31, 2025.
+  - **Minimum guarantee:** the new payment that started Nov. 13 excludes foreign nationals.
+- **Reviews:**
+  - Four reviews (desk, English desk, value check, YMYL) were put on hold at first. The main problems were counting tenants instead of cases, a subtitle that blamed interest rates for the fraud without evidence, and missing legal conditions. I checked their legal points against the law database myself, fixed everything, and all four passed on re-review.
+  - The figure review passed the first time.
+- **Yesterday's YMYL articles:** I rechecked the US premium tax credit (ACA) and medical expense tax credit articles against their original sources. Both were correct and are logged.
+- **Bluesky and X:** queued for 22:30 KST.
+  - The first Bluesky text was 286 characters, so I shortened it to 266 in the queue.
+  - The X text is a separate 142-character sentence.
+- **Skipped:**
+  - No HOLT ISSUE quiz, because the article is English-only.
+  - No Flipboard post, because this task doesn't include it.
+- **Topic list:** jeonse is moved to "쓴 것". Next time is a 돈·삶 topic. I suggest starting with taxes, bank accounts or sending money home for Americans, because foreigners' health insurance overlaps the Nov. 27 article.
+
+The commit is 1c4eeac3 and it is pushed.
+
+=== 대화 Claude Code 세션 7876898e ===
+예약 작업: [예약 작업 holt-thread-replies 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 새로 들어온 스레드 댓글이 없어 아무것도 보내지 않았습니다. 대기 목록에는 유튜브 댓글 3개만 있었고, 이 작업 범위가 아니라서 손대지 않았습니다.
