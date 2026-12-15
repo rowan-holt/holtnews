@@ -18,3 +18,15 @@ AI: 오늘 분량으로 `us_ai_datacenter_debt` 한 편을 처리해 커밋·푸
 
 === 대화 Claude Code 세션 34f689fb ===
 예약 작업: [예약 작업 holt-english-site-sync 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Remove parentheses from the Korean glosses.
+AI: Remaining 0, no ⚠. Commit and push.
+AI: HOLT ENGLISH 점검과 쪽별 표현·퀴즈 채우기를 마쳤고, 커밋은 push했습니다. 사이트 빌드·푸시와 HOLT NEWS 푸시는 오류 없이 끝났지만, 푸시가 실제로 반영됐는지는 확인하지 않았습니다.
+
+- **영어 사이트:** 공개된 쪽은 646개이고, 쪽별 표현·퀴즈는 오늘 3쪽(run-through, tied-up, the-flip-side)을 채웠습니다. 남은 쪽은 0개입니다.
+- **오늘 고친 것:** 품사·예문 수정은 없었습니다. 빌드 검수에서 한국어 뜻에 괄호 보충이 있다고 걸린 항목은 괄호를 빼서 고쳤고, 마지막 빌드에는 ⚠가 없습니다.
+- **HOLT NEWS:** 글 수는 따로 확인하지 못했습니다. `news_build.py --push`는 오류 없이 끝났습니다.
+- **커밋:** `5326bd53`입니다.
+
+=== 대화 Claude Code 세션 e34aa9b4 ===
+예약 작업: [예약 작업 holt-history-timeline 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Build finished. Read new conversations since 12-15 05:27.

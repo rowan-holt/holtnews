@@ -2368,3 +2368,4 @@
 2026-12-15  feat(holt): 12-15 22시 회차 울릉 여객선 파손 (유형 J)
 2026-12-15  fix(holt): 쉽게 풀다 모호해진 말을 정식 용어로 — 기사 제목 31·계산기 이름 19·본문 92편·그림 5장
 2026-12-16  feat(holt): HOLT NEWS 영어판 표현 → HOLT ENGLISH — us_ai_datacenter_debt
+2026-12-16  content(holt): HOLT ENGLISH 쪽별 표현·퀴즈 3쪽 + 점검
