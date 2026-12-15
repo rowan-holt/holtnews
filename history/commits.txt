@@ -2349,3 +2349,8 @@
 2026-12-15  feat(holt): HOLT NEWS 영어판 표현 → HOLT ENGLISH — korea_kbeauty_buyers
 2026-12-15  content(holt): HOLT ENGLISH 쪽별 표현·퀴즈 3쪽 + 점검
 2026-12-15  chore(holt): 만들어진 기록 연표 자동 갱신 — 6개 추가
+2026-12-15  holt: 07:30 회차 AI 해킹 NASA 등 미 정부기관 80여곳 [유형 L]
+2026-12-15  chore(holt): 메일함 정리 — 뉴스레터 단서 4건, 받은편지함 정리 기록
+2026-12-15  chore(gsc): 색인 요청 기록
+2026-12-15  feat(holt): HOLT ISSUE 시사상식 문제 — [가림:긴문자열]
+2026-12-15  chore(insights): 12-15 인사이트 기록
