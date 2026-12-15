@@ -1,0 +1,20 @@
+# 홀트뉴스가 만들어진 기록 — 2026-12-16 대화 원문 (KST)
+
+=== 대화 Claude Code 세션 2b2454da ===
+예약 작업: [예약 작업 holt-news-vocab 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Story/item sentences need ko entries too.
+AI: 오늘 분량으로 `us_ai_datacenter_debt` 한 편을 처리해 커밋·푸시까지 마쳤습니다. `news_vocab.py check`는 통과했고, 푸시한 `site_build.py --push`는 오류 없이 끝났습니다.
+
+가져간 표현은 5개입니다.
+- in effect — 사실상, 실질적으로
+- on top of that — 게다가
+- run through — 거쳐 가다
+- the flip side — 반대쪽 면, 이면
+- be tied to — ~와 묶여 있다
+
+- **해석 채우기:** 해석이 없던 울릉도 여객선 문장 3개와 이번 기사 문장을 `site_ko.json`에 채웠습니다. `ko-missing`은 0개가 됐습니다.
+- **새 표현 쪽 노출:** `~/holt-english/e/`에 `in-effect.html`과 `the-flip-side.html`이 생겼습니다. 하루 새 쪽 한도가 3개라 일부는 다음 날 공개됩니다. 이미 있던 `in-effect.html`을 열어 보니 'HOLT NEWS 영어판에서 기사 읽기' 링크가 다른 기사(`korea_china_fta_services`)를 가리켜서, 이번 기사 링크가 붙었는지는 확인하지 못했습니다.
+- **대기열:** 이번에 처리한 1편을 뺀 95편이 남았습니다.
+
+=== 대화 Claude Code 세션 34f689fb ===
+예약 작업: [예약 작업 holt-english-site-sync 실행 — 정해 둔 지시문으로 자동 시작]

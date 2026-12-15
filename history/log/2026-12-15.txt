@@ -1057,3 +1057,32 @@ AI: The four body checks are still running. When they come back, I'll review the
 AI: Group C is done: it fixed 6 spots across 5 files. Still waiting on the other three groups.
 AI: Group D is done too (it fixed about 25 files; I cleaned up one redundant phrase myself). Still waiting on groups A and B.
 AI: Now building and publishing the site.
+
+=== 대화 Claude Code 세션 49b71fbf ===
+예약 작업: [예약 작업 holt-post-2240 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 블루스카이: 22:30 launchd가 영문판 쪽이 아직 없어서 실패했고, 쪽이 생긴 뒤 한 번 다시 돌려 전세 글을 올렸습니다. 이제 X 1개를 올립니다.
+AI: Account is HOLT NEWS @[가림] Typing text and finding the file input.
+AI: Sent. Recording to x_log and opening the post to add the link reply.
+AI: Toast gone; going via profile instead.
+AI: X 본문 + 링크 답글 모두 올렸습니다. 이제 틱톡: 오늘 쇼츠(korea_auto_parts_china)가 tiktok_posted에 없어 확인합니다.
+AI: 유튜브 공개 시각은 2026-12-15T17:00Z(KST 12/16 02:00, 아직 안 지남)라서 틱톡도 같은 시각에 예약합니다.
+AI: Now the schedule setting.
+AI: Setting date to 12/16 and time 02:00.
+AI: Date is truncated; checking the full text.
+AI: 2026-12-16 02:00, 모두 공개. 예약 버튼을 누릅니다.
+AI: Scheduled for 12/16 02:00. Recording and closing.
+AI: 22:40 회차를 다 처리했습니다. 블루스카이와 X에 1개씩 올렸고 틱톡 1개를 예약했습니다.
+
+- **블루스카이:** 22:30 자동 실행 때 영문판 쪽(korea_explained_jeonse)이 아직 만들어지지 않아 실패했습니다. 쪽은 22:33에 생겼고, 22:55쯤 `--run-due`를 한 번 돌려 전세 글을 올렸습니다.
+- **X:** 같은 전세 글을 표지 그림과 함께 링크 없이 올렸습니다. 그 글에 'Full story' 링크 답글을 달았고 x_log에 적은 뒤 대기열을 비웠습니다.
+- **유튜브:** 올릴 대기 항목이 없어 건너뛰었습니다.
+- **틱톡:** 14시 예약 작업에서 빠진 "Are Korean cars quietly full of Chinese parts?" 쇼츠를 12/16 02:00에 예약했습니다. 이 영상의 유튜브 공개 시각과 같은 시각이고, Studio 게시물 목록에 예약으로 뜬 것을 확인했습니다.
+
+결과 한 줄은 `x_send.log`에 남겼습니다.
+
+=== 대화 Claude Code 세션 2ec080c4 ===
+예약 작업: [예약 작업 holt-post-2240 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Account is HOLT NEWS (@[가림]). Posting.
+AI: "Your post was sent" confirmed. Recording, then opening it to reply.
+AI: Reply posted. Closing tab and logging (YouTube/TikTok are 22:40 run's job).
+AI: 23:30 회차는 블루스카이와 X에 같은 글이 1개씩 올라갔어요(us_overtime_deduction_w2_2026). 블루스카이는 23:30에 자동으로 올라갔고, X에는 기사 표지 그림을 붙여 링크 없는 본문으로 올린 뒤 'Full story' 링크를 답글로 달았어요. x_log에 기록하고 X 대기열을 비웠어요. 유튜브와 틱톡은 22:40 회차 몫이라 이번에는 건너뛰었어요.
