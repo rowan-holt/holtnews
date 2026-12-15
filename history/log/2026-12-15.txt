@@ -831,3 +831,30 @@ AI: The remaining roughly 1,180 pages are being checked now (other language edit
 AI: Three kinds of layout are getting cut off. I'm taking a screenshot of one page of each to find the cause.
 AI: The trade page is fine: its top menu scrolls sideways on purpose. I'm fixing the other two (the world map country info tables and the date line on English research articles).
 AI: Only the menu that scrolls sideways on purpose is left. I'm taking phone screenshots of the fixed screens.
+AI: The site is pushed. I'm checking whether the live site reflects it.
+AI: Fixed. The calculator inputs on the screen you sent no longer get cut off on the right edge, and that fix is live.
+
+**Checking the rest:** I opened all about 1,600 pages on the site at a narrow phone width (320px) and measured whether anything goes past the screen edge. Besides the calculators, four more kinds of layout were cut off, and I fixed them all:
+- **Editorial principles page** (Korean and English): the four "발행 과정 보기" buttons ran off the right edge. On narrow screens they now stack one per row.
+- **World map country pages** (45 pages, Korean and English): long text in the info table (government, companies, and so on) went past the screen. It now wraps to the next line.
+- **English research articles** (12): the "Updated" date at the top was cut off.
+- **English market indicators page**: the "weaker dollar" tag poked slightly over the edge.
+
+When I measured the same pages again after the fixes, nothing was over the edge. The only thing still flagged is the top menu on the trade page, which scrolls sideways on purpose, so it's normal.
+
+**Why I missed it the first time:** I checked at 390px, which is wider than your phone. From now on I'll measure at 320px.
+
+**Also published:**
+- **US flight refund article** (Korean and English), with its refund checker. It went up after the reviewer's 7 points were fixed.
+- The lodging calculator is now called "숙박 취소 위약금 판정기".
+
+Both the site and the project code are committed and pushed.
+
+=== 대화 Claude Code 세션 489daaf4 ===
+예약 작업: [예약 작업 holt-site-us 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Good catch — the 2026 W-2 deadline is Feb. 1, 2027 (Jan. 31 is a Sunday). Fixing that.
+AI: Waiting on the reviewers now.
+AI: I'm waiting on four independent reviewers. Once their results are in, I'll fix the article, then build, publish and send the report.
+AI: The YMYL check passed and I've made its three fixes. Still waiting on the other three reviewers.
+AI: I've applied the fixes from all four reviewers. The desk review had held the piece back (all numbers matched, but some scope wording needed tightening), so it is now re-reading the revised file. Publishing comes once it passes.
+AI: Removing the unsourced state-tax clause, then recording the reviews and building.
