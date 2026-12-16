@@ -17,3 +17,9 @@ without notice와 risk appetite는 새 쪽이 생겼고, without notice 쪽에�
 
 === 대화 Claude Code 세션 d940196f ===
 예약 작업: [예약 작업 holt-english-site-sync 실행 — 정해 둔 지시문으로 자동 시작]
+AI: HOLT ENGLISH는 공개된 649쪽 전부 표현·퀴즈가 채워졌어요. 오늘 채운 건 마지막 3쪽(risk appetite, too hot to touch, without notice)이고 남은 쪽은 0개예요. 품사와 예문은 고칠 게 없었고, 새 쪽 266개는 하루 공개 한도 때문에 대기 중이에요.
+
+HOLT NEWS 글은 147편이에요. 두 사이트와 작업 저장소 모두 푸시했어요. HOLT NEWS 빌드에서 일본어·베트남어·중국어판의 영상 설명 번역이 12건(기사 4편) 빠졌다는 경고가 나왔는데, 이번 작업 범위가 아니라 그대로 뒀어요.
+
+=== 대화 Claude Code 세션 fb9c5599 ===
+예약 작업: [예약 작업 holt-history-timeline 실행 — 정해 둔 지시문으로 자동 시작]

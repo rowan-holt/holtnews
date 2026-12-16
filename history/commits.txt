@@ -2389,3 +2389,4 @@
 2026-12-16  content(holt): 22시 회차 — 러트닉 삼성 지분 15% 요구 보도 [유형 M]
 2026-12-16  chore(holt): 22:40 회차 X 1건·틱톡 예약 보충 기록
 2026-12-17  feat(holt): HOLT NEWS 영어판 표현 → HOLT ENGLISH — wrap_account_disputes
+2026-12-17  content(holt): HOLT ENGLISH 쪽별 표현·퀴즈 3쪽 + 점검
