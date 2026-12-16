@@ -276,3 +276,50 @@ AI: 영어 채널 HOLT NEWS Korea에도 첫 게시물을 올렸어요. 유튜브
 **4. 매일 게시물 작업:** 두 채널을 각각 따로 판단하도록 바꿨어요. 한 채널에만 올리는 날도, 둘 다 안 올리는 날도 있어요. 영어 채널에 올린 뒤에는 한국 채널로 되돌리는 단계도 넣었어요.
 
 "외부에서 유입될 만한 건 묻지 말고 다 하고, 빈 곳이 보이면 바로 채운다"는 기준은 메모로 남겨 두었어요.
+
+=== 대화 Claude Code 세션 6fe78c2f ===
+예약 작업: [예약 작업 holt-yt-posts 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Two posts went up today already (less than a day ago), so I'll skip posting and only check comments.
+AI: 이번 회차에는 유튜브 게시물을 올리지 않았어요.
+
+- **올리지 않은 이유:** 두 채널 모두 오늘 첫 게시물이 이미 올라가 있어요. 한국어 채널은 6시간 전, 영어 채널은 1시간 전에 올렸어요. 바로 전 게시물이 아직 하루가 안 됐으니 올리지 않는다는 규칙을 따랐어요.
+- **댓글:** 두 게시물 모두 0개라 답글을 달지 않았어요.
+- **기록·알림:** 새로 올린 게 없어서 기록에 더한 것도, 퀘스트봇 알림도 없어요.
+
+=== 대화 Claude Code 세션 6cd0d1b1 ===
+예약 작업: [예약 작업 holt-us-shorts 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 표지 제목이 넘치고 길이가 23초라 줄여서 다시 만듭니다.
+AI: 20초로 줄었어요. 프레임을 뽑아 글자 잘림·한글 섞임을 확인합니다.
+AI: 프레임 이상 없어요(잘림·한글 없음). 이제 유튜브에 예약으로 올립니다.
+AI: 유튜브 업로드 완료(세로 썸네일 확인됨). 이제 틱톡에 같은 슬롯(KST 12/17 02:00)으로 예약합니다.
+
+=== 대화 Claude Code 세션 f347f685 ===
+예약 작업: [예약 작업 holt-world-enrich 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Today's country is Morocco (MAR). Fact-checking with web searches now.
+AI: Morocco text is drafted from checked sources. Now running the AI-tell check and adding it to the files.
+
+=== 대화 Claude Code 세션 cbfffd2a ===
+예약 작업: [예약 작업 holt-thread-replies 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 새 스레드 댓글이 없어요.
+
+=== 대화 Claude Code 세션 3cfdffa9 ===
+예약 작업: [예약 작업 holt-ph-comments 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Logged in. Checking comments section.
+AI: Disquiet에 어제 미뤄 둔 OBSIDIAN Studio 덧글 하나가 있어 지금 답글을 답니다. PH·루리웹·velog·dev.to·OKKY는 새 댓글이 없어요.
+AI: 뽐뿌는 로그아웃 상태라 답글은 못 달아요. 새 댓글이 있는지만 확인합니다.
+AI: Now close the tab, update the log, and send the Telegram note.
+AI: 이번 회차에는 디스콰이엇에만 답글 1개를 달았고, 오류 제보는 없었어요.
+
+- **디스콰이엇:** 어제 미뤄 둔 OBSIDIAN Studio님 덧글에 답글을 달았고, 페이지에 붙은 것까지 확인했어요. 덧글은 "검색에서 뺀 쪽은 남은 쪽의 내부 링크에서도 빼라"는 조언이었어요.
+  - 이 조언은 어제 회차에서 주간 유입 점검 작업의 지침에 넣어 뒀어요. 내용은 "아직 안 읽은 쪽이 2주 넘게 안 줄면 내부 링크를 원문 핵심 쪽으로 바꾼다"예요. 지금 안 읽은 쪽은 48쪽이고 대부분 색인될 수 있는 영문 기사라서, 당장 바꿀 것은 없다고 판단했어요.
+  - 텔레그램 알림을 보냈고 기록에도 적어 뒀어요. 디스콰이엇의 다른 두 글에는 새 댓글이 없었어요.
+- **프로덕트 헌트(두 글)·루리웹·velog(세 글)·OKKY·dev.to·Hashnode:** 새 댓글이 없어요.
+- **뽐뿌:** 크롬에서 로그아웃돼 있어 답글은 달 수 없었어요. 두 글 모두 화면에 보이는 댓글은 없었어요.
+
+=== 대화 Claude Code 세션 a652a8fb ===
+예약 작업: [예약 작업 holt-site-1440 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 오늘(12/16)은 발표일이 아니라서 14:40 회차는 발행하지 않았습니다. 텔레그램에도 알림을 보냈어요.
+
+=== 대화 Claude Code 세션 929e0901 ===
+예약 작업: [예약 작업 holt-thread-replies 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 새 스레드 댓글은 없었어요. 그래서 이번에는 답장을 하나도 보내지 않았어요.
