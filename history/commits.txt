@@ -2374,3 +2374,11 @@
 2026-12-16  fix(holt): '물량이 는 품목' → '단가가 오른 품목, 중량도 늘어난 품목', 무게→중량, 단가 조사 고침
 2026-12-16  docs(holt): '는(늘다)' 활용·조사 받침 기준 추가
 2026-12-16  feat(holt): 12-16 07:30 회차 오사카 아파트 지하 데이터센터 수돗물 45도 (유형 J)
+2026-12-16  feat(holt): 사이트 뉴스 — 김치 수출 나라별 순위·kg당 가격과 중국산 수입
+2026-12-16  feat(holt): HOLT ISSUE 시사상식 문제 — korea_kimchi_trade
+2026-12-16  chore(holt): 메일함 정리 — 뉴스레터 단서 4건, 확인한 메일 기록
+2026-12-16  chore(gsc): 색인 요청 기록
+2026-12-16  feat(holt): HOLT ISSUE 시사상식 문제 — us_overtime_deduction_w2_2026, us_flight_refund_rule, korea_paying_as_visitor, korea_lodging_cancel_fee
+2026-12-16  fix(insights): 색인 점검이 거절 쪽 기록을 지우지 않게 — ENGLISH·ISSUE 거절 쪽이 하루씩 열림·닫힘 오가던 문제
+2026-12-16  chore(insights): 12/16 인사이트 기록
+2026-12-16  holt: 유튜브 설명에 사이트 주소가 없으면 첫 단락 뒤에 holtnews.com(영어 채널은 /en) 한 줄
