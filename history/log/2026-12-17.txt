@@ -1,0 +1,19 @@
+# 홀트뉴스가 만들어진 기록 — 2026-12-17 대화 원문 (KST)
+
+=== 대화 Claude Code 세션 37d7e13e ===
+예약 작업: [예약 작업 holt-news-vocab 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 영어판 랩어카운트 기사에서 표현 5개를 골랐고, 빌드와 기사 링크 확인까지 끝났어요. 남은 건 커밋과 푸시예요.
+AI: HOLT NEWS 영어판 [wrap_account_disputes](https://holtnews.com/en/news/wrap_account_disputes.html)에서 표현 5개를 가져가 푸시했어요.
+
+- pile into — 한꺼번에 몰아넣다, 몰리다
+- without notice — 예고 없이, 알리지 않고
+- get in the way of — 방해가 되다, 걸림돌이 되다
+- carry over — 이월되다, 넘기다
+- risk appetite — 위험 감수 성향
+
+without notice와 risk appetite는 새 쪽이 생겼고, without notice 쪽에서 기사 링크도 확인했어요. 나머지 3개는 하루 새 쪽 한도에 걸려 다음 날 이후 공개돼요(한도 대기 266개). 해석이 없는 문장은 0개예요.
+
+남은 대기는 96편이에요.
+
+=== 대화 Claude Code 세션 d940196f ===
+예약 작업: [예약 작업 holt-english-site-sync 실행 — 정해 둔 지시문으로 자동 시작]
