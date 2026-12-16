@@ -2390,3 +2390,5 @@
 2026-12-16  chore(holt): 22:40 회차 X 1건·틱톡 예약 보충 기록
 2026-12-17  feat(holt): HOLT NEWS 영어판 표현 → HOLT ENGLISH — wrap_account_disputes
 2026-12-17  content(holt): HOLT ENGLISH 쪽별 표현·퀴즈 3쪽 + 점검
+2026-12-17  chore(holt): 만들어진 기록 연표 자동 갱신 — 3개 추가
+2026-12-17  content(holt): 07:30 회차 — 아시아나 38년 마지막 비행·통합 대한항공 [유형 L]
