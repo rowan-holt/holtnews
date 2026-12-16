@@ -85,3 +85,43 @@ AI: "물량이 는"의 '는'은 '늘다'를 '늘어난' 뜻으로 쓴 거예요.
 - **조사 틀린 곳**: 어제 낱말을 바꾸면서 "단가이", "단가은"처럼 조사가 틀린 곳이 18군데 생겼어요. 그 기사들은 수출 중량·화장품 수출·라면 수출·LNG 기사예요. 모두 바로잡았어요.
 
 사이트에 반영됐고, 실제 페이지에서 바뀐 걸 확인했어요. 글쓰기 지침(writing_craft.md)에도 두 가지를 넣었어요. 이런 '는'은 쓰지 않고 '늘어난'으로 쓴다는 것, 낱말을 바꾸면 조사도 받침에 맞춘다는 것이에요.
+
+=== 대화 Claude Code 세션 fdb7b3f0 ===
+AI: 인스타 릴스는 영상 전달용 임시 터널 연결이 세 번 실패해서 못 올라갔고, 페이스북 릴스는 올라갔습니다. 인스타를 한 번 더 시도합니다.
+AI: Debug manually: start a tunnel and test.
+AI: 페이스북 주소 예비 경로는 실제로 통하지 않았으니 meta_publish.py 변경은 되돌리고, 재시도 스크립트만 남기겠습니다.
+AI: 12-16 07:30 회차를 페이스북·유튜브·스레드에는 올렸지만, 인스타 릴스와 스토리는 아직 못 올렸습니다. 인스타에 영상을 넘길 때 쓰는 Cloudflare 임시 터널이 장애를 일으켰기 때문입니다. 처음에는 주소는 나오는데 DNS에서 '없는 주소'로 나왔고, 나중에는 주소조차 나오지 않았습니다. 그래서 11:30까지 15분마다 다시 올리는 자동 재시도를 걸어 두었습니다(`holt/tools/ig_retry.sh`, 기록은 `holt/ig_retry.log`). 지금까지 올라갔는지는 확인하지 못했습니다.
+
+- **상태:** 아침 뉴스는 접힌 상태 그대로라 콘텐츠 회차로 진행했습니다. 2차 목표 기한(11/30)은 넘겼고 팔로워는 62/200입니다.
+- **주제:** 일본 오사카 아파트 지하에 데이터센터가 생긴 뒤 수돗물이 45도로 나온 사건입니다(유형 J).
+  - 많이 본 뉴스에 8곳이 떴고, 한국 언론 9곳 이상이 다뤘습니다.
+  - 직전 두 회차가 미국·한국이라 일본으로 골랐습니다.
+  - 순서상 M(과거 발언 표지)이 나왔지만 맞는 옛 발언이 없어서 J로 만들었습니다. 특집도 열려 있었지만 뉴스 평균 조회수가 487로 Journal(274)보다 높아 뉴스로 했습니다.
+- **교차확인 출처:**
+  - 한국일보 https://n.news.naver.com/mnews/article/469/[가림:숫자]
+  - 아시아경제 https://n.news.naver.com/mnews/article/277/[가림:숫자]
+  - 주간조선 https://n.news.naver.com/mnews/article/053/[가림:숫자]
+  - 원래 보도는 일본 MBS와 아사히신문입니다.
+- **올린 링크:**
+  - 페이스북 릴스 https://www.facebook.com/reel/[가림:숫자]
+  - 유튜브 쇼츠 https://youtube.com/shorts/xySqd45Q24g (지금은 비공개, 표지를 확인하면 yt-release가 공개로 바꿉니다)
+  - 스레드 https://www.threads.com/@[가림]/post/Dg_Hybckwrp (스레드 고르기 도구가 고른 대로 전자여행허가 해킹 이야기)
+- **인스타 예비 방법도 실패:** 터널 대신 두 가지를 더 해 봤습니다.
+  - 인스타 직접 업로드는 이 계정의 API 방식에서 받지 않았습니다.
+  - 페이스북 릴스 영상 주소를 넘기는 방법은 인스타가 처리 오류를 냈습니다.
+  - 둘 다 안 돼서 `meta_publish.py`에 넣었던 수정은 되돌렸습니다.
+- **기타:** 나라 태그를 적는 방식이 '그외'와 '그 외'로 섞여 있어 '그 외'로 맞췄습니다. 커밋 `fa6611ad`까지 푸시했습니다.
+
+=== 대화 Claude Code 세션 df248dc2 ===
+예약 작업: [예약 작업 holt-thread-replies 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 새 스레드 댓글 없음.
+
+=== 대화 Claude Code 세션 9d11425c ===
+예약 작업: [예약 작업 holt-site-publish 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Candidates recorded (김치 선정, 22점). Now computing exact figures and building the chart.
+AI: Figure is done. Checking table format, then writing the article.
+AI: Article drafted; fact_check passes all 97 numbers. Launching the four separate reviews (desk, English desk, value, figures).
+AI: Reviews are running. Meanwhile reading the HOLT ISSUE procedure for after publishing.
+AI: Figure review passed; English desk held with concrete fixes (Article 4 overreach, an unsupported "no statistic" line, headline clarity). Applying them to both language versions.
+AI: Desk and value reviews held with sentence-level fixes (no number errors). Applying them.
+AI: Fact check passes and all reviews are in. Recording the editor-in-chief step, then building and pushing.
