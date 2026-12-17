@@ -53,3 +53,77 @@ AI: 07:30 회차로 아시아나 마지막 비행 콘텐츠를 모든 채널에 
   - 스레드(울릉 여객선 이야기) https://www.threads.com/@[가림]/post/DhBrrPok6iz
 - **오류:** 업로드 오류는 없습니다. 지난번 캐러셀도 정상 게시됐습니다.
 - **커밋:** 94a4898c
+
+=== 대화 Claude Code 세션 65bbc057 ===
+예약 작업: [예약 작업 holt-thread-replies 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 새 스레드 댓글은 없습니다. 대기 목록에는 유튜브 댓글 2건만 있었고, 이번 작업 범위가 아니라서 그대로 뒀습니다.
+
+=== 대화 Claude Code 세션 a66b0398 ===
+예약 작업: [예약 작업 holt-error-reports 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Now Chrome for trashing, spam marking and spam folder check.
+AI: Account is rowanholt.official. Loading results.
+AI: Select the one row, then the spam button appears in the toolbar.
+AI: Click the spam (!) button, then go to the newsletter search.
+AI: Exactly the 6 newsletters. Select all and delete.
+AI: Delete (trash) the 6, then open the spam folder.
+AI: 오늘 오전 메일 정리 결과예요. 새 오류 제보는 없어서 사이트는 고친 곳이 없어요.
+
+**오류 제보: 새 제보 없음**
+- hello@holtnews.com으로 온 메일은 1통이었어요. 기사 오류를 짚은 제보가 아니라, 12월 3일에 왔던 영상 홍보 메일의 재촉 메일이라 스팸으로 처리했어요.
+
+**뉴스레터: 읽음 4·단서 4·휴지통 6·구독 확인 0·취소 0**
+- 순살브리핑·어피티·데일리바이트·Semafor는 본문을 다 읽고 `newsletter_notes.md`에 단서를 적었어요. 삼성 텍사스 공장 투자, 퇴직연금 적립금 500조 돌파, 통합 대한항공 출범, G20 도럴 선언, 'Buy America' 흐름 후퇴 같은 내용이에요.
+- J.P. Morgan 2통(결제 분야 올해 많이 읽힌 글 모음, 2027 전망)은 미리보기만 보고 넘겼어요. 이 둘도 휴지통으로 옮겼어요.
+- 단서 노트에서 14일 지난 항목 8개를 지웠어요.
+
+**메일함: 챙길 것 없음**
+- 새로 온 메일 가운데 직접 확인하거나 답장할 메일은 없었어요.
+- 받은편지함에는 예전 실행에서 남겨 둔 메일만 있어요. 결제 영수증, 도메인 등록 기록, 사람이 직접 쓴 메일, 아직 처리할 일이 남은 알림이에요.
+
+**정리: 휴지통 6건, 스팸 1건**
+
+**스팸함: 꺼낸 것 0건**
+- 스팸함 11통을 다 봤어요. 사기 메일, 검색 등록·백링크 홍보, Qiita 행사 안내뿐이라 그대로 두었어요.
+
+**텔레그램: 보낼 것 없음**
+
+읽은 메일 목록과 단서 노트는 커밋하고 푸시했어요.
+
+=== 대화 Claude Code 세션 60d56419 ===
+예약 작업: [예약 작업 holt-issue-daily 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Now read the full article texts.
+AI: Now the separate review.
+AI: Waiting for the review result.
+AI: Waiting for the re-review.
+AI: HOLT ISSUE 오전 회차를 마쳤어요.
+
+**올린 이슈 2편, 6문제**
+- 12/16 기사 `[가림:긴문자열]`: 미국 소셜시큐리티 소득 심사와 연금 보류. 용어 1문제, 이해 2문제예요.
+- 12/15 기사 `korea_explained_jeonse`: 전세 구조와 전월세 전환율 상한. 용어 1문제, 이해 2문제예요.
+- 정답 자리는 기사마다 모두 다르게 뒀어요.
+- 별도 검토는 1차에서 둘 다 보류됐어요. 고친 뒤 2차에서 통과했어요.
+  - 소셜시큐리티 계산 문제: 예외 규칙 때문에 정답이 흔들릴 수 있어서 '1월부터 연금을 받고 매달 고르게 번다면'이라는 조건을 넣었어요.
+  - 전세: 기사가 단정하지 않은 금리와 전세사기의 관계를 단정한 문장을 고쳤어요.
+- `~/holt-issue/i/`에 두 쪽이 생긴 것을 확인했고, 커밋 `bb2cecea`로 푸시했어요.
+
+**남은 대기:** 0편이에요.
+
+**참고:** 빌드할 때 예전 이슈 2편(`hybrid_wfh_rct`, `[가림:긴문자열]`)이 검토 통과 기록이 없어 발행 보류로 나왔어요. 이번 작업 대상이 아니어서 그대로 뒀어요.
+
+=== 대화 Claude Code 세션 cfb04f22 ===
+예약 작업: [예약 작업 holt-insights-action 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Now the 7-day trend table and index status.
+AI: Opening/closing loop stopped (ENGLISH sitemap 103, ISSUE noindex 81 held). Now checking high-impression pages and scheduled tasks.
+AI: Nothing stuck, no 404s, no page over 30 impressions. Writing the record now.
+AI: 12/17 인사이트 회차를 마쳤고, 오늘은 고친 게 없어요.
+
+- **전체 추세:** 검색 노출이 여전히 눌려 있어요. 7일 합계가 69회(그 전 7일 68회)로, 가장 많던 주의 7%예요. 최근 14일 클릭은 0이에요. 사이트별로는 NEWS 한국어 33→20, 영문 34→46회였어요. 12/13에 한 조치의 효과를 기다리는 기간이라 다른 조치는 더하지 않았어요.
+- **어제 고친 것:** 영어 표현 사이트와 시사상식 사이트에서 같은 쪽들이 검색에 열렸다 닫히기를 되풀이하던 문제는 멈췄어요. 영어 표현 사이트의 사이트맵은 103쪽 그대로이고, 시사상식 사이트에서 검색을 막아 둔 쪽은 78개에서 81개로 늘었어요(새로 거절된 쪽이 더해진 것이에요).
+- **평가 판정:** 새 글이 덜 노출되는 '평가 하락 쪽' 판정이 기사와 영어 표현 사이트 둘 다 16일째 그대로예요. 이름 검색('holt news'·'홀트뉴스')은 여전히 10위 안에 없어요.
+- **그 밖의 점검:** 노출이 있는 쪽은 모두 정상으로 열려요. 노출 30회 넘은 쪽은 없지만, 영문 재벌 설명 글이 29회에 클릭 0이라 다음 회차에 검색어와 제목이 맞는지 볼게요. 멈추거나 승인을 기다리는 예약 작업도 없어요.
+
+기록은 `holt/insight_actions.md`에 적어 커밋 29062895로 푸시했고, 퀘스트봇으로도 보냈어요.
+
+=== 대화 Claude Code 세션 db2f478c ===
+예약 작업: [예약 작업 holt-thread-replies 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 새 스레드 댓글 없음.
