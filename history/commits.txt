@@ -2407,3 +2407,6 @@
 2026-12-18  feat(holt): HOLT NEWS 영어판 표현 → HOLT ENGLISH — ai_agent_blocking
 2026-12-18  feat(holt): ai_agent_blocking 표현 문장 1:1 해석
 2026-12-18  content(holt): HOLT ENGLISH 쪽별 표현·퀴즈 3쪽 + 점검
+2026-12-18  chore(holt): 만들어진 기록 연표 자동 갱신 — 추가 없음, 새 로그 반영
+2026-12-18  content(holt): 12-18 07:30 EU 틱톡 중독 설계 벌금 [유형 M]
+2026-12-18  chore(holt): 틱톡 벌금 회차 태그
