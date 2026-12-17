@@ -458,3 +458,260 @@ AI: @[가림] 계정 분석 보고서를 써서 보내 드렸어요. 파일은 [
 사람: ppt 형식으로 해줘. 그리고 좀 더 분석적으로 써주라
 AI: PPT 스크립트를 다 썼어요. 글 몇 개의 날짜와 내용을 원문과 다시 맞춘 뒤 빌드하고 있어요.
 AI: 이 맥에는 LibreOffice가 없어서 화면 확인을 다른 방법으로 해야 해요. Keynote로 슬라이드 이미지를 뽑을 수 있는지 볼게요.
+AI: Keynote 내보내기가 멈춰서 Keynote 창 상태를 직접 확인하고 있어요.
+AI: @[가림] 계정 분석을 PPT 15장으로 만들어 보내 드렸어요. 파일 검사는 통과했고 글이 넘치는 칸도 없지만, 차트와 표가 실제로 어떻게 보이는지는 아직 화면으로 확인하지 못했어요. 파일은 [분석보고서.pptx](holt/threads_archive/jinsoobak/분석보고서.pptx)예요.
+
+앞 보고서와 달리 숫자로 따진 분석을 넣었어요.
+
+- **활동 추이:** 월별 본글·답글 차트와 시간대별 차트예요. 8월에 하루 19개로 가장 많이 썼고, 새벽 2~6시만 빼고 하루 종일 써요.
+- **주제 지도:** 주제 다섯 개의 월별 흐름이에요. 작가 호칭 글은 9~11월 거의 사라졌다가 12월에 다시 7월 수준으로 돌아왔어요.
+- **반응:** 앞 보고서의 고양이 글 좋아요 4배는 평균값이었고, 중앙값은 21로 다른 주제와 비슷했어요. 대박 난 글 몇 개가 평균을 끌어올린 거예요. 대신 주제별 차이는 댓글에서 나요. 작가 호칭 글은 좋아요 1개당 댓글이 0.32로, 고양이 글(0.11)의 약 3배예요.
+- **말투 변화:** '여미새' 같은 낙인어는 12월에 글 100개당 4.5개로 가장 많았어요. 상대 수준을 문제 삼는 표현은 6월 1.7%에서 12월 5.5%로 늘었어요. 낙인어가 든 글이 오히려 좋아요를 조금 더 받았어요(중앙값 17, 전체 13.5).
+- **대화 상대:** 남의 글에 단 답글 740개가 405명에게 흩어져 있고, 상위 5명 비중은 12%예요. 특정인과 길게 싸우기보다 여러 사람과 짧게 주고받아요.
+- **논증 구조:** 경력 → 일반화 → 낙인 → 반론에는 자격 공격이나 차단 → 가끔 사과, 그리고 며칠 안에 같은 행동이 반복되는 흐름을 그림으로 정리했어요.
+- **'사진작가' 정의 변천:** 6/22부터 12/12까지 정의가 바뀐 과정을 시간 순으로 정리했어요.
+- **원칙과 어긋난 글:** 표로 7쌍을 정리했는데, 그중 4쌍은 선언하고 하루도 안 돼 어긋났어요. 정제된 언어를 쓰라고 한 1시간 뒤에 막말을 한 글도 있어요.
+- **그 밖에:** 글 하나 안의 논리 오류 네 유형, 설득력 있는 실무 관찰 여섯 가지, 결론이 있어요.
+
+**확인한 것과 못 한 것**
+- 차트 숫자는 모은 글에서 다시 계산했고, 인용한 글 번호와 날짜는 원문과 대조했어요.
+- 표지 슬라이드는 직접 봤고, 제목과 부제 정렬이 어긋난 걸 고쳤어요.
+- 차트와 표 화면 확인이 남은 이유는 Keynote 자동 내보내기가 멈췄고 LibreOffice 설치는 막혔기 때문이에요.
+AI: 방금 마지막 명령은 제가 띄운 멈춘 Keynote 두 개를 끄고 LibreOffice를 설치하는 거예요. 그래야 슬라이드를 이미지로 뽑아 차트와 표가 깨지지 않았는지 볼 수 있어요.
+AI: LibreOffice 설치가 끝났어요. 댓글 모으기가 도는 동안 PPT 화면을 확인할게요.
+AI: PPT 화면을 확인했는데 글자 넘침과 겹침은 없었어요. 다만 글머리표 뒤에 빈칸이 넓게 벌어져 있어서 들여쓰기를 고칠게요.
+AI: PPT 글머리표는 고쳤어요. 관계망에 필요한 댓글 모으기는 지금 속도면 1시간 넘게 걸려서, 세 갈래로 나눠 다시 돌릴게요.
+AI: 댓글 모으기가 도는 동안 계정별 대화 묶음을 만드는 스크립트를 준비할게요.
+AI: 댓글 모으기가 끝나면 이어서 진행할게요.
+AI: 세 갈래 모두 75개씩 지나, 끝나기까지 20~25분쯤 남았어요.
+AI: 댓글을 다 모았어요. 계정 4,612곳이 이 사람과 얽혀 있고, 그중 두 번 이상 주고받은 508곳을 호의·적대·중립으로 나눌게요.
+AI: 계정별 관계 판정은 네 갈래로 나눠 돌고 있어요. 그동안 관계망 그림을 그릴 스크립트를 만들어 둘게요.
+AI: 관계망 그림 스크립트는 준비됐어요. 판정이 끝나면 바로 그릴게요.
+AI: 네 갈래 판정이 끝나기를 기다리고 있어요.
+AI: 네 갈래 중 하나가 끝났어요. 나머지 셋을 기다리고 있어요.
+AI: 네 갈래 중 두 갈래가 끝났고, 두 갈래가 아직 돌고 있어요.
+AI: 네 갈래 중 세 갈래가 끝났어요. 마지막 한 갈래가 끝나면 관계망을 그릴게요.
+AI: 관계망을 그렸어요. 508곳 중 호의 358, 중립 90, 적대 42, 혼재 18이에요. 이제 대화에서 거친 말투를 보인 50곳의 프로필을 열어 최근 글을 훑어볼게요.
+AI: 네, 원고에 나오는 계정은 작은 계정도 이름을 가리지 않을게요. 날짜와 글 링크를 다는 원칙은 그대로 지킬게요.
+AI: 네, 담백하게 쓸게요. 꾸밈말이나 평가 없이 '언제, 누가, 무엇을 말했다'만 적고, 판단은 읽는 사람에게 맡길게요.
+AI: 훑기가 끝났어요. 계정 93곳의 최근 글을 읽고 사진판 논쟁에 실제로 글을 쓰는 사람을 고를게요.
+AI: 참가자 고르기가 도는 동안, 로그인된 내장 브라우저로 한 사람의 글 번호를 전부 모으는 방법을 시험해 볼게요.
+AI: 로그인된 브라우저로 글 번호를 모으는 방법이 잘 돼요. 참가자 목록이 나오면 한 사람씩 본글과 답글 번호를 모아 원문을 받을게요.
+사람: 그리고 전체적으로 각 계정들이 무슨 파인지 나눠보자 그런거 있잖아. 동인 서인 있었는데 노론 소론 되고 그런거 알지? 용어는 알아서 만들어봐. 사진판 붕당 구분해보자
+AI: 좋아요. 사진판 붕당 구분도 넣을게요. 파벌은 미리 정해 두지 않고, 모은 글에서 실제로 의견이 갈리는 선으로 나눌게요.
+- **갈리는 선:** 작가 호칭을 어디까지 줄지, 상호무페이를 받아들일지, 프로와 취미를 어떻게 구분할지, 값과 원본 정책을 어떻게 볼지 같은 것이에요.
+- **파벌 이름과 계보:** 그 선으로 나뉜 무리마다 붕당식 이름을 붙이고, 처음 한 무리였다가 쟁점 하나로 갈라진 흐름이 보이면 동인·서인이 노론·소론으로 갈린 것처럼 정리할게요.
+- **계정 배치:** 각 계정이 어느 파인지 근거 글과 함께 적을게요.
+
+지금은 참가자를 고르는 중이에요. 고르기가 끝나면 주요 참가자의 글을 전부 모은 뒤 분석해서 파벌을 나눌게요.
+AI: 참가자가 정해졌어요. 사진판 논쟁 글을 3개 이상 쓴 11곳에, 다른 사람 글에 이름이 오르내린 yuri.iro.moment를 더해 12곳의 글을 전부 모을게요.
+AI: 첫 바퀴는 자동으로 돌고 있어요. 그동안 로그인 브라우저로 글 번호를 모으는 방식을 오래 걸려도 끊기지 않게 고칠게요.
+AI: 본글과 답글 번호가 모두 들어와요. jjindda_censor는 본글 61개, 답글 631개예요. 나머지 참가자도 차례로 돌릴게요.
+AI: 번호를 다 모은 계정부터 원문을 받기 시작할게요. 사진과 영상도 함께 저장해요.
+
+=== 대화 Claude Code 세션 d5247ee3 ===
+예약 작업: [예약 작업 holt-site-us 실행 — 정해 둔 지시문으로 자동 시작]
+
+=== 대화 Claude Code 세션 c5eabb03 ===
+AI: 세 번째 바퀴에서는 새 후보가 2곳뿐이에요. 거의 다 찾은 거라, 이 둘로 마지막 바퀴를 돌리고 멈출게요.
+
+=== 대화 Claude Code 세션 d5247ee3 ===
+AI: Now send the required "not published" notification and commit.
+AI: [미국 회차] 12/17(목)은 평일이라 미국 순수 YMYL 요일로 진행했는데, 오늘은 글을 내지 않았어요. 기준점을 넘은 후보는 있었지만 쉬는 분야에 걸려 내일로 넘겼어요.
+
+- **어제 YMYL 글 재대조**: 소셜시큐리티 소득 심사 한도 글([가림:긴문자열])을 실제 쪽에서 다시 확인했어요. 25,560·67,920·2,130·5,660달러와 3.6%가 연방관보 2026-21796 원문과 모두 맞고, 정정 공지도 없어요. verify_queue에 '이상 없음'으로 적었어요.
+- **오늘 1위 후보는 이월**: 부양 돌봄 FSA 7,500달러와 50% 세액공제를 비교하는 글(29점)이에요. 그런데 '해외 생활 금융'이 쉬는 차례였어요. 직전 6편 가운데 3편이고 바로 앞 편도 이 분야였어요.
+  - 원자료 확인은 다 끝냈어요: 법 원문(P.L.119-21 70404·70405조), IRS 법 개정 안내 쪽, Pub 15-B 2026.
+  - site_candidates.json에 확인한 숫자와 주의점을 함께 넣어 두었고, 12/18(금) 미국 회차가 이 후보부터 봐요.
+  - 확인한 검색어: 'dependent care fsa 2026 limit', 'dependent care fsa 2026 vs 2027'.
+- **다른 분야 후보는 관문 탈락**: 생활 금융이 아닌 후보 셋은 '없으면 독자가 잃는 것' 관문을 넘지 못했어요.
+  - 2027 주별 최저임금 인상: EPI와 여러 정리 사이트가 이미 주별로 다 정리했어요.
+  - 2027 FHA 대출 한도: 카운티별 정리까지 이미 나와 있어요.
+  - 관세 환급: 수입업자만 받는 절차라 미국 소비자에게 해당하는 내용이 없어요.
+- 발행 안 함 알림은 텔레그램으로 보냈고, 바뀐 두 파일(후보 목록·검증 기록)은 커밋해서 푸시했어요. 글을 내지 않았으니 HOLT ISSUE도 건너뛰었어요.
+
+Sources:
+- [CBP tariff refund instructions (Norton Rose Fulbright)](https://www.nortonrosefulbright.com/en/knowledge/publications/44450c73/[가림:긴문자열])
+- [IEEPA Tariff Refunds Fact Sheet](https://castro.house.gov/tariffrefund)
+- [EPI: Sixteen states will raise their minimum wages on January 1](https://www.epi.org/blog/[가림:긴문자열]/)
+- [Minimum wage increases 2027](https://minimumwagerates.com/guides/minimum-wage-increases-2027/)
+- [HUD FHA 2027 loan limits](https://hud.gov/news/hud-no-26-103)
+- [FHA Loan Limits 2027 by County](https://www.crowdfundedwealth.com/articles/[가림:긴문자열])
+
+=== 대화 Claude Code 세션 c5eabb03 ===
+AI: 원문 받기가 생각보다 느려요. 이대로 한 계정씩 받으면 몇 시간이 걸려서, 계정을 나눠 동시에 4갈래로 받을게요.
+AI: sanplighting은 본글 96개, in_film.photography는 본글 90개 번호를 모았어요. 남은 _with_j_mj, hyper.p.k, yuzuru.banban 3곳도 같은 방식으로 이어서 모을게요.
+AI: 글 하나에 약 1.8초로, 전보다 두 배쯤 빨라졌어요. 돌던 받기를 멈추고 고친 스크립트로 다섯 갈래로 다시 돌릴게요.
+AI: 원문 받기가 여섯 갈래로 돌고 있어요. 한 시간쯤 걸릴 거예요. 그동안 받기 스크립트 개선을 커밋할게요.
+AI: 받는 동안 분석 준비를 해 둘게요. 계정마다 원문을 한 줄씩 정리하는 스크립트와, 인용할 글을 캡처하는 스크립트를 만들어요.
+AI: 전체 원문을 받는 데 한 시간쯤 걸려요. 다 받으면 계정별 분석을 시작할게요.
+AI: 먼저 끝난 6곳의 분석을 두 갈래로 시작했어요. 나머지 14곳은 원문 받기가 끝나는 대로 분석에 넣을게요.
+AI: jinsoobak 분석이 끝났어요. 서로 맞지 않는 주장이 9건 나왔는데, 해석 없이도 명백한 '강'은 없고 '중' 6건, '약' 3건이에요. 나머지 5곳 분석과 원문 받기는 계속 돌고 있어요.
+AI: 분석 결과를 보니 6곳 중 2곳은 논쟁 참가자가 아니었어요. 단어로만 거른 탓에 잘못 들어왔던 거예요.
+- **maybe_foto_:** 필름 사진 일기 계정이에요.
+- **hyper.p.k:** 판초 환불 분쟁 계정이에요.
+
+이 두 곳은 참가자에서 빼고, 나머지 계정은 받기가 끝나는 대로 분석할게요.
+
+=== 대화 Claude Code 세션 1a8cd649 ===
+예약 작업: [예약 작업 holt-error-reports 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Qiita 홍보 메일 1건만 새로 왔습니다. 크롬 Gmail로 휴지통에 옮깁니다.
+AI: Account is rowanholt.official. Loading.
+AI: Only the Qiita mail. Selecting it and checking the toolbar.
+AI: Delete icon at (118,69) scaled → (236,138).
+AI: Moved to trash. Closing the tab and recording it.
+AI: 새 오류 제보는 없었습니다.
+
+- **오류 제보:** 최근 3일 동안 들어온 제보가 없어 고친 기사도 없습니다.
+- **새로 온 메일:** Qiita의 행사 홍보 메일 1건뿐이었습니다. 커뮤니티 알림이라 휴지통으로 옮겼고, 처리한 메일 기록에도 넣었습니다.
+- **받은편지함에 남은 10건:** 모두 예전 실행에서 이미 보고 일부러 남겨 둔 메일입니다. 영수증·도메인 등록 기록, 사람이 직접 쓴 메일, 아직 처리할 일이 남은 메일이라 그대로 두었습니다.
+- **뉴스레터:** 읽음 0·단서 0·휴지통 0·구독 확인 0·취소 0
+- **스팸함:** 저녁 실행이라 이번에는 확인하지 않았습니다(오전 실행에서만 봅니다).
+
+메일함: 챙길 것 없음
+정리: 휴지통 1건, 스팸 0건
+텔레그램: 보낼 것 없음
+
+=== 대화 Claude Code 세션 dcaaa311 ===
+예약 작업: [예약 작업 holt-thread-replies 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 새 스레드 댓글이 없어서 답장은 하나도 보내지 않았어요. 대기 목록에 유튜브 댓글 2개가 있지만, 이 작업은 스레드 댓글만 다루기 때문에 건드리지 않았어요.
+
+=== 대화 Claude Code 세션 c5eabb03 ===
+AI: 6곳의 원문을 다 받았어요(jjindda_censor, mr_sage_stone, yuzuru.banban, dingaboy). 이 4곳부터 분석을 돌릴게요.
+
+=== 대화 Claude Code 세션 0641333a ===
+예약 작업: [예약 작업 holt-growth-loop 실행 — 정해 둔 지시문으로 자동 시작]
+AI: No planned topic for today. Reading the prompt.
+AI: I'm choosing the 근로장려금 early payment story (it was in 8 outlets' most-read news, and it's money in people's bank accounts today). Now checking the facts.
+AI: Topic is set: 근로장려금 early payment, cover will be a Korean won photo. Checking photo reuse and finding why fewer households qualify.
+AI: Official 국세청 release confirms the reason: wages and property values rose while the cutoffs stayed put. Now finding a cover photo I haven't used recently.
+AI: Picked the photo of a hand holding 50,000-won notes (Pixabay, HeungSoon). Writing the topic file now.
+AI: Cover reads clearly (50,000-won note, title on the darker lower part). Checking the body cards in one sheet.
+AI: Cards, reel, captions and site translations are done. Preparing the Threads post (a different HOLT ENGLISH story, as the style guide asks).
+AI: Everything is built; uploads go out at 22:00, about 53 minutes from now. Waiting.
+
+=== 대화 Claude Code 세션 c5eabb03 ===
+AI: moonsung.photo와 parkchanhyeokdiary도 원문을 다 받아서 분석에 넣을게요.
+AI: twoasone86도 다 받아서 분석에 넣을게요.
+AI: 원문을 다 받은 5곳(oneului_shot, yuri.iro.moment, in_film.photography, _with_j_mj, sanplighting)의 분석을 시작했어요. 남은 photo4meee와 yowamushi_shutter는 아직 받는 중이에요.
+AI: in_film.photography, _with_j_mj, sanplighting 분석이 끝났어요.
+
+- **_with_j_mj:** 사진이 아니라 온라인 판매 이야기만 하는 계정이라 참가자에서 뺄게요.
+- **in_film.photography:** 야외 인물·스냅 촬영 계정이에요. 프로와 취미를 어떻게 나누는지에 관한 글이 있어 참가자로 둬요.
+- **sanplighting:** 영상 촬영자예요. 작가냐 감독이냐 하는 호칭 논쟁이 사진판과 겹쳐서 참가자로 둬요.
+
+oneului_shot과 yuri.iro.moment 분석, photo4meee와 yowamushi_shutter 원문 받기는 아직 진행 중이에요.
+AI: 참가자끼리 주고받은 표가 나왔어요.
+- **중심:** jinsoobak이 관계의 중심이에요. 9곳이 이 계정에 답글을 달았어요.
+- **가장 많이 주고받은 쌍:** jjindda_censor가 yuri.iro.moment에게 답글 68개를 달았어요. 우호인지 다툼인지는 원문으로 확인할게요.
+
+마지막 분석이 끝나면 전체를 묶어 주제와 붕당을 정리할게요.
+AI: 참가자 16곳의 분석이 모두 끝났어요. 이제 이걸 묶어서 주제별 대립과 붕당을 정리할게요.
+AI: 원고 10편을 다 썼어요. 모든 글이 500자 안이고, AI 티 점검도 경고 없이 통과했어요. 인용한 글 99개의 원문 화면을 증거로 찍기 시작해요.
+AI: 붕당도는 잘 나왔어요. 다만 맨 아래 이름 한 줄이 잘려서 그림 높이를 늘릴게요.
+AI: 로그인 안내 창이 화면 가운데를 가리고 있어요. 글 본문은 보이지만 증거로 쓰기엔 깔끔하지 않아요. 이 창을 지우고 다시 찍을게요.
+AI: 창은 사라졌는데 화면이 아직 어둡게 덮여 있어요. 덮개까지 지울게요.
+AI: Background is white now (pixel value 255). Running the capture for all 99 posts.
+AI: While the captures run, I'm sending the drafts and the internal report first.
+AI: 연재 원고와 내부 보고서를 보냈어요. 인용한 글의 원문 화면은 지금 찍는 중이고, 끝나면 몇 개가 찍혔는지 알려 드릴게요.
+
+**모은 범위**
+- 계정 16곳에서 글과 답글 14,683개를 모았어요.
+- @[가림] 글에 달린 답글에서 시작해, 거기서 맞붙은 계정의 글을 또 넓혀 가며 찾았어요. 네 번째 바퀴에서 새 계정이 나오지 않아 멈췄어요.
+
+**연재 원고 (10편, 각 3~6개 글)**
+- **구성:** 0편 들어가며, 1편 작가 호칭, 2편 상호무페이, 3편 프로와 취미, 4편 원본과 보정, 5편 장비, 6편 AI, 7편 초상권, 8편 싸우는 방식, 9편 사진판 붕당도예요.
+- **문체:** 계정 이름은 그대로 썼어요. 판단하는 말 없이 "몇 월 며칠에 이렇게 썼다"는 식으로만 적었어요.
+- **말이 바뀐 곳:** 두 글을 나란히 놓기만 했어요. 스스로 고친 경우는 고쳤다고 적었어요. 예를 들어 @[가림]은 7월 26일에 상호무페이에 대한 생각을 정정했어요.
+- **출처:** 각 편 마지막 답글에 날짜와 원문 링크를 모았어요. 인용한 글은 모두 99개예요.
+- **점검:** 인용한 말과 날짜는 원문과 하나씩 대조했어요. 모든 글이 500자 안이고, AI 티 점검도 경고 없이 통과했어요.
+
+**사진판 붕당** (이름은 제가 지었어요)
+- **관인(館人):** 사진은 일이고, 이름과 값은 지켜야 한다는 쪽이에요.
+  - 정명파(이름부터 바로잡자): jinsoobak, jjindda_censor, twoasone86
+  - 문서파(사업자·세금·계약서로 풀자): iguana999998, mr_sage_stone, noirbelwedding
+- **야인(野人):** 사진은 각자의 것이고, 이름과 값을 남이 정하지 않는다는 쪽이에요.
+  - 자칭파(이름은 스스로 붙인다): moonsung.photo, yowamushi_shutter, jia_blue_vibe
+  - 기물파(장비가 결과를 바꾼다): yuri.iro.moment, dingaboy
+- **탕평파(양쪽 무례를 같은 잣대로 본다):** photo4meee, in_film.photography, oneului_shot, parkchanhyeokdiary
+- **객(영상 쪽):** sanplighting
+
+같은 파라도 사이가 좋은 건 아니에요. 정명파의 jinsoobak과 jjindda_censor는 주장은 같지만 서로 주고받은 말은 날이 서 있어요.
+
+**내부 보고서**
+- 붕당도 그림이 있어요. 선 굵기는 서로 단 답글 수, 색은 사이가 적대인지 우호인지예요.
+- 참가자 16곳마다 카드가 있어요. 소개, 관심사, 일관된 주장, 말이 달라진 곳을 모두 원문 링크와 함께 담았어요.
+- 카드 속 '말이 달라진 곳' 가운데 원고에 쓰지 않은 것은 분석 단계의 결과예요. 원문과 다시 대조하지 않았으니, 나중에 쓰려면 원문을 먼저 확인해야 해요.
+
+**일부러 뺀 것**
+- @[가림]이 자신을 비판한 사람의 인스타그램 링크를 올리고 정보를 구한 글(12월 14일)은 원고에 넣지 않았어요. 그 사람은 참가자가 아닌 개인이라서 내부 보고서용으로만 남겨 뒀어요.
+- 욕설이 섞인 글은 짧게만 따왔어요.
+
+**원본 보관**
+원문 글은 계정별로 `holt/threads_archive/<계정>/posts.json`에 있어요. 증거 화면은 `holt/threads_archive/_evidence/`에 쌓이고, 글을 쓴 시각, 원문, 찍은 시각을 함께 적어 둬요. 이 폴더는 git에서 빠져 있어서 어디에도 올라가지 않아요.
+AI: Some captures came out blank. Checking how many.
+
+=== 대화 Claude Code 세션 0641333a ===
+AI: Instagram reel is up (it went out at 21:57, about 3 minutes before the 22:00 due time; I misread the clock). Continuing with the other platforms.
+
+=== 대화 Claude Code 세션 c5eabb03 ===
+AI: All 99 are blank, so removing the dark overlay also removed the post itself. I'll limit it to removing only full-screen covers that contain no text, then try again.
+AI: The post shows clearly with nothing covering it now. Recapturing all 99.
+
+=== 대화 Claude Code 세션 0641333a ===
+AI: All uploads succeeded. Recording and committing.
+AI: The 12-17 22:00 round is posted on all platforms: the 근로장려금 early payment, titled "근로장려금 오늘 입금 / 받는 집은 2년째 줄어".
+
+- **Stage and goal:** We are still at stage 2 (500 views, 200 followers). The 11-30 deadline has passed. Followers: 62. The script says the strategy needs a big change.
+- **Format:** The script picked M next (a quote from years ago as the cover line). This story has no such quote, so I didn't make one up and used the default full-screen photo cover (J). No special format today: news averages 486 views, Journal 274.
+- **Why this topic:**
+  - In `trends.py`, 8 outlets had it in their most-read news ("오늘 통장에 49만원 들어온다").
+  - Skipped: politics (탄핵, 한준호), personal tragedies, and Samsung's ₩130조 US investment (too close to yesterday's 22:00 round).
+  - The twist: 110만 households got an average of ₩49만, but fewer households qualify each year. It was 121만 in 2024, 114만 last year, 110만 now. 국세청 says wages and property values rose while the income and property cutoffs stayed the same.
+- **Sources checked:** [국세청 보도자료](https://nts.go.kr/nts/na/ntt/selectNttInfo.do?nttSn=1354576), [뉴스1](https://www.news1.kr/economy/trend/6390072), [파이낸셜뉴스](https://www.fnnews.com/news/[가림:숫자]), [디지털타임스](https://www.dt.co.kr/article/12101182), [이투데이](https://www.etoday.co.kr/news/view/2661901).
+- **Upload time:** The Instagram reel went out at 21:57, about 3 minutes before 22:00, because I misread the clock. The other platforms followed right after.
+- **Links:**
+  - Instagram reel: https://www.instagram.com/reel/DhDO49ZsoZ3/
+  - Facebook reel: https://www.facebook.com/reel/[가림:숫자]
+  - YouTube: https://youtube.com/shorts/4cSpUiY0E5I (uploaded private; it goes public once its cover checks out)
+  - Threads: https://www.threads.com/@[가림]/post/DhDPB59H0aE (a different story, HOLT ENGLISH's wrap-account disputes)
+  - Instagram story: https://www.instagram.com/stories/rowanholt_official/[가림:숫자]
+  - The Instagram carousel posts automatically 60 minutes after the reel.
+- **Problems:** None. The video-link tunnel failed its first check before the Instagram upload, then worked on the retry. The carousel log showed no failures and no 2207051 error.
+- **Insights:**
+  - Top type: M (score 1.58, only 1 post so far), then J (1.20) and L (1.14).
+  - Bottom type: D (0.70), still marked "줄임".
+  - Most-watched last week: Nvidia chip rental, 10.0 seconds.
+
+=== 대화 Claude Code 세션 c5eabb03 ===
+AI: 연재 원고에 인용한 글 99개의 원문 화면을 모두 찍어 뒀어요. 빈 화면이나 실패는 없어요.
+
+- **화면:** 로그인하지 않은 상태에서 각 글 주소를 열어 찍었어요. 가운데를 가리던 로그인 안내 창을 지워서 글이 그대로 보여요.
+- **함께 적어 둔 것:** 계정, 글 주소, 글을 쓴 시각, 원문 전체, 좋아요 수, 화면을 찍은 시각이에요. `_evidence/index.json`에 있어요.
+- **찾는 법:** 파일 이름이 `계정_글번호.png`예요. 원고 출처에 적힌 링크 끝의 글 번호로 바로 찾을 수 있어요.
+  - 예: `jjindda_censor_DdTPcfPCcd3.png`
+- **글이 지워졌을 때:** 나중에 원글이 지워져도 이 화면, index.json, 계정별 posts.json에 원문이 남아 있어요.
+
+이 파일들은 git에서 빠져 있어서 저장소에는 올라가지 않아요.
+
+=== 대화 Claude Code 세션 7b960e43 ===
+예약 작업: [예약 작업 holt-post-2240 실행 — 정해 둔 지시문으로 자동 시작]
+AI: I've filled in the TikTok description. Next I'll set the posting time to scheduled.
+AI: Need 2026-12-18 02:00. Open the date picker.
+AI: Close the picker and check the date.
+AI: Date is truncated; verify via the page.
+AI: The time is set to 12/18 02:00 KST. Pressing Schedule.
+AI: Confirmed scheduled. Record it and write the log.
+AI: This round I only scheduled one TikTok. Nothing went up on Bluesky or X, and nothing went up on YouTube either.
+
+- **Bluesky:** nothing posted at 22:30, and the queue was empty.
+- **X:** didn't post, because nothing went up on Bluesky this round.
+- **YouTube:** the English channel's queue was empty.
+- **TikTok:** today's US short (`korea_jeonse_zero_rent`) had never gone up on TikTok, so I scheduled it for 12/18 02:00 KST. It now shows as scheduled in the TikTok Studio post list.
+  - I couldn't read the YouTube publish time directly. I took it as the same 02:00 from the slot log, matching the US slot pattern of recent days.
+
+I added this entry to `tiktok_posted.json` and wrote one line to `x_send.log`.
+
+=== 대화 Claude Code 세션 32dd7e88 ===
+예약 작업: [예약 작업 holt-post-2240 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 12월 17일 23:30 회차에는 아무것도 올리지 않았어요. 블루스카이는 대기열이 비어 이번 회차에 올라간 글이 없었고, 규칙대로 X도 올리지 않았어요. 유튜브와 틱톡은 22:40 회차 때 이미 처리했어요. 결과는 `x_send.log`에 한 줄로 적어 뒀어요.

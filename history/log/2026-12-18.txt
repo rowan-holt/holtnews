@@ -1,0 +1,19 @@
+# 홀트뉴스가 만들어진 기록 — 2026-12-18 대화 원문 (KST)
+
+=== 대화 Claude Code 세션 afeefd12 ===
+예약 작업: [예약 작업 holt-news-vocab 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Amazon·United의 AI 에이전트 차단 기사(`ai_agent_blocking`)에서 표현 4개를 HOLT ENGLISH로 가져와 1:1 해석까지 채우고 푸시했어요.
+
+| 표현 | 뜻 | 공개 |
+|---|---|---|
+| off limits | 금지된, 출입 금지인 | 올라감, 기사 링크 확인 |
+| weigh in | 의견을 내다, 판단을 내놓다 | 올라감, 기사 링크 확인 |
+| bluntly | 대놓고, 직설적으로 | 하루 새 쪽 한도로 대기 |
+| fall back on | ~에 기대다, 차선책으로 쓰다 | 하루 새 쪽 한도로 대기 |
+
+- 원문이 "put it more bluntly"라 검사기가 `put it bluntly`를 못 찾아서 `bluntly`로 담았어요.
+- 빌드 기준 오늘 새 쪽 한도는 3개이고, 공개를 기다리는 쪽이 271개예요.
+- 남은 대기 기사는 95편이에요.
+
+=== 대화 Claude Code 세션 a8def860 ===
+예약 작업: [예약 작업 holt-english-site-sync 실행 — 정해 둔 지시문으로 자동 시작]

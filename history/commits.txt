@@ -2401,3 +2401,8 @@
 2026-12-17  fix(tools): threads_read 시각을 한국 시간으로
 2026-12-17  feat(tools): threads_read 원문·사진·영상 저장, 새 글 누적
 2026-12-17  feat(tools): threads_read 글 번호 목록으로 옛 글 전부 받기, 글·답글 파일 분리
+2026-12-17  chore(holt): 미국 회차 1217 — 분야 쉼으로 부양 돌봄 FSA 후보 이월, 소셜시큐리티 글 재대조
+2026-12-17  perf(tools): threads_read 사진·영상 안 불러오기, 50개마다 중간 저장
+2026-12-17  chore(holt): 12-17 22시 회차 근로장려금 반기분 지급
+2026-12-18  feat(holt): HOLT NEWS 영어판 표현 → HOLT ENGLISH — ai_agent_blocking
+2026-12-18  feat(holt): ai_agent_blocking 표현 문장 1:1 해석
