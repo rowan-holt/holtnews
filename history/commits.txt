@@ -2406,3 +2406,4 @@
 2026-12-17  chore(holt): 12-17 22시 회차 근로장려금 반기분 지급
 2026-12-18  feat(holt): HOLT NEWS 영어판 표현 → HOLT ENGLISH — ai_agent_blocking
 2026-12-18  feat(holt): ai_agent_blocking 표현 문장 1:1 해석
+2026-12-18  content(holt): HOLT ENGLISH 쪽별 표현·퀴즈 3쪽 + 점검
