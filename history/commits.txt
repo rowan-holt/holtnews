@@ -2396,3 +2396,8 @@
 2026-12-17  chore(gsc): 색인 요청 기록
 2026-12-17  feat(holt): HOLT ISSUE 시사상식 문제 — [가림:긴문자열], korea_explained_jeonse
 2026-12-17  chore(insights): 12/17 인사이트 회차 기록
+2026-12-17  content(holt): 세계 지도 나라 상세 해설 — 가나
+2026-12-17  feat(tools): 스레드 계정 글 로그인 없이 읽기 스크립트
+2026-12-17  fix(tools): threads_read 시각을 한국 시간으로
+2026-12-17  feat(tools): threads_read 원문·사진·영상 저장, 새 글 누적
+2026-12-17  feat(tools): threads_read 글 번호 목록으로 옛 글 전부 받기, 글·답글 파일 분리
