@@ -2418,3 +2418,4 @@
 2026-12-18  chore(holt): 인사이트 12-18 기록
 2026-12-18  content(holt): 세계 지도 나라 상세 해설 — 마다가스카르
 2026-12-18  fix(holt): 정기 검증 2026-12-18 — 16편, 정정 1
+2026-12-18  feat(holt): Korea Explained — How to send money from Korea to the US as a foreigner (연 5만 달러·증빙 소득·FBAR)
