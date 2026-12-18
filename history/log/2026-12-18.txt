@@ -383,3 +383,112 @@ AI: 오늘 인사이트 점검에서 문제 하나를 찾아 고쳤고, 사이�
 === 대화 Claude Code 세션 d0b59111 ===
 예약 작업: [예약 작업 holt-thread-replies 실행 — 정해 둔 지시문으로 자동 시작]
 AI: 새 스레드 댓글이 없어서 답장을 하나도 달지 않았어요.
+
+=== 대화 Claude Code 세션 c5eabb03 ===
+사람: 언제돼
+AI: 오늘 **오후 5시~5시 반쯤** 될 것 같아요. 지금 1시 41분이에요.
+
+| 단계 | 끝나는 때 |
+|---|---|
+| 남은 10명 글 번호 모으기: 한 명에 10분쯤, 로그인한 브라우저로 한 명씩 차례로 돌려야 해서 가장 오래 걸려요 | 3시 반쯤 |
+| 본문 받기: 동시에 받아서 빨라졌어요. seregraphy, times_horizon은 이미 끝났어요 | 번호 모으기와 거의 같이 끝나요 |
+| 글 분류: 어워드 꼬리표와 사분면 꼬리표(자뻑·자폭·훈장님·학생·장비·감성·돈·예술)를 한 번에 붙여요 | 4시 반쯤 |
+| 1~5등 집계, 원문 확인, 사분면 3개, 기획서 | 5시~5시 반 |
+
+끝나면 기획서와 사분면 그림을 같이 보내 드릴게요.
+
+=== 대화 Claude Code 세션 690957dc ===
+예약 작업: [예약 작업 holt-yt-posts 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Logged in as NEWS (Korean channel). Opening the image option first.
+
+=== 대화 Claude Code 세션 0a9be607 ===
+예약 작업: [예약 작업 holt-us-shorts 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Previous short was 21.1s too, so length is in line. Checking frames.
+AI: YouTube upload done (세로 썸네일 확인). Now TikTok on the same slot.
+
+=== 대화 Claude Code 세션 dbd7f737 ===
+예약 작업: [예약 작업 holt-world-enrich 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Now research. I'll run several searches in parallel.
+AI: 마다가스카르로 정했고, 정치·국제 위치·한국 관계·경제 사실을 외교부와 주요 매체로 확인했어요. 이제 글을 씁니다.
+AI: Now writing the Korean entries.
+AI: Now the English versions.
+AI: 오늘은 마다가스카르 상세 해설을 한국어판과 영어판에 넣었어요. 커밋하고 푸시까지 했어요(16d9e60e). 문법 확인과 영어 칸 점검은 통과했고, AI 티 검사에서도 경고가 없었어요. 사이트 빌드는 정기 발행 작업에서 해요.
+
+**마다가스카르에 넣은 핵심 내용**
+- **정치 구도:** 1972년, 2009년처럼 큰 정치 위기가 거의 10년마다 되풀이됐어요. 2025년 9월 단수·정전에 화난 젊은 세대가 시위에 나섰고, 10월 14일 군이 권력을 잡았어요. 2026년 11월 헌법재판소가 대통령 선거보다 헌법 국민투표를 먼저 해도 된다고 판단해, 지금은 투표 일정이 가장 큰 쟁점이에요.
+- **국제사회에서의 위치:** 바닐라를 세계 생산의 약 40% 만들어요. 다른 곳에 없는 동식물이 많고, 남부는 가뭄으로 굶주림이 되풀이돼요. 모잠비크 해협의 작은 섬들을 두고 프랑스와 영유권을 다퉈요. 군이 권력을 잡은 뒤 아프리카연합 회원 자격이 정지됐고, 남아프리카개발공동체 의장 자리에서도 물러났어요.
+- **한국과의 관계:** 1962년 수교했다가 1972년 끊겼고, 1993년 다시 이어졌어요. 한국 대사관은 2016년에 열었어요. 암바토비 니켈 광산 지분 약 46%를 한국광해광업공단이 가지고 있어요. 경제개발협력기금 차관으로 도로·변전소 건설 등을 도왔고, 2024년 핵심 광물 협력 양해각서를 맺었어요.
+- **경제 칸:** 바닐라와 향신료, 니켈과 광물, 의류 수출, 약점 네 가지를 썼어요. 의류 수출은 미국 무관세 제도가 2026년 말까지만 연장된 문제를, 약점은 국영 전력·수도 회사 때문에 정전이 잦은 문제를 다뤘어요. 대표 기업은 암바토비, QMM, 넥스트소스, 지라마, 텔마, 스타 브루어리 6곳이에요.
+
+남은 '상세 해설 필요' 나라는 104곳이에요.
+
+=== 대화 Claude Code 세션 d82b0e12 ===
+예약 작업: [예약 작업 holt-thread-replies 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 새 스레드 댓글이 없어서 이번에는 답장을 하나도 달지 않았어요.
+
+=== 대화 Claude Code 세션 a6a1f12e ===
+예약 작업: [예약 작업 holt-ph-comments 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 루리웹은 새 댓글이 없어요. 나머지 사이트를 확인하고 있어요.
+AI: PH 두 글은 댓글 0이에요. 이제 크롬으로 뽐뿌·디스콰이엇·OKKY·해시노드를 봐요.
+AI: 뽐뿌는 로그아웃 상태예요. 댓글이 있는지만 읽어 볼게요.
+AI: No comments on either 뽐뿌 post. Last one: Hashnode.
+AI: 오늘(12-18) 올린 글 14개 모두 새 댓글이 없어서 답글은 달지 않았고 텔레그램 알림도 보내지 않았어요. 미뤄 둔 댓글과 오류 제보도 없어요.
+
+- **Product Hunt·루리웹·디스콰이엇·OKKY·velog·dev.to·해시노드:** 새 댓글이 0개예요. 지난번에 답한 댓글 뒤로 더 달린 게 없어요.
+- **뽐뿌:** 크롬에서 로그아웃돼 있어요. 두 글 모두 댓글이 0개라 지금은 할 일이 없지만, 나중에 댓글이 달리면 로그인해야 답할 수 있어요.
+
+확인한 시각은 `comment_log.json`에 적어 뒀어요.
+
+=== 대화 Claude Code 세션 5b332d2a ===
+예약 작업: [예약 작업 holt-site-1440 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 오늘은 발표일이 아니라서 14:40 회차는 발행하지 않았어요. 텔레그램에도 '⏭ 14:40 회차 발행 안 함 — 발표일 아님' 알림을 보냈고, 보낼 때 오류는 나지 않았어요.
+
+=== 대화 Claude Code 세션 5ba8799c ===
+예약 작업: [예약 작업 holt-site-audit 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Four reviewers are checking 4 articles each in parallel. Waiting for the results.
+
+=== 대화 Claude Code 세션 c5eabb03 ===
+사람: 얼마나됐나
+
+=== 대화 Claude Code 세션 5ba8799c ===
+AI: The annuity article has been updated to the 2025 life table, figure included. Next is the unclaimed-claims article, whose "today" dates have gone stale.
+AI: Two done (annuity, unclaimed claims), plus their Japanese, Chinese and Vietnamese editions. Next I'm checking the open-banking caveat for the ID-check article against the source.
+AI: Updated the FHA paragraph in the US loan-limit article. Next I'm checking the revised local gift voucher act article against the current law text.
+AI: Batch B is back too: 4 articles with stale wording. Finishing the health insurance article first (moving to KFF 2026 data).
+AI: Health insurance done. Next: the UK mortgage article. Checking the Bank of England's revised figures in the source CSV.
+AI: UK mortgage article updated to the revised figures, plus the figure and language editions. Next: the US charitable deduction article.
+AI: US charitable deduction article: corrected the 2020 history and added a correction note. Next is the photo caption on the payment-limit article.
+AI: Payment-limit article: the caption now says the photo was taken in Thailand. Now working through the four articles from batch B (safety disclosure, COFIX, earned income tax credit, crypto bill).
+AI: Safety disclosure done. Next: COFIX. Checking the November values against the Korea Federation of Banks' published figures.
+AI: COFIX article now includes the November figures. Next: the earned income tax credit article. Checking the Dec 2 National Assembly passage report against the source.
+AI: All 16 Korean/English originals are done. For the language editions, I'm handing the matching changes for 8 more articles to a reviewer, to run in parallel.
+AI: The pre-existing warnings in the AI-tells check aren't in the lines I edited, so I left them. Waiting for the language-edition reviewer to finish.
+AI: Language editions done. Starting the build and deploy.
+AI: The build didn't finish within its 10-minute limit. Re-running it in the background with logging to a file.
+AI: Meanwhile, I'm committing the source changes (only files I changed).
+AI: Commit and push done (74 files). Waiting for the site build to finish.
+
+=== 대화 Claude Code 세션 c5eabb03 ===
+AI: Launch the other 9 parts in parallel.
+AI: 그 창의 **중지는 누르지 마세요.** 메모리는 이제 괜찮아요.
+
+- **그 명령이 하는 일:** HOLT NEWS 금요일 정기 검증 작업이 사이트를 다시 만들어 올리는 중이에요. 중간에 멈추면 사이트 반영이 끊겨요.
+- **메모리가 모자랐던 이유:** 사이트 쪽이 아니라 제 작업 때문이었어요. walking_studio 글을 받으려고 크롬 창 8개를 동시에 띄워 두었거든요.
+- **한 일:** 그중 4개를 껐어요. 남은 메모리가 9%에서 56%로 올라와서, 알림은 곧 사라지거나 그냥 닫으셔도 돼요.
+- **뒤에 할 일:** 끈 4개가 맡던 글은 앞의 4개가 끝난 뒤 이어서 받을게요.
+- **일정:** walking_studio 받는 시간이 10분쯤 늘어나요.
+AI: All 10 classification parts done. Waiting on walking_studio.
+AI: 16시 5분 기준으로 검수하다가 두 가지를 바로잡았어요.
+
+- **인기상:** "사진 관련 글"을 단어로만 걸렀더니 결혼 이야기나 야구 이야기까지 섞였어요. 그래서 좋아요 100개 넘는 글 299개는 하나씩 사진 관련 글인지 판정을 다시 맡겼어요. 순위를 크게 바꾸는 게 이 글들이라서요.
+- **욕설상:** "새끼손가락" 같은 말이 욕으로 잡혀서 뺐어요.
+
+지금 돌아가는 작업이에요.
+
+| 작업 | 상태 |
+|---|---|
+| walking_studio 글 분류 | 진행 중 |
+| 새 참가자 12명 입장 분석 (일관상·말 바꾸기상용) | 진행 중 |
+| 인기상 사진 글 판정 | 진행 중 |
+
+사분면 그림 틀은 다 됐어요. 숫자가 다 들어오면 최종본을 그릴게요.
