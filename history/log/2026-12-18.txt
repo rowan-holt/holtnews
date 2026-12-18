@@ -492,3 +492,408 @@ AI: 16시 5분 기준으로 검수하다가 두 가지를 바로잡았어요.
 | 인기상 사진 글 판정 | 진행 중 |
 
 사분면 그림 틀은 다 됐어요. 숫자가 다 들어오면 최종본을 그릴게요.
+AI: 다 됐어요(16:10). 기획안 한 개와 사분면 그림 세 장을 보냈어요.
+
+**모은 범위**
+- 참가자 26명의 2026년 1월 1일부터 12월 18일까지 글 19,915개를 모았어요. jinsoobak과 상관없이 사진 이야기 타래 807개에서 논쟁 댓글이 자주 보이는 계정을 골랐어요.
+- 새로 들어온 사람은 10명이에요. 사진 글이 없는 fromlittleleaf와 올해 글이 3개뿐인 bitdam_choi는 뺐어요.
+- 논쟁 주제에 두 개를 더했어요.
+  - 12월 겨울 필름 논쟁: 포르쉐좌는 이름 없이 "스레드 밖 인물"로만 다뤄요.
+  - 11월 레드카펫 사진 글(times_horizon): 좋아요 14,668개로 올해 사진판에서 반응이 가장 컸어요.
+
+**어워드**
+- 대상은 jjindda_censor예요. 맞불·욕설·앙숙·깎아내리기·말 바꾸기에서 1등을 해 5관왕이에요.
+- 2위는 walking_studio로 4관왕(댓글·자화자찬·훈장님·답변), 3위는 jinsoobak으로 3관왕(논쟁 개최·키워드·표적)이에요.
+- 일관상은 _hojin__, 베스트 커플은 yuri.iro.moment와 oneului_shot이에요.
+- 상 19개 모두 1~5등을 숫자와 함께 표로 넣었어요.
+
+**집계 방식**
+- **말투 상은 사진판 글만 셌어요.** 자화자찬·훈장님·겸손 같은 상은 처음에 모든 글을 셌더니, walking_studio의 교회·부동산 조언까지 들어가 훈장님 640개가 나왔어요. 사진 이야기 글과 다른 참가자에게 단 답글만 남기니 104개가 됐어요.
+- **앙숙상은 답글 수가 아니라 날 선 댓글 수로 셌어요.** 친하게 주고받은 답글이 섞이지 않게 하려고요.
+
+**사분면 칸 나눔**
+- 세 사분면 모두 글이 50개 넘는 25명만 놓았어요. 칸은 이 판 안에서 서로 비교한 위치예요.
+- ① 자뻑 × 훈장님
+  - 잘난 훈장님: walking_studio, seregraphy 등
+  - 자뻑 신입생: jinsoobak, times_horizon 등
+- ② 불나방 × 뒤끝
+  - 싸움 찾아다니는 원한러: jjindda_censor, dingaboy 등
+  - 평화주의자: moonsung.photo 등
+- ③ 장비 × 돈
+  - 스펙 장사꾼: dingaboy 등
+  - 순수 감성파: _hojin__ 등
+
+**아직 확정 안 된 부분**
+- 말투 상과 베스트 커플의 숫자는 글마다 분류를 붙여 센 값이에요. 표본을 열어 보니 대체로 맞았지만, 영상 만들 때 1~5등 원문을 한 줄씩 다시 보고 숫자를 확정하도록 기획안에 적어 뒀어요.
+- 원문은 모두 계정 폴더에 남아 있어요.
+
+파일은 `threads_archive/_series/`에 있어요.
+- [영상_기획.md](holt/threads_archive/_series/영상_기획.md)
+- 사분면 그림 세 장
+
+=== 대화 Claude Code 세션 5ba8799c ===
+AI: All changes are showing on the live pages. Sending the Telegram report.
+AI: 🔎 Scheduled check, December 18: all 16 articles in this round checked. The changes are live on the site (confirmed on 12 pages), committed and pushed, and the same report went to Telegram.
+
+**No issues**
+- 5세대 실손으로 갈아타면 3년 반값, 그 뒤엔?
+- 세법 바뀌기 직전 달, 증여가 몰렸다
+
+**Corrected**
+- 항목공제 안 해도, 올해 기부는 세금을 줄여요: the article said the temporary deduction for non-itemizers existed only in 2021, but in 2020 there was also a deduction of up to $300 per return. Fixed, with a 'corrections' note at the end of the article.
+
+**Updated**
+- 만기 보험금 1억, 연금으로 다 받으려면 몇 살?: replaced the figures with the 2025 life table published December 9 (life expectancy 84.8, survival rates 48.4%, 43.5%, 28.8%). The chart was redrawn too.
+- 놓친 실손보험금, 내년 실손24 기다리다 청구기간 3년 넘길 수도: made clear that "today" means November 22, and added a sentence on how to count the dates.
+- 토스·카카오페이도 주민등록증 진위 가린다: added the Financial Services Commission's caveat that simple payments and local gift voucher purchases can stop working when open banking is blocked.
+- 하청 사망 현황, 500인 이상 원청이 공시한다: changed the comment period (ended December 10) to past tense and noted there is no final version yet.
+- 10월 코픽스 신규취급액 3.62%, 신잔액 2.93%: added "10월" to the title and added the November figures published December 15 (3.74%).
+- 근로장려금 기한 후 신청분, 얼마 받나: reflected the passed December 1 deadline and the expansion bill that passed the National Assembly on December 2. The title changed too.
+- 코인 해킹 피해, 거래소가 과실 없어도 물어 줄까: reflected the bill introduced on November 26.
+- 미국 적격대출 한도 오르는데, 시애틀·덴버 대도시권은 그대로: reflected the FHA's 2027 limits announcement.
+- 카드 포인트, 현금 말고 지역화폐로 바꿀까: added the merchant-registration exception that took effect December 3.
+- 불법사채, 원금도 안 갚아도 되는 선은 연 60%: the rule for counting deducted-upfront interest is written for the 20% cap, so I softened the wording to say it is unclear whether it also applies to the 60% line.
+- 한국 건강보험, 미국과 비교하면 얼마?: reflected the 2026 US survey figures, the December amendment to the enforcement decree, and the 2027 premium rate freeze.
+- 영국 주택담보대출 650만 건, 상환액 오를 전망: recalculated the payments with the Bank of England's revised figure (October 5.20%). The chart was redrawn too.
+- 카카오페이·토스 충전 한도 500만 원 추진, 언제부터?: the cover photo was taken in Bangkok, Thailand, so I added that to the photo caption.
+
+I applied the same fixes to the Japanese, Chinese and Vietnamese editions. The first deploy didn't finish within the 10-minute limit, so I ran it again in the background and it completed.
+
+Main sources:
+- [HUD FHA 2027 limits](https://hud.gov/news/hud-no-26-103), [NAHB](https://nahb.org/blog/2026/12/fha-loan-limits), [NAR](https://www.nar.realtor/news/washington-report/fha-announces-2027-loan-limits)
+- [IRS 2020 $300 deduction](https://irs.gov/newsroom/[가림:긴문자열])
+- [KFF 2026 survey](https://www.kff.org/other-health/[가림:긴문자열]/)
+- 2027 premium rate freeze: [디지털데일리](https://www.ddaily.co.kr/page/view/[가림:숫자]), [SBS Biz](https://biz.sbs.co.kr/amp/article/[가림:숫자]), [전자신문](https://www.etnews.com/[가림:숫자]?m=1)
+- Crypto bill introduction: [SBS Biz](https://biz.sbs.co.kr/amp/article/[가림:숫자]), [법률신문](https://www.lawtimes.co.kr/news/articleView.html?idxno=230887)
+- Earned income tax credit expansion passed: [노컷뉴스](https://www.nocutnews.co.kr/news/6616743), [헤럴드경제](https://www.heraldk.com/article/[가림:숫자])
+- Safety disclosure guide status: [법률신문](https://www.lawtimes.co.kr/news/articleViewAmp.html?idxno=230711)
+
+=== 대화 Claude Code 세션 c5eabb03 ===
+사람: 관계도는 어딨어. 서로서로 연결된거
+AI: 관계도가 빠져 있었어요. 기획안에는 "붕당 관계망"이라고 적어만 두고 그림은 만들지 않았어요. 지금 만들어서 보냈어요.
+
+**그림 읽는 법**
+- **선:** 두 사람이 서로 단 답글이 3개 이상이면 이었어요. 굵기와 숫자는 답글 수예요.
+- **선 색:**
+  - 빨강: 날 선 사이
+  - 파랑: 맞장구치는 사이
+  - 보라: 싸우면서도 맞장구치는 사이
+  - 회색: 그냥 말이 오간 사이
+- **동그라미:** 색은 붕당, 크기는 올해 쓴 글 수예요.
+
+**눈에 띄는 점**
+- 가장 굵은 선은 jjindda_censor와 yuri.iro.moment 사이예요. 답글 71개 중 48개가 날 선 댓글이에요.
+- jinsoobak은 14명과 이어져 한가운데 있어요. 그중 몇 사이는 이래요.
+  - oneului_shot: 답글 59개, 맞장구와 다툼이 섞인 보라
+  - times_horizon: 답글 50개, 회색
+  - mr_sage_stone: 답글 21개, 맞장구
+- noirbelwedding과 patterned_warm은 다른 참가자와 주고받은 답글이 없어서 그림 아래에 따로 적었어요.
+
+그림은 `_series/관계도.png`, 숫자는 `관계도.json`에 있어요. 기획안 3번 붕당 장면에도 이 내용을 넣었어요.
+사람: 진수박이 왜 중심이야
+AI: jinsoobak이 가운데 온 데는 이유가 두 가지 섞여 있어요.
+
+**1. 실제로 판을 가장 많이 벌인 사람이에요**
+- 논쟁 주제 글 중 답글이 10개 넘게 달린 글이 52개로 1등이에요. 2등 walking_studio는 34개예요.
+- 작가·무페이·원본 같은 주제 낱말을 537번 써서 역시 1등이에요.
+- 답글을 보내온 다른 참가자가 14명으로 가장 많아요.
+- 남이 와서 반박하는 글을 많이 썼으니 선이 몰리는 게 자연스러워요.
+
+**2. 사람을 고른 방식 때문에 실제보다 더 커 보여요**
+- 26명 중 기존 16명은 처음에 jinsoobak 글과 그 아래 논쟁에서 찾은 사람들이에요. 그래서 이 16명은 애초에 jinsoobak과 얽혀 있던 사람들이고, 그와 이어진 선이 많을 수밖에 없어요.
+- jinsoobak과 이어진 14명 가운데 10명이 이 기존 16명이에요. jinsoobak과 상관없이 찾은 새 참가자 10명 중에서는 4명만 이어져 있어요.
+- 그래도 새 참가자 기준으로도 jinsoobak이 가장 많이 이어져 있긴 해요. 다음은 oneului_shot과 twoasone86으로 각 2명이에요. 다만 지금 그림처럼 압도적인 차이는 아닐 수 있어요.
+
+바로잡으려면 사람을 다시 고르는 방법이 있어요. 키워드 검색으로 모은 타래만 써서 jinsoobak 글에서 찾은 사람을 빼고 참가자를 새로 정한 뒤, 관계도와 상 순위를 다시 내는 거예요.
+
+키워드 검색으로 모은 타래만으로 참가자를 다시 골라 관계도와 상 순위를 다시 낼까요?
+사람: 같은 붕당끼리 묶어서 해볼가
+AI: 붕당끼리 묶은 관계도를 두 장 만들어 보냈어요.
+
+**1. 붕당끼리 (붕당 하나를 점 하나로)**
+- **정명파 ↔ 기물파:** 답글 77개 중 49개가 날 선 댓글이에요. 붕당 사이 싸움이 가장 셌던 곳이고, 대부분 jjindda_censor와 yuri.iro.moment가 주고받은 거예요.
+- **정명파 ↔ 자칭파:** 답글 50개 중 24개가 날 선 댓글이에요. 작가 호칭을 두고 다툰 쪽이에요.
+- **정명파 ↔ 탕평파:** 답글이 150개로 가장 많지만 날 선 댓글은 17개뿐이에요. 싸웠다기보다 말을 많이 주고받은 사이예요.
+- **문서파 ↔ 정명파:** 답글 32개 중 날 선 댓글은 1개예요. 업으로 찍는 사람끼리라 맞장구가 많았어요.
+- **붕당 안:** 안에서 싸운 곳은 사실상 정명파 하나예요. 서로 66개를 주고받았고 그중 25개가 날 선 댓글이에요. 다른 붕당은 안에서 주고받은 답글이 거의 없어요.
+
+**2. 붕당별 사람 (사람을 자기 붕당 원 안에 넣고 선은 그대로)**
+- 각 사람은 자주 다툰 붕당 쪽을 보게 놓았어요.
+
+두 그림은 `_series/` 폴더에 있고, 기획안 3번 붕당 장면에도 넣었어요. 영상에서는 1번으로 전체 구도를 보여 준 뒤 2번으로 들어가면 돼요.
+사람: 그리고 후보들나오는거 이런거 알지 시상식에서 후보 쭈르륵 나오고 그중에 한명만 짠나타나는 그런거. 이런느낌으로 해줘 사진은 그사람 프로필 사진. 그리고 관계도도 그 사람 사진을 동그라미에 넣어주라
+AI: 말씀하신 네 가지 모두 반영해서 보냈어요.
+
+**1. 시상 화면**
+- 상 19개와 대상까지 20개 상에 두 장씩, 모두 40장을 만들었어요. 예시로 욕설상과 대상 네 장을 보냈어요.
+  - **후보 화면:** 프로필 사진 5장을 나란히 놓고 아래에 "○○상 수상후보"를 넣었어요. 이름은 가나다순이라 누가 받는지 미리 안 보여요.
+  - **수상 화면:** 수상자 사진에 금테를 두르고, 옆에 1~5등 숫자를 넣었어요.
+- 앙숙상과 베스트 커플상은 두 사람 사진을 위아래로 나눠 한 칸에 넣었어요.
+- 사진은 각 계정의 스레드 프로필 사진이에요. 사람 얼굴이 아닌 사진(새·강아지·로고 등)도 계정 주인이 올린 그대로 썼어요.
+- 화면 위 타이틀은 시상식 이름을 따라 쓰지 않고 THREADS PHOTO AWARDS 2026으로 새로 붙였어요.
+
+**2. 관계도 (세 장 모두 프로필 사진 동그라미)**
+- 그냥 말만 오간 선은 뺐어요. 싸움(빨강), 맞장구(파랑), 싸우다 맞장구(보라) 세 가지만 넣었어요.
+- 세고 약함은 따지지 않았어요. 한 번이라도 싸웠으면 싸움으로 그었고, 선 굵기도 모두 같아요.
+- 이렇게 바꾸니 iguana999998·noirbelwedding·patterned_warm은 이어진 사람이 없어서 그림 구석에 이름만 적었어요.
+
+**3. 세고 약함을 뺀 뒤 바뀐 상**
+- 말 바꾸기상: 부딪히는 두 말을 모두 1건으로 셌어요. 1등은 jjindda_censor 11건, 2등은 walking_studio 10건이에요.
+- 일관상: parkchanhyeokdiary가 1건으로 1등이 됐어요. 이전 1등은 _hojin__이었어요.
+- 베스트 커플상: 맞장구 수만 셌어요. jinsoobak & oneului_shot이 9개로 1등이에요.
+- 대상은 그대로 jjindda_censor(5관왕)예요. 다음은 walking_studio와 jinsoobak으로 각 4관왕이에요.
+
+**4. 붕당 이름**
+
+| 바뀐 이름 | 원래 이름 | 뜻 |
+|---|---|---|
+| 작가 검문소 | 정명파 | 아무나 작가 아니다 |
+| 계약서파 | 문서파 | 계약서에 적은 대로 |
+| 누구나 작가파 | 자칭파 | 작가는 스스로 붙여도 된다 |
+| 장비 덕후파 | 기물파 | 말보다 찍는 게 먼저 |
+| 중립기어파 | 탕평파 | 둘 다 일리 있다 |
+| 옆동네 예술가 | 객 | 미술·영상 쪽 사람 |
+
+**사분면 후보 (26명 자료로 셀 수 있는 것)**
+1. **올빼미 ↔ 아침형 × 혼잣말 ↔ 수다쟁이:** 글 쓴 시간대, 내 글과 답글의 비율. 칸 이름은 올빼미 수다쟁이 / 새벽 독백러 / 출근길 참견러 / 아침 일기장.
+2. **인싸 ↔ 아싸 × 인기 ↔ 무반응:** 주고받은 사람 수, 글 하나 평균 좋아요. 칸 이름은 판의 스타 / 혼자 빛나는 별 / 열일하는 마당발 / 조용한 관객.
+3. **맞장구 ↔ 반박 × 업자 ↔ 취미러:** 맞장구와 반박의 비율, 돈·고객 단어 비율. 칸 이름은 프로 싸움꾼 / 업계 응원단 / 취미 투사 / 동호회 박수부대.
+4. **필름 ↔ 디지털 × 사람 ↔ 풍경:** 필름 얘기 대 미러리스·보정 얘기, 인물·스냅 대 풍경·거리. 칸 이름은 필름 인물파 / 필름 산책러 / 디지털 스냅러 / 디지털 풍경러.
+5. **장문 ↔ 단문 × 진지 ↔ ㅋㅋ:** 글 길이, ㅋㅋ·이모지 비율. 칸 이름은 논문 쓰는 개그맨 / 엄근진 교수님 / 한 줄 개그맨 / 단호박.
+6. **고인물 ↔ 뉴비 × 매일 출석 ↔ 가끔 등판:** 첫 글 시점, 글 쓴 날 수. 칸 이름은 터줏대감 / 가끔 오는 원로 / 열정 신입 / 지나가던 행인.
+7. **내 얘기 ↔ 남 얘기 × 칭찬 ↔ 지적:** '나·제가' 대 남 언급, 칭찬 대 지적 글. 칸 이름은 자기 자랑러 / 자기 반성러 / 남 칭찬 요정 / 남 지적 감독관.
+
+어느 후보로 사분면을 만들까요?
+사람: 어워드 배경화면은 한국사진작가협회에서 하는 대한민국사진대전 최근 대상들로 해줘
+AI: 사분면은 장문·ㅋㅋ 하나를 빼고 여섯 개를 새로 만들었어요. 원래 셋까지 합해 모두 아홉 개고, 기획안에도 넣었어요. 시상 화면 배경은 흐리고 연하게 바꿨어요. 다만 대한민국사진대전 대상 사진은 배경에 넣지 않았어요.
+
+**새 사분면 (④~⑨)**
+- ④ 올빼미 ↔ 아침형 × 수다쟁이 ↔ 혼잣말
+  - 올빼미 수다쟁이: jjindda_censor, twoasone86, yuri.iro.moment 등
+  - 아침 일기장: walking_studio, times_horizon 등
+- ⑤ 인싸 ↔ 아싸 × 인기 ↔ 무반응
+  - 판의 스타: jinsoobak, times_horizon, walking_studio 등
+  - 혼자 빛나는 별: monomingraphy, _hojin__ 등
+- ⑥ 반박 ↔ 맞장구 × 업자 ↔ 취미러
+  - 프로 싸움꾼: seregraphy, an.hyunjoon 등
+  - 동호회 박수부대: oneului_shot, yuri.iro.moment 등
+- ⑦ 필름 ↔ 디지털 × 사람 ↔ 풍경
+  - 필름 산책러: moonsung.photo, in_film.photography 등
+  - 디지털 풍경러: yuri.iro.moment, times_horizon 등
+- ⑧ 1월부터 있던 사람 ↔ 늦게 온 사람 × 매일 출석 ↔ 가끔 등판
+  - 터줏대감: walking_studio, moonsung.photo 등
+  - 지나가던 행인: jjindda_censor, iguana999998 등
+- ⑨ 내 얘기 ↔ 남 얘기 × 칭찬 ↔ 지적
+  - 남 지적 감독관: jinsoobak, jjindda_censor, twoasone86 등
+  - 남 칭찬 요정: photo4meee, walking_studio 등
+
+⑧번은 계정을 처음 만든 때를 알 수 없어서, 올해 처음 글을 쓴 날로 정했어요.
+
+**사진대전 대상 사진을 배경에 넣지 않은 이유**
+- 수상작 저작권은 상을 받은 뒤에도 보통 찍은 작가에게 있어요. 대한민국사진대전 응모요강의 저작권 조항은 검색으로 찾지 못했어요.
+- 허락 없이 공개 영상 배경으로 쓰면 저작권 침해가 돼요. 예전에 정하신 "외부 작가 사진은 쓰지 않는다" 기준에도 맞지 않아요.
+- 이 영상은 사진가들을 실명으로 다루는 영상이라, 협회 수상작을 배경으로 쓰면 협회와 관련 있는 것처럼 보일 수도 있어요.
+- 최근 대상은 제44회(2026) 장재기 '기억의 조각들', 제43회(2025) 이향룡 '그들만의 버스킹'이에요.
+
+**대신 할 수 있는 방법**
+- 한국관광공사 관광사진 공모전 수상작 가운데 공공누리 1유형(출처만 밝히면 상업적으로 써도 되는 것)을 흐리게 깔 수 있어요. 공모전 수상 사진이라는 느낌은 그대로 살아요.
+- 그래도 사진대전 대상작을 꼭 쓰려면 한국사진작가협회와 두 작가에게 허락을 받아야 해요. 보낼 요청 글은 제가 써 드릴 수 있어요.
+
+출처:
+- [경인일보: 제44회 대상 장재기 '기억의 조각들'](https://www.kyeongin.com/article/1762823)
+- [경인일보: 제43회 대상 이향룡 '그들만의 버스킹'](https://www.kyeongin.com/article/1737472)
+
+시상 화면 배경을 관광사진 공모전 수상작 가운데 공공누리 1유형 사진으로 깔까요?
+
+=== 대화 Claude Code 세션 e779b3b5 ===
+예약 작업: [예약 작업 holt-site-explained 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Let me read the full jeonse file for exact format, and look up the law source for remittance rules.
+
+=== 대화 Claude Code 세션 c5eabb03 ===
+사람: 사사분면
+올빼미 ~
+인싸~
+내얘기~
+훈장님~
+불나방~
+
+이렇게 다섯개만 남기고, 이것들 각 사분면 칭호랑 제목을 정리해줘. 다시 잘 써줘바. 사분면도 예쁘게 그리고.
+AI: 사분면을 말씀하신 다섯 개로 줄이고, 제목과 칭호를 다시 지어 새로 그렸어요. 점마다 계정 프로필 사진을 넣고, 칸마다 색을 다르게 칠하고, 사진과 이름이 겹치지 않게 다시 배치했어요.
+
+**① 누가 가르치고 누가 묻나** (자기를 낮춘다 ↔ 내세운다 × 묻는다 ↔ 가르친다)
+- 잘난 훈장님: walking_studio, seregraphy, monomingraphy, dingaboy, jia_blue_vibe, parkchanhyeokdiary
+- 조곤조곤 선생님: jjindda_censor, twoasone86, an.hyunjoon, jeong_jaehoon, yowamushi_shutter, iguana999998
+- 자신만만 질문러: jinsoobak, times_horizon, mr_sage_stone, _hojin__, sanplighting, in_film.photography
+- 착실한 모범생: oneului_shot, yuri.iro.moment, moonsung.photo, photo4meee, today.s_page
+
+**② 싸움을 대하는 자세** (구경만 한다 ↔ 불나방처럼 뛰어든다 × 그날로 끝 ↔ 뒤끝 있다)
+- 끝장 보는 원한러: jjindda_censor, dingaboy, twoasone86, walking_studio, seregraphy, an.hyunjoon
+- 조용한 원한러: jinsoobak, times_horizon, oneului_shot, yuri.iro.moment, mr_sage_stone, today.s_page
+- 치고 빠지는 타입: yowamushi_shutter, jia_blue_vibe, jeong_jaehoon, _hojin__, photo4meee, iguana999998
+- 평화주의자: moonsung.photo, monomingraphy, parkchanhyeokdiary, sanplighting, in_film.photography
+
+**③ 언제, 어떻게 떠드나** (아침형 ↔ 올빼미 × 혼잣말 ↔ 수다쟁이)
+- 새벽 수다방장: jjindda_censor, yuri.iro.moment, twoasone86, dingaboy, yowamushi_shutter, an.hyunjoon, jeong_jaehoon
+- 출근길 참견러: mr_sage_stone, seregraphy, jia_blue_vibe, photo4meee, iguana999998
+- 새벽 독백러: jinsoobak, oneului_shot, moonsung.photo, parkchanhyeokdiary, _hojin__
+- 아침 일기장: walking_studio, times_horizon, monomingraphy, today.s_page, sanplighting, in_film.photography
+
+**④ 발 넓이와 인기** (아싸 ↔ 인싸 × 무반응 ↔ 인기)
+- 판의 스타: walking_studio, times_horizon, jinsoobak, twoasone86, yuri.iro.moment, seregraphy, dingaboy
+- 혼자 빛나는 별: monomingraphy, an.hyunjoon, _hojin__, photo4meee, iguana999998
+- 열일하는 마당발: jjindda_censor, moonsung.photo, mr_sage_stone, jia_blue_vibe, oneului_shot
+- 조용한 관객: yowamushi_shutter, jeong_jaehoon, today.s_page, parkchanhyeokdiary, sanplighting, in_film.photography
+
+**⑤ 누구 얘기를, 어떻게 하나** (남 얘기 ↔ 내 얘기 × 지적 ↔ 칭찬)
+- 자화자찬러: today.s_page, monomingraphy, oneului_shot, yuri.iro.moment, times_horizon, moonsung.photo, mr_sage_stone, parkchanhyeokdiary, _hojin__
+- 칭찬 요정: photo4meee, walking_studio, in_film.photography
+- 자기 반성러: seregraphy, dingaboy, sanplighting
+- 지적 감독관: jinsoobak, jjindda_censor, twoasone86, yowamushi_shutter, jia_blue_vibe, an.hyunjoon, jeong_jaehoon, iguana999998
+
+**바꾼 칭호**
+- 처음 칭호를 손본 곳: 겸손한 훈장님 → 조곤조곤 선생님, 자뻑 신입생 → 자신만만 질문러(jinsoobak이 신입생은 아니라서요), 싸움 찾아다니는 원한러 → 끝장 보는 원한러, 참전 후 귀가형 → 치고 빠지는 타입.
+- 후보 때 칭호를 바꾼 곳: 올빼미 수다쟁이 → 새벽 수다방장, 자기 자랑러 → 자화자찬러, 남 칭찬 요정 → 칭찬 요정, 남 지적 감독관 → 지적 감독관.
+
+⑤번 칸은 고르게 나뉘지 않았어요(9·3·3·8명). "내 얘기를 많이 하는 사람이 칭찬도 많이 한다"는 경향이 실제로 있어서 그래요. 예전 사분면 그림 아홉 장은 지웠고, 기획안의 4절은 이 다섯 개로 고쳤어요.
+사람: 붕당이름
+작가검문소를 센민시소파 라고 하고 싶거든. 일본어로 선민의식이잖아. 이런 느낌으로 붕당이름 지어볼래
+AI: 먼저 짚을 게 하나 있어요. 센민시소는 선민사상(選民思想, せんみんしそう)을 일본어로 읽은 거예요. 선민의식(選民意識)은 센민이시키라고 읽어요. 센민시소파가 입에 더 잘 붙어서 그대로 두는 게 좋겠어요.
+
+같은 방식으로 지어 봤어요. 그 파가 사진판에서 하는 말을 한자 넉 자로 줄이고 일본어로 읽었어요.
+
+| 지금 이름 | 새 이름 | 한자·한국어 | 왜 이 이름인지 |
+|---|---|---|---|
+| 작가 검문소 | **센민시소파** | 選民思想·선민사상 | 작가는 아무나 되는 게 아니라는 쪽 |
+| 계약서파 | **게이야쿠시조파** | 契約至上·계약지상 | 계약서에 적은 대로가 먼저인 쪽 |
+| 누구나 작가파 | **반닌삿카파** | 万人作家·만인작가 | 누구나 작가라고 불러도 된다는 쪽 |
+| 장비 덕후파 | **도구스하이파** | 道具崇拝·도구숭배 | 말보다 카메라와 필름이 먼저인 쪽 |
+| 중립기어파 | **료세이바이파** | 両成敗·양성패 | 싸움은 양쪽 다 잘못이라는 쪽. 일본 속담 '싸움은 둘 다 벌한다'에서 따왔어요 |
+| 옆동네 예술가 | **엣쿄게이주츠파** | 越境芸術·월경예술 | 미술·영상 쪽에서 넘어온 사람들 |
+
+바꿔 쓸 만한 이름도 몇 개 있어요.
+- 반닌삿카파 대신 **지가지산파**(自画自賛·자화자찬): 내 호칭은 내가 붙인다는 느낌이에요.
+- 엣쿄게이주츠파 대신 **몬가이칸파**(門外漢·문외한): 더 웃기지만 낮춰 부르는 말로 들릴 수 있어요.
+
+이 이름들로 기획안, 관계도 세 장, 사분면 설명을 한꺼번에 바꿀까요?
+
+=== 대화 Claude Code 세션 e779b3b5 ===
+AI: Now running the five separate reviews (desk, English desk, value/competition, YMYL recalc, figure) in parallel.
+AI: Figure review passed. Waiting for the other four.
+AI: Meanwhile, recording the passed reviews.
+
+=== 대화 Claude Code 세션 c5eabb03 ===
+사람: 아니 꼭 다 일어일필요없음., 다양하게 후보 가져와바
+
+그리고 모순이 많은 사람 같은것도 사사분면했음 좋겠는데 비교할만한거 다른기준가져와서 사사분면해줘
+AI: 모순 사분면은 ⑥번으로 새로 그려 보냈어요. 붕당 이름 후보는 아래에 정리했고, 하나로 정해 주시면 관계도 세 장과 기획안을 바꿀게요.
+
+**⑥ 남에겐 엄격, 나에겐?**
+- 가로는 "말이 한결같다 ↔ 말이 오락가락한다"예요. 서로 부딪히는 두 말을 한 횟수로 쟀고, 말 바꾸기상과 같은 값이에요. 세고 약함은 나누지 않았어요.
+- 세로는 "남을 잘 안 건드린다 ↔ 남을 자주 지적한다"예요. 글 100개당 남을 깎아내리거나 가르친 글 수로 쟀어요.
+- 두 기준을 겹치면 "남한테는 엄격한데 자기 말은 바뀌는 사람"이 한 칸에 모여요.
+
+| 칭호 | 사람 |
+|---|---|
+| 내로남불러 | jjindda_censor, jinsoobak, twoasone86, yowamushi_shutter, jia_blue_vibe, seregraphy, monomingraphy |
+| 깐깐한 원칙주의자 | jeong_jaehoon, sanplighting, photo4meee, an.hyunjoon, iguana999998 |
+| 오락가락 갈대 | walking_studio, times_horizon, yuri.iro.moment, oneului_shot, dingaboy |
+| 한결같은 바위 | parkchanhyeokdiary, moonsung.photo, mr_sage_stone, _hojin__, in_film.photography, today.s_page |
+
+**붕당 이름 후보** (센민시소파는 그대로 두고, 나머지는 여러 말에서 가져왔어요)
+
+| 지금 이름 | 후보 | 어디서 온 말 | 느낌 |
+|---|---|---|---|
+| 작가 검문소 | **센민시소파** | 일본어 選民思想 | 작가는 아무나 못 된다 |
+| | 성골파 | 신라 골품제 | 태생부터 작가 |
+| | 노블레스파 | 프랑스어 | 귀족 의식 |
+| 계약서파 | **도장파** | 한국어 | 도장 찍은 게 다다 |
+| | 컴플라이언스파 | 영어 | 규정대로 |
+| | 을의 반란파 | 한국어 | 작가가 을이라는 쪽 |
+| 누구나 작가파 | **만민평등파** | 한자어 | 누구나 작가 |
+| | 셀프 등단파 | 한국어 | 내 호칭은 내가 붙인다 |
+| | 오픈소스파 | 영어 | 호칭은 공짜다 |
+| 장비 덕후파 | **기변파** | 사진판 은어(기기 변경) | 카메라 바꾸는 게 낙 |
+| | 스펙시트파 | 영어 | 숫자로 말한다 |
+| | 렌즈교 | 한국어 | 장비가 신앙 |
+| 중립기어파 | **스위스파** | 나라 이름 | 어느 편도 안 든다 |
+| | 료세이바이파 | 일본어 両成敗 | 싸우면 둘 다 잘못 |
+| | 팝콘파 | 한국어 | 싸움 구경꾼 |
+| 옆동네 예술가 | **월경파** | 한자어 越境 | 다른 분야에서 넘어옴 |
+| | 아방가르드파 | 프랑스어 | 판 밖의 실험파 |
+| | 객원 작가단 | 한국어 | 잠깐 들른 손님 |
+
+제가 고른다면 굵게 쓴 조합이에요. 센민시소파, 도장파, 만민평등파, 기변파, 스위스파, 월경파.
+
+어떤 이름 조합으로 관계도와 기획안을 바꿀까요?
+사람: 사분면 부제랑 그 밑에 설명하는거 삭제. 제목만 둬. 
+제목수정
+누가 가르치고 묻나 >> 훈장님 vs 모범생
+싸움을 대하는 자세 >> 뒤끝작렬 vs 쿨내진동
+언제 어떻게 떠드나 >> 수다쟁이 vs 궁시렁쟁이
+발 넓이와 인기 >> 인싸 vs 아싸
+누구얘기를 어떻게 하나 >> 자화자찬 vs 훈수꾼
+
+이렇게 바꿔주고
+
+자신만만 질문러랑 열일하는 마당발 다른 말로 바꿔줘 근데 저 인싸아싸 사분면은 인기가 있는데 아싸일수가 있나 저거 다시 체크해봐
+AI: Good. Sending all six.
+AI: 사분면 여섯 장을 다시 그려 보냈어요. 부제와 그 밑 설명 줄은 지우고 제목만 남겼어요. 제목은 말씀하신 다섯 개로 바꿨고, 기획안도 같이 고쳤어요.
+
+**인싸 vs 아싸를 다시 본 결과:** 말씀하신 대로 기준이 맞지 않았어요.
+- 전에는 가로가 답글을 단 계정 수, 세로가 내 글 하나가 받은 평균 좋아요였어요.
+- 좋아요는 사진판 밖 사람들이 누른 것까지 들어가서 판 안에서 잘 어울리는지와 상관이 없어요. 예를 들어 monomingraphy는 평균 좋아요가 242로 1등인데, 판 사람들과 주고받은 답글은 적어요. 그래서 "인기 많은 아싸"라는 맞지 않는 칸이 생겼어요.
+- 답글을 단 계정 수에도 판 밖 계정이 들어가 있었어요.
+
+그래서 두 기준 모두 사진판 참가자끼리 주고받은 것만 세도록 바꿨어요.
+- 가로: 내가 답글을 단 판 안 참가자 수
+- 세로: 나에게 답글을 단 판 안 참가자 수
+
+이제 칸 이름이 실제로 하는 일과 맞아요.
+
+| 칭호 | 뜻 | 사람 |
+|---|---|---|
+| 판의 인싸 | 말도 많이 걸고 많이 받음 | jinsoobak, times_horizon, twoasone86, oneului_shot, jjindda_censor, moonsung.photo, jia_blue_vibe, yowamushi_shutter, walking_studio |
+| 찾아오는 맛집 | 먼저 말은 잘 안 거는데 사람들이 찾아옴 | monomingraphy, yuri.iro.moment, today.s_page |
+| 먼저 다가가는 친구 | 먼저 말을 거는데 돌아오는 건 적음 | seregraphy, mr_sage_stone, photo4meee |
+| 나홀로 작가 | 둘 다 적음 | _hojin__, jeong_jaehoon, in_film.photography, sanplighting, parkchanhyeokdiary, dingaboy, an.hyunjoon, iguana999998 |
+
+**칭호 두 개를 바꿨어요.**
+- 자신만만 질문러 → **당당한 질문왕**
+- 열일하는 마당발 → 위 기준을 바꾸면서 칸이 없어지고, 그 자리를 **먼저 다가가는 친구**가 맡았어요.
+
+붕당 이름은 아직 정해 주시지 않아서 관계도는 그대로예요.
+
+=== 대화 Claude Code 세션 e779b3b5 ===
+AI: Build looks right (cover, table, calculator, disclaimer). Pushing.
+
+=== 대화 Claude Code 세션 c5eabb03 ===
+사람: 작가 검문소 >> 센민시소파
+계약서파 >> 다른거 후보가져와바
+누구나 작가파 >> 셀프등단파
+장비덕후파 >>> 장비병파
+중립기어파 >> 그대로
+옆동네 예술가 >> 그대로
+
+남에겐 엄격 나에겐 >> 내로남불 vs 춘풍추상
+
+이케 해줘
+AI: 붕당 이름은 센민시소파, 셀프등단파, 장비병파로 바꿨고, 중립기어파와 옆동네 예술가는 그대로 뒀어요. 관계도 세 장을 다시 그렸고, 사분면 ⑥ 제목은 "내로남불 vs 춘풍추상"으로 바꿨어요. 계약서파는 정해 주실 때까지 이름을 그대로 뒀어요.
+
+기획안의 붕당 절에 예전 기준인 "답글 몇 개 중 날 선 댓글 몇 개"가 남아 있었어요. 세기를 따지지 않기로 한 규칙과 맞지 않아서, 싸움·맞장구·싸우다 맞장구 짝 수로 다시 썼어요.
+
+**계약서파 이름 후보**
+이 파 사람들은 웨딩·스냅처럼 돈 받고 찍는 쪽이에요. 계약대로 하는지, 손님을 어떻게 대하는지를 따져요.
+
+| 후보 | 느낌 |
+|---|---|
+| **을의반란파** | 손님한테 시달리는 작가 쪽 입장 |
+| **영수증파** | 돈 받은 만큼이 일이다 |
+| **도장파** | 도장 찍은 대로가 다다 |
+| **원본안줘파** | 원본 달라는 손님과 늘 부딪히는 쪽 |
+| **프로페셔널파** | 취미 말고 업으로 찍는 쪽 |
+| **견적서파** | 일의 시작과 끝이 견적서 |
+| **생업파** | 사진으로 먹고사는 사람들 |
+
+제가 고른다면 **원본안줘파**예요. 이 판에서 실제로 자주 싸운 주제라 사진판 사람들이 바로 알아들어요. 장비병파, 셀프등단파와 말맛도 비슷해요.
+
+계약서파 이름은 원본안줘파로 바꿀까요, 다른 후보로 할까요?
