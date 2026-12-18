@@ -47,3 +47,24 @@ AI: `eitc_late_filing` 기사 한 편을 처리해서 HOLT ENGLISH에 올렸고,
 
 === 대화 Claude Code 세션 b3b6d187 ===
 예약 작업: [예약 작업 holt-english-site-sync 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 12-19 HOLT ENGLISH 사이트 동기화를 끝냈습니다.
+
+- **점검:** 영어 사이트는 655쪽(완료 652)입니다. 품사나 예문을 새로 고칠 쪽은 없었습니다. "퀴즈 없음" 경고 3건(attract investment, appeal a decision, become part of)은 지침대로 그대로 뒀습니다.
+- **쪽별 표현·퀴즈:** 남은 쪽이 3개뿐이라 `taper-off`, `guard-against`, `infinite-scroll` 3쪽에 표현 4개와 퀴즈를 채웠습니다. 이제 남은 쪽은 0개입니다. 빌드에서 english_extra 경고(⚠)는 나오지 않았고, 3쪽을 처음 보는 눈으로 한 번 더 읽는 검수는 따로 하지 않았습니다.
+- **빌드·배포:** `site_build.py --push`는 실행했고, 출력에 오류는 없었습니다. `news_build.py --push`는 다른 사이트 빌드가 끝나길 기다렸다 실행됐고(약 84초), 출력에서 HOLT NEWS 글 수나 push 성공 여부는 확인하지 못했습니다. 두 push 모두 사이트에 반영됐는지는 확인하지 못했습니다.
+- **git:** 커밋 f481954a를 push했습니다.
+
+=== 대화 Claude Code 세션 797aae69 ===
+예약 작업: [예약 작업 holt-history-timeline 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 연표에 새로 넣은 항목은 없습니다.
+
+- **새 대화:** 12-18 05:27 이후 대화는 거의 전부 스레드 사진 커뮤니티 어워드 영상 작업입니다. 영상 자체가 다른 사람들의 계정을 후보로 삼는 내용입니다. 기록에 남의 계정을 넣지 않는 규칙과 HOLT와 무관한 작업은 뺀다는 규칙 때문에 넣지 않았습니다. 이 밖에 눈에 띄는 결정이나 사고는 없었습니다.
+- **상태 기록:** `last_reviewed`를 2026-12-19 23:59로 올리고, 이 파일만 커밋·푸시했습니다. `added`에는 추가한 것이 없습니다. 영어판 확인과 사이트 반영은 건너뛰었고, 텔레그램 보고도 보내지 않았습니다.
+- **로그 생성:** 대화 로그를 만드는 `history_build.py`는 120초 안에 끝나지 않아 백그라운드로 넘어갔습니다. 결과는 확인하지 못했습니다.
+AI: 백그라운드로 돌던 `history_build.py`가 정상 종료(exit 0)했습니다. 앞서 보고한 결과는 그대로이고, 추가한 연표 항목은 없습니다.
+
+=== 대화 Claude Code 세션 d74929ec ===
+예약 작업: [예약 작업 holt-morning-auto 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Run state is "dropped", so the 07:30 slot gets a single news reel. Topic candidate: the Gimpo apartment (6억대) that sold at auction for 41억 — 8~9 outlets in Naver most-read plus Google 200+.
+AI: Reel, cards and captions are done (checks passed; cover and frames reviewed). Waiting until 07:30 to upload.
+AI: The background timer runs until 07:30. Uploading after that.

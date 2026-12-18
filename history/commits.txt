@@ -2422,3 +2422,5 @@
 2026-12-18  feat(holt): 사이트 뉴스 — Dependent care FSA 2026·2027 $7,500 vs child care credit, 세 부부 계산 (미국 회차)
 2026-12-18  content(holt): 22시 회차 — 현대차 새만금 AI 데이터센터 10조 [유형 M]
 2026-12-19  feat(holt): HOLT NEWS 영어판 표현 → HOLT ENGLISH — eitc_late_filing
+2026-12-19  content(holt): HOLT ENGLISH 쪽별 표현·퀴즈 3쪽 + 점검
+2026-12-19  chore(holt): 만들어진 기록 연표 점검 — 추가 0개
