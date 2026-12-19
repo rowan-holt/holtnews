@@ -178,3 +178,72 @@ AI: 이번 주 서브스택 글은 올렸고, 티스토리 한국어판은 로�
 뉴스레터 기간 표기가 영어판은 12월 14~18일, 한국어판은 12월 12~18일로 서로 달라요. 부제는 영어판 기간에 맞췄어요. 8편 가운데 4편이 미국 소식이라 부제를 "Eight Korea numbers…" 대신 "Eight numbers on Korea and US money…"로 바꿨어요.
 
 `holt/substack_log.json`에 이번 주 항목을 넣고 커밋·푸시했어요.
+
+=== 대화 Claude Code 세션 ef56b60d ===
+예약 작업: [예약 작업 holt-yt-posts 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Text checks out. Posting it.
+AI: The Korean post is up. Switching to the English channel next.
+AI: The quiz form is filled in, with "Nothing" marked as the correct answer. Adding the explanation, then posting.
+AI: Both posts are up. Switching back to the Korean channel.
+AI: I'm back on the Korean channel. Closing the tab and writing up the log.
+AI: 오늘은 두 채널 게시물 탭에 하나씩 올렸어요.
+
+- **한국 채널(텍스트):** 어제 지난 기사 16편을 원문 자료와 다시 맞춘 이야기예요. 코픽스 기사에 은행연합회가 12월 15일에 낸 11월분 숫자(신규취급액기준 3.74%, 신 잔액기준 3.02%)를 넣었고, 근로장려금 기사는 12월 1일에 끝난 신청 기한을 지난 일로 고쳤다는 내용이에요. 코픽스 기사 주소를 함께 넣었어요.
+- **영어 채널(퀴즈):** 부양가족 돌봄 계좌(dependent care FSA)에 7,500달러를 다 넣으면 두 아이 돌봄 세액공제(child care credit)는 얼마 받을 수 있는지 묻는 문제예요. 정답은 '못 받는다'이고, 설명 칸에 이유를 적었어요. 6,000달러 한도에서 계좌에 넣은 돈을 빼기 때문이에요. 기사 주소도 넣었어요.
+
+새로 단 댓글은 없었어요. 투표 대신 유튜브의 '퀴즈' 형식을 써서 정답을 바로 보여 주게 했어요. 그래서 다음 게시물에서 결과를 따로 알릴 필요는 없어요. 끝난 뒤 계정은 HOLT NEWS(한국)로 되돌렸고, 기록 파일(yt_post_log.json)에 남기고 퀘스트봇으로 한 통 보냈어요.
+
+=== 대화 Claude Code 세션 6d3f69c1 ===
+예약 작업: [예약 작업 holt-us-shorts 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Ok, 주제는 최근 3일 기사 중 한국 이야기인 `korea_explained_send_money`(외국인 송금 한도)로 정했습니다. 이제 주제 파일을 만들고 영상을 뽑습니다.
+AI: Previous ones ran ~21s too, so similar length is fine.
+AI: Hook가 첫 0.1초부터 음성으로 읽히고, 글자 잘림·한글 섞임은 없습니다. 이제 유튜브 예약을 올립니다.
+AI: YouTube 예약 완료(세로 썸네일 확인됨). 이어서 틱톡 예약을 크롬으로 진행합니다.
+
+=== 대화 Claude Code 세션 6aa219a1 ===
+예약 작업: [예약 작업 holt-world-enrich 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 오늘은 코트디부아르를 씁니다. 사실 확인은 끝냈고, 이제 한국어 글을 넣습니다.
+AI: 오늘은 **코트디부아르** 1곳에 상세 해설을 썼어요. 한국어판과 영어판에 모두 넣었고, 커밋해서 푸시까지 했어요(947aa7a6).
+
+- **정치:** 1993년 초대 대통령이 죽은 뒤 누가 '진짜 코트디부아르 사람'인지를 두고 논쟁이 벌어졌고, 이것이 1999년 쿠데타, 2002년 내전, 2010~2011년 선거 위기(약 3,000명 사망)로 이어졌어요. 2016년 새 헌법이 생긴 뒤 대통령이 2020년 세 번째, 2025년 네 번째 임기를 시작했어요. 2025년 대선에서는 야당 주요 후보가 출마하지 못했고, 12월 총선에서는 여당이 255석 가운데 197석을 얻었어요. 2026년 1월 대통령 동생이 부총리가 되면서 후계 이야기가 나와요.
+- **국제사회에서의 위치:** 세계 최대 카카오 생산국이고, 아비장에 아프리카개발은행 본부가 있어요. 프랑스군 기지는 2025년 2월 코트디부아르군에 넘어갔어요. 2016년 그랑바삼 테러 뒤로는 사헬 분쟁이 바다 쪽 나라로 번질지 지켜보는 나라가 됐어요.
+- **한국과의 관계:** 1961년 7월 23일에 수교했고, 한국이 아프리카에서 처음 수교한 나라예요. 한국은 기계와 전자제품을 팔고 카카오와 천연고무를 사 와요. 교민은 160명이에요. 2024년 대외경제협력기금 기본약정을 맺었고, 이 기금 차관으로 국립 암센터를 짓기로 협약했어요.
+- **경제 칸:** 카카오 가격을 국가가 정하는 방식과 2026년 농가 값 57% 인하를 썼어요. 생 캐슈넛 세계 1위, 천연고무, 발렌 유전 3단계 확장, 카카오 의존과 숲 파괴라는 약점도 넣었어요. 대표 기업은 커피카카오위원회, 페트로시, 시프카 등 7곳이에요.
+
+웹에서 두 곳 넘게 확인하지 못한 금 생산과 정확한 사망자 수는 쓰지 않았어요. AI 티 검사와 영어 칸 점검은 모두 통과했어요.
+
+상세 해설이 필요한 나라는 **103곳** 남았어요.
+
+=== 대화 Claude Code 세션 dbb818a2 ===
+예약 작업: [예약 작업 holt-thread-replies 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 새 스레드 댓글은 없어서 답장을 달지 않았어요.
+
+=== 대화 Claude Code 세션 e22ab35c ===
+예약 작업: [예약 작업 holt-ph-comments 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Ruliweb·OKKY·DEV는 새 댓글이 없어요. 나머지는 API와 브라우저로 확인할게요.
+AI: PH 두 글도 댓글 없어요. 뽐뿌·디스콰이엇·해시노드는 크롬으로 볼게요.
+AI: 모든 글을 다 확인했는데 새 댓글이 없어요. 탭을 닫고 기록만 갱신할게요.
+AI: 오늘 확인한 커뮤니티 글 15편 모두 새 댓글이 없어서 답글을 달지 않았고, 텔레그램 알림도 보내지 않았어요.
+
+- **Product Hunt (2편), 루리웹, OKKY, DEV, velog (3편), 해시노드:** 새 댓글이 없어요. 루리웹·OKKY·디스콰이엇에는 예전 댓글만 있고, 모두 전에 답한 것들이에요.
+- **디스콰이엇 (3편):** 달린 댓글은 모두 기록에 있는 것들이에요(데카 | 베타단, OBSIDIAN Studio, Owen Norton). 새로 생긴 건 없어요.
+- **뽐뿌 (2편):** 로그아웃 상태여서 로그인하지 않고 그대로 확인만 했어요. 두 글 모두 댓글이 없어요.
+
+들어온 오류 제보도 없어요. 확인한 시각만 `comment_log.json`에 적고 커밋·푸시했어요.
+
+=== 대화 Claude Code 세션 886f6935 ===
+예약 작업: [예약 작업 holt-site-1440 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Mostly settled: Saturday chapter is ECON 101 Chapter 6, Supply. Case: US shale oil (EIA price, production and rig-count raw data). Now checking the Dallas Fed breakeven-price source.
+AI: Using Pixabay 848300 (pumpjack silhouette, no logo) for the cover. Writing the article file now.
+AI: Fact check: all 79 numbers in the body are matched in the ledger. Only the reviews remain. Making the cover and graph next.
+AI: The cover photo had the photographer's signature ("SKOT") on the pumpjack base. I'm painting that part only in the base's own black, then rendering it again.
+AI: Launching the four reviewers (desk, English desk, value review, figure review) in parallel.
+AI: Figure review: the cover passed, but two labels touch dotted lines on the graph. Moving the labels.
+AI: The graph labels are fixed. The desk, English-desk and value reviews are still running.
+AI: Good. Now asking the value reviewer to check the revised version again.
+AI: Two reviews are left: the desk and the English desk. The value reviewer is re-checking the revised version.
+AI: Value review passed. Waiting on the desk and English desk.
+AI: English desk: numbers all correct, but it asked to soften overstated readings and correct some wording. Applying the same changes to the Korean edition too.
+AI: Both desks are re-reviewing the revised version.
+AI: fact_check passed. Recording the editor-in-chief step, then building and pushing.
+AI: Images are converted and placed correctly. Pushing now.

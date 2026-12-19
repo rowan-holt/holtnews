@@ -2430,3 +2430,5 @@
 2026-12-19  feat(holt): HOLT ISSUE 시사상식 문제 — us_dependent_care_fsa_vs_credit, korea_explained_send_money
 2026-12-19  chore(holt): 인사이트 회차 12-19 기록
 2026-12-19  chore(holt): 서브스택 주간 글 12-19 기록 (티스토리는 로그인 풀려 보류)
+2026-12-19  content(holt): 세계 지도 나라 상세 해설 — 코트디부아르
+2026-12-19  chore(holt): 커뮤니티 댓글 확인 12-19 기록
