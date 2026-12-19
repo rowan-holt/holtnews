@@ -54,3 +54,26 @@ AI: 오늘 처리한 기사는 `japan_50y_mortgage` 1편이고, 표현 5개를 �
 
 === 대화 Claude Code 세션 3e24604b ===
 예약 작업: [예약 작업 holt-english-site-sync 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Commit and push.
+AI: HOLT ENGLISH 사이트 갱신은 끝났고, `site_build.py --push`와 `news_build.py --push`를 모두 돌렸습니다. 작업 저장소 커밋과 push도 했습니다.
+
+- **영어 사이트:** 공개된 쪽은 658개이고, 오늘 새로 걸린 품사나 예문 문제는 없어 고친 것도 없습니다. 위 두 빌드 출력에서 ⚠ 경고는 찾지 못했습니다.
+- **쪽별 표현·퀴즈:** 오늘은 3쪽(`tell-a-different-story`, `underlying-condition`, `up-from`)에 4개 표현과 퀴즈 1개씩 채웠습니다. 남은 쪽은 0개라 전부 완료입니다.
+- **HOLT NEWS:** `news_build.py --push`는 오류 없이 끝났습니다. 반영된 글 수는 출력 끝부분만 봐서 확인하지 못했습니다.
+
+=== 대화 Claude Code 세션 06020f74 ===
+예약 작업: [예약 작업 holt-history-timeline 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 이번 회차에는 연표에 새로 넣은 항목이 없습니다. 그래서 텔레그램 보고도 보내지 않았고, 사이트 반영(`news_build.py --push`)도 하지 않았습니다.
+
+- **로그 생성:** `history_build.py`는 120초를 넘겨 백그라운드로 넘어갔고, 끝나기를 기다리지 않았습니다. 이미 만들어진 시각 붙은 로그로 이어서 읽었습니다.
+- **새 대화:** 마지막 점검(12-19 23:59) 이후 사람이 말한 대화는 12-20 00:37의 사이트 점검 요청 하나였습니다. 영문 도구 페이지의 달력 링크 404를 고친 단순 버그 수정이라 넣지 않았습니다.
+- **그 뒤의 기록:** 04:42의 단어 예약 작업은 사람이 말한 대화가 아니라 자동 회차였고, 사건이 될 만한 오류도 없었습니다.
+- **상태 기록:** `auto_review.json`의 `last_reviewed`를 `2026-12-20 04:43`으로 고쳐 커밋하고 push했습니다.
+
+넣지 않은 애매한 후보는 `history-fix.html`의 정정 기록이 가리키는 기사 두 개가 사이트에 없는 건입니다. 사람의 결정을 기다리는 상태라 사건으로 정리되지 않았고, 결론이 나면 다음 회차에서 다룹니다.
+AI: `history_build.py`가 정상 종료(exit 0)했다는 알림입니다. 이미 읽은 로그와 같은 결과라서 앞 보고는 그대로입니다. 새로 넣은 항목이 없고, 텔레그램 보고와 사이트 반영도 하지 않았습니다.
+
+=== 대화 Claude Code 세션 e82de5b7 ===
+예약 작업: [예약 작업 holt-morning-auto 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Read the SNS-relevant rules sections (lines 1–320).
+AI: Everything is ready for "트럼프 주한미군 철수 언급": the cover, cards, reel and the 15-second YouTube version are built and checked. Upload starts at 07:30.

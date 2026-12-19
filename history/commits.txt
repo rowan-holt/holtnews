@@ -2439,3 +2439,5 @@
 2026-12-19  content(holt): 22시 회차 — 중국 11년 만에 메르스 3명 확진·1명 사망
 2026-12-20  fix(holt): 달력 받기 링크 절대 경로 — 영문 도구 페이지 404 수정
 2026-12-20  feat(holt): HOLT NEWS 영어판 표현 → HOLT ENGLISH — japan_50y_mortgage
+2026-12-20  content(holt): HOLT ENGLISH 쪽별 표현·퀴즈 3쪽 + 점검
+2026-12-20  chore(holt): 만들어진 기록 연표 점검 — 추가 0개
