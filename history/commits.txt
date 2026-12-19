@@ -2424,3 +2424,9 @@
 2026-12-19  feat(holt): HOLT NEWS 영어판 표현 → HOLT ENGLISH — eitc_late_filing
 2026-12-19  content(holt): HOLT ENGLISH 쪽별 표현·퀴즈 3쪽 + 점검
 2026-12-19  chore(holt): 만들어진 기록 연표 점검 — 추가 0개
+2026-12-19  content(holt): 07:30 회차 — 6억대 김포 아파트 41억 낙찰, 입찰표 '0' 하나 [유형 J]
+2026-12-19  chore(holt): 메일함 정리 — 뉴스레터 7통 단서·휴지통
+2026-12-19  chore(gsc): 색인 요청 기록
+2026-12-19  feat(holt): HOLT ISSUE 시사상식 문제 — us_dependent_care_fsa_vs_credit, korea_explained_send_money
+2026-12-19  chore(holt): 인사이트 회차 12-19 기록
+2026-12-19  chore(holt): 서브스택 주간 글 12-19 기록 (티스토리는 로그인 풀려 보류)

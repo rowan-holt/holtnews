@@ -68,3 +68,113 @@ AI: 백그라운드로 돌던 `history_build.py`가 정상 종료(exit 0)했습�
 AI: Run state is "dropped", so the 07:30 slot gets a single news reel. Topic candidate: the Gimpo apartment (6억대) that sold at auction for 41억 — 8~9 outlets in Naver most-read plus Google 200+.
 AI: Reel, cards and captions are done (checks passed; cover and frames reviewed). Waiting until 07:30 to upload.
 AI: The background timer runs until 07:30. Uploading after that.
+AI: 07:30 회차를 올렸어요. 커밋·푸시도 끝냈어요(6b9cc29e).
+
+**상태**
+- 아침 자리는 접힌 상태여서 단일 뉴스 J형으로 만들었어요.
+- 팔로워 62명으로, 2차 목표 200명 기한(11/30)을 넘겼어요.
+- 특집을 낼 수 있는 날이었지만 뉴스 평균 조회수가 489로 Journal(274)보다 높아 뉴스로 갔어요.
+
+**주제: 6억대 김포 아파트가 41억에 낙찰**
+- 고른 이유: 많이 본 뉴스에 8~9곳이 같이 다뤘고, 구글 검색 '김포시'가 200+였어요. 탄핵·정치 공방, 연예, 스포츠 기사는 걸렀어요.
+- 우리만 준 내용: 민사집행법 제114·138조를 법령 원문으로 확인했어요. 2등이 쓴 4억6,110만 원은 1등 값에서 보증금을 뺀 40억6,620만 원에 한참 못 미쳐요. 그래서 2등도 집을 못 가져가고, 집은 최저가 3억3,908만 원 그대로 다시 경매에 나와요.
+- 교차확인한 기사:
+  - [뉴시스](https://n.news.naver.com/mnews/article/003/[가림:숫자])
+  - [이데일리](https://n.news.naver.com/mnews/article/018/[가림:숫자])
+  - [중앙일보](https://n.news.naver.com/mnews/article/025/[가림:숫자])
+  - [조선일보](https://n.news.naver.com/mnews/article/366/[가림:숫자])
+- 표지 사진: 기사 속 아파트가 아닌 서울 아파트 자료 사진이에요(Pixabay, Nemo_Jo). 캡션에 그렇게 밝혔어요.
+- 오늘의 표현: fat finger(숫자·자판을 잘못 누른 실수)
+
+**올린 곳**
+- 인스타 릴스: https://www.instagram.com/reel/DhG1N0CPi4H/ (캐러셀은 08:30에 자동으로 올라가요)
+- 페이스북 릴스: https://www.facebook.com/reel/[가림:숫자]
+- 인스타 스토리: https://www.instagram.com/stories/rowanholt_official/[가림:숫자]
+- 유튜브 쇼츠: https://youtube.com/shorts/hoiNnhSN-sM (비공개로 올렸고, 표지가 확인되면 자동으로 공개돼요)
+- 스레드: https://www.threads.com/@[가림]/post/DhG1gn6E7eg (규칙대로 HOLT ENGLISH에 열린 아시아나 마지막 비행 이야기)
+
+**오류:** 없음. 직전 캐러셀도 정상 게시됐어요(2207051 오류 없음).
+
+=== 대화 Claude Code 세션 6f3a5f38 ===
+예약 작업: [예약 작업 holt-thread-replies 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 새 스레드 댓글 없음. 대기 중인 건 유튜브 댓글 2개뿐이라 손대지 않았어요.
+
+=== 대화 Claude Code 세션 dbea6a7c ===
+예약 작업: [예약 작업 holt-error-reports 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 메일 확인 중간 상황: 새 오류 제보는 없고, 받은편지함에 새로 온 건 뉴스레터 7통입니다. 단서를 적고 정리로 넘어갑니다.
+AI: Search query targets only the 7 newsletters (KDI, Goldman, Semafor, 데일리바이트) so nothing to keep gets mixed in.
+AI: All 7 are newsletters only, account is rowanholt.official. Select all → delete.
+AI: 휴지통으로 7건을 옮겼습니다. 오전 실행이라 스팸함도 확인합니다.
+AI: 스팸함 10건은 모두 진짜 스팸이라 그대로 둡니다. 탭을 닫고 기록을 커밋합니다.
+AI: **새 오류 제보 없음.** 최근 3일 동안 hello@holtnews.com으로 온 오류 제보는 없었습니다. 그래서 고친 기사도 없습니다.
+
+- **메일함: 챙길 것 없음.** 새로 온 메일은 모두 뉴스레터였습니다. 받은편지함에 남은 10건은 앞선 실행들이 일부러 남겨 둔 메일이라 그대로 두었습니다.
+  - 사람이 보낸 메일 3건(검은망고 초대, 드림보트, AWS 무료 플랜 종료 전달)
+  - 틱톡 앱 심사 거절, 애드센스 지급 보류
+  - 인스타그램·페이스북 로그인 보안 알림 3건
+  - Cloudflare 청구서와 도메인 등록 기록
+- **정리:** 뉴스레터 7통을 휴지통으로 옮겼습니다(30일 안에 되돌릴 수 있음). 스팸으로 지정한 메일은 0건입니다.
+- **뉴스레터:** 7통을 읽고 단서 5줄을 적었습니다. 데일리바이트, 골드만삭스, KDI 경제정보센터 3호분이고, 세마포는 이미 적어 둔 호였습니다. 14일이 지난 단서는 지웠습니다. 구독 확인과 취소는 0건입니다.
+  - 일본은행 기준금리 1.5%
+  - 소비자물가지수 기준연도 개편
+  - 골드만삭스의 2027년 미국 성장률 전망 하향
+  - KDI 3호분: 수출입 잠정치, 물가안정목표 점검, 결혼 페널티 제도 개선 등
+- **스팸함: 꺼낸 것 0건.** 10건 모두 진짜 스팸이었습니다(검색 등록 권유, 백링크 권유, 송금 사기, 콘텐츠 홍보 등).
+- **텔레그램:** 보낼 것 없음.
+
+받은 메일 기록과 뉴스레터 단서 파일은 커밋하고 푸시했습니다.
+
+=== 대화 Claude Code 세션 7af290cf ===
+예약 작업: [예약 작업 holt-issue-daily 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 두 편이 대기 중이에요(미국 돌봄 FSA, 외국인 해외송금). 둘 다 이슈 파일을 써서 검사하겠습니다.
+AI: 분리된 검토를 맡겼어요. 결과가 오면 반영해서 배포하겠습니다.
+AI: Fixes confirmed against the article source. Requesting a re-review.
+AI: I applied the first review's fixes, and the files are back with a second reviewer.
+AI: HOLT ISSUE에 두 편 올렸어요. 둘 다 2026-12-18 기사이고 기사마다 문제 3개, 모두 6문제예요.
+- 미국 돌봄 FSA와 세액공제 비교 (`us_dependent_care_fsa_vs_credit`)
+- 외국인 해외송금 한도와 FBAR 신고 (`korea_explained_send_money`)
+
+**검토:** 분리된 검토를 두 번 받고 통과했어요.
+- 송금 기사 문제 하나에 기사로는 오답이라고 확인할 수 없는 보기가 있었어요. 기사 문장으로 확실한 오답이 되게 바꿨어요.
+- 기사가 말하지 않은 입법 의도·제도 목적을 단정한 해설 문장은 뺐어요.
+- 소득 14만 3,500달러 기준선에는 2027년 연방세, 자녀 둘이라는 조건을 붙였어요.
+
+**배포:** 문제 쪽 두 개가 만들어졌고, 커밋(4b2ec392)과 푸시까지 마쳤어요.
+
+**남은 대기:** 0편이에요. 다만 빌드할 때 예전 이슈 두 편(`hybrid_wfh_rct`, `[가림:긴문자열]`)은 분리된 검토 기록이 없어서 발행이 보류됐어요. 이번 작업 전부터 있던 상태이고, 이번에는 건드리지 않았어요.
+
+=== 대화 Claude Code 세션 eaaef1f4 ===
+예약 작업: [예약 작업 holt-insights-action 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 멈춘 예약 작업은 없어요. 이제 기록을 남기고 보고합니다.
+AI: 오늘 인사이트 회차를 마쳤어요. 고칠 문제가 없어서 바꾼 건 없습니다.
+
+- **새 글 판정:** 홀트뉴스 기사와 ENGLISH 둘 다 18일째 '평가 하락 쪽'이에요. 이름 검색('holt news'·'홀트뉴스')도 여전히 10위 안에 없어요.
+- **색인:** 어제 확인하기로 한 ISSUE 거절 4쪽은 예정대로 검색에서 빠졌어요. 세계 지도 쪽은 한국어판과 영문판에서 색인된 쪽이 하나씩 줄어서 지켜보고 있어요.
+- **새 쪽:** 하루 20쪽을 넘게 늘어난 칸은 없어요.
+- **예약 작업:** 멈추거나 대기 중인 작업은 없어요.
+- **방문:** 어제 22회였고, 머문 시간 0초인 방문이 한 쪽에 몰리지는 않았어요.
+
+`holt/insight_actions.md`에 오늘 기록과 색인 상태 표 줄을 더해 커밋·푸시했고(50e26b1b), 퀘스트봇으로 하락 상태를 한 통 알렸어요. 다음 회차에는 서치콘솔 자료가 계속 12/16에 멈춰 있는지 먼저 볼게요.
+
+=== 대화 Claude Code 세션 41792767 ===
+예약 작업: [예약 작업 holt-thread-replies 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 새 스레드 댓글 없음 (대기 중인 건 유튜브 댓글뿐이라 건드리지 않았어요).
+
+=== 대화 Claude Code 세션 067bc0c0 ===
+예약 작업: [예약 작업 holt-substack-weekly 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Logged in. Filling title and subtitle.
+AI: Substack is publishing. A pop-up offered subscribe buttons; I'm picking "Publish without buttons".
+AI: The post is up. Now I'm checking the live page and the subscriber count.
+AI: Substack is done: post live, 8 from=substack links, 1 total subscriber. Now Tistory.
+AI: Tistory is logged out (it shows the Kakao login page), so per the task I'm not posting there. Recording the Substack entry and closing the tab.
+AI: 이번 주 서브스택 글은 올렸고, 티스토리 한국어판은 로그인이 풀려 있어서 올리지 못했어요.
+
+- 서브스택 글 주소: https://holtnews.substack.com/p/[가림:긴문자열]
+- 서브스택 구독자: 1명
+- 티스토리: 글쓰기 쪽을 열면 카카오 로그인 화면이 나와서 올리지 않았어요. Chrome에서 holtnews.tistory.com에 카카오로 다시 로그인해 두셔야 해요. 기록에도 이번 주 티스토리 항목은 빠져 있어요.
+
+서브스택 글에는 기사 8개 제목과 `from=substack` 링크 8개가 모두 들어갔고, 번호 목록이 잘못 생긴 곳은 없어요. 올린 뒤 공개된 글 쪽에서도 그 링크들을 확인했어요.
+
+뉴스레터 기간 표기가 영어판은 12월 14~18일, 한국어판은 12월 12~18일로 서로 달라요. 부제는 영어판 기간에 맞췄어요. 8편 가운데 4편이 미국 소식이라 부제를 "Eight Korea numbers…" 대신 "Eight numbers on Korea and US money…"로 바꿨어요.
+
+`holt/substack_log.json`에 이번 주 항목을 넣고 커밋·푸시했어요.
