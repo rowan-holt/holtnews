@@ -247,3 +247,123 @@ AI: English desk: numbers all correct, but it asked to soften overstated reading
 AI: Both desks are re-reviewing the revised version.
 AI: fact_check passed. Recording the editor-in-chief step, then building and pushing.
 AI: Images are converted and placed correctly. Pushing now.
+
+=== 대화 Claude Code 세션 c5eabb03 ===
+사람: 영상파일주겠어? 그리고 스레드 본문글에 쓸 내용도 주라
+AI: 영상 파일을 보냈어요. 길이는 6분 48초, 크기는 25MB예요. 징글벨 소리를 고친 마지막 판이에요.
+
+스레드 본문은 아래 글을 그대로 붙여 넣으면 돼요. 공백까지 330자 정도라 스레드 글자 제한 500자 안에 들어가요. `스레드_본문.txt` 파일로도 저장해 뒀어요.
+
+```
+올해 스레드 사진판 결산 영상 만들어 봤어요 🎄
+
+1월 1일부터 12월 18일까지 사진판 계정 26개가 쓴 글 5,132개를 모아서 정리했어요.
+
+올해 붙은 논쟁 24개 가운데 여섯 개를 골랐어요. 작가 호칭, 상호무페이, 원본과 보정, 장비빨, AI 보정, 모르는 사람 찍어 올리기예요. 주제마다 양쪽 원문을 그대로 붙였어요.
+
+의견 따라 붕당도 세 개로 나눠 봤어요. 호칭파수꾼, 셀프등단파, 중립기어파. 누가 누구랑 싸우고 누구랑 맞장구쳤는지 관계도도 있어요.
+
+마지막은 사진판 어워드예요. 개근상, 셀프반박상, 베스트 커플상, 인기상, 그리고 대상까지. 상은 사진판 글만 세서 정했어요.
+
+대상은 영상 끝에서 확인해 주세요.
+올 한 해 사진 얘기로 다들 뜨거웠어요. 메리 크리스마스!
+```
+
+대상 수상자는 영상을 끝까지 보게 하려고 본문에 적지 않았어요.
+
+=== 대화 Claude Code 세션 886f6935 ===
+AI: The push succeeded and the publication report was sent. Running post-publication check 1.
+AI: Not live yet (still deploying). Waiting with a limit of up to 6 minutes.
+AI: The live page passed check 1. Next: the HOLT ISSUE post.
+AI: Meanwhile, committing and pushing the article files.
+AI: The article is committed and pushed. Waiting on the ISSUE review.
+AI: I published Chapter 6 of the ECON 101 series, "Supply," on holtnews.com for the Saturday 14:40 slot, in Korean and English.
+
+- **Title:** 1년 새 유가 52% 뛰었는데, 미국 원유는 왜 0.5%만 늘었나
+  - Korean: https://holtnews.com/news/econ_supply.html
+  - English: https://holtnews.com/en/news/econ_supply.html ("The law of supply, explained: US oil output rose 0.5% while prices jumped 52%")
+- **Case:** US crude oil, priced as WTI, was 52.1% more expensive in September 2026 than a year earlier, yet US crude output rose only 0.5%. I pulled the price, output and drilling-rig figures directly from the US Energy Information Administration. The rest comes from the Dallas Fed energy survey released 12/16: firms plan 2027 investment at $73 a barrel, and 72% of producers would not change their plans even if prices stay high.
+- **How the chapter reads it:** a steep short-run supply curve (a 1% price rise brought only 0.01–0.04% more output). Then 2013 vs 2022: similar oil price, 60.5% more output, which reads as the whole supply curve moving. Then 2014–2016: drilling fell 73% when prices dropped, but output kept rising for about a year. The article also has an elasticity calculator.
+- **Reviews:** All five reviews passed: fact-check script, desk, English desk, value review and figure review. The reviewers mainly flagged statements going beyond the data, and I fixed them. They were: overstating who the 72% are, treating survey comments as the cause of the price spike, misreading the cost index, and calling 2013 and 2022 the same price when they are nominal. On the last one, after adjusting for inflation the 2013 price is about $123 in 2022 dollars, so the conclusion gets stronger.
+- **Cover:** The source photo had the photographer's signature ("SKOT") on the pumpjack base, so I painted that small area in the base's own black.
+- **After publishing:** I checked the live Korean and English pages (title, numbers, sources and images all show correctly), and the article appears on the home page and the ECON 101 table of contents. The Telegram publication report went out at 15:16, and everything is committed and pushed.
+
+I also published the HOLT ISSUE chapter page (econ/6.html) with 3 concept questions, 3 calculation problems and 2 graphs. Its separate review flagged one wrong answer option that read as correct; I fixed it and it passed.
+AI: This 15:20 wake-up is a fallback I set earlier and is no longer needed. Every review for this slot passed, and the article and HOLT ISSUE are both published, committed and pushed. Nothing is left to do.
+
+=== 대화 Claude Code 세션 1791d3c7 ===
+예약 작업: [예약 작업 holt-log-post 실행 — 정해 둔 지시문으로 자동 시작]
+AI: holtnews.log 5편을 만들어 두었어요. launchd(com.holt.logpost)가 다음 토요일 20:11에 릴스와 스레드를 올리고, 캐러셀은 60분 뒤에 올라가요. 직접 업로드는 하지 않았어요.
+
+- **제목:** 자동 업로드가 전부 막히다 (사건, Day 5 · 2026.10.22)
+- **hook:** 자고 일어나니 / 업로드가 다 막혔다
+- **영상:** 말풍선 6개, 끝 장면은 "07:28 새벽 업로드를 쉬었다." 말풍선 글은 모두 `timeline.json` 대화 원문 그대로예요. 07:27 AI 말풍선만 앞 두 문장으로 잘랐어요.
+- **검수:** 영상 장면과 캐러셀 그림에서 글자가 잘리거나 겹친 곳은 없었어요.
+  - AI 티 검사(`ai_tell_check.py`)에서 경고가 없었어요.
+  - 인스타 캡션에 따옴표, ㅋㅋ, 링크가 없어요.
+  - 스레드 글은 315자예요.
+  - 사실 확인이 안 되는 출근 준비 이야기는 캡션에서 뺐어요.
+- **순서표:** 4편은 12/12에 게시된 것으로 고쳤어요. 5편은 '제작 완료·다음 20:11 게시', 6편(누가 고른 게 더 잘 나왔나, 논쟁)은 '대기'로 바꿨어요. 커밋 1690cd1e로 push까지 끝났어요.
+
+**인스타 캡션**
+```
+Day 5 · 10월 22일 (목)
+
+전날 밤엔 꽤 뿌듯하게 잠들었다.
+새벽 1시, 2시 30분, 4시에 글이 알아서 올라가게 해 두었으니까.
+자는 동안 계정이 혼자 일하는 그림을 상상했다.
+
+아침 6시 17분, 휴대폰을 열었는데 올라간 게 없었다.
+왜 안 올라갔냐고 물었다.
+새벽 3시 20분쯤부터 인스타, 스레드, 페이스북 자동 업로드가 전부 막혔단다.
+메타가 내 개발자 계정에서 비정상적인 활동을 감지했다며 잠가 버렸다고.
+
+그때부터 30분 넘게 계정 확인 화면과 싸웠다.
+확인은 페이스북 앱에서만 된다고 해서
+메신저로 나한테 링크를 보내 앱 안에서 열었다.
+중간에 버튼을 반대로 눌러서 처음부터 다시 하기도 했다.
+
+6시 53분, 풀렸다는 답이 왔다.
+다시 호출했더니 세 곳 다 정상으로 응답했단다.
+
+안도보다 억울한 마음이 더 컸다.
+API로 올리라고 열어 둔 건 자기들인데 그걸 왜 의심하나.
+사람이 손으로 올릴 거면 API를 쓸 이유가 없다.
+잘 때 올리려고 만든 건데.
+
+AI 말로는 메타가 의심하는 건 자동화 자체가 아니라
+API를 쓰는 계정이 진짜 사람 계정인지라고 했다.
+새 계정이 하루 종일 많이 올린 게 걸렸을 가능성이 크다고.
+
+7시 28분, 당분간 조심하자고 했다.
+그날부터 새벽 업로드는 쉬었다.
+자는 동안 일하는 계정은 조금 미뤄 두기로 했다.
+```
+
+**스레드**
+```
+Day 5.
+
+새벽 1시, 2시 30분, 4시에 자동으로 올라가게 해 두고 뿌듯하게 잤음
+아침에 일어나 보니 하나도 안 올라감 ㅋㅋ
+
+3시 20분쯤부터 인스타 스레드 페북 자동 업로드가 다 막혔대
+메타가 내 개발자 계정에 비정상 활동이 있다고 잠가 버림
+
+아침부터 30분 넘게 계정 확인 화면이랑 씨름했음
+버튼 반대로 눌러서 처음부터 다시 하고 ㅋㅋ
+6시 53분에 겨우 풀림
+
+근데 API로 올리라고 열어 둔 건 자기들이잖아
+잘 때 올리려고 쓰는 건데 그걸 의심하면 어쩌라고
+
+결국 당분간 조심하기로 하고 새벽 업로드는 쉼
+
+자동화하다가 계정 잠겨 본 사람 있어?
+```
+
+표지 이미지 `reel_cover.jpg`는 따로 보냈어요.
+
+=== 대화 Claude Code 세션 8671cf0d ===
+예약 작업: [예약 작업 holt-thread-replies 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 새로 달린 스레드 댓글은 없었어요. 그래서 이번에는 답장을 하나도 보내지 않았어요.

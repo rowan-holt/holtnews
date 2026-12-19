@@ -2432,3 +2432,6 @@
 2026-12-19  chore(holt): 서브스택 주간 글 12-19 기록 (티스토리는 로그인 풀려 보류)
 2026-12-19  content(holt): 세계 지도 나라 상세 해설 — 코트디부아르
 2026-12-19  chore(holt): 커뮤니티 댓글 확인 12-19 기록
+2026-12-19  feat(holt): 사이트 뉴스 — ECON 101 6장 공급, 유가 52% 뛰었는데 미국 원유는 0.5%
+2026-12-19  feat(holt): HOLT ISSUE 시사상식 문제 — econ_supply
+2026-12-19  content(holt): holtnews.log 5편 Day 5 자동 업로드가 전부 막히다
