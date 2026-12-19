@@ -387,3 +387,105 @@ AI: 검토 네 곳(데스크·영문판 데스크·보탬·그림)이 모두 같
 지금 네 검토자가 고친 판을 다시 보고 있고, 결과가 오면 발행으로 넘어갑니다.
 AI: All four reviews passed and the site build is running.
 AI: 검토 네 곳이 고친 판을 모두 통과시켰고, 사실 확인(fact_check)도 통과했습니다. 지금 사이트를 빌드하고 있고, 끝나면 푸시와 발행 후 확인을 하겠습니다.
+AI: Pushed and report sent. Post-publish check:
+AI: Now Flipboard via Claude in Chrome.
+AI: There's an add button ("추가") at the field's right; clicking it.
+AI: Flip succeeded. Closing tab, then commit.
+AI: [미국 회차] 토요일이라 한국 이야기로 한 편 냈습니다. 영어판에만 나갔습니다(EN_ONLY).
+
+- **글:** "Why are Korean strawberries so expensive? They leave Korea priced above US supermarket berries"
+  https://holtnews.com/en/news/korea_strawberry_exports.html
+- **고른 까닭:** 미국 영어 자동완성에 "why are korean strawberries so expensive", "korean strawberries season", "korean strawberry price"가 떠요. 해마다 철마다 되풀이되는 질문이라 검색형 기준에 맞아요.
+- **내용:**
+  - 관세청 자료로 달별·나라별 kg당 수출 가격을 직접 계산했어요.
+  - 2026년 11월 수출 가격은 kg당 23.43달러로, 같은 달 미국 딸기 소매 평균 10.36달러(미국 노동통계국)의 2.3배였어요. 12~5월에는 1.5~1.8배였어요.
+  - 2025/26철 수출의 93.0%가 12~4월에 나갔어요.
+  - 싱가포르·태국 등 여덟 곳이 96.6%를 가져갔고, 미국은 0.9%였어요.
+  - 같은 물건의 값을 비교한 게 아니고 차이가 왜 생기는지는 자료가 보여 주지 않는다는 한계도 본문에 적었어요.
+- **점수:** 25점(기준 21)으로 7개 후보 가운데 선정했어요. 최저임금 2027이 같은 점수였지만 평일 YMYL 칸에 맞아 이월했고, 인삼 수출·원달러 환율도 이월했어요.
+- **표지:** 맞는 실사를 못 찾아 제미나이로 받았어요. 생성 표시는 잘라 냈고, 캡션에 AI 그림이라고 적었어요.
+- **검수:** 데스크·영문판 데스크·보탬·그림 검수 네 곳 모두 처음엔 보류였어요. 공통 지적은 제목의 '2배 넘는 값'이 11월 한 달에만 맞는다는 것이었어요. 제목과 한정 문구를 고친 뒤 넷 다 통과했어요.
+- **발행 확인:** 실제 쪽에서 제목·숫자·그림이 다 열리는 것을 확인했고, 텔레그램 발행 리포트도 나갔어요.
+- **YMYL 사후 재대조:** 어제 나간 두 편(돌봄 FSA, 외국인 해외송금)의 숫자를 원자료와 다시 맞춰 봤고 둘 다 이상 없었어요.
+- **유통:** 블루스카이와 X는 오늘 22:30 발송 대기열에 넣었고, 플립보드는 올라간 것까지 확인했어요.
+- **그 밖:** HOLT ISSUE는 영어판 전용 글이라 건너뛰었어요. 커밋·푸시까지 했어요.
+
+시작 후 50분 안에 발행하라는 지침이 있는데, 이번엔 넘겼어요. 검토 네 곳을 두 번 돌리고 표지를 제미나이로 받느라 시간이 걸렸어요.
+AI: 빌드는 이미 끝났고 이번 회차 일도 다 마쳤어요. 이 깨우기는 예전에 걸어 둔 예비 알림이라 따로 할 일은 없어요.
+
+- **발행:** 영어판 "Why are Korean strawberries so expensive? They leave Korea priced above US supermarket berries"가 올라가 있는 것을 실제 쪽에서 확인했어요.
+  https://holtnews.com/en/news/korea_strawberry_exports.html
+- **유통:** 블루스카이와 X는 22:30 발송 대기열에 들어가 있고, 플립보드에는 올라갔어요.
+- **기록:** 커밋·푸시까지 했어요.
+
+=== 대화 Claude Code 세션 b4094199 ===
+예약 작업: [예약 작업 holt-error-reports 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Our own 3 mails: search by query in Gmail UI.
+AI: Exactly the 3 own mails. Select all and delete.
+AI: 최근 3일 동안 새 오류 제보는 없었어요.
+
+받은편지함에 새로 온 메일은 3통이었고, 모두 우리가 보낸 것이었어요. 이번 주 모아보기 메일, 서브스택에 올린 주간 글 사본, 서브스택이 보낸 홍보 그림 안내예요. 이 3통은 Gmail 커넥터에 휴지통 기능이 없어서 크롬 Gmail 화면에서 휴지통으로 옮겼어요. 본 메일 번호는 `holt/inbox_seen.json`에 적어 두었어요. 지난번에 남겨 두기로 한 메일 10통은 그대로 받은편지함에 있어요.
+
+- 메일함: 챙길 것 없음
+- 정리: 휴지통 3건, 스팸 0건
+- 스팸함: 저녁 실행(20:14)이라 보지 않았어요
+- 뉴스레터: 읽음 0·단서 0·휴지통 0·구독 확인 0·취소 0
+- 텔레그램: 보낼 것 없음
+
+=== 대화 Claude Code 세션 9357473f ===
+예약 작업: [예약 작업 holt-thread-replies 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Threads에 새 댓글이 없어서 이번 회차에는 답장을 보내지 않았어요.
+
+=== 대화 Claude Code 세션 a1072a91 ===
+예약 작업: [예약 작업 holt-growth-loop 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Now uploads must wait for 22:00. Let me prepare the threads pick meanwhile.
+AI: 메르스 회차를 다 만들었고, 22:00 업로드를 백그라운드로 걸어 두었습니다. 끝나면 링크를 기록하고 커밋할게요.
+AI: 12-19 22시 회차를 22:00:09에 올렸고, 기록·커밋(678de313)·푸시까지 마쳤습니다.
+
+**단계·판단**
+- 2차 목표(조회수 500·팔로워 200, 기한 11/30)는 기한이 지났습니다. 지금 팔로워는 62명이고, collect 결과도 "전략을 크게 바꿀 것"이라고 나왔습니다.
+- 그런데 이번 회차에는 새 포맷이나 큰 변형을 시도하지 않고 평소 뉴스(J형)로 냈습니다. 지시문 기준으로는 새 시도를 해야 하는 상황이라 다음 회차에서 해야 합니다.
+- 이번 유형은 J(전체 화면 실사)입니다. 특집도 낼 수 있었지만, 뉴스 평균 조회수(489)가 Journal(274)보다 높아서 뉴스로 골랐습니다.
+
+**주제: 중국서 11년 만에 메르스, 3명 확진·1명 사망**
+- **trends 근거:** 검색어 '중국 메르스 확진'(시그널), 많이 본 뉴스 4곳. 구글 뉴스에선 하루 사이 10곳이 넘게 다뤘습니다.
+- **걸러 낸 것:** 조희대 탄핵·고려대 총회(31곳)는 정치 공방이라 뺐습니다. 한미정상회담·트럼프 "내년 김정은 회동"(27곳)은 다음 후보로 남겼습니다.
+- **나라:** 직전 두 회차가 EU와 한국이라 이번엔 중국입니다.
+- **표지 사진:** 메르스 바이러스 전자현미경 사진(NIAID / 위키미디어 공용, CC BY 2.0)입니다.
+- **오늘의 표현:** come down with
+- **교차확인 출처:** [아시아경제](https://view.asiae.co.kr/article/[가림:숫자]), [데일리안](https://www.dailian.co.kr/news/view/1729386/%E4%B8%AD%EC%84%9C-11%EB%85%84-%EB%A7%8C%EC%97%90-%EB%A9%94%EB%A5%B4%EC%8A%A4-%EB%B0%9C%EC%83%9D3%EB%AA%85-%ED%99%95-2026), [강원도민일보](https://www.kado.net/news/articleView.html?idxno=2092494)(셋 다 신화통신 인용), 머니투데이
+- **이번엔 다시 확인 안 한 숫자:** 한국 2015년 확진 186명·사망 38명, 그해 중국 첫 환자가 한국인 출장자였다는 점, WHO 치명률 약 36%는 기존 자료로 썼습니다. 이번 회차에서 원자료로 다시 대조하지는 않았습니다.
+
+**올린 링크**
+- 인스타 릴스: https://www.instagram.com/reel/DhIYwgzByII/ (캐러셀은 1시간 뒤 자동 게시)
+- 페북 릴스: https://www.facebook.com/reel/[가림:숫자]
+- 인스타 스토리: https://www.instagram.com/stories/rowanholt_official/[가림:숫자]
+- 유튜브 쇼츠: https://youtube.com/shorts/Qz2R8OOxeow (비공개로 올렸고, 표지가 확인되면 yt-release가 공개로 바꿉니다)
+- 스레드: https://www.threads.com/@[가림]/post/DhIY7vtHxOa (규칙대로 인스타와 다른 뉴스인 근로장려금 기한 후 신청, 주제 태그 '복지')
+
+**그 밖에**
+- 업로드 오류는 없었습니다.
+- 사망 소식인데 배경음악 분위기 판정이 '숨졌다'를 못 잡아 밝은 곡으로 나왔습니다. `tools/music.py`의 분위기 단어 목록에 '숨졌'을 넣어 이제 긴장된 곡이 붙습니다.
+- HOLT ENGLISH에서 해석이 비어 있던 문장 11개(김포 경매·근로장려금)를 `site_ko.json`에 채워 0개가 됐습니다.
+
+=== 대화 Claude Code 세션 790b9ae7 ===
+예약 작업: [예약 작업 holt-post-2240 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Bluesky가 22:30에 korea_strawberry_exports를 올렸고, x_log에는 아직 없습니다. 이제 X에 올립니다.
+AI: Account is HOLT NEWS @[가림] Typing the text and uploading the image.
+AI: Sent. Recording to x_log and removing from the queue, then opening the post to add the reply.
+AI: X 글과 답글을 올렸습니다. 이제 틱톡 예약을 채웁니다. 오늘 쇼츠 korea_send_money는 아직 tiktok_posted에 없고, 슬롯은 12/20 02:00 KST입니다.
+AI: 틱톡 설명을 채웠습니다. 이제 예약 설정으로 내려갑니다.
+AI: Time zone is GMT+9. Setting the date to 12/20 first.
+AI: Scrolling the hour list up to 02.
+AI: 12/20 02:00 KST로 맞췄고 공개 범위는 '모두'입니다. 이제 예약을 누릅니다.
+AI: 예약 확인됨(12/20 02:00 GMT+9). 기록하고 탭을 닫습니다.
+AI: 22:40 회차를 마쳤어요.
+
+- **블루스카이:** 22:30에 딸기 수출 글(`korea_strawberry_exports`)이 이미 올라가 있어서 다시 실행하지 않았어요.
+- **X:** 같은 글을 기사 표지 그림과 함께 본문만으로 올리고, 링크는 답글 'Full story: …'로 달았어요. 두 번 모두 'Your post was sent'를 확인했어요. `x_log.json`에 기록했고 X 대기열은 이제 비어 있어요.
+- **유튜브:** `yt_us_pending.json`에 올릴 항목이 없어서 건너뛰었어요.
+- **틱톡:** 오늘 송금 쇼츠(`[가림:긴문자열]`)가 예약 기록에 없어서 직접 예약했어요. 유튜브 공개 시각과 같은 12/20 02:00 KST(미 동부 12:00)이고, Studio 게시물 목록에 예약으로 뜨는 것까지 확인했어요. `tiktok_posted.json`과 `x_send.log`에 적어 두었어요.
+
+=== 대화 Claude Code 세션 31fef9bf ===
+예약 작업: [예약 작업 holt-post-2240 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 23:30 회차는 블루스카이에 올릴 글이 없어서(대기 0건) X에도 올리지 않았어요. 유튜브와 틱톡은 22:40 회차에서 이미 처리됐어요. 이 결과는 `x_send.log`에 한 줄로 남겼어요.

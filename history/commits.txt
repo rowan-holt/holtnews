@@ -2435,3 +2435,7 @@
 2026-12-19  feat(holt): 사이트 뉴스 — ECON 101 6장 공급, 유가 52% 뛰었는데 미국 원유는 0.5%
 2026-12-19  feat(holt): HOLT ISSUE 시사상식 문제 — econ_supply
 2026-12-19  content(holt): holtnews.log 5편 Day 5 자동 업로드가 전부 막히다
+2026-12-19  feat(holt): 사이트 뉴스 — 미국 회차, 한국 딸기 수출 가격(국경에서부터 미국 마트보다 비싸다)
+2026-12-19  content(holt): 22시 회차 — 중국 11년 만에 메르스 3명 확진·1명 사망
+2026-12-20  fix(holt): 달력 받기 링크 절대 경로 — 영문 도구 페이지 404 수정
+2026-12-20  feat(holt): HOLT NEWS 영어판 표현 → HOLT ENGLISH — japan_50y_mortgage
