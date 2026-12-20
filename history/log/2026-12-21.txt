@@ -20,3 +20,14 @@ AI: `korea_kfood_buyers` 한 편을 처리해 영어 표현 5개를 가져갔고
 
 === 대화 Claude Code 세션 b88efbf5 ===
 예약 작업: [예약 작업 holt-english-site-sync 실행 — 정해 둔 지시문으로 자동 시작]
+AI: The build task will notify me when it finishes, so I'll wait for that.
+AI: Build and push are done. Now I'll commit the changes.
+AI: 오늘 HOLT ENGLISH 작업은 끝났어요. 쪽별 표현·퀴즈 3쪽을 채웠고, 사이트 빌드와 푸시, 커밋과 푸시까지 마쳤어요.
+
+- **영어 사이트:** 공개된 쪽은 661개예요. 오늘 고친 품사·예문은 0개예요. 새 쪽 점검에서 품사 오류와 예문 없는 쪽이 없었고, "forfeit a deposit"의 퀴즈 없음은 그대로 뒀어요.
+- **쪽별 표현·퀴즈:** `see-signs-of`, `trade-deficit`, `shift-to` 3쪽을 채웠어요. 채울 쪽이 3개뿐이어서 25쪽 목표에는 못 미쳤어요. 남은 쪽은 0개이고 얇은 하위 쪽도 0개예요.
+- **HOLT NEWS:** `news_build.py --push`를 돌렸어요. 글 수는 확인하지 못했어요.
+- **푸시:** 커밋은 `857854ea`예요. 빌드 출력에서는 `english_extra` ⚠가 보이지 않았어요.
+
+=== 대화 Claude Code 세션 7b2cebb6 ===
+예약 작업: [예약 작업 holt-history-timeline 실행 — 정해 둔 지시문으로 자동 시작]
