@@ -2449,3 +2449,5 @@
 2026-12-20  feat(holt): HOLT ISSUE 시사상식 문제 — korea_strawberry_exports
 2026-12-20  chore(holt): 인사이트 점검 12-20 기록
 2026-12-20  content(holt): 세계 지도 나라 상세 해설 — 카메룬
+2026-12-20  feat(holt): 사이트 뉴스 — LABOR 101 17장 주휴수당, 주 5일 시급제는 결근 하루에 이틀 치
+2026-12-20  feat(holt): HOLT ISSUE 시사상식 문제 — labor_weekly_holiday_pay
