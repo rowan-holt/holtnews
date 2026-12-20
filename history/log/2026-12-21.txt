@@ -1,0 +1,22 @@
+# 홀트뉴스가 만들어진 기록 — 2026-12-21 대화 원문 (KST)
+
+=== 대화 Claude Code 세션 837ef820 ===
+예약 작업: [예약 작업 holt-news-vocab 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Now the 3 missing translations.
+AI: `korea_kfood_buyers` 한 편을 처리해 영어 표현 5개를 가져갔고, 코드는 push까지 끝났어요. 다만 HOLT ENGLISH 사이트에는 아직 `shift-to` 쪽만 만들어졌어요. 나머지 4개 쪽은 하루 새 쪽 한도(3개)에 걸려 대기 중이에요.
+
+- **가져간 표현:**
+  - either way — 어느 쪽이든
+  - move the opposite way — 반대로 움직이다
+  - be in a different position — 처지가 다르다
+  - dip — 조금 줄다
+  - shift to — ~로 바꾸다, 옮겨 가다
+  - `point to`는 이미 사이트에 있어서 뺐어요.
+- **검사:** `news_vocab.py check`는 통과했어요.
+- **해석:** 해석이 없던 문장 3개와 이번 기사 문장을 `site_ko.json`에 채워 0개로 만들었어요.
+- **빌드:** `site_build.py --push`는 에러 없이 끝났어요(IndexNow 200).
+- **확인 못 한 것:** `either-way` 쪽이 아직 없어서, 새 표현 쪽의 'HOLT NEWS 영어판에서 기사 읽기' 링크가 `holtnews.com/en/...` 주소인지는 열어 보지 못했어요.
+- **남은 대기:** 99편이에요. 하루 새 쪽 대기는 289개예요.
+
+=== 대화 Claude Code 세션 b88efbf5 ===
+예약 작업: [예약 작업 holt-english-site-sync 실행 — 정해 둔 지시문으로 자동 시작]

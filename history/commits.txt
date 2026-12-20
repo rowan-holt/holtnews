@@ -2451,3 +2451,6 @@
 2026-12-20  content(holt): 세계 지도 나라 상세 해설 — 카메룬
 2026-12-20  feat(holt): 사이트 뉴스 — LABOR 101 17장 주휴수당, 주 5일 시급제는 결근 하루에 이틀 치
 2026-12-20  feat(holt): HOLT ISSUE 시사상식 문제 — labor_weekly_holiday_pay
+2026-12-20  feat(holt): 사이트 뉴스 — 미국 회차, 한화 필리 조선소 지분 60% 2억 3,760만 달러 이전과 손실(한국 공시)
+2026-12-20  holt: 12-20 22시 회차 정년연장 65세·청년 일자리 [유형 J]
+2026-12-21  feat(holt): HOLT NEWS 영어판 표현 → HOLT ENGLISH — korea_kfood_buyers
