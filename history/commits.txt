@@ -2441,3 +2441,10 @@
 2026-12-20  feat(holt): HOLT NEWS 영어판 표현 → HOLT ENGLISH — japan_50y_mortgage
 2026-12-20  content(holt): HOLT ENGLISH 쪽별 표현·퀴즈 3쪽 + 점검
 2026-12-20  chore(holt): 만들어진 기록 연표 점검 — 추가 0개
+2026-12-20  content(holt): 07:30 회차 — 트럼프, 무역적자 걸고 주한미군 철수 언급
+2026-12-20  feat(holt): 언어판 검색 공개 하루 1편으로 재개
+2026-12-20  feat(holt): 애드센스 보고에 클릭률·조회 1,000회당 수익·조회 가능 노출 추가
+2026-12-20  chore(holt): 메일함 점검 — 뉴스레터 단서 1건·오래된 단서 정리
+2026-12-20  chore(gsc): 색인 요청 기록
+2026-12-20  feat(holt): HOLT ISSUE 시사상식 문제 — korea_strawberry_exports
+2026-12-20  chore(holt): 인사이트 점검 12-20 기록
