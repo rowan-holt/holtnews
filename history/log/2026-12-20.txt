@@ -457,3 +457,42 @@ Chrome 확장 도구는 이 세션 전용 탭 그룹만 볼 수 있어서, 사�
 === 대화 Claude Code 세션 02891ed6 ===
 예약 작업: [예약 작업 holt-thread-replies 실행 — 정해 둔 지시문으로 자동 시작]
 AI: 새 스레드 댓글이 없어서 이번에는 답장을 하나도 달지 않았습니다.
+
+=== 대화 Claude Code 세션 eff010e5 ===
+예약 작업: [예약 작업 holt-yt-posts 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Both drafts passed the AI-tell check, so I'm opening the Korean channel's posts tab.
+AI: Now attach the graph image.
+
+=== 대화 Claude Code 세션 f6f5bc1c ===
+예약 작업: [예약 작업 holt-us-shorts 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Now TikTok via Chrome.
+
+=== 대화 Claude Code 세션 ab095400 ===
+예약 작업: [예약 작업 holt-world-enrich 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 카메룬이 오늘 대상이에요. 한국 관계 자료와 2026년 정세를 확인하고 있어요.
+AI: 카메룬 자료 확인이 끝났어요. 2026년 부통령직 부활, 총선 2027년 2월 연기, 크리비 LNG 설비 철수 같은 최신 변화도 반영해서 쓰고 있어요.
+
+=== 대화 Claude Code 세션 d2e6da93 ===
+예약 작업: [예약 작업 holt-thread-replies 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 새 스레드 댓글은 없어요. 확인 결과 대기 중인 댓글은 유튜브 쪽 것뿐이었고, 이번 작업은 스레드만 다루기 때문에 손대지 않았어요.
+
+=== 대화 Claude Code 세션 2bf31e8a ===
+예약 작업: [예약 작업 holt-ph-comments 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 루리웹 글 댓글이 3개로 늘었습니다(전엔 2개). 내용을 확인할게요.
+AI: PH 두 글은 새 댓글이 없습니다. 이제 크롬으로 뽐뿌·디스콰이엇·해시노드를 봅니다.
+AI: Note 27377은 댓글 0개. 27502와 디스콰이엇 세 글, 해시노드를 이어서 봅니다.
+AI: Note ZLCLon은 새 댓글 없음. 나머지 디스콰이엇 두 글과 해시노드를 봅니다.
+AI: 전 사이트 새 댓글 0개입니다. 탭을 닫고 기록만 갱신합니다.
+AI: 이번 회차에는 커뮤니티 글 14개 모두 새 댓글이 없었어요. 그래서 답글도 텔레그램 알림도 보내지 않았습니다.
+
+- **Product Hunt 2개, 디스콰이엇 3개, 루리웹, OKKY, velog 3개, DEV, 해시노드:** 지금 있는 댓글은 전부 예전에 답한 것들이에요.
+- **뽐뿌:** 로그아웃 상태지만 두 글 모두 댓글이 0개라 답할 게 없었어요.
+- **오류 제보:** 없어요.
+
+확인한 시각(12-20 14:49)은 댓글 기록 파일에 적어 뒀어요.
+
+=== 대화 Claude Code 세션 a44629af ===
+예약 작업: [예약 작업 holt-site-1440 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Use the same 고시 URLs as chapter 2, and verify the 헌재·해석 URLs open.
+AI: Now splice the revised middle into the article, update VALUE-related tail items, and re-run checks.
+AI: The article passed all five review gates and is now building and pushing to holtnews.com; I'll verify the live pages once it lands.
