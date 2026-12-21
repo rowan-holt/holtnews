@@ -2078,7 +2078,9 @@ window.WD = {"W":2400,"H":1434,"lon0":-30,"latT":80,"latB":-60,"pal":[[26,62,168
     ["MIA", "BOG"], ["MIA", "SCL"], ["MIA", "MEX"], ["MIA", "MAD"], ["ORD", "MEX"], ["MAD", "BOG"], ["SVO", "FRA"], ["SVO", "OVB"], ["SVO", "ALA"], ["ALA", "URC"], ["URC", "CTU"], ["CTU", "DEL"], ["CTU", "ICN"], ["TAS", "DEL"], ["ULN", "ICN"], ["IKT", "ULN"], ["NQZ", "SVO"], ["ADD", "JNB"], ["RUH", "DEL"], ["IKA", "DOH"], ["ISB", "DOH"],
   ];
   let HUBS = [], BY = {}, WORLD = null;
+  const SEA = new Set(["SG", "MY", "TH", "VN", "ID", "PH", "MM", "LA", "KH", "BN", "TL"]);   // 1222 사용자: 동남아는 나라로(위도로 자르면 베트남 하이퐁이 동아시아, 괌이 동남아로 갔음)
   const region = (h) => { const x = h.lon, y = h.lat; if (h.id === "tanger_med" || h.id === "algiers" || h.id === "rades") return "아프리카";
+    if (SEA.has(h.c)) return "동남아"; if (h.id === "guam") return "오세아니아";
     if (x < -30) return y > 13 ? "북미" : "중남미";
     if (x < 60 && y < 38 && (x < 34 || y < 12) && !(x > 25 && y > 30 && x < 34)) return y > 35 ? "유럽" : "아프리카";
     if (x < 45 && y >= 35) return "유럽";
