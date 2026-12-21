@@ -383,3 +383,5 @@ AI: Figure fine. Waiting on the two final re-reviews.
 AI: 모든 검수(사실 확인·데스크·영문판·YMYL·보탬·그림)가 통과했습니다. 편집장 기록 뒤 빌드·배포합니다.
 AI: Build is running in the background. Drafting the Bluesky/X text meanwhile.
 AI: 영문판 쪽이 빌드됐습니다(EN_ONLY라 한국어 쪽이 없는 건 정상). 배포합니다.
+AI: 배포는 됐지만 계산기가 "형식 틀림"으로 빠졌습니다. 원인을 찾아 고칩니다.
+AI: Formula rewritten into the allowed form with identical results. Rebuilding and pushing.
