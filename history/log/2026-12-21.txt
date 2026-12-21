@@ -363,3 +363,23 @@ AI: 이번 언어판 회차는 아무것도 하지 않고 끝냈어요.
 === 대화 Claude Code 세션 da070cf3 ===
 예약 작업: [예약 작업 holt-thread-replies 실행 — 정해 둔 지시문으로 자동 시작]
 AI: 새로 달린 스레드 댓글이 없어서 이번에는 답장을 보내지 않았어요.
+
+=== 대화 Claude Code 세션 c12f7261 ===
+예약 작업: [예약 작업 holt-site-us 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 어제 나간 YMYL 글(주휴수당) 재대조 결과 이상 없음 — 2027 최저임금 10,700원·숫자 6개 실제 쪽과 맞습니다. 기록하고 오늘 미국 YMYL 후보로 넘어갑니다.
+AI: RMD 원자료(IRS FAQ·Pub 590-B의 Uniform Lifetime 표, 25%/10% 가산세, Form 5329 면제)를 확인했습니다. 이제 표지·글 작업에 들어갑니다.
+AI: Gemini에 표지를 요청해 두고, 그동안 기사 파일을 씁니다.
+AI: 그림 표는 한·영 모두 잘림 없이 나왔습니다. Gemini 표지를 확인합니다.
+AI: Gemini가 그리는 동안 기사 본문을 씁니다.
+AI: Now the cover image.
+AI: 표지 완성(별 표시 잘라냄). 사실 확인 도구를 돌립니다.
+AI: Five independent reviewers run in parallel now (desk, English desk, YMYL, value, figures).
+AI: 기사 검토 5건(데스크·영문판·YMYL·보탬·그림)이 동시에 돌고 있습니다. 그사이 작성자 기록과 주제 목록을 정리합니다.
+AI: Figure review passed. Waiting on the other four reviews.
+AI: English desk fixes applied (title no longer states the 25% as certain, imperatives removed); sent back for a final check.
+AI: 데스크·YMYL 지적(출생연도 범위, 계산기 72세·96세 이상 오류, 단정 표현, 명령형)을 고쳤습니다. 계산기와 그림을 다시 확인합니다.
+AI: Calculator now checks out (72→0, 96→8.4, 100→6.4, 120+→2.0). Sending desk and YMYL back for final verdicts.
+AI: Figure fine. Waiting on the two final re-reviews.
+AI: 모든 검수(사실 확인·데스크·영문판·YMYL·보탬·그림)가 통과했습니다. 편집장 기록 뒤 빌드·배포합니다.
+AI: Build is running in the background. Drafting the Bluesky/X text meanwhile.
+AI: 영문판 쪽이 빌드됐습니다(EN_ONLY라 한국어 쪽이 없는 건 정상). 배포합니다.
