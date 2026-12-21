@@ -2477,3 +2477,5 @@
 2026-12-22  feat(holt): HOLT NEWS 영어판 표현 → HOLT ENGLISH — us_minimum_wage_25
 2026-12-22  content(holt): HOLT ENGLISH 쪽별 표현·퀴즈 3쪽 + 점검
 2026-12-22  chore(holt): 만들어진 기록 연표 자동 갱신 — 2개 추가
+2026-12-22  content(holt): 07:30 선택적 모병제 부사관 3년에 1억 [유형 L] + 스레드 주한미군·site_ko 8문장
+2026-12-22  fix(port_next,holt): 항구쟁탈전 고른 곳은 늘 값 이름표, 불러오는 중 점 여섯 개·땅 색이 바쁜 동안에도 움직이게(opacity·transform), 가로로 든 폰은 정보창을 오른쪽 세로 칸으로, 전체 화면 단추, 십자말풀이 아이콘은 네모 판 그대로

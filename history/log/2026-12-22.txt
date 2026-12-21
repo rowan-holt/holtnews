@@ -193,3 +193,40 @@ AI: Content ready. Checking a reel frame, then waiting until 07:30.
 AI: Prepare the Threads post now while waiting; start the timed upload in background.
 AI: Threads text ready (141자). Waiting for the 07:30 upload job to finish.
 AI: Waiting for the background upload (starts 07:30).
+AI: All uploads succeeded. Posting Threads, recording, committing.
+AI: 07:30 아침 회차를 다 올렸고 커밋·푸시까지 마쳤어요.
+
+**상태:** 아침 뉴스는 '접힘' 상태라 그 자리에 다른 콘텐츠 하나를 냈어요. 팔로워는 61명이에요. 2차 목표(팔로워 200명, 기한 11/30)는 기한이 지났어요.
+
+**주제:** 선택적 모병제, 현역병 대신 기술집약 부사관 3년을 고르면 최대 1억 [유형 L]
+- **고른 근거:** 네이버 많이 본 뉴스에 8곳이 같이 다뤘어요. 순위가 더 높았던 대법원장 탄핵·최민희는 정치 공방이라 뺐어요. 직전 두 회차가 미국이라 이번은 한국으로 갔어요.
+- **교차확인:** [서울신문](https://www.seoul.co.kr/news/politics/diplomacy/2026/12/22/[가림:숫자]) · [머니투데이](https://www.mt.co.kr/politics/2026/12/22/[가림:숫자]) · [조선일보](https://www.chosun.com/politics/diplomacy-defense/2026/12/22/PKQM43TINJHG7ML5MI56OHHJ5U/)
+- **직접 계산해 넣은 것:** 1억 가운데 정부가 주는 돈은 3780만원이에요. 장려금 1200만원, 적금 매칭 1080만원, 아직 검토 중인 전역지원금 1500만원을 합친 거예요. 나머지 약 6200만원은 본인이 매달 170만원 넘게 모아야 채워져요.
+- **오늘의 표현:** nest egg(모아 둔 목돈)
+- **표지:** 육군 드론 운용 시연 실사(퍼블릭 도메인)
+
+**올린 곳**
+- 인스타 릴스: https://www.instagram.com/reel/DhOjk78TzBS/ (캐러셀은 1시간 뒤 자동 게시)
+- 페이스북 릴스: https://www.facebook.com/reel/[가림:숫자]
+- 인스타 스토리: https://www.instagram.com/stories/rowanholt_official/[가림:숫자]
+- 유튜브 쇼츠: https://youtube.com/shorts/-K5sk8ysyLo (지금은 비공개, 표지가 확인되면 자동 공개)
+- 스레드: https://www.threads.com/@[가림]/post/DhOjz6pE0fD (HOLT ENGLISH 쪽 '트럼프 무역적자·주한미군' 이야기)
+
+**그 밖에:** HOLT ENGLISH 사이트에 해석이 빠진 영어 문장 8개(미국 최저임금 쪽)에 해석을 넣어 0개로 맞췄어요. 업로드 오류는 없었어요.
+
+=== 대화 Claude Code 세션 419483c5 ===
+사람: 싱가포르는 왜 거래하는데 매입 저 이름표가 안 떠? 그리고 들어가는 중 할 때 점점점점점점 움직이게 좀 아무것도 안 움직이니까 멈춰 있는 것 같아. 점점점점점점 이렇게 로딩 중 느낌으로.
+AI: The landscape layout and the selected-place price tag both check out. I'll check that the loading screen draws correctly on its own before updating the site.
+AI: The six dots light up one after another, and the land changes colour one region at a time. Now updating the site.
+AI: 말씀하신 네 가지를 고쳤어요. 실제 사이트에 올리는 빌드는 지금 돌고 있고(6분쯤 걸려요), 끝나면 한 줄로 알려 드릴게요. 화면은 폰 크기 브라우저로 찍어 확인했어요.
+
+- **싱가포르 매입 이름표:** 아직 살 돈이 안 되는 곳은 가장 저렴한 세 곳에만 이름표를 띄우고 있었어요. 싱가포르($15,740)는 그 셋에 안 들어서 고르기만 하고 값은 안 보였던 거예요. 이제 고른 곳은 값과 관계없이 늘 이름표가 뜨고, 모인 돈만큼 차오르게 했어요.
+- **불러오는 중 점:** 점이 멈춰 보였던 건 지도를 만드느라 화면이 바쁜 동안 점과 땅 색 바꾸기도 같이 멈췄기 때문이에요. 바쁜 동안에도 따로 돌아가는 방식으로 바꿨어요. 이제 "불러오는 중······" 점 여섯 개가 차례로 켜졌다 꺼지고, 땅도 한 칸씩 내 색으로 넘어가요.
+- **가로 화면:** 폰을 가로로 돌리면 아래 정보창이 오른쪽 좁은 세로 칸으로 옮겨가서 지도 높이가 그대로 남아요(보낸 그림).
+  - 칸 안은 위에서 아래로 쌓여요: 이름 → 지역 → 숫자 → 이웃 곳들(여러 줄) → 맨 아래 매입 단추.
+  - 이렇게 해서 빈칸 없이 채워져요.
+- **전체 화면 단추:** +/− 아래에 새로 넣었어요. 누르면 브라우저 주소창과 사이트 메뉴가 숨고, 폰에서는 가로로 고정돼요.
+  - 이 단추는 안드로이드 크롬처럼 전체 화면을 지원하는 브라우저에서만 보여요. 아이폰 사파리는 웹에서 전체 화면을 막아서 단추가 안 보이고, 가로로 돌렸을 때의 옆 칸 화면만 적용돼요.
+  - 보내 주신 화면처럼 HOLT 앱 안(아래 NEWS·ENGLISH·ISSUE 줄)에서 열면 그 메뉴 줄은 앱이 그리는 거라, 이 단추를 눌러도 안 숨을 수 있어요.
+
+십자말풀이 아이콘은 말씀대로 원래 네모 판으로 되돌렸어요. 항구쟁탈전 아이콘은 지금 A안(곧은 선 땅 셋)이 들어가 있어요. 앞서 보내 드린 A~D 가운데 고르시면 바꿀게요(제 추천은 B, 네모 틀 지도).
