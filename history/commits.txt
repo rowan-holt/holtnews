@@ -2456,3 +2456,12 @@
 2026-12-21  feat(holt): HOLT NEWS 영어판 표현 → HOLT ENGLISH — korea_kfood_buyers
 2026-12-21  content(holt): HOLT ENGLISH 쪽별 표현·퀴즈 3쪽 + 점검
 2026-12-21  content(holt): 07:30 회차 — 샌프란시스코 비번 요원 우산 총격(유형 L)
+2026-12-21  feat(holt): 사이트 뉴스 — Korea Trade 12월 1~20일 1차 해설, 트럼프 900억 달러와 미국 통계 817억·한국 통계 1,023억(1~10월 상품), 대미 수출 109% 증가
+2026-12-21  feat(holt): HOLT ISSUE 시사상식 문제 — [가림:긴문자열] / Korea Trade 미국 쪽 해설 보탬, 12월 1~10일 옛 숫자 정정
+2026-12-21  chore(holt): 메일함 정리 12-21 오전 — 뉴스레터 단서 5건, 휴지통 9건
+2026-12-21  chore(gsc): 색인 요청 기록
+2026-12-21  feat(holt): HOLT ISSUE 시사상식 문제 — hanwha_philly_shipyard_owner
+2026-12-21  HOLT NEWS Korea 롱폼 #5: 한국 기업 미국 공장 지도(BEA 한국 소유 법인 고용 11.35만·설비투자 147.6억 6위·신규 투자 재계산, 9개 주 공장), 12/24 미 동부 18:00 예약
+2026-12-21  chore(holt): 인사이트 12-21 — 하락 그대로(전체 7일 68, 최고 주의 7%), 조치 없음
+2026-12-21  fix(holt): 발행 알림 주소 — EN_ONLY 글은 /en/news/, 404 쪽 base href·영문판 넘김
+2026-12-21  content(holt): 세계 지도 나라 상세 해설 — 베네수엘라

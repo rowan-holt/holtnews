@@ -94,3 +94,205 @@ AI: 새 스레드 댓글이 없어서 답장을 달지 않았어요.
 예약 작업: [예약 작업 holt-site-publish 실행 — 정해 둔 지시문으로 자동 시작]
 AI: Waiting for the 09:00 customs release before filling in the Dec 1–20 section.
 AI: Now sending the revised article back to both desks and launching the value/figure reviewers in parallel.
+AI: The article is live. Running the post-publish checks on the real pages now.
+AI: Article is published and verified; the quiz for HOLT ISSUE is drafted and going to a separate reviewer now.
+AI: Waiting on the ISSUE reviewer before pushing the quiz and the trade notes together.
+AI: **[Korea Trade 발표일 1차 해설, 09시 회차]** 오늘은 월요일이면서 관세청이 12월 1~20일 잠정치를 내는 날이라 무역 해설을 냈어요. 09:22 KST에 올라갔어요.
+
+- **제목:** 트럼프의 900억 달러, 미국 상품 통계로는 1~10월 817억
+  - https://holtnews.com/news/[가림:긴문자열].html
+  - 영문판: https://holtnews.com/en/news/[가림:긴문자열].html
+- **내용:** 같은 2026년 1~10월 상품 교역을 두 나라가 다르게 셌어요.
+  - 미국 인구조사국은 대한국 적자 817억 달러로 셌어요. 2025년 한 해 565억 달러를 이미 넘었어요.
+  - 한국 관세청은 대미 흑자 1,023억 달러로 셌어요.
+  - 2025년 1~10월엔 미국 쪽 숫자가 49억 달러 더 컸는데, 2026년엔 한국 쪽이 263억 달러 더 크게 셌어요.
+  - 왜 다르게 세는지는 관세청 무역통계 고시와 인구조사국 정의로 설명했어요. 수출·수입 가격 기준, 나라를 나누는 기준, 세는 날이 달라요. 다만 차이가 어느 이유에서 얼마씩 나왔는지는 공개 통계로 나눌 수 없다고 밝혔어요.
+  - 12월 1~20일엔 대미 수출이 164억 달러로 109.3% 늘었고, 대미 흑자는 113억 달러였어요.
+- **검색어 확인:** 'us trade deficit with south korea', '대미 무역흑자 규모'가 구글 자동완성에 나와요.
+- **검수:**
+  - 경제부 데스크와 영문판 데스크는 각각 두 번씩 보류한 뒤 고쳐서 통과했어요.
+  - 보탬·그림 검토와 그림 검수도 고친 뒤 통과했어요.
+  - 발행 뒤 실제 쪽에서 제목·숫자·그림이 열리는지, 홈 목록에 뜨는지 확인했어요.
+- **HOLT ISSUE:** 개념 문제 3개를 같이 냈어요. 분리된 검토에서 한 번 보류된 뒤 고쳐서 통과했어요.
+- **하는 김에 고친 것:** Korea Trade 미국 쪽 해설에 남아 있던 12월 1~10일 옛 숫자(미국산 수입 17.6% 감소)를 공식치(3.1% 감소)로 바로잡았어요. 두 통계 비교 한 줄도 더했어요. 이 해설은 다음 빌드 때 화면에 반영돼요.
+
+**아직 확인 못 한 것:** 12월 1~20일 숫자는 관세청 API에서 8분 간격으로 두 번 받아 같았고, 1~10일 부분은 공식치와 일치해요. 다만 관세청 보도자료는 아직 검색에 안 잡혀서 대조하지 못했어요. 15시 2차 해설 회차가 보도자료와 맞춰 보고, 다르면 정정해야 해요.
+
+**미룬 것:** 이 회차의 검색형 후보 1위였던 '신용카드 소득공제 계산'(28점)은 무역 발표일 자리에 밀려 이월했어요. 만료는 1월 15일이에요.
+
+=== 대화 Claude Code 세션 c5dafb75 ===
+예약 작업: [예약 작업 holt-error-reports 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Spam folder first (morning run).
+AI: Exactly the 9 to trash. Select all → delete.
+AI: 9 moved to trash. Close tab, record seen IDs, commit.
+AI: 12월 21일 오전 메일 확인 결과예요.
+
+**오류 제보: 새 제보 없음**
+
+**뉴스레터:** 읽음 5, 단서 5, 휴지통 5, 구독 확인 0, 취소 0
+- KDI 경제정보센터, 순살브리핑, 어피티, 디그, 데일리바이트를 읽었어요.
+- 쓸 만한 내용은 `newsletter_notes.md` 맨 위에 적었어요. 원전 공론화 결과, 변동형 주택담보대출 금리가 최고 연 6.75%로 오른 일, 엔초베타(페루 멸치) 조업 취소로 어분 값이 오른 일, 한국은행 본점 지방 이전 논란, 2025년 정부 부채 같은 것들이에요.
+- 14일이 지난 단서 4줄은 지웠어요.
+
+**메일함: 챱길 것 없음**
+- 새로 온 메일은 뉴스레터, 프로덕트 헌트 알림 2통, Qiita 홍보, Peerlist 안내뿐이었어요. 문의나 결제, 심사 결과는 없었어요.
+- 받은편지함에 남은 예전 메일(검은망고 초대, 틱톡 앱 거절, 애드센스 지급 보류 등)은 지난 실행들에서 남기기로 한 것이라 그대로 두었어요.
+
+**정리:** 휴지통 9건, 스팸 지정 0건
+
+**스팸함:** 꺼낸 것 0건. 10통 모두 진짜 스팸이었어요(검색 등록 대행, 백링크 교환, 거액 송금 사기 메일 등).
+
+**텔레그램:** 보낼 것 없음
+
+`inbox_seen.json`과 `newsletter_notes.md` 변경은 커밋하고 푸시했어요.
+
+=== 대화 Claude Code 세션 19d8206b ===
+예약 작업: [예약 작업 holt-us-long 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Korea's ODI to US and BEA data can anchor the topic "Korean factories in America". Checking BEA API availability.
+AI: BEA에서 2023년 한국 소유 미국 법인 고용 10.33만 명(제조 4.2만)을 확인했습니다. 주별 고용·신규 투자액을 더 받아봅니다.
+AI: Research came back. SelectUSA's 2025 figure for Korea, $96.4B, matches my own BEA calculation exactly. I'm spot-checking a couple of the key 2026 facts.
+AI: 7분 37초 분량입니다. 장면 확인용 프레임을 뽑고 발음 받아쓰기를 함께 돌립니다.
+AI: Fixing label overlaps on a few frames (the Ellabell tag covering "GEORGIA", the labels crowding the closing map) and a 1.5-second blank on the board, then rendering in full.
+AI: While the full render runs, I'm setting up a speech-to-text tool to check pronunciation.
+AI: Got 13 of 16 right. "Korea Zinc" came out sounding like "Korea's Inc", and Ellabell and one sentence's flow need fixing. I'm stopping the render to fix the narration.
+AI: The ASR's confusion with "Korea's Inc." is a homophone problem. Rewriting the sentence so the context makes it clear and re-rendering.
+AI: Meanwhile I'll write the title, description and thumbnail.
+
+=== 대화 Claude Code 세션 73d5e689 ===
+예약 작업: [예약 작업 holt-issue-daily 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 대기열은 1편(필리 조선소 지분 매각 기사, 12월 20일 발행)이었고, 이슈 파일을 써서 지금 별도 검토를 받는 중이에요.
+AI: 검토에서 나온 지적을 고쳤고, 같은 검토자에게 다시 보내 결과를 기다리고 있어요.
+AI: HOLT ISSUE에 1편을 올렸어요. 대기열에 있던 기사는 이 1편뿐이라 남은 대기는 0편이에요.
+
+- **기사:** 12월 20일 발행 「필리 조선소 60%, 한화 방산 법인으로」
+- **공부 주제:** 자본잠식 자회사와 계열사 간 지분 매각
+- **문제 3개:** 용어 1개(자본잠식), 이해 2개(지배력을 잃었을 때의 회계 처리, 지분값으로 회사 전체 값을 단순 계산할 때 조심할 점)
+- **검토:** 따로 맡긴 첫 검토에서 고칠 곳이 나왔어요. 기사가 말하지 않은 인과를 해설이 단정한 부분과, 파는 쪽 주체를 한화시스템 대신 미국 지주회사 HS USA Holdings로 적어야 하는 부분이에요. 고친 뒤 재검토는 통과했어요.
+- **배포:** 쪽이 생긴 것을 확인했고 커밋 후 푸시까지 끝냈어요. 커밋은 7230dea7이에요.
+
+배포 중에 다른 이슈 하나가 보류로 떴어요. 12월 7일에 만들어진 `[가림:긴문자열]`은 분리 검토를 통과한 기록이 없어서 계속 올라가지 않고 있어요. 이번 작업 범위가 아니라서 손대지 않았어요.
+
+=== 대화 Claude Code 세션 19d8206b ===
+AI: The render is done (7:37). I'm pulling frames from the final video and checking the subtitles.
+AI: Fixing three overlaps (Holland and New Carlisle labels, the Georgia note covering the Ellabell label, the embassy tag) and re-rendering.
+AI: Final render done. Checking the edited spots in the finished video and making the thumbnail and chapters.
+AI: The thumbnail clashes with the "9 STATES" text in the frame, so I'm switching to a clean frame.
+AI: Uploading now: private, scheduled for Thursday Dec 24, 18:00 US Eastern (Dec 25, 08:00 KST).
+AI: Confirmed on YouTube: private, scheduled for 2026-12-24T23:00Z, length 7:38. Checking whether an English article on the same topic exists, then committing.
+
+=== 대화 Claude Code 세션 fdc4544f ===
+예약 작업: [예약 작업 holt-insights-action 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 오늘 인사이트 회차는 고칠 문제가 없어서 그대로 두었어요.
+
+- **검색 노출이 낮은 채 그대로예요.** 세 사이트 합쳐 한 주에 68회로 지난주(69회)와 거의 같고, 가장 많았던 주의 7%예요. 최근 14일 클릭은 0입니다. 12/13에 한 조치의 효과를 지켜보는 기간이라 이번에는 다른 조치를 더하지 않았어요.
+- **새 글이 덜 노출되는 상태가 20일째예요.** 업데이트 뒤 새 글은 발행 뒤 5일 동안 글당 0.3회 노출됐어요. 업데이트 전에는 1.8회였어요. ENGLISH 새 쪽은 모두 노출이 0이에요.
+- **'holt news'·'홀트뉴스'로 검색해도 여전히 10위 안에 안 나와요.**
+- **오류·색인:** 최근 4주 동안 노출이 있었던 108쪽은 모두 정상으로 열려요. 영문판 기사 가운데 구글이 읽고도 색인하지 않은 쪽이 9쪽에서 11쪽으로 늘었어요. 이 쪽들을 검색에서 빼면(noindex) 나중에 사이트 평가가 회복될 때 같이 올라오지 못해서, 원래 정한 대로 그대로 두고 지켜봐요. ISSUE에서 거절된 3쪽은 예상대로 자동으로 검색에서 빠졌어요.
+- **예약 작업:** 멈춘 것은 없고, 월요일 아침 발행 회차도 제대로 끝났어요.
+
+오늘 숫자는 `holt/insight_actions.md`에 적어 커밋·푸시했고, 퀘스트봇으로 한 줄 보냈어요. 바로 쓸 만한 주제 신호는 없었어요.
+
+=== 대화 Claude Code 세션 cfada13e ===
+사람: 텔레그램에서 들어가면 이거 떠
+
+=== 대화 Claude Code 세션 cdd42ebd ===
+사람: pc에서는최대축소하묜 다 보여야지 왜 안보여
+
+=== 대화 Claude Code 세션 cfada13e ===
+AI: 텔레그램 발행 알림 링크 중 4개가 404입니다. 원인 확인 중입니다.
+AI: 이미 보낸 알림 링크도 살리기 위해, 404 쪽에서 `/news/글.html`이 없으면 영어판 같은 글로 넘겨 주는 짧은 스크립트도 넣겠습니다.
+AI: Testing it locally in the browser before pushing.
+AI: Both work. Now pushing and committing.
+AI: 고쳐서 라이브에 반영했습니다.
+
+**왜 404가 떴나:** 미국 회차에 영어로만 낸 글은 사이트의 `/en/news/`에만 있습니다. 그런데 텔레그램 발행 알림은 이 글들도 한국어판 주소(`/news/`)로 보내고 있었습니다. 최근 알림 중 4개가 이렇게 잘못 나갔습니다. 딸기 수출, 한화 필라델피아 조선소, 부양가족 돌봄 FSA, 해외 송금 글입니다.
+
+**고친 것**
+1. **알림 주소:** 영어 전용 글이면 이제 `/en/news/` 주소로 보냅니다. 이미 저장된 알림 기록의 주소도 다시 계산되게 했습니다.
+2. **이미 보낸 링크:** `/news/` 주소에 글이 없고 영어판에 같은 글이 있으면 404 쪽이 그 글로 바로 넘겨 줍니다. 이미 받은 알림을 눌러도 이제 글이 열립니다.
+3. **404 쪽 화면이 깨지던 것:** 스크린샷처럼 디자인 없이 글자만 보이던 문제입니다. 하위 주소에서 열리면 스타일 파일을 찾지 못해서 생겼습니다. 이제 어느 주소에서 열려도 정상 화면이 나옵니다.
+
+실제 브라우저로 확인했습니다. 옛 딸기 글 링크는 영어판 글로 넘어가고, 없는 주소에서는 404 쪽이 정상 디자인으로 뜹니다. 라이브 사이트에도 반영된 것까지 봤습니다.
+
+=== 대화 Claude Code 세션 cdd42ebd ===
+AI: 제 잘못입니다. 폰의 빈 띠를 없애려고 축소 한계를 올리면서 PC까지 같이 막아 버렸습니다. PC에서는 다시 최대 축소 때 세계가 한눈에 다 들어오게 고쳤습니다.
+
+- **PC(가로로 넓은 화면)**: 세계 전체가 폭에 들어오는 단까지 축소됩니다. 1280×800과 1989×1364 두 크기에서 확인했고, 보낸 그림이 1280×800의 최대 축소 화면입니다. 이 상태에서는 끌어도 지도가 움직이지 않습니다.
+- **세로 폰**: 그대로입니다. 위아래 정보창 사이를 세계 그림이 다 덮는 단까지만 축소되어 빈 띠가 생기지 않습니다.
+
+PC에서 세계를 다 보이게 하면 지도 위아래에 남는 곳이 조금 생깁니다. 1280×800에서는 아래쪽 정보창 바로 위에 바다색 띠가 30px쯤 보입니다. 폰에서 지적하신 것과 같은 종류인데, 세계 전체를 보여 주려면 화면 비율 때문에 피할 수 없어서 PC에만 남겼습니다.
+
+웹 판과 APK 모두 이 내용으로 다시 만들었습니다. APK는 빌드만 했고 에뮬레이터에 다시 깔아 보지는 않았습니다.
+사람: 위아래 저렇게 두지 말래두
+
+=== 대화 Claude Code 세션 248ba419 ===
+예약 작업: [예약 작업 holt-thread-replies 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 새 스레드 댓글이 없어서 답장을 하나도 보내지 않았어요.
+
+=== 대화 Claude Code 세션 cdd42ebd ===
+AI: 위아래 빈 띠를 없앴습니다. PC에서는 최대 축소 때 세계가 폭에 꼭 맞게 다 보이고, 위아래에 남는 곳이 없습니다.
+
+전에는 확대 단이 정해진 크기 몇 개뿐이라 "세계가 다 보이는 단"은 화면보다 작아서 띠가 생겼습니다. 이제 가장 먼 단은 화면에 꼭 맞는 크기로 그립니다.
+
+- **PC(1280×800, 1989×1364)**: 세계 폭이 화면 폭과 정확히 같습니다. 좌우는 끌어도 안 움직입니다.
+- **세로 폰(390×844)**: 위아래 정보창 사이를 세계 그림이 정확히 덮습니다. 좌우로는 끌 수 있고, 위아래는 안 움직입니다.
+
+알아 둘 점이 두 가지 있습니다.
+
+- **PC에서 세로는 조금 잘립니다.** 폭에 맞추면 세계 그림이 정보창 사이보다 길어서(1280×800에서 765px 대 631px) 남극 쪽이나 북극 쪽 일부가 가려집니다. 그만큼은 위아래로 끌어서 볼 수 있습니다.
+- **가장 먼 단의 그림 점 크기가 고르지 않습니다.** 정수 배가 아닌 크기로 늘려 그리기 때문에, 가까이서 보면 얼음 무늬 같은 곳에 잔무늬가 조금 보입니다.
+
+웹 판과 APK 모두 이 내용으로 다시 만들었습니다. APK는 빌드만 했고 에뮬레이터에 다시 깔아 보지는 않았습니다.
+
+=== 대화 Claude Code 세션 5ab5fff9 ===
+예약 작업: [예약 작업 holt-yt-posts 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Korean channel: last post 12-19; the 12-20 drafts never got posted. Checking new material since then.
+AI: Drafts pass the check. Adjusting the English one: most of the 2024 loss came before Hanwha owned the yard, so I'm leading with the price jump instead.
+AI: Korean text is typed in; attaching the chart image now.
+
+=== 대화 Claude Code 세션 96b7d622 ===
+예약 작업: [예약 작업 holt-us-shorts 실행 — 정해 둔 지시문으로 자동 시작]
+AI: YouTube 예약 완료(세로 썸네일 확인됨). 이제 틱톡 예약으로 넘어갑니다.
+
+=== 대화 Claude Code 세션 9f771b62 ===
+예약 작업: [예약 작업 holt-world-enrich 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 베네수엘라가 오늘 대상이에요. 큰 사건(1월 미군 작전, 6월 지진, 석유법 개정)을 원자료로 확인 중이에요.
+AI: 오늘은 **베네수엘라** 상세 해설을 썼어요. 한국어판과 영어판에 같은 내용이 들어갔고, 커밋 `6b545892`로 푸시까지 했어요. 사이트 반영은 정기 발행 작업이 해요.
+
+- **정치 구도:** 1999년부터 통합사회주의당이 집권하며 법원, 선관위, 군을 장악해 왔어요. 2024년 대선은 결과 논란이 있었고, 2026년 1월 3일 미군이 대통령을 붙잡아 간 뒤 부통령이 권한대행을 맡고 있어요. 2월 사면법으로 정치범 수백 명이 풀려났어요. 12월 현재 대선 날짜는 아직 없고, 야당 지도자 마차도 쪽은 2027년 선거를 요구해요.
+- **국제사회에서의 위치:** 원유 매장량이 세계 1위이고, 대부분이 정제가 까다로운 초중질유예요. 1960년 석유수출국기구를 만든 나라 가운데 하나예요. 중국, 러시아, 쿠바와 가까웠고, 미군 작전 뒤에는 석유 사업을 외국 기업에 열고 있어요. 가이아나와의 에세키보 분쟁은 2026년 5월 국제사법재판소에서 변론이 열렸어요. 800만 명 가까운 국민이 나라를 떠났어요.
+- **한국과의 관계:** 1965년 4월 수교했어요. 2014년 현대건설이 푸에르토라크루스 정유 공장 공사(48억 달러) 낙찰 통지를 받았어요. 2026년 6월 24일 강진 때 한국 정부가 500만 달러 인도적 지원을 결정했고, 8월에는 두 나라 외교장관이 통화했어요.
+- **경제 칸:** 소제목은 세계 최대 원유, 무너진 국영 석유회사, 다시 여는 석유(1월 탄화수소법 개정, 80건 넘는 계약), 약점이에요. 대표 기업은 PDVSA, 페키벤, CVG, 폴라르 그룹, CANTV, 바네스코 6곳이에요.
+
+확인이 안 된 내용은 넣지 않았어요. 수교 날짜는 4월 29일과 4월 20일로 자료가 갈려서 '1965년 4월'까지만 썼어요. 교민 수와 교역액도 확인이 안 돼 뺐어요. 지도 칸의 짧은 경제 글은 지금도 맞는 내용이라 고치지 않았어요.
+
+문법 검사, AI 티 검사, 영어 칸 검사는 모두 통과했어요. 상세 해설이 필요한 나라는 102곳에서 **101곳**으로 줄었어요.
+
+=== 대화 Claude Code 세션 517c34e6 ===
+예약 작업: [예약 작업 holt-thread-replies 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 새 스레드 댓글 없음
+
+=== 대화 Claude Code 세션 8e0d793c ===
+예약 작업: [예약 작업 holt-ph-comments 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Velog·dev.to·루리웹은 새 댓글 없고, OKKY 12-20 글에 새 댓글 2개가 있어요. 나머지(PH·뽐뿌·디스콰이엇·해시노드)는 브라우저로 봅니다.
+AI: PH는 알림에 댓글이 없어요(0). 이제 크롬으로 뽐뿌·디스콰이엇·해시노드를 봅니다.
+AI: Build (generate only first) and check the page.
+
+=== 대화 Claude Code 세션 b1506c6c ===
+예약 작업: [예약 작업 holt-site-1440 실행 — 정해 둔 지시문으로 자동 시작]
+
+=== 대화 Claude Code 세션 8e0d793c ===
+AI: Test it in the browser locally.
+
+=== 대화 Claude Code 세션 b1506c6c ===
+AI: Now writing the article file.
+AI: Four review agents (desk, English desk, value check, figure check) are running in parallel; waiting for their results.
+AI: Four review agents are checking the 2차 article on Korean SSD exports. I'll apply their fixes, then build and publish.
+AI: The English desk, value check and figure check have passed, and I've applied their fixes. The industry desk review is still running.
+AI: The industry desk found a units error in the Singapore figure: the 2025 value was about $44 million, not $440 million. I've fixed that and its other points. A separate desk agent is now re-checking the article before I build and publish.
+
+=== 대화 Claude Code 세션 8e0d793c ===
+AI: 다른 세션이 지금 사이트를 빌드하고 있어서, 그게 끝난 뒤 안전 검사를 돌립니다(최대 10분 대기).
+
+=== 대화 Claude Code 세션 b1506c6c ===
+AI: The article passed the desk re-review and the fact check. The local build is slow (over 10 minutes so far); I'll push once it finishes.
