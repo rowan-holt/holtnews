@@ -103,3 +103,19 @@ AI: Now the edits: map gets `view.noNight` (skip shading, no lights) and `view.s
 AI: 시작 고르기 화면에는 이제 어두운 곳이 없어요. 시작하면 고른 곳(시험에서는 괌)이 밝은 영역의 한가운데에 와요. 사이트판에도 반영할게요.
 AI: I'll wait for the first site push to finish before updating the site snapshot.
 AI: Only the two scripts I just changed are flagged. I've reviewed that diff (it only changes sun shading and adds no network calls), so I'll register them and push.
+사람: 영어판은 왜 안 하는데? 영어판 English 버전
+AI: 영어판도 만들게요. 왜 빠졌는지는 마지막에 짧게 말씀드릴게요. 먼저 게임 안의 한국어 글이 얼마나 되는지 뽑아 볼게요.
+AI: 그림이 땅따먹기처럼 보여요. 이제 홈 카드 아이콘도 같은 느낌으로 바꿀게요.
+AI: Now the English edition. I'll swap names at the data level (hub, country, region, event names) and wrap the UI strings, so the Korean edition stays untouched.
+AI: Writing the English data layer.
+AI: Now the UI strings in game.js.
+AI: 그 카드 앞 아이콘을 말씀하신 거네요. 이미 새로 그리던 중이에요. 대표 그림(공유 미리보기)은 시키신 게 아니라서 뺄게요.
+AI: The board reads as a land-grab now: my yellow land with a flag, striped rival land, and white empty land. I'll put it in and then handle the loading screen and the start-button problem.
+AI: Now the start-button problem. I'll check how the panel buttons get their clicks.
+AI: I'll reproduce the tap problem on a phone-sized touch screen.
+AI: 섬이 너무 둥글어서 원그래프처럼 보이네요. 해안선을 들쭉날쭉한 진짜 섬 모양으로 바꿀게요.
+AI: This one reads as a top-down map: country borders, my land with the flag, and the rival's striped land. I'll use it.
+AI: Now let me reproduce the start-button problem with real touch taps.
+AI: Taps work on the first try now. Next, the loading screen. I'll check how it's shown and hidden.
+AI: The loading screen works: the land turns to my color one region at a time, the flag waves, and the dots count up. Now I'll wire up the English edition and test it in a browser.
+AI: Only my three changed scripts are flagged. All are my own code with no network calls, so I'll register them, commit, and push the site.
