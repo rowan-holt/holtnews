@@ -2455,3 +2455,4 @@
 2026-12-20  holt: 12-20 22시 회차 정년연장 65세·청년 일자리 [유형 J]
 2026-12-21  feat(holt): HOLT NEWS 영어판 표현 → HOLT ENGLISH — korea_kfood_buyers
 2026-12-21  content(holt): HOLT ENGLISH 쪽별 표현·퀴즈 3쪽 + 점검
+2026-12-21  content(holt): 07:30 회차 — 샌프란시스코 비번 요원 우산 총격(유형 L)

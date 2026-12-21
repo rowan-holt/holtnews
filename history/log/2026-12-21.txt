@@ -57,3 +57,40 @@ AI: 네 가지를 고쳐서 웹 판과 APK를 다시 보냈습니다. APK는 다
 - **끊어져 보이던 빈 띠**: 세계 그림이 화면 높이를 다 덮는 단까지만 축소됩니다. 전에는 한 단 더 줄일 수 있어서 지도 아래에 바탕색 띠가 생겼습니다.
 
 알아 둘 점이 하나 있습니다. 축소 한계가 한 단 올라가면서, 넓은 PC 화면에서도 최대 축소 때 세계가 폭에 다 안 들어옵니다. 그래서 전에 넣은 "최대 축소 때 지도 고정"은 위아래만 고정되고 좌우는 끌립니다.
+
+=== 대화 Claude Code 세션 b825d90d ===
+AI: All uploaded. Commit and push.
+AI: 07:30 회차를 올리고 커밋·푸시까지 했습니다.
+
+**상태:** 아침 뉴스는 접힌 상태(dropped)라서 이 자리에 콘텐츠를 하나 만들었습니다. 2차 목표 기한(11/30)은 이미 지났고 팔로워는 62/200입니다.
+
+**고른 주제:** 샌프란시스코에서 쉬는 날이던 미국 연방 요원(세관국경보호국, CBP)이 우산 든 한국계 교사를 쏴 숨지게 한 사건입니다.
+- **유형:** 이번 차례 유형인 L(인용 표지)로 만들었습니다. 표지는 "파이프로 보였다" / "우산 든 한국계 교사 숨져"입니다.
+- **trends 근거:** 네이버 많이 본 뉴스에 뜬 사건이고(중앙일보), 네이버 뉴스 검색에서 17곳이 다뤘습니다.
+- **다른 후보를 뺀 이유:**
+  - 성심당 연계 전공 120대 1은 직전 두 회차가 모두 한국 주제라 세 번 연속을 피했습니다.
+  - 연세대 AI 커닝은 커뮤니티 주장뿐이라 확인이 안 됐습니다.
+  - 실손보험료 인상은 아직 '할 듯' 단계입니다.
+  - 탄핵·공공기관 이전은 정치 공방이라 뺐습니다.
+- **사실 확인:**
+  - 중앙일보(n.news.naver.com/article/025/[가림:숫자])와 KTVU 기사 네 편을 맞춰 봤습니다. AP·로이터·NBC·CBS·가디언은 제목만 확인했습니다.
+  - 딸 나이(7세)와 수갑은 한 곳에만 나와서 쓰지 않았습니다.
+- **사진:** 실제 현장 사진은 쓸 수 없어 Pixabay의 출입 통제선 사진을 썼고, 캡션에 '자료 사진'이라고 적었습니다.
+
+**올린 링크:**
+- 인스타 릴스: https://www.instagram.com/reel/DhL-0bJi6rC/ (캐러셀은 1시간 뒤 자동 게시)
+- 페이스북 릴스: https://www.facebook.com/reel/[가림:숫자]
+- 인스타 스토리: https://www.instagram.com/stories/rowanholt_official/[가림:숫자]
+- 유튜브 쇼츠: https://youtube.com/shorts/DYA1alpBlPo (비공개로 올렸고, 표지가 확인되면 자동으로 공개됩니다)
+- 스레드: https://www.threads.com/@[가림]/post/DhL_GWmE5up (지침대로 다른 이야기인 라면 수출·일본행 김 값을 썼습니다)
+
+**오류:** 없습니다. 전날 밤 캐러셀도 정상으로 올라갔습니다.
+
+=== 대화 Claude Code 세션 c6d2a37b ===
+예약 작업: [예약 작업 holt-thread-replies 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 새 스레드 댓글이 없어서 답장을 달지 않았어요.
+
+=== 대화 Claude Code 세션 8601c5e1 ===
+예약 작업: [예약 작업 holt-site-publish 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Waiting for the 09:00 customs release before filling in the Dec 1–20 section.
+AI: Now sending the revised article back to both desks and launching the value/figure reviewers in parallel.
