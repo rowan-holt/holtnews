@@ -218,6 +218,26 @@ body.side .adj { flex-wrap: wrap; overflow: visible; touch-action: pan-y; }
 body.side .adj .note { white-space: normal; }
 body.side #panel > :last-child { margin-top: auto; }
 
+/* 손잡이: 정보창 위 가운데에 살짝 튀어나온 탭. 누르면 위 띠·정보창이 밖으로 미끄러져 나감 */
+#top, #panel, #whbox { transition: transform 0.25s ease-out; }
+body.clean #top .ln { display: none; }
+#top .shl { display: flex; align-items: stretch; }
+#top .shl .sh { flex: 1; min-width: 0; }
+#top .shl .tb { display: none; width: max(40px, calc(var(--u) * 26)); border-top: calc(var(--u) * 1) solid var(--ink); }
+body.clean #top .shl .tb { display: flex; }
+body.clean #panel { transform: translateY(100%); }
+body.clean.side #panel { transform: translateX(100%); }
+body.clean #whbox { transform: translateX(calc(100% + 20px)); }
+#grip { position: fixed; left: 50%; bottom: 0; z-index: 6; width: calc(var(--u) * 34); min-width: 52px; height: calc(var(--u) * 11); min-height: 18px; margin-left: calc(var(--u) * -17); padding: 0; background: var(--panel); border: calc(var(--u) * 1) solid var(--ink); border-bottom: 0; display: flex; align-items: center; justify-content: center; transition: bottom 0.25s ease-out, right 0.25s ease-out; }
+#grip::before { content: ""; position: absolute; inset: -12px -10px 0; }   /* 누르는 자리는 그림보다 넓게 */
+#grip i { width: 0; height: 0; border-left: calc(var(--u) * 4.5) solid transparent; border-right: calc(var(--u) * 4.5) solid transparent; border-top: calc(var(--u) * 4.5) solid var(--ink); }
+body.clean #grip i { border-top: 0; border-bottom: calc(var(--u) * 4.5) solid var(--ink); }
+body.clean #grip { padding-bottom: env(safe-area-inset-bottom, 0px); box-sizing: content-box; }
+body.side #grip { left: auto; top: 50%; bottom: auto; margin: calc(var(--u) * -17) 0 0; width: calc(var(--u) * 11); min-width: 18px; height: calc(var(--u) * 34); min-height: 52px; border: calc(var(--u) * 1) solid var(--ink); border-right: 0; }
+body.side #grip::before { inset: -10px 0 -10px -12px; }
+body.side #grip i { border: 0; border-top: calc(var(--u) * 4.5) solid transparent; border-bottom: calc(var(--u) * 4.5) solid transparent; border-left: calc(var(--u) * 4.5) solid var(--ink); }
+body.side.clean #grip i { border-left: 0; border-right: calc(var(--u) * 4.5) solid var(--ink); }
+
 </style>
 </head>
 <body>
@@ -230,6 +250,7 @@ body.side #panel > :last-child { margin-top: auto; }
   <div id="zoom"><button data-act="zoom" data-d="1">+</button><button data-act="zoom" data-d="-1">−</button><button data-act="fs" class="fs" aria-label="전체 화면"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 6V2h4M10 2h4v4M14 10v4h-4M6 14H2v-4" fill="none" stroke="currentColor" stroke-width="2"/></svg></button></div>
   <section id="panel"></section>
   <div id="fx"></div>
+  <button id="grip" data-act="grip" aria-label="정보창 접기"><i></i></button>
   <div id="veil"><div id="card"></div></div>
   <div id="loading"><div class="ldmap"><svg class="ldl" viewBox="0 0 64 64" aria-hidden="true"><defs><clipPath id="ldcl"><path d="M9 22L15 13L24 12L27 7L36 9L44 7L50 12L57 14L56 22L59 29L54 33L55 41L49 44L45 52L38 50L33 56L27 52L19 53L16 46L9 44L11 36L6 31Z"/></clipPath></defs><path d="M9 22L15 13L24 12L27 7L36 9L44 7L50 12L57 14L56 22L59 29L54 33L55 41L49 44L45 52L38 50L33 56L27 52L19 53L16 46L9 44L11 36L6 31Z" fill="#2a4a86"/></svg><svg class="ldl ldy ldy1" viewBox="0 0 64 64" aria-hidden="true"><path d="M0 0L34 0L34 9L33 17L36 24L33 31L25 35L18 37L10 40L0 42Z" fill="#f0c43c" clip-path="url(#ldcl)"/></svg><svg class="ldl ldy ldy2" viewBox="0 0 64 64" aria-hidden="true"><path d="M34 0L64 0L64 38L55 38L47 36L40 35L33 31L36 24L33 17L34 9Z" fill="#f0c43c" clip-path="url(#ldcl)"/></svg><svg class="ldl ldy ldy3" viewBox="0 0 64 64" aria-hidden="true"><path d="M0 42L10 40L18 37L25 35L33 31L40 35L47 36L55 38L64 38L64 64L0 64Z" fill="#f0c43c" clip-path="url(#ldcl)"/></svg><svg class="ldl" viewBox="0 0 64 64" aria-hidden="true"><path d="M34 8L33 17L36 24L33 31M33 31L25 35L18 37L9 40M33 31L40 35L47 36L56 38" class="ldb"/><path d="M9 22L15 13L24 12L27 7L36 9L44 7L50 12L57 14L56 22L59 29L54 33L55 41L49 44L45 52L38 50L33 56L27 52L19 53L16 46L9 44L11 36L6 31Z" class="ldc"/><path d="M19 32V14" class="ldb"/></svg><svg class="ldl ldfl" viewBox="0 0 64 64" aria-hidden="true"><path d="M19 14h10l-2.5 3.5 2.5 3.5H19z"/></svg></div><div class="ldt">Loading<span class="ldd"><i>.</i><i>.</i><i>.</i><i>.</i><i>.</i><i>.</i></span></div></div>
 </div>
@@ -2468,7 +2489,13 @@ window.WD = {"W":2400,"H":1434,"lon0":-30,"latT":80,"latB":-60,"pal":[[26,62,168
     document.documentElement.style.setProperty("--pr", pw + "px");
     document.documentElement.style.setProperty("--tp", (top.offsetHeight || 0) + "px");
     $("#zoom").style.bottom = (side ? 4 * u : pn.offsetHeight ? pn.offsetHeight + 8 * u : 4 * u) + "px";
-    MV.setInsets({ t: top.offsetHeight ? top.offsetHeight + 4 * u : 0, b: side ? 0 : pn.offsetHeight ? pn.offsetHeight + 4 * u : 0, r: pw });
+    // 손잡이(1222 사용자): 누르면 위 띠·정보창·회사 인수 단추가 밖으로 빠지고 지도와 +/−만 남음. 다시 누르면 돌아옴
+    const clean = document.body.classList.contains("clean"), g = $("#grip"), ph = pn.offsetHeight, th = top.offsetHeight;
+    g.style.display = th || ph ? "" : "none";
+    if (side) { g.style.bottom = ""; g.style.right = (clean || !ph ? 0 : pw) + "px"; }
+    else { g.style.right = ""; g.style.bottom = (clean || !ph ? 0 : ph) + "px"; }
+    if (clean) $("#zoom").style.bottom = 4 * u + "px";
+    MV.setInsets(clean ? { t: th ? th + 2 * u : 0, b: 0, r: 0 } : { t: th ? th + 4 * u : 0, b: side ? 0 : ph ? ph + 4 * u : 0, r: pw });
   }
 
   // 두 곳 사이 길: 항구끼리는 뱃길, 공항이 끼면 하늘길
@@ -2565,11 +2592,11 @@ window.WD = {"W":2400,"H":1434,"lon0":-30,"latT":80,"latB":-60,"pal":[[26,62,168
     if (!st) { top.style.display = "none"; return; }
     if (!topMade) {
       topMade = true;
-      top.innerHTML = `<div class="ln"><div class="cash"><b class="num" id="tc"></b><span class="num" id="ti"></span></div><button class="day num" data-act="menu" id="td"></button><button class="tb on" data-act="speed" id="ts"></button></div><div class="sh" id="tb" data-act="menu"></div>`;
+      top.innerHTML = `<div class="ln"><div class="cash"><b class="num" id="tc"></b><span class="num" id="ti"></span></div><button class="day num" data-act="menu" id="td"></button><button class="tb on" data-act="speed" id="ts"></button></div><div class="shl"><div class="sh" id="tb" data-act="menu"></div><button class="tb on" data-act="speed" id="ts2"></button></div>`;   // 접은 때(clean)는 이 줄만: 회사 색 띠 + 오른쪽 배속(1222 사용자)
     }
     top.style.display = "flex";
     const cnt = [0, 1, 2, 3].map((i) => R.count(st, i)), n = R.hubs().length;
-    put("#tc", won(S.cashShown)); { const net = R.incomeOf(st, 0) - R.upkeepOf(st, 0); put("#ti", `<i class="${net < 0 ? "neg" : ""}">${net < 0 ? "-" : "+"}${won(Math.abs(net))}${L("/일", "/day")}</i>`); } { const l = R.left(st); put("#td", l == null ? L(`${st.t}일째`, `Day ${st.t}`) : L(`${st.t}일째 <b class="cd">남은 ${l}일</b>`, `Day ${st.t} <b class="cd">${l} days left</b>`)); if (l === P.duoCount && !S.cdToast) { S.cdToast = 1; toast(L(`${P.duoCount}일 뒤 곳이 많은 회사가 승리`, `In ${P.duoCount} days the company with the most hubs wins`), "neg"); } if (l == null) S.cdToast = 0; } put("#ts", `<i class="pl"></i>`.repeat(SPEEDS.indexOf(S.speed) + 1));
+    put("#tc", won(S.cashShown)); { const net = R.incomeOf(st, 0) - R.upkeepOf(st, 0); put("#ti", `<i class="${net < 0 ? "neg" : ""}">${net < 0 ? "-" : "+"}${won(Math.abs(net))}${L("/일", "/day")}</i>`); } { const l = R.left(st); put("#td", l == null ? L(`${st.t}일째`, `Day ${st.t}`) : L(`${st.t}일째 <b class="cd">남은 ${l}일</b>`, `Day ${st.t} <b class="cd">${l} days left</b>`)); if (l === P.duoCount && !S.cdToast) { S.cdToast = 1; toast(L(`${P.duoCount}일 뒤 곳이 많은 회사가 승리`, `In ${P.duoCount} days the company with the most hubs wins`), "neg"); } if (l == null) S.cdToast = 0; } put("#ts", `<i class="pl"></i>`.repeat(SPEEDS.indexOf(S.speed) + 1)); put("#ts2", `<i class="pl"></i>`.repeat(SPEEDS.indexOf(S.speed) + 1));
     put("#tb", cnt.map((c, i) => (c ? `<i class="c${i} num" style="flex:${c} 0 auto"><b class="em e${i}"></b>${c}</i>` : "")).join("") + `<i class="cn num" style="flex:${n - cnt.reduce((x, y) => x + y, 0)} 0 0"></i>`);
   }
 
@@ -2743,6 +2770,7 @@ window.WD = {"W":2400,"H":1434,"lon0":-30,"latT":80,"latB":-60,"pal":[[26,62,168
     const t = ev.target.closest("[data-act]"); if (!t || t.disabled) return; const st = S.st;
     if (S.noClick && performance.now() - S.noClick < 80) return;   // 줄을 끌다 놓은 것은 누르기가 아님
     if (t.dataset.act === "zoom") { MV.zoom(+t.dataset.d); return; }
+    if (t.dataset.act === "grip") { document.body.classList.toggle("clean"); t.setAttribute("aria-label", document.body.classList.contains("clean") ? L("정보창 펴기", "Show panels") : L("정보창 접기", "Hide panels")); layout(); return; }
     if (t.dataset.act === "fs") {   // 전체 화면(브라우저 줄·사이트 메뉴를 숨김), 폰이면 가로로 고정
       const d = document;
       if (d.fullscreenElement) d.exitFullscreen().catch(() => {});
