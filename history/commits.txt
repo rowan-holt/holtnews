@@ -2475,3 +2475,4 @@
 2026-12-22  feat(port_next,holt): 항구쟁탈전 영어판 Harbor Rush(en/play/harbor-rush.html, 같은 게임에 lang=en·src/en.js 이름 바꿈·L() 화면 글), 불러오는 중 화면에 땅이 내 색으로 넘어오는 그림, 시작 고르기에서 빗나간 누르기가 고른 곳을 풀던 것 고침(표지 잡는 폭·손가락 밀림 여유), 게임 칸 아이콘을 위에서 본 지도 땅따먹기로
 2026-12-22  fix(port_next,holt): 항구쟁탈전 동남아를 나라로 묶음(하이퐁 동아시아→동남아, 괌 동남아→오세아니아), 게임 칸 아이콘을 곧은 선으로(항구쟁탈전: 곧은 선 땅 셋·흰 깃발, 십자말풀이: 네모 판 대신 엇갈린 낱말 칸)
 2026-12-22  feat(holt): HOLT NEWS 영어판 표현 → HOLT ENGLISH — us_minimum_wage_25
+2026-12-22  content(holt): HOLT ENGLISH 쪽별 표현·퀴즈 3쪽 + 점검

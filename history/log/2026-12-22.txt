@@ -168,3 +168,17 @@ AI: 오늘 대기열 1편(`us_minimum_wage_25`)을 처리해 HOLT ENGLISH에 올
 
 === 대화 Claude Code 세션 005e3703 ===
 예약 작업: [예약 작업 holt-english-site-sync 실행 — 정해 둔 지시문으로 자동 시작]
+
+=== 대화 Claude Code 세션 9a99a0fc ===
+예약 작업: [예약 작업 holt-history-timeline 실행 — 정해 둔 지시문으로 자동 시작]
+
+=== 대화 Claude Code 세션 005e3703 ===
+AI: Builds finished. Commit and push.
+AI: HOLT ENGLISH 사이트 빌드와 푸시는 끝났고, 오늘 채울 쪽별 표현·퀴즈는 3쪽이 전부였습니다. HOLT NEWS(news_build)도 `--push`로 돌렸는데 로그가 비어 있어서, 글 수와 실제 푸시 여부는 확인하지 못했습니다.
+
+- **점검:** 영어 사이트는 현재 공개된 쪽이 680쪽(빌드 로그 기준)이고, 이번 점검 목록에 품사나 예문 오류는 없었습니다. 그래서 품사·예문은 오늘 하나도 고치지 않았습니다.
+- **쪽별 표현·퀴즈:** `pull-back`, `road-rage`, `treat-as` 3쪽을 채웠습니다. 4쪽까지 아니라 3쪽인 건 남은 쪽이 3개뿐이었기 때문입니다. 이제 `english_extra_next.py`에 남은 쪽은 없을 것으로 보지만 마지막에 다시 확인하지는 않았습니다. `treat-as`는 처음에 검수에 걸려서(예문에 그 표현이 안 쓰이고 퀴즈 정답도 쪽 표현이 아님) 고친 뒤 빌드 로그에 ⚠가 없는 것을 확인했습니다.
+- **커밋·푸시:** 커밋 `b78dccfd`를 올렸습니다. 사이트 빌드 로그에 푸시 결과가 찍혔습니다.
+
+=== 대화 Claude Code 세션 9a99a0fc ===
+AI: Still running. Wait more (bounded).
