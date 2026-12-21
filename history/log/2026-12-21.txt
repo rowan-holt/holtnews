@@ -385,3 +385,118 @@ AI: Build is running in the background. Drafting the Bluesky/X text meanwhile.
 AI: 영문판 쪽이 빌드됐습니다(EN_ONLY라 한국어 쪽이 없는 건 정상). 배포합니다.
 AI: 배포는 됐지만 계산기가 "형식 틀림"으로 빠졌습니다. 원인을 찾아 고칩니다.
 AI: Formula rewritten into the allowed form with identical results. Rebuilding and pushing.
+AI: 실제 쪽 확인 완료(제목·숫자·면책 문구·계산기·대표 그림 200·목록 노출). 기록하고 블루스카이 대기열에 넣습니다.
+AI: Now commit and push.
+AI: Committed and pushed. Last step: Flipboard (Claude in Chrome).
+AI: Flip succeeded. Closing the tab and wrapping up.
+AI: [미국 회차] 월요일이라 미국 YMYL 쪽으로 글 1편을 영문판에만 발행했습니다.
+
+- **올린 글**: "2026 RMD deadline is Dec. 31, and a missed withdrawal can cost 25% in tax" — https://holtnews.com/en/news/us_rmd_deadline_2026.html
+  - 내용: 2025년 말 잔액 50만 달러 기준으로 나이별 필수 인출액을 계산했어요. 74세는 1만 9,608달러, 85세는 3만 1,250달러예요.
+  - 1만 달러만 꺼내면 모자란 몫에 붙는 세금은 25%면 2,402달러, 정정 기간 안에 채우면 10%인 961달러예요. 사정이 인정되면 Form 5329로 면제받을 수 있어요.
+  - 1953년생이 첫 인출을 2027년 4월 1일로 미루면 2027년에 두 번 꺼내야 한다는 점도 넣었고, 73~120세 계산기가 붙어 있어요.
+- **어제 YMYL 글 재대조**: 주휴수당(LABOR 101) 글의 실제 쪽 숫자 6개를 다시 맞춰 봤고 이상 없어요. 2027년 최저임금 10,700원(고시 제2026-60호)도 맞아요.
+- **고른 근거**: 미국 구글 자동완성에 "rmd deadline december 31", "rmd penalty 2026"이 있고, 마감까지 10일 남았어요. 29점으로 1위였고, 후보는 6개를 매겼어요. 2위는 병원비 항목별 청구서 글(28점)이라 다음 회차로 넘겼어요.
+- **검수**: 사실 확인, 데스크, 영문판 데스크, YMYL 재계산, 보탬, 그림, 편집장 단계를 모두 통과했어요.
+  - 검토자 지적으로 고친 것: 제목에서 25%를 단정한 표현, 명령형 문장, 출생연도 범위, 계산기가 72세와 96세 이상에서 틀리게 나오던 결함.
+  - 2026년 RMD 추가 세금을 면제하는 IRS 공지는 없다는 것도 확인했어요.
+- **배포 중 문제**: 첫 배포 때 계산기가 빌드 형식 검사(배열 쓰면 안 됨)에 걸려 빠졌어요. 식을 바꿔서 다시 배포했고, 실제 쪽에 계산기가 나오는 것까지 확인했어요.
+- **표지**: Gemini로 만든 겨울 식탁 장면(봉투 위 돋보기안경)이고, 별 표시는 잘라냈어요.
+- **유통**: 블루스카이와 X는 오늘 22:30 대기열에 넣었고, 플립보드에는 추가가 끝났어요.
+- **HOLT ISSUE**: 영문판 전용 글이라 지침대로 건너뛰었어요.
+
+커밋 ffc04fde로 푸시했고, 텔레그램 발행 리포트도 나갔어요.
+
+=== 대화 Claude Code 세션 b48b73cc ===
+예약 작업: [예약 작업 holt-error-reports 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 이번 실행에서 새로 처리할 메일이 없었습니다. 그래서 고친 파일도, 커밋도 없습니다.
+
+새 제보 없음.
+
+메일함: 챙길 것 없음. 받은편지함에는 메일 10건이 있지만 모두 지난 실행에서 이미 본 것입니다. 일부러 남겨 둔 것들이고 이번에 새로 할 일은 없습니다.
+- 사람이 직접 보낸 메일 2건: 드림보트 운영자, 검은망고 초대
+- 결제와 도메인 기록 3건: Cloudflare 청구서, 도메인 등록 확인, 애드센스 지급 보류 설정 알림
+- 사용자가 확인할 일이 남은 메일 5건: 틱톡 앱 심사 거절, 인스타그램 로그인·비밀번호 변경 알림, 페이스북 로그인 알림, AWS 무료 플랜 종료 안내
+
+정리: 휴지통 0건, 스팸 0건. 지금이 저녁(20:14)이라 스팸함 확인은 건너뛰었습니다. 스팸함은 오전 실행에서만 봅니다.
+
+뉴스레터: 읽음 0, 단서 0, 휴지통 0, 구독 확인 0, 취소 0.
+
+텔레그램: 보낼 것 없음.
+
+=== 대화 Claude Code 세션 f704657d ===
+AI: The in-app browser hung for over a day, so I'm skipping Indie Hackers this round and recording what was posted.
+AI: I posted this week's dev logs in two places.
+
+- **Disquiet:** "쉽게 쓰려다 오히려 못 알아듣게 만든 말들을 고쳤어요" (https://disquiet.io/posts/4OC2g3). It covers renaming '돈 챙길 날' to '2027 세금·신청 마감일', the fix of over-simplified wording across 31 headlines, 19 calculator names, 92 articles and 5 images, and the wrong particles that the bulk replace left behind. It ends with a short note that the Chinese, Japanese and Vietnamese editions now reopen to search at one article a day. I wrote it as a diary entry, with no question and no link; only the product card is attached.
+- **velog:** "구글이 거절한 쪽을 검색에서 뺐더니, 하루 뒤에 다시 열려 있었습니다". It covers the two bugs that kept reopening pages I had hidden from search:
+  - When the data file was missing, the hidden-pages list came back empty, so every page reopened.
+  - The daily report deleted records for pages no longer in the sitemap, so from 12/13 to 12/16 the same pages reopened one day and closed the next.
+
+  The post includes the code before and after each fix and ends with an open question: should hidden pages stay hidden for good?
+
+**Skipped:**
+- **Indie Hackers:** the in-app browser hung for over a day, so nothing went up there.
+- **Ppomppu/Ruliweb, Product Hunt, OKKY, DEV and Hashnode:** all were posted to on 12/13, so this week is their off week.
+
+Both posts are added to the post list and dev log records, and the quest bot message has been sent.
+
+=== 대화 Claude Code 세션 ba2053d0 ===
+예약 작업: [예약 작업 holt-thread-replies 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 새 스레드 댓글 없음
+
+=== 대화 Claude Code 세션 3aa85cf0 ===
+예약 작업: [예약 작업 holt-growth-loop 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Followup 대기 확인. 새 소식이 있는지 찾고 trends도 같이 봅니다.
+AI: 주제는 '앤트로픽 클로드, AI 개발 연구 도움 제한'(구글 검색 5000+)으로 정했습니다. 원자료 두 곳을 확인합니다.
+AI: 표지는 얼굴이 가려지지 않고 잘 읽힙니다. 경고 두 개(제목 줄 길이·'그래서' 장 넘침)만 줄여서 다시 만듭니다.
+AI: 카드 7장 잘림·넘침 없음. 캡션 양식 검사, 유튜브 제목, ENGLISH 연동을 처리합니다.
+AI: 제작 끝(릴스 39.5초·쇼츠 15.4초, 프레임 확인 완료). 22:00 업로드까지 기다리는 동안 업로드 명령을 확인합니다.
+AI: 스레드 글(중국 메르스, 오늘 인스타와 다른 뉴스)도 준비했습니다. 22:00까지 기다립니다.
+AI: 22:00:11 인스타 릴스 올림. 페북·스토리·유튜브·스레드 이어서 올립니다.
+AI: 모두 올라갔습니다. 태그·인사이트 확인 후 커밋합니다.
+AI: **HOLT NEWS 12-21 22:00 회차: 다 올렸어요**
+
+**지금 단계:** 2차 목표는 조회수 500회·팔로워 200명이고 기한은 11/30이었어요. 기한이 지났고 팔로워는 62명이에요. 이번 회차에서는 새 유형을 시험하지 않았어요.
+
+**주제와 포맷**
+- 주제는 「앤트로픽 클로드, 새 AI 만들기는 거절」이고 유형은 J(전체 화면 실사)예요. 유형은 next가 J를 냈고, 특집도 낼 수 있었지만 평균 조회수가 높은 뉴스(505)를 골랐어요. Journal은 274예요.
+- 트렌드: 구글 검색어 '앤트로픽'이 5000+였어요. 최민희·탄핵은 정치, 부산 어선 사고는 직전 회차도 사상자 사건이라, 허경환은 연예라서 뺐어요. 코스피 급등은 최근 3일 안에 정년 65세 정책을 다뤘고 상승폭도 5%가 안 돼서 뺐어요.
+- 아침 교사 총격 뉴스는 인스타 1,365회로 후속 대상이 됐어요. 하지만 12/18 뒤로 기소 결정 같은 새 소식이 없어서 후속은 건너뛰었어요(followup-skip).
+- 교차확인 출처: [CNBC](https://cnbc.com/2026/12/20/anthropic-ai-claude.html), [디지털투데이](https://www.digitaltoday.co.kr/en/view/141702/[가림:긴문자열]). 한 곳에만 나온 내용(시가총액 2조 달러, 막히면 이전 모델로 넘어가는 것)은 넣지 않았어요.
+- 오늘의 표현은 draw the line이에요. 케임브리지·옥스퍼드 사전에서 뜻을 확인했어요.
+
+**실제 업로드 시각:** 22:00:11
+- 인스타 릴스: https://www.instagram.com/reel/DhNiXHAv_-F/ (같은 내용 캐러셀은 23시에 자동으로 올라가요)
+- 페북 릴스: https://www.facebook.com/reel/[가림:숫자]
+- 인스타 스토리: https://www.instagram.com/stories/rowanholt_official/[가림:숫자]
+- 유튜브 쇼츠: https://youtube.com/shorts/GenVLvDFCY4 (비공개로 올렸고, 표지가 확인되면 yt-release가 공개로 바꿔요)
+- 스레드(중국 메르스 이야기): https://www.threads.com/@[가림]/post/DhNiywfn_RH
+
+**인사이트(최근 7일 시청 시간)**
+- 1위: 근로장려금(J) 26.6초
+- 2위: 오늘 아침 교사 총격(L) 11.6초
+- 꼴찌: 아시아나 마지막 비행(L) 3.6초
+
+**기타:** 캐러셀 실패나 2207051 오류는 없었어요. 커밋 0e3c3927까지 푸시했어요.
+
+=== 대화 Claude Code 세션 b2ba108c ===
+예약 작업: [예약 작업 holt-post-2240 실행 — 정해 둔 지시문으로 자동 시작]
+AI: "Your post was sent" 확인했어요. 바로 기록하고, 이어서 답글을 달게요.
+AI: 설명 칸은 다 채웠어요. 이제 게시 시기를 '예약'으로 바꿀게요.
+AI: Open date picker to set Dec 22.
+AI: Need to confirm date is 22 (truncated).
+AI: 12/22 02:00 KST, 볼 수 있는 사람 '모두'. 예약 누름.
+AI: 틱톡 예약 확인(12/22 오전 2:00 Seoul). 기록하고 탭을 닫을게요.
+AI: 22:40 회차를 마쳤어요. X에 글 1개를 올렸고, 틱톡 예약이 빠져 있던 쇼츠 1편을 예약했어요.
+
+- **블루스카이:** 22:30에 launchd가 RMD 마감 글(`us_rmd_deadline_2026`)을 이미 올려서 따로 할 일이 없었어요.
+- **X:** 같은 글을 표지 그림과 함께 본문으로 올렸고, 그 글에 'Full story' 링크 답글을 달았어요. 둘 다 'Your post was sent'를 확인했어요. `x_log.json`에 기록했고 대기열은 비었어요.
+- **유튜브:** 올릴 영상이 대기열에 없어서 건너뛰었어요.
+- **틱톡:** 오늘 만든 무역적자 쇼츠(`[가림:긴문자열]`)가 14시 작업에서 예약되지 않은 채로 남아 있었어요. 크롬으로 12/22 02:00 KST에 예약했어요. 유튜브와 같은 시각이에요. 게시물 목록에 '12월 22일 오전 2:00 (GMT+9) Seoul'로 뜨는 것까지 확인했고, `tiktok_posted.json`에 기록했어요.
+
+결과 한 줄은 `x_send.log`에 남겼어요.
+
+=== 대화 Claude Code 세션 8aed2aee ===
+예약 작업: [예약 작업 holt-post-2240 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 12월 21일 23:30 회차에는 아무것도 올리지 않았어요. 블루스카이 대기열이 비어서 블루스카이에 올라간 글이 없었고, 규칙상 X도 따라서 올리지 않았어요. 유튜브와 틱톡은 22:40 회차에서 이미 처리됐어요. 이 결과는 x_send.log에 한 줄로 적었어요.
