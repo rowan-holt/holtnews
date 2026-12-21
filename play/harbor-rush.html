@@ -1501,7 +1501,7 @@ window.WD = {"W":2400,"H":1434,"lon0":-30,"latT":80,"latB":-60,"pal":[[26,62,168
     ctx.save(); ctx.clip(night_); blitWorld(L.night); blitWorld(L.iceNight); ctx.restore();
     return sun;
   }
-  const isNight = (x, y, sun) => W.sunAlt(W.lonOf(x), W.latOf(y), sun) < -0.04;
+  const isNight = (x, y, sun) => !sun.day && W.sunAlt(W.lonOf(x), W.latOf(y), sun) < -0.04;
 
   // ---------- 표지 단계(멀리선 큰 거점만, 다가가면 다음 급) ----------
   // 늘 보이는 것: 본국 항구·공항, 고른 곳, 거래 후보, 내 화물이 가는 곳
@@ -1618,7 +1618,8 @@ window.WD = {"W":2400,"H":1434,"lon0":-30,"latT":80,"latB":-60,"pal":[[26,62,168
     const LV = CUR(), C = LVD[cam.li], f = LV.f;
     blitWorld(LV.base);
     ensureIce(t, LV); blitWorld(LV.iceDay);
-    const sun = nightPass(t, LV);
+    // 1222 사용자: 시작 고르기 화면은 온 세상이 낮(view.noNight). 시작한 뒤 해 시각은 view.sunT(본거지가 한낮의 가운데)
+    const sun = view.noNight ? { lon: 0, lat: 0, day: true } : nightPass(view.sunT != null ? view.sunT : t, LV);
     hits = []; placed = [];
 
     // 물결: 드문드문 짧은 줄이 생겼다 사라지며 천천히 옮겨 감
@@ -1645,6 +1646,7 @@ window.WD = {"W":2400,"H":1434,"lon0":-30,"latT":80,"latB":-60,"pal":[[26,62,168
       for (const [lx, ly, ls] of lights) {
         if (ls < minT) break;
         if (ly < ys0 || ly > ys1) continue; const x = near(lx); if (x < xs0 || x > xs1) continue;
+        if (sun.day) break;
         const alt = W.sunAlt(W.lonOf(lx), W.latOf(ly), sun); if (alt > -0.03) continue;
         const X0 = ox + Math.floor(x * f) * C, Y0 = oy + Math.floor(ly * f) * C, cell = Math.floor(X0 / (u * 4)) + "," + Math.floor(Y0 / (u * 4));
         if (taken.has(cell)) continue; taken.add(cell);       // 한 자리에 하나(작은 곳이 큰 곳에 겹치지 않게)
@@ -2382,9 +2384,20 @@ window.WD = {"W":2400,"H":1434,"lon0":-30,"latT":80,"latB":-60,"pal":[[26,62,168
 
   const TIER = {}; for (const h of R.hubs()) TIER[h.id] = R.tier(h);
   // ---------- 지도에 넘길 것 ----------
+  // 1222 사용자: 시작하면 고른 본거지가 한낮의 가운데(해가 바로 위 경도). 날짜는 그대로 두고 하루 중 시각만 맞춤(날마다 같은 시각이라 계속 한낮)
+  const noon = { id: null, off: 0 };
+  function sunT(st) {
+    const id = st.home[0]; if (noon.id !== id) {
+      const lon = W.lonOf(hub(id).x); let u = (((180 - lon) / 360) % 1 + 1) % 1;
+      for (let i = 0; i < 3; i++) { let d = W.subsolar(Math.floor(st.t) + u).lon - lon; d = ((d + 540) % 360) - 180; u -= d / 360; }
+      noon.id = id; noon.off = ((u % 1) + 1) % 1;
+    }
+    return st.t + noon.off;
+  }
   function mapView() {
     syncBlock();
     const st = S.st, v = { t: st ? st.t : 0, rate: st && S.run ? S.speed : 0, mult: st ? (S.run ? S.speed / SPEEDS[0] : 0.0001) : [1, 4, 16][SPEEDS.indexOf(S.speed)], all: true, tier: TIER, lvl: st ? st.lvl : null, dmg: st ? st.dmg : null, mine: [], top: {}, own: {}, held: {}, links: [], tags: [], ctry: S.sel ? hub(S.sel).c : null, sel: S.sel ? { kind: "hub", id: S.sel } : null };
+    if (!st) v.noNight = true; else v.sunT = sunT(st);
     if (!st && S.sel) { const g = hub(S.sel).reg; v.held = null; v.tint = {}; for (const h of R.hubs()) if (h.reg === g) v.tint[h.id] = [255, 170, 200]; v.tags = [{ id: S.sel, text: hub(S.sel).ko, best: true }]; return v; }   // 시작 고르기: 같은 지역 곳을 함께 표시
     if (!st) { v.own = null; v.held = null; v.tags = S.sel ? [{ id: S.sel, text: hub(S.sel).ko, best: true }] : []; return v; }
     // 곳마다 그곳으로 오는 배·비행기·기차가 하나씩 다님(어느 회사 것도 아님). 배가 길목을 지나면 길목 주인이 통행료를 받음
