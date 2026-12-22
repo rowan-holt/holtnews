@@ -242,6 +242,27 @@ body.side.clean #grip i { border-left: 0; border-right: calc(var(--u) * 4.5) sol
 /* 위 띠 맨 윗줄에도 선(1222 사용자: 상태 표시줄 밑에 선이 없어 날짜·속도 단추가 떠 보였음) */
 #top .ln { border-top: calc(var(--u) * 1) solid var(--ink); }
 #card .whn { flex-basis: 100%; text-align: right; font-size: calc(var(--u) * 7.5); color: var(--sub); }
+/* 알림 색 구분(1222 사용자): 내 곳은 그대로인데 일이 생긴 것(태풍·결항·파업·세금…)은 주황, 남에게 빼앗긴 것은 붉은 바탕에 밝은 글자 */
+.toast.neg { background: #f4c078; }
+.toast.lost { background: #b4281e; color: #fff4dc; }
+/* 시작 창: 승리·패배 조건 */
+#card .cond { display: grid; gap: calc(var(--u) * 3.5); text-align: left; font-size: calc(var(--u) * 8.5); line-height: 1.35; word-break: keep-all; }
+#card .cond b { font-size: calc(var(--u) * 9.5); } #card .cond b + span + b { margin-top: calc(var(--u) * 3); }
+#card .cond span { padding-left: calc(var(--u) * 6); position: relative; }
+#card .cond span::before { content: ""; position: absolute; left: 0; top: 0.5em; width: calc(var(--u) * 2.5); height: calc(var(--u) * 2.5); background: var(--ink); }
+/* 세부 규칙: 길면 창 안에서 넘겨 봄 */
+#card .rules { max-height: 56vh; overflow-y: auto; touch-action: pan-y; gap: calc(var(--u) * 2.5); padding-right: calc(var(--u) * 2); }
+#card .rules b { font-size: calc(var(--u) * 9.5); margin-top: calc(var(--u) * 3); } #card .rules b:first-child { margin-top: 0; }
+/* 게임 방법: 배속 단추 왼쪽에 동그라미 물음표만(칸 없이) */
+#top .hq { flex: none; align-self: stretch; display: flex; align-items: center; justify-content: center; padding: 0 calc(var(--u) * 6) 0 0; color: var(--ink); }
+#top .hq svg { width: max(22px, calc(var(--u) * 15)); height: max(22px, calc(var(--u) * 15)); display: block; }
+#top .hq::before { content: ""; position: absolute; }
+/* 세부 규칙: 오른쪽에 늘 보이는 넘김 막대(1222 사용자: 아래에 더 있는 줄 알게). 폰 브라우저는 제 막대를 숨기므로 직접 그림 */
+#card .rw { position: relative; }
+#card .rules { padding-right: calc(var(--u) * 8); scrollbar-width: none; }
+#card .rules::-webkit-scrollbar { display: none; }
+#card .sbar { position: absolute; right: 0; top: 0; bottom: 0; width: calc(var(--u) * 4); background: var(--panel2); border: calc(var(--u) * 1) solid var(--ink); pointer-events: none; }
+#card .sbar i { position: absolute; left: 0; right: 0; background: var(--ink); }
 
 </style>
 </head>
@@ -2169,7 +2190,7 @@ window.SEALINKS = {"sig":"2400x1434:293184:164","d":{"960,967>951,979":"960,967 
     up: 0.6,                    // 증설비 = 입항 × buy × up × 지금 단계
     whole: 3, wholeOff: 1.5, wholeDays: 20,   // 회사 인수: 내 곳 수가 그 회사의 whole배 이상이면 통째로(곳별 인수가 합 × wholeOff), 그 뒤 wholeDays일 거래 못 함
     keep: 0.15, keepGrow: 0.004,   // 유지비(하루) = 곳마다 입항 × unit × 증설 배수 × (keep + keepGrow × 가진 곳 수). 수입이 끊겨도 나감
-    duoWait: 730, duoCount: 100,   // 두 회사만 남고 duoWait일 뒤부터 duoCount일 카운트다운
+    duoWait: 265, duoCount: 100,   // 두 회사만 남고 duoWait일 뒤부터 duoCount일 카운트다운(1222 사용자: 합쳐 830일이던 것을 365일로)
     lockBreak: 2,               // (안 씀) 즉시 인수 배수는 남은 보호 기간 열흘마다 1배
     rush: 6,                    // 즉시 거래 수수료 배수
     upLock: 30,                 // 증설하면 그 날수 동안 남이 인수하지 못함
@@ -2408,9 +2429,10 @@ window.SEALINKS = {"sig":"2400x1434:293184:164","d":{"960,967>951,979":"960,967 
   R.wholePrice = function (st, who, tg) {
     if (R.safeLeft(st)) return null;
     const n = R.count(st, tg); if (tg === who || !n || R.count(st, who) < n * P.whole) return null;   // 나도 상대도 같은 조건
-    let a = 0; for (const h of HUBS) if (st.own[h.id] === tg) a += h.tr * BUY(st) * P.take * P.lvl[st.lvl[h.id] - 1];
-    return Math.round((a * P.wholeOff) / 100) * 100;
+    return R.wholeCost(st, tg);
   };
+  // 그 회사를 통째로 살 때 드는 값(조건과 무관하게): 곳별 인수가 합 × wholeOff
+  R.wholeCost = function (st, tg) { let a = 0; for (const h of HUBS) if (st.own[h.id] === tg) a += h.tr * BUY(st) * P.take * P.lvl[st.lvl[h.id] - 1]; return Math.round((a * P.wholeOff) / 100) * 100; };
   R.buyWhole = function (st, who, tg) {
     const c = R.wholePrice(st, who, tg); if (c == null || st.cash[who] < c || R.wait(st, who) > 0) return false;
     st.cash[who] -= c; st.cash[tg] = 0;   // 인수한 회사의 현금은 넘어오지 않음
@@ -2606,7 +2628,7 @@ window.SEALINKS = {"sig":"2400x1434:293184:164","d":{"960,967>951,979":"960,967 
   // 1222 사용자: 시작하면 고른 본거지가 한낮의 가운데(해가 바로 위 경도). 날짜는 그대로 두고 하루 중 시각만 맞춤(날마다 같은 시각이라 계속 한낮)
   const noon = { id: null, off: 0 };
   function sunT(st) {
-    const id = st.home[0]; if (noon.id !== id) {
+    const id = st.home[0]; if (noon.id !== id && hub(id)) {   // 거점을 다 잃으면 본거지가 없음: 마지막 해 시각 그대로
       const lon = W.lonOf(hub(id).x); let u = (((180 - lon) / 360) % 1 + 1) % 1;
       for (let i = 0; i < 3; i++) { let d = W.subsolar(Math.floor(st.t) + u).lon - lon; d = ((d + 540) % 360) - 180; u -= d / 360; }
       noon.id = id; noon.off = ((u % 1) + 1) % 1;
@@ -2663,7 +2685,7 @@ window.SEALINKS = {"sig":"2400x1434:293184:164","d":{"960,967>951,979":"960,967 
     { const ps = $("#pspd"), on = !st && $("#veil").style.display !== "flex", n = SPEEDS.indexOf(S.speed) + 1;   // 시작할 곳 고르기: 오른쪽 위 속도 단추(운송수단 구경)
       if ((ps.style.display !== "none") !== on) ps.style.display = on ? "flex" : "none"; if (on && ps.dataset.n !== String(n)) { ps.dataset.n = n; ps.innerHTML = `<i class="pl"></i>`.repeat(n); } }
     { const fa = $("#fixall"), l = st && !st.over ? fixable(st) : [], sum = l.reduce((a, h) => a + R.fixPrice(st, h), 0), key = l.length && sum <= st.cash[0] ? l.length + ":" + sum + ":" + l.filter((h) => st.dmg[h.id] === 2).length : "";   // 태풍 피해: 오른쪽 위 복구 단추(여럿이면 한 번에)
-      if (fa.dataset.k !== key) { fa.dataset.k = key; fa.style.display = key ? "flex" : "none"; fa.disabled = key ? sum > st.cash[0] : false; fa.innerHTML = key ? `${(() => { const sk = l.filter((h) => st.dmg[h.id] === 2).length, w = sk === l.length ? L("임금 인상", "Raise wages") : sk ? L("복구·임금 인상", "Repair·raise wages") : L("피해 복구", "Repair"); return l.length > 1 ? L(`전체 ${w} ${l.length}곳`, `${w} · all ${l.length}`) : w; })()}${sum ? ` <span class="num">${won(sum)}</span>` : ""}` : ""; }
+      if (fa.dataset.k !== key) { fa.dataset.k = key; fa.style.display = key ? "flex" : "none"; fa.disabled = key ? sum > st.cash[0] : false; fa.innerHTML = key ? `${(() => { const sk = l.filter((h) => st.dmg[h.id] === 2).length, w = sk === l.length ? L("임금 인상", "Raise wages") : sk ? L("복구·임금 인상", "Repair·raise wages") : L("피해 복구", "Repair"); return l.length > 1 ? L(`거점 ${l.length}개 ${w}`, `${w} · all ${l.length}`) : w; })()}${sum ? ` <span class="num">${won(sum)}</span>` : ""}` : ""; }
       if (key) fa.style.top = (top.getBoundingClientRect().bottom + 4 * parseFloat(getComputedStyle(document.documentElement).getPropertyValue("--u"))) + "px"; }
     { const wb = $("#whbox"), l = st && !st.over && !R.wait(st, 0) ? [1, 2, 3].map((i) => [i, R.wholePrice(st, 0, i)]).filter((x) => x[1] != null && x[1] <= st.cash[0]) : [], key = l.map((x) => x.join(":")).join("|");   // 회사 인수가 될 때: 오른쪽 위 단추(복구 단추 밑)
       const fa = $("#fixall"), y = (fa.style.display !== "none" ? fa.getBoundingClientRect().bottom : top.getBoundingClientRect().bottom) + 4 * parseFloat(getComputedStyle(document.documentElement).getPropertyValue("--u"));
@@ -2672,11 +2694,11 @@ window.SEALINKS = {"sig":"2400x1434:293184:164","d":{"960,967>951,979":"960,967 
     if (!st) { top.style.display = "none"; return; }
     if (!topMade) {
       topMade = true;
-      top.innerHTML = `<div class="ln"><div class="cash"><b class="num" id="tc"></b><span class="num" id="ti"></span></div><button class="day num" data-act="menu" id="td"></button><button class="tb on" data-act="speed" id="ts"></button></div><div class="shl"><div class="sh" id="tb" data-act="menu"></div><button class="tb on" data-act="speed" id="ts2"></button></div>`;   // 접은 때(clean)는 이 줄만: 회사 색 띠 + 오른쪽 배속(1222 사용자)
+      top.innerHTML = `<div class="ln"><div class="cash"><b class="num" id="tc"></b><span class="num" id="ti"></span></div><button class="day num" data-act="menu" id="td"></button><button class="hq" data-act="rules" data-b="close" aria-label="${L("게임 방법", "How to play")}"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M6 6.4c0-1.2.9-2 2-2s2 .8 2 1.9c0 1.4-2 1.5-2 3.1" fill="none" stroke="currentColor" stroke-width="1.6"/><rect x="7.2" y="10.7" width="1.6" height="1.6" fill="currentColor"/></svg></button><button class="tb on" data-act="speed" id="ts"></button></div><div class="shl"><div class="sh" id="tb" data-act="menu"></div><button class="tb on" data-act="speed" id="ts2"></button></div>`;   // 접은 때(clean)는 이 줄만: 회사 색 띠 + 오른쪽 배속(1222 사용자)
     }
     top.style.display = "flex";
     const cnt = [0, 1, 2, 3].map((i) => R.count(st, i)), n = R.hubs().length;
-    put("#tc", won(S.cashShown)); { const net = R.incomeOf(st, 0) - R.upkeepOf(st, 0); put("#ti", `<i class="${net < 0 ? "neg" : ""}">${net < 0 ? "-" : "+"}${won(Math.abs(net))}${L("/일", "/day")}</i>`); } { const l = R.left(st); put("#td", l == null ? L(`${st.t}일째`, `Day ${st.t}`) : L(`${st.t}일째 <b class="cd">남은 ${l}일</b>`, `Day ${st.t} <b class="cd">${l} days left</b>`)); if (l === P.duoCount && !S.cdToast) { S.cdToast = 1; toast(L(`${P.duoCount}일 뒤 곳이 많은 회사가 승리`, `In ${P.duoCount} days the company with the most hubs wins`), "neg"); } if (l == null) S.cdToast = 0; } put("#ts", `<i class="pl"></i>`.repeat(SPEEDS.indexOf(S.speed) + 1)); put("#ts2", `<i class="pl"></i>`.repeat(SPEEDS.indexOf(S.speed) + 1));
+    put("#tc", won(S.cashShown)); { const net = R.incomeOf(st, 0) - R.upkeepOf(st, 0); put("#ti", `<i class="${net < 0 ? "neg" : ""}">${net < 0 ? "-" : "+"}${won(Math.abs(net))}${L("/일", "/day")}</i>`); } { const l = R.left(st); put("#td", l == null ? L(`${st.t}일째`, `Day ${st.t}`) : L(`${st.t}일째 <b class="cd">남은 ${l}일</b>`, `Day ${st.t} <b class="cd">${l} days left</b>`)); if (l === P.duoCount && !S.cdToast) { S.cdToast = 1; toast(L(`${P.duoCount}일 뒤 거점이 많은 회사가 승리`, `In ${P.duoCount} days the company with the most hubs wins`), "neg"); } if (l == null) S.cdToast = 0; } put("#ts", `<i class="pl"></i>`.repeat(SPEEDS.indexOf(S.speed) + 1)); put("#ts2", `<i class="pl"></i>`.repeat(SPEEDS.indexOf(S.speed) + 1));
     put("#tb", cnt.map((c, i) => (c ? `<i class="c${i} num" style="flex:${c} 0 auto"><b class="em e${i}"></b>${c}</i>` : "")).join("") + `<i class="cn num" style="flex:${n - cnt.reduce((x, y) => x + y, 0)} 0 0"></i>`);
   }
 
@@ -2698,12 +2720,12 @@ window.SEALINKS = {"sig":"2400x1434:293184:164","d":{"960,967>951,979":"960,967 
     const inc = !st || o < 0 ? h.tr * R.unitOf(st) : R.income(st, h), stop = f && o >= 0 ? (f.storm[h.id] || (st.dmg[h.id] === 2 ? L("파업", "Strike") : st.dmg[h.id] ? L("피해", "Damaged") : st.block && st.block.id === h.id ? (st.block.why || L("막힘", "Blocked")) : "")) : "";
     const notes = [];
     if (choke) { const ti = st && o >= 0 ? R.tollIn(st, h.id) : 0; notes.push(L(`${choke} 통행료 ${Math.round(P.toll * 100)}%`, `${choke} toll ${Math.round(P.toll * 100)}%`)); }
-    if (st && st.block && P.chokes[h.id] && st.block.id !== h.id) notes.push(L(`${P.chokes[st.block.id]} 통행 중단 · 수입 2배`, `${P.chokes[st.block.id]} closed · income x2`));
+    if (st && st.block && P.chokes[h.id] && st.block.id !== h.id) notes.push(L(`${P.chokes[st.block.id]} 통행 중단 · 이 거점 수입 2배`, `${P.chokes[st.block.id]} closed · income x2`));
     if (st && R.slumpK(st, h) < 1) notes.push(L(`${st.slump.ko || "경기 침체"} 수입 -${Math.round((1 - R.slumpK(st, h)) * 100)}%`, `${st.slump.ko || "recession"} · income -${Math.round((1 - R.slumpK(st, h)) * 100)}%`));
     if (st && st.tax && st.tax[h.c]) notes.push(L(`세금 +${Math.round(st.tax[h.c] * P.tax * 100)}%`, `Tax +${Math.round(st.tax[h.c] * P.tax * 100)}%`));
-    if (!(f && f.mono[h.reg] != null)) notes.push(L(`${h.reg} 지역 독점시 ${P.mono}배`, `Own all of ${h.reg}: income x${P.mono}`));
+    if (!(f && f.mono[h.reg] != null)) notes.push(L(`${h.reg} 독점 시 수입 ${P.mono}배`, `Own all of ${h.reg}: income x${P.mono}`));
     if (f && f.mono[h.reg] != null && f.mono[h.reg] === o) notes.push(L(`${h.reg} 독점 · 수입 ${P.mono}배`, `${h.reg} monopoly · income x${P.mono}`));
-    if (st && o > 0 && R.cut(st, h)) notes.push(L("본거지와 끊김 · 인수가 절반", "Cut off from home · half price"));
+    if (st && o > 0 && R.cut(st, h)) notes.push(L("본거지와 이어지지 않음 · 인수가 절반", "Cut off from home · half price"));
     let html = `<div class="hd"><span class="nm">${h.ko}</span><i class="chip ${o < 0 ? "cn" : "c" + o}"></i><small>${h.reg} · ${CN[h.c] || h.c} · ${(EN ? ["Small", "Medium", "Large"] : ["소형", "중형", "대형"])[R.tier(h) - 1]} ${(EN ? { port: "port", air: "airport", rail: "station" } : { port: "항구", air: "공항", rail: "기차역" })[h.kind]}</small></div>
       <div class="st num"><span>${vol(h)}</span><span class="${stop ? "neg" : "pos"}">${stop ? `${stop} $0` : won(inc)}${L("/일", "/day")}${st && o === 0 ? ` <i class="neg">${L("유지비", "Upkeep")} ${won(R.keepOf(st, h))}</i>` : ""}</span>${st ? `<span>${h.reg} ${have}/${reg.length}</span>` : ""}</div>`;
     html += `<div class="adjw"><button class="more l" data-act="more" data-d="-1"><i></i></button><button class="more r" data-act="more" data-d="1"><i></i></button><div class="adj">${notes.map((x) => `<span class="note">${x}</span>`).join("")}${h.adj.map((id) => { const n = hub(id), on = st ? st.own[id] : -1; return `<button class="b9" data-act="go" data-id="${id}">${n.ko}<i class="chip ${on < 0 ? "cn" : "c" + on}"></i></button>`; }).join("")}</div></div>`;
@@ -2711,12 +2733,12 @@ window.SEALINKS = {"sig":"2400x1434:293184:164","d":{"960,967>951,979":"960,967 
     else if (o === 0 && st.dmg[h.id]) { const fc = R.fixPrice(st, h), ok = R.canFix(st, h) && fc <= st.cash[0]; html += `<button id="big" class="${ok ? "go" : ""}" data-act="fix" ${ok ? "" : "disabled"}>${fixWord(st, h)} ${st.dmg[h.id] === 2 ? `<small class="num">${L("유지비", "Upkeep")} +${won(R.wageUp(st, h))}${L("/일", "/day")}</small>` : `<span class="num">${won(fc)}</span>`}${ok ? "" : `<small class="num">${R.canFix(st, h) ? `${won(fc - st.cash[0])} ${L("부족", "short")}` : `${f.storm[h.id]} ${L("지나는 중", "passing")}`}</small>`}</button>`; }
     // 회사 인수는 오른쪽 위 단추로만(곳을 누르면 그 곳 하나만 인수)
     else if (o > 0 && R.safeLeft(st) && R.price(st, 0, h, true) != null) html += `<button id="big" disabled>${L("인수", "Take over")} <span class="num">${won(R.price(st, 0, h, true))}</span><small class="num">${L(`시작 보호 기간 · ${R.safeLeft(st)}일 뒤 가능`, `Start protection · ${R.safeLeft(st)} days left`)}</small></button>`;
-    else if (R.wait(st, 0) > 0 && R.price(st, 0, h, true) != null) html += `<button id="big" disabled>${o < 0 ? L("매입", "Buy") : L("인수", "Take over")} <span class="num">${won(R.price(st, 0, h, true))}</span><small class="num">${L(`거래 간격 · ${R.wait(st, 0)}일 뒤 가능`, `Next deal in ${R.wait(st, 0)} days`)}</small></button>`;
+    else if (R.wait(st, 0) > 0 && R.price(st, 0, h, true) != null) html += `<button id="big" disabled>${o < 0 ? L("매입", "Buy") : L("인수", "Take over")} <span class="num">${won(R.price(st, 0, h, true))}</span><small class="num">${L(`다음 거래까지 ${R.wait(st, 0)}일`, `Next deal in ${R.wait(st, 0)} days`)}</small></button>`;
     else if (c != null && c <= st.cash[0]) html += `<button id="big" class="go" data-act="buy">${o < 0 ? L("매입", "Buy") : L("인수", "Take over")} <span class="num">${won(c)}</span></button>`;
     else if (o > 0 && (st.lock[h.id] || 0) > st.t && R.price(st, 0, h, true) != null) { const bp = R.breakPrice(st, 0, h), ok = bp != null && bp <= st.cash[0], np = R.price(st, 0, h, true), lab = `<span>${L("인수", "Take over")} <span class="num">${won(np)}</span></span><small class="num">${L(`보호 기간 · ${st.lock[h.id] - st.t}일 뒤 가능`, `Protected · ${st.lock[h.id] - st.t} days left`)}</small>`;
       html += bp == null ? `<button id="big" disabled>${lab}</button>` : `<div class="two"><button class="bigx" disabled>${lab}</button><button id="big" data-act="breakbuy" ${ok ? "" : "disabled"}><span>${L("즉시 인수", "Take now")} <span class="num">${won(bp)}</span></span>${ok ? "" : `<small class="num">${won(bp - st.cash[0])} ${L("부족", "short")}</small>`}</button></div>`; }
     else if (c != null) html += `<button id="big" disabled>${o < 0 ? L("매입", "Buy") : L("인수", "Take over")} <span class="num">${won(c)}</span><small class="num">${won(c - st.cash[0])} ${L("부족", "short")}</small></button>`;
-    else if (o !== 0) html += `<button id="big" disabled>${L("내 항구와 항로가 이어지지 않음", "Not linked to your hubs")}</button>`;
+    else if (o !== 0) html += `<button id="big" disabled>${L("내 거점과 이어지지 않음", "Not linked to your hubs")}</button>`;
     else if (!R.canUp(h)) html += `<button id="big" disabled>${L("보유 중", "Owned")}</button>`;   // 소형은 증설 없음
     else if (R.upPrice(st, h) == null) html += `<button id="big" disabled>${L(`증설 완료 (${st.lvl[h.id] - 1}단계)`, `Fully expanded (level ${st.lvl[h.id] - 1})`)}</button>`;
     else if (o === 0 && R.upPrice(st, h) != null) { const u = R.upPrice(st, h); html += `<button id="big" data-act="up" ${u <= st.cash[0] ? "" : "disabled"}>${L(`증설 ${st.lvl[h.id]}단계`, `Expand to level ${st.lvl[h.id]}`)} <span class="num">${won(u)}</span><small class="num">${u <= st.cash[0] ? L(`수입 ${P.lvl[st.lvl[h.id]]}배`, `Income x${P.lvl[st.lvl[h.id]]}`) : `${won(u - st.cash[0])} ${L("부족", "short")}`}</small></button>`; }
@@ -2733,15 +2755,17 @@ window.SEALINKS = {"sig":"2400x1434:293184:164","d":{"960,967>951,979":"960,967 
   $("#panel").addEventListener("pointerdown", (e) => { const a = e.target.closest(".adj"); if (a && e.pointerType === "mouse") adjDrag = { a, x: e.clientX, s: a.scrollLeft, moved: false }; });
   addEventListener("pointermove", (e) => { if (!adjDrag) return; const dx = e.clientX - adjDrag.x; if (Math.abs(dx) > 5) adjDrag.moved = true; adjDrag.a.scrollLeft = adjDrag.s - dx; });
   addEventListener("pointerup", () => { if (adjDrag && adjDrag.moved) { S.noClick = performance.now(); } adjDrag = null; });
+  const WINLOSE = () => [L("세계의 모든 항구·공항·기차역을 차지하면 승리", "Own every port, airport and station in the world to win"), L("가진 거점을 모두 빼앗기면 패배", "Lose all your hubs and you lose"),
+    L(`회사가 둘만 남았을 때 ${P.duoWait + P.duoCount}일이 지나도록 승부가 안 나면 더 많이 가진 쪽이 승리`, `If only two companies are left and neither wins within ${P.duoWait + P.duoCount} days, the one that owns more wins`)];
   function startCard() {
-    $("#card").innerHTML = `<h2>${L("세계의 항구·공항·기차역을 모두 차지하면 승리", "Own every port, airport and station in the world to win")}</h2><button id="big" class="go" data-act="pick">${L("시작할 곳 고르기", "Choose where to start")}</button>${board().length ? `<button class="skip" data-act="board">${L("순위표", "Leaderboard")}</button>` : ""}`;
+    $("#card").innerHTML = `<h2>${L("게임 방법", "How to play")}</h2><div class="cond">${WINLOSE().map((x) => `<span>${x}</span>`).join("")}</div><button class="bigx" data-act="rules">${L("세부 규칙", "Detailed rules")}</button><button id="big" class="go" data-act="pick">${L("시작할 거점 고르기", "Choose where to start")}</button>${board().length ? `<button class="skip" data-act="board">${L("순위표", "Leaderboard")}</button>` : ""}`;
     $("#veil").style.display = "flex";
   }
   const ranks = (act) => [0, 1, 2, 3].map((i) => [i, R.count(S.st, i)]).sort((a, b) => b[1] - a[1]).map(([i, c]) => { const wc = act && i ? R.wholePrice(S.st, 0, i) : null;
-    return `<div><i class="chip c${i}"></i>${OWNER[i]}<b class="num">${c}${L("곳", " hubs")} · ${won(R.incomeOf(S.st, i))}${L("/일", "/day")}</b>${wc != null ? `<button class="b9 wh" data-act="whole" data-tg="${i}" ${wc <= S.st.cash[0] && !R.wait(S.st, 0) ? "" : "disabled"}>${L("회사 인수", "Buy company")} <span class="num">${won(wc)}</span></button>` : act && i && c && !R.safeLeft(S.st) ? `<small class="whn num">${L(`회사 인수 조건: 내 곳 ${R.count(S.st, 0)}/${Math.ceil(c * P.whole)}`, `To buy this company: your hubs ${R.count(S.st, 0)}/${Math.ceil(c * P.whole)}`)}</small>` : ""}</div>`; }).join("");   // 조건이 안 될 땐 몇 곳이 필요한지(1222 사용자: 오래 끌 때 어떻게 끝내는지 안 보였음)
+    return `<div><i class="chip c${i}"></i>${OWNER[i]}<b class="num">${L("거점 ", "")}${c}${L("개", " hubs")} · ${won(R.incomeOf(S.st, i))}${L("/일", "/day")}</b>${wc != null ? `<button class="b9 wh" data-act="whole" data-tg="${i}" ${wc <= S.st.cash[0] && !R.wait(S.st, 0) ? "" : "disabled"}>${L("회사 인수", "Buy company")} <span class="num">${won(wc)}</span></button>` : act && c ? `<small class="whn num">${L("인수가", "Buyout")} ${won(R.wholeCost(S.st, i))}${i && !R.safeLeft(S.st) ? L(` · 내 거점 ${Math.ceil(c * P.whole)}개부터 가능(지금 ${R.count(S.st, 0)}개)`, ` · needs ${Math.ceil(c * P.whole)} hubs (you have ${R.count(S.st, 0)})`) : ""}</small>` : ""}</div>`; }).join("");   // 조건이 안 될 땐 몇 곳이 필요한지(1222 사용자: 오래 끌 때 어떻게 끝내는지 안 보였음)
   function menuCard() {
     S.run = false;
-    $("#card").innerHTML = `<h2>${L(`${S.st.t}일째`, `Day ${S.st.t}`)}</h2><div class="rows">${ranks(true)}</div><div class="rows sum"><div>${L("수입", "Income")}<b class="num">+${won(R.incomeOf(S.st, 0))}${L("/일", "/day")}</b></div><div>${L("유지비", "Upkeep")}<b class="num">-${won(R.upkeepOf(S.st, 0))}${L("/일", "/day")}</b></div></div><button id="big" data-act="resume">${L("계속", "Continue")}</button><button class="b9" data-act="quit">${L("끝내기", "Quit")}</button>`;
+    $("#card").innerHTML = `<h2>${L(`${S.st.t}일째`, `Day ${S.st.t}`)}</h2><div class="rows">${ranks(true)}</div><div class="rows sum"><div>${L("수입", "Income")}<b class="num">+${won(R.incomeOf(S.st, 0))}${L("/일", "/day")}</b></div><div>${L("유지비", "Upkeep")}<b class="num">-${won(R.upkeepOf(S.st, 0))}${L("/일", "/day")}</b></div></div><button id="big" data-act="resume">${L("계속", "Continue")}</button><button class="b9" data-act="rules">${L("세부 규칙", "Detailed rules")}</button><button class="b9" data-act="quit">${L("끝내기", "Quit")}</button>`;
     $("#veil").style.display = "flex";
   }
 
@@ -2776,7 +2800,7 @@ window.SEALINKS = {"sig":"2400x1434:293184:164","d":{"960,967>951,979":"960,967 
     const st = S.st, f = R.facts(st);
     for (const r in f.regs) { const m = f.mono[r] === 0; if (m && !seenMono[r]) toast(L(`${r} 독점 · 수입 ${P.mono}배`, `${r} monopoly · income x${P.mono}`), "pos"); if (!m && seenMono[r]) toast(L(`${r} 독점 깨짐`, `${r} monopoly lost`), "neg"); seenMono[r] = m; }
     for (let i = 1; i < P.n; i++) { const d = !R.safeLeft(st) && R.count(st, 0) > 0 && R.count(st, i) >= R.count(st, 0) * (P.whole - 0.5); if (d && !seenRisk[i]) toast(L(`${OWNER[i]}가 내 회사 인수를 노림`, `${OWNER[i]} is close to taking you over`), "neg"); seenRisk[i] = d; }
-    for (let i = 1; i < P.n; i++) { const w = R.wholePrice(st, 0, i) != null; if (w && !seenWhole[i]) toast(L(`${OWNER[i]} 인수 가능`, `You can buy ${OWNER[i]}`), "pos"); seenWhole[i] = w; }
+    for (let i = 1; i < P.n; i++) { const w = R.wholePrice(st, 0, i) != null; if (w && !seenWhole[i]) toast(L(`${OWNER[i]}를 통째로 인수할 수 있음`, `You can buy ${OWNER[i]}`), "pos"); seenWhole[i] = w; }
     for (const h of R.hubs()) { const z = st.own[h.id] === 0 && f.storm[h.id]; if (z && !seenStorm[h.id]) toast(`${z} · ${h.ko} ${f.stormDmg[h.id] ? L("수입 끊김", "income cut") : L("결항", "closed")}`, "neg"); seenStorm[h.id] = !!z; }
   }
   function showLog() {
@@ -2792,14 +2816,14 @@ window.SEALINKS = {"sig":"2400x1434:293184:164","d":{"960,967>951,979":"960,967 
       if (e.ev === "dmg") { if (e.who === 0) { toast(L(`${e.ko} · ${hub(e.id).ko} 피해`, `${e.ko} · ${hub(e.id).ko} damaged`), "neg"); MV.pop(e.id); } continue; }
       if (e.ev === "block") { toast(L(`${P.chokes[e.id]} ${e.why || "막힘"} · 통행 중단 ${P.blockDays}일`, `${P.chokes[e.id]} ${e.why || "blocked"} · closed ${P.blockDays} days`), "neg"); MV.pop(e.id); continue; }
       if (e.who === 0) { flag(h, "+" + won(h.tr * R.unitOf(st) * (1 - P.keep - P.keepGrow * R.count(st, 0))) + L("/일", "/day"), "pos"); toast(`${h.ko} ${e.from >= 0 ? (e.cut ? L("반값 인수", "taken at half price") : L("인수", "taken over")) : L("매입", "bought")}`, "pos"); }
-      else if (e.from === 0) { MV.pop(h.id); toast(`${h.ko} ${L("빼앗김", "lost")}`, "neg"); }
+      else if (e.from === 0) { MV.pop(h.id); toast(`${h.ko} ${L("빼앗김", "lost")}`, "lost"); }
       else MV.pop(h.id);
     }
   }
   function endCard(quit) {
     const st = S.st, first = [0, 1, 2, 3].sort((a, b) => R.count(st, b) - R.count(st, a))[0];
     const by = st.log.filter((e) => e.ev === "whole" && e.tg === 0).pop();
-    const title = quit ? (first === 0 ? L("1위로 끝냄", "Finished 1st") : L("끝냄", "Finished")) : st.over.who === 0 ? L("승리", "Victory") : st.over.time ? L("패배 · 기한에 곳 수가 적음", "Defeat · fewer hubs at the deadline") : by ? L(`패배 · ${OWNER[by.who]}가 내 회사 인수`, `Defeat · ${OWNER[by.who]} took you over`) : L("패배", "Defeat");
+    const title = quit ? (first === 0 ? L("1위로 끝냄", "Finished 1st") : L("끝냄", "Finished")) : st.over.who === 0 ? L("승리", "Victory") : st.over.time ? L("패배 · 상대보다 거점이 적음", "Defeat · fewer hubs at the deadline") : by ? L(`패배 · ${OWNER[by.who]}가 내 회사 인수`, `Defeat · ${OWNER[by.who]} took you over`) : L("패배", "Defeat");
     S.rec = { n: R.count(st, 0), t: st.t, win: !quit && st.over.who === 0 }; S.ini = [0, 0, 0]; S.endTitle = `${title} · ${L(`${st.t}일`, `${st.t} days`)}`;
     iniCard();
     $("#veil").style.display = "flex";
@@ -2808,11 +2832,50 @@ window.SEALINKS = {"sig":"2400x1434:293184:164","d":{"960,967>951,979":"960,967 
   const RKEY = EN ? "port_next_rank_en" : "port_next_rank", ABC = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
   const board = () => { try { return JSON.parse(localStorage.getItem(RKEY)) || []; } catch (e) { return []; } };
   function iniCard() {
-    $("#card").innerHTML = `<h2>${S.endTitle}</h2><div class="rows">${ranks()}</div><div class="ini">${S.ini.map((v, i) => `<div class="ic"><button data-act="ini" data-i="${i}" data-d="1">▲</button><b class="num">${ABC[v]}</b><button data-act="ini" data-i="${i}" data-d="-1">▼</button></div>`).join("")}</div><button id="big" data-act="reg">${L(`기록 등록 · ${S.rec.n}곳 ${S.rec.t}일`, `Save record · ${S.rec.n} hubs · ${S.rec.t} days`)}</button><button class="skip" data-act="new">${L("등록하지 않고 새 판", "New game without saving")}</button>`;
+    $("#card").innerHTML = `<h2>${S.endTitle}</h2><div class="rows">${ranks()}</div><div class="ini">${S.ini.map((v, i) => `<div class="ic"><button data-act="ini" data-i="${i}" data-d="1">▲</button><b class="num">${ABC[v]}</b><button data-act="ini" data-i="${i}" data-d="-1">▼</button></div>`).join("")}</div><button id="big" data-act="reg">${L(`기록 등록 · 거점 ${S.rec.n}개 · ${S.rec.t}일`, `Save record · ${S.rec.n} hubs · ${S.rec.t} days`)}</button><button class="skip" data-act="new">${L("등록하지 않고 새 판", "New game without saving")}</button>`;
+  }
+  // 세부 규칙(1222 사용자): 시작 창에는 승리·패배 조건만 두고 나머지는 여기에
+  function rulesCard(back) {
+    const pct = Math.round(P.infl * 100), sec = (t, l) => `<b>${t}</b>${l.map((x) => `<span>${x}</span>`).join("")}`;
+    $("#card").innerHTML = `<h2>${L("게임 방법", "How to play")}</h2><div class="rw"><div class="cond rules">${[
+      sec(L("승리와 패배", "Winning and losing"), WINLOSE()),
+      sec(L("거래", "Deals"), [
+        L("내 거점과 이어진 거점만 살 수 있음", "You can only buy hubs linked to one of yours"),
+        L("거점마다 기본값이 있고, 큰 거점일수록 기본값이 큼", "Every hub has a base price, higher for bigger hubs"),
+        L(`주인 없는 거점은 매입. 매입가는 기본값에서 시작해, 내가 가진 거점이 하나 늘 때마다 기본값의 ${Math.round(P.grow * 100)}%씩 오름(거점 10개를 가졌으면 기본값의 ${1 + P.grow * 10}배)`, `Empty hubs are bought. The price starts at the base price and rises by ${Math.round(P.grow * 100)}% of it for each hub you own (with 10 hubs you pay ${1 + P.grow * 10} times the base)`),
+        L(`남의 거점은 인수. 인수가는 매입가에 기본값의 ${P.take - 1}배를 더한 값이고, 증설된 거점은 증설한 만큼 더 비쌈`, `Owned hubs are taken over. That costs the buying price plus ${P.take - 1} times the base, and more again for expanded hubs`),
+        L("돈을 많이 버는 회사일수록 같은 거점도 더 비싸게 삼", "The more a company earns, the more it pays for the same hub"),
+        L("거래를 하면 며칠 뒤에 다음 거래를 할 수 있음", "After a deal you wait a few days before the next one"),
+        L(`시작하고 ${P.safe}일 동안은 남의 거점 인수도 회사 인수도 할 수 없음. 빈 거점 매입과 증설만 가능`, `For the first ${P.safe} days you cannot take rival hubs or buy companies, only buy empty hubs and expand`),
+        L(`주인이 바뀐 거점은 ${P.lock}일 동안 인수할 수 없음. 그 전에 가져오려면 즉시 인수: 값은 남은 날 10일마다 인수가의 1배(바뀐 직후에는 ${P.lock / 10}배, 10일 이하로 남으면 1배)`, `A hub that changed hands cannot be taken for ${P.lock} days. To take it sooner you pay the takeover price once for every 10 days left (${P.lock / 10} times right after, once when 10 days or fewer remain)`),
+        L("본거지와 이어지지 않은 남의 거점은 반값에 인수", "Rival hubs cut off from their home base cost half"),
+      ]),
+      sec(L("수입", "Income"), [
+        L("가진 거점마다 날마다 수입이 들어오고 유지비가 나감", "Each hub earns income and costs upkeep every day"),
+        L(`증설하면 수입이 늘어남. 중형은 3단계, 대형은 4단계까지, 소형은 증설할 수 없음. 증설한 거점은 ${P.upLock}일 동안 인수당하지 않음`, `Expanding raises income: up to level 3 for medium hubs and 4 for large ones, none for small. An expanded hub cannot be taken for ${P.upLock} days`),
+        L(`한 지역의 거점을 모두 가지면 그 지역 수입 ${P.mono}배`, `Own every hub in a region and its income is x${P.mono}`),
+        L("수에즈 운하·파나마 운하·말라카 해협의 거점을 가지면 지나가는 배에서 통행료를 받음", "Hubs at the Suez Canal, Panama Canal and Strait of Malacca collect tolls from passing ships"),
+      ]),
+      sec(L("회사 인수", "Buying a company"), [
+        L(`거점 수가 다른 회사의 ${P.whole}배가 되면 그 회사를 통째로 인수할 수 있음. 상대도 나를 같은 조건으로 인수할 수 있음`, `With ${P.whole} times as many hubs as another company you can buy it whole. Rivals can do the same to you`),
+        L(`회사 인수가는 그 회사 거점마다 기본값의 ${P.take}배(증설된 거점은 더)를 쳐서 모두 더한 뒤 ${P.wholeOff}배. 날짜를 누르면 나오는 순위 창에 회사마다 적혀 있음`, `The price counts ${P.take} times the base for each of its hubs (more for expanded ones), adds them up and multiplies by ${P.wholeOff}. Tap the day counter to see it for each company`),
+        L(`회사를 인수하면 ${P.wholeDays}일 동안 다른 거래를 할 수 없음`, `After buying a company you cannot make another deal for ${P.wholeDays} days`),
+      ]),
+      sec(L("사건", "Events"), [
+        L("태풍 같은 자연재해가 지나가는 동안 그 거점은 수입이 끊김. 피해를 입으면 복구비를 내야 수입이 돌아옴", "While a storm passes, a hub earns nothing. If it is damaged, you pay for repairs to get income back"),
+        L("파업이 나면 임금을 올려 줘야 수입이 돌아옴. 올린 만큼 그 거점 유지비가 늘어남", "On a strike you must raise wages to get income back, and that hub's upkeep goes up"),
+        L("나라가 세금을 올리면 그 나라 거점의 유지비가 늘어남", "When a country raises taxes, upkeep rises for hubs there"),
+        L("경기 침체 동안 그 지역 또는 세계의 수입이 줄어듦", "During a recession, income falls in that region or worldwide"),
+        L("운하·해협이 막히면 그동안 그 거점은 수입과 통행료가 없음", "When a canal or strait is blocked, its hub earns no income or tolls"),
+        L(`해마다 물가가 ${pct}% 올라 수입과 비용이 함께 늘어남`, `Prices rise ${pct}% a year, lifting income and costs together`),
+      ]),
+    ].join("")}</div><i class="sbar"><i></i></i></div><button id="big" data-act="${back}">${L("닫기", "Close")}</button>`;
+    $("#veil").style.display = "flex";
+    { const r = $("#card .rules"), bar = $("#card .sbar"), th = bar.firstChild, up = () => { const k = r.clientHeight / Math.max(1, r.scrollHeight); bar.style.display = k >= 1 ? "none" : ""; th.style.height = k * 100 + "%"; th.style.top = (r.scrollTop / Math.max(1, r.scrollHeight)) * 100 + "%"; }; r.addEventListener("scroll", up, { passive: true }); up(); }
   }
   function boardCard(mark) {
     const l = board();
-    $("#card").innerHTML = `<h2>${L("순위표", "Leaderboard")}</h2><div class="bd">${l.length ? l.map((e, i) => `<div class="${i === mark ? "me" : ""}"><i class="num">${i + 1}</i><b class="num">${e.ini}</b><span class="num">${e.n}${L("곳", " hubs")}${e.win ? L(" 승리", " won") : ""}</span><span class="num">${e.t}${L("일", "d")}</span></div>`).join("") : `<div><span>${L("아직 기록이 없음", "No records yet")}</span></div>`}</div><button id="big" data-act="${S.st && !S.st.over ? "resume" : "new"}">${S.st && !S.st.over ? L("돌아가기", "Back") : L("새 판", "New game")}</button>`;
+    $("#card").innerHTML = `<h2>${L("순위표", "Leaderboard")}</h2><div class="bd">${l.length ? l.map((e, i) => `<div class="${i === mark ? "me" : ""}"><i class="num">${i + 1}</i><b class="num">${e.ini}</b><span class="num">${L("거점 ", "")}${e.n}${L("개", " hubs")}${e.win ? L(" 승리", " won") : ""}</span><span class="num">${e.t}${L("일", "d")}</span></div>`).join("") : `<div><span>${L("아직 기록이 없음", "No records yet")}</span></div>`}</div><button id="big" data-act="${S.st && !S.st.over ? "resume" : "new"}">${S.st && !S.st.over ? L("돌아가기", "Back") : L("새 판", "New game")}</button>`;
     $("#veil").style.display = "flex";
   }
 
@@ -2878,6 +2941,9 @@ window.SEALINKS = {"sig":"2400x1434:293184:164","d":{"960,967>951,979":"960,967 
       case "ini": { const i = +t.dataset.i; S.ini[i] = (S.ini[i] + +t.dataset.d + 26) % 26; iniCard(); break; }
       case "reg": { const l = board(), e = { ini: S.ini.map((v) => ABC[v]).join(""), n: S.rec.n, t: S.rec.t, win: S.rec.win }; l.push(e); l.sort((a, b) => b.n - a.n || a.t - b.t); const top = l.slice(0, 10); try { localStorage.setItem(RKEY, JSON.stringify(top)); } catch (er) { /* 저장 공간 */ } S.st = null; S.sel = null; boardCard(top.indexOf(e)); break; }
       case "board": boardCard(-1); break;
+      case "rules": { const b = t.dataset.b || (st && !st.over ? "menu" : "new0"); if (b === "close") { if ($("#veil").style.display === "flex") break; S.wasRun = S.run; S.run = false; } rulesCard(b); break; }   // ? 단추: 게임을 멈추고 보여 준 뒤 닫으면 하던 대로
+      case "close": $("#veil").style.display = "none"; if (st && S.wasRun) S.run = true; break;
+      case "new0": startCard(); break;
       case "new": localStorage.removeItem(KEY); S.st = null; S.sel = null; startCard(); break;
     }
     topKey = ""; renderPanel();
