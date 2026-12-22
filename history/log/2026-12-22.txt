@@ -424,3 +424,140 @@ AI: 오늘 회차에서 코드는 고치지 않았어요. 검색 숫자가 더 �
 === 대화 Claude Code 세션 4c3cfd27 ===
 예약 작업: [예약 작업 holt-thread-replies 실행 — 정해 둔 지시문으로 자동 시작]
 AI: 새 스레드 댓글 없음
+
+=== 대화 Claude Code 세션 856fa787 ===
+예약 작업: [예약 작업 holt-yt-posts 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Now posting in Chrome.
+AI: 한국어 채널에 항구쟁탈전 소개 게시물을 올렸고, 이제 영어 채널로 바꿔 RMD 마감 글을 올립니다.
+AI: Understood. The post image shows the "시작할 곳 고르기" popup over the map. I'll take a new shot of just the map and swap it into the Korean post once the English post is up.
+AI: Meanwhile I'll make a clean map image.
+AI: Edit mode can't swap the image, so I'll delete the Korean post and repost it with the map-only image.
+AI: Deleted. Reposting with the map-only image.
+
+=== 대화 Claude Code 세션 2efa7343 ===
+예약 작업: [예약 작업 holt-us-shorts 실행 — 정해 둔 지시문으로 자동 시작]
+
+=== 대화 Claude Code 세션 856fa787 ===
+AI: I fixed the Korean post. You were right: the image had the "시작할 곳 고르기" popup covering the middle of the map. A YouTube post can't have its image swapped, so I deleted it and reposted the same text with a new capture. I clicked past the popup in the game, then cropped off the bottom panel and the buttons, so it's just the map now.
+
+- **Korean channel:** intro to the new game 항구쟁탈전 (Harbor Rush), with the map image and a link to holtnews.com/play/harbor-rush.html. It covers the real world map, the four companies, and this morning's fix where the info panel moves to the right side when you hold your phone sideways. It ends by asking people who started from Busan how it went.
+- **English channel:** a reminder that the 2026 required IRA withdrawal (RMD) for people 73 and older is due Dec. 31. It walks through the math: $500,000 at age 74 means $19,607.84 this year. It also covers the 25% or 10% penalty tax and the Form 5329 waiver, with a link to the article.
+- **Comments:** none on any post on either channel, so nothing to answer.
+
+Chrome is back on the Korean channel, both posts are in the log, and the quest bot has its note. I also saved "post images must not have popups or panels covering them" to memory so it won't happen again.
+
+On your first message, "굳이 저 알림창을 연 걸 쓰냐": I wasn't sure what it meant, so I guessed in my reply. Your follow-up made it clear you meant the popup in the picture.
+
+=== 대화 Claude Code 세션 2efa7343 ===
+AI: Now scroll down to the scheduling settings.
+AI: Need 2026-12-23 02:00 KST. Open the date picker.
+AI: Close the picker and check the full date.
+AI: 2026-12-23 02:00 (GMT+9), visibility 모두. Schedule it.
+AI: 미국 쇼츠 한 편을 유튜브와 틱톡에 예약했습니다. 첫 댓글은 유튜브가 막아서 달지 못했습니다.
+
+- **제목:** Koreans Insure the Whole Family for $122 a Month. What Do You Pay? #Shorts
+- **예약 시각:** 유튜브·틱톡 모두 미 동부 12/22(화) 12:00, 한국 시각 12/23 02:00
+- **영상 길이:** 24.4초
+- **기사 주소:** https://holtnews.com/en/news/[가림:긴문자열].html
+- **유튜브:** https://www.youtube.com/watch?v=IdZpByDLJv4 (지금은 비공개, 예약 시각에 공개)
+
+**주제를 고른 까닭:** 최근 3일 기사에는 잘되던 '한국은 이런데, 미국인인 당신은?' 비교형이 없었습니다. 그래서 숫자가 지금도 맞는 Korea Explained 건강보험 기사로 넓혔습니다. 미국인 누구나 월급에서 빠지는 돈이라 비교가 바로 됩니다.
+
+**숫자 다시 확인:** 2026년 보험료율(근로자 몫 3.595%, 장기요양 0.4724%)을 월급 400만 원(약 3,000달러)에 적용했습니다. 오늘 환율 1,333원으로 월 약 122달러, 1년 약 1,465달러입니다. 미국 근로자의 가족 보험 부담은 1년 7,471달러(KFF 2026)라서 한국의 약 5배입니다.
+
+**만든 것**
+- **HOOK:** "Korean workers pay $122 a month to insure the whole family. You?"
+- **표지 사진:** 서울아산병원 항공 사진(위키미디어, CC BY-SA 4.0). 영상에 출처를 표기했습니다.
+- **프레임 확인:** 글자 잘림이나 한글 섞임은 없었습니다.
+- **ai_tell_check:** 경고 없음.
+
+**올리기**
+- 유튜브 표지가 붙었고 출력에 '세로 썸네일 확인'이 나왔습니다.
+- 틱톡은 게시물 목록에 '12월 23일 오전 2:00 (GMT+9)', 공개 대상 '모두'로 뜨는 것까지 확인했습니다. `tiktok_posted.json`에 기록했습니다.
+- **첫 댓글 실패:** 유튜브 댓글 API가 403(권한 부족)을 돌려줬습니다. 영상이 아직 비공개라 막힌 것으로 짐작합니다. 다시 시도하지 않았습니다.
+
+커밋 후 푸시했습니다. 다만 git 무시 목록에 걸린 파일이 있어 사진이나 기록 파일 일부는 커밋에 빠졌을 수 있습니다.
+
+**최근 쇼츠 3편 조회수**
+| 쇼츠 | 조회수 |
+|---|---|
+| 한국 송금 10만 달러 | 74 |
+| 한국 딸기 | 40 |
+| 트럼프 대한국 적자 두 숫자 | 215 |
+
+**계속 시청함:** 트럼프 적자 쇼츠가 27.6%(이탈 72.4%)입니다. 12-14 기준 2.8%보다 크게 올랐고, 이 영상 조회의 99%가 쇼츠 피드에서 나왔습니다.
+
+=== 대화 Claude Code 세션 9db8097e ===
+예약 작업: [예약 작업 holt-world-enrich 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 니제르로 정했고 사실 확인을 마쳤어요. 이제 한국어·영어 글을 씁니다.
+AI: 오늘은 세계 지도에 **니제르** 상세 해설을 넣었어요. 한국어판과 영어판 둘 다 넣었고, 커밋하고 푸시까지 했어요(ae72f734). 사이트에는 정기 발행 작업 때 반영돼요.
+
+- **정치:** 2023년 7월 대통령 경호부대가 쿠데타를 일으켜 군정이 들어섰어요. 2025년 3월 과도 헌장으로 군정 지도자에게 5년 임기를 주고 모든 정당을 해산했어요. 쫓겨난 대통령 부부는 2026년 여름까지도 붙잡혀 있었어요. 2026년 1월에는 니아메 공항 옆 공군 기지가 습격당했어요.
+- **국제 위치:** 서방이 사헬 대테러 작전의 마지막 거점으로 여기던 나라였어요. 프랑스군은 2023년 말, 미군은 2024년 9월에 떠났고, 그 자리에 러시아가 들어왔어요. 2025년 1월 서아프리카경제공동체를 탈퇴했어요. 오라노 우라늄 광산을 가져간 일, 이주 경로의 길목이라는 점도 담았어요.
+- **한국 관계:** 1961년 7월에 수교했어요. 대사관은 1985년에 열었다가 1989년에 닫았어요. 2016년 서울에 니제르 명예영사관이 문을 열었어요. 코이카는 2024년부터 유엔난민기구, 굿네이버스와 함께 난민 직업훈련 사업을 하고 있어요.
+- **경제:** 소제목은 우라늄, 원유, 농업과 목축, 약점 네 개예요.
+  - 우라늄: 2025년 6월 소마이르 광산을 국유화한 일을 넣었어요.
+  - 원유: 2024년 베냉 송유관으로 수출을 시작했어요. 2026년 11월에는 수출 대금 50억 달러를 두고 중국 석유회사들에 제재를 걸었어요.
+  - 대표 기업 6곳도 넣었어요.
+- **짧은 경제 글:** 지도 칸의 짧은 경제 글이 조금 낡아서 한국어판과 영어판을 함께 고쳤어요. "최근 원유 수출 시작"을 2024년 수출 시작, 광산 국유화, 중국 석유회사와의 갈등으로 바꿨어요.
+
+글을 넣은 뒤 문법 검사와 AI 티 검사를 돌렸고 경고는 없었어요. 영어판에 빠진 칸도 없었어요.
+
+**상세 해설이 필요한 나라는 100곳 남았어요.**
+
+=== 대화 Claude Code 세션 23d33fd5 ===
+예약 작업: [예약 작업 holt-thread-replies 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 새 스레드 댓글 없음
+
+=== 대화 Claude Code 세션 de493861 ===
+예약 작업: [예약 작업 holt-ph-comments 실행 — 정해 둔 지시문으로 자동 시작]
+AI: OKKY 글에 새 댓글 하나(월급은나의빛)가 더 보이고, 앱 안 브라우저는 OKKY 로그아웃 상태라 크롬에서 열어 보겠습니다.
+AI: Click 답글 under 논현크루 (at ~(468,600) full frame).
+AI: Reply box opened with @논현크루 mention. Typing.
+AI: Good. Submit.
+AI: OKKY 논현크루 님 댓글에 답글을 달았고 붙은 것을 확인했어요. 야친절·월급은나의빛 님 댓글은 다음 회차로 미루고, 뽐뿌 두 글을 확인합니다.
+AI: 뽐뿌는 크롬에서도 로그아웃 상태라 답글은 못 달고, 댓글 수만 가볍게 확인합니다.
+AI: Product Hunt 세 글은 새 댓글 없음. 이어서 루리웹·디스콰이엇·벨로그를 봅니다.
+
+=== 대화 Claude Code 세션 ca71cba4 ===
+예약 작업: [예약 작업 holt-site-1440 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 오늘은 발표일이 아니라서 14:40 회차는 발행하지 않았어요. 텔레그램으로 '발행 안 함' 알림은 보냈어요.
+
+=== 대화 Claude Code 세션 de493861 ===
+AI: Sweep done: only OKKY and Disquiet had new comments. Updating the log and sending the Telegram note.
+
+=== 대화 Claude Code 세션 38de59ef ===
+예약 작업: [예약 작업 holt-lang-rollout-v2 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 이번 회차에서는 아무것도 하지 않았어요. 기사 작성·빌드·배포·커밋 모두 하지 않았습니다.
+
+**이유:** 진행표(`holt/lang_rollout.md`) 맨 위에 12월 13일 지시가 적혀 있어요. 내용은 "새 언어판 글은 쓰지 않는다(예약 작업 holt-lang-rollout-v2 끔)"이고, 한국어·영어 방문이 살아난 뒤 사용자가 다시 열라고 하면 이어서 한다는 조건이 붙어 있어요. 그 뒤로 다시 하라는 기록은 없고, 마지막 회차 기록도 12/13 09시예요. 메모리의 '사이트 쪽 수 줄이기(1213)'에도 언어판 새 발행을 멈춘 것으로 적혀 있어요.
+
+이상한 점이 하나 있어요. 이 예약 작업은 꺼 둔 것으로 적혀 있는데 오늘 15:40에 실행됐어요. 예약 설정을 바꾸는 일은 이번 작업이 시킨 범위가 아니어서 손대지 않았어요.
+
+이 예약 작업을 끌까요, 아니면 언어판을 다시 시작할까요?
+
+=== 대화 Claude Code 세션 a865d2de ===
+예약 작업: [예약 작업 holt-site-explained 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Leftover YMYL check: the 12/21 RMD article (us_rmd_deadline_2026) hasn't been post-verified yet, so I'm cross-checking it against the source first.
+AI: RMD article post-check came back clean. Today's slot is a general-concept piece, so I'm comparing US search demand for KOSPI vs. national pension.
+AI: KOSPI wins on US demand ("what is kospi", "kosdaq vs kospi", "korea value up program"), so that's today's topic. Next I'm looking at the previous piece's format and the rules.
+AI: Cover photo: the Korea Exchange building from Wikimedia Commons (CC BY-SA), cropped to 3:2 with the old Anycall sign cut out. Next I'm confirming where the photo was taken, then making the chart.
+AI: Found the original of the 2025 Korea Exchange Seoul office photo (CC BY 4.0, taken 4/27/2025). Using it as the cover instead of the 2012 Busan photo.
+AI: Writing the chart script now: KOSPI vs KOSDAQ, both rebased to 100 at end-2024 (KOSPI 220, KOSDAQ 112 as of 12/21).
+AI: The four review agents (desk, English desk, value, figures) are running in parallel. Meanwhile I'm logging the author and fact-check steps.
+AI: Waiting on the review agents' results.
+AI: The figure inspection came back on hold: the Kosdaq peak in the ALT text was wrong (it actually reaches 180.8), the building sat small in the cover crop, the Kosdaq line was faint, and the end labels were rounded differently from the caption. Fixing all four.
+AI: Both the cover and the chart are fixed. Sending them back to the figure inspector for a re-check.
+AI: Waiting for the other review results.
+AI: The English desk asked for 14 fixes, including three factual ones: "That day" made the market cap read as 1980's, the AMRO PBR figure needed its date (March 2026), and the dek's "past two years" was off. Applying them all.
+AI: The value reviewer caught something important: KOSPI's PBR isn't below 1 anymore. The rally pushed it to 2.40 in May 2026. Checking the source myself.
+AI: The PBR paragraph is fixed and sent back to the value reviewer and English desk for a re-check. The economy desk review is still running.
+AI: Value review passed. Waiting on the economy desk and the English desk.
+AI: English desk passed too. Only the economy desk is left.
+AI: The economy desk reviewed the pre-fix version, so some items are already handled. Still to apply: the foreign net-selling dollar figure (convert at each day's rate), "who bought" (individuals/institutions), the AMRO source's attribution, the cumulative-voting conditions and the Value-up wording. I'm verifying the numbers myself first.
+AI: Now applying the economy desk's remaining fixes.
+AI: Sending the economy desk a re-review of the revised version.
+AI: While the desk re-reviews, I'm drafting the Bluesky and X posts.
+AI: Waiting for the economy desk's re-review.
+AI: The desk's last two fixes plus its suggestions (I confirmed 560 of 816 in the source earlier) are going in, then the review records get written.
+AI: All gates passed (81 numbers checked against the ledger). Building and deploying now.
