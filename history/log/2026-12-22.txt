@@ -1221,3 +1221,4 @@ AI: Writing sel.json and recording the selection.
 AI: Launching the five independent reviews in parallel.
 AI: Reviews running; waiting for results.
 AI: Footnote now fits. Adding REVIEW_FIG and building.
+AI: Published. Checking the live page.
