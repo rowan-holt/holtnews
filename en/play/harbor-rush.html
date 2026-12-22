@@ -2485,7 +2485,7 @@ window.WD = {"W":2400,"H":1434,"lon0":-30,"latT":80,"latB":-60,"pal":[[26,62,168
     document.body.classList.toggle("side", side);
     const u = side ? Math.min(innerHeight / 300, innerWidth / 560) : innerWidth < innerHeight ? Math.min(innerWidth / 244, innerHeight / 500) : Math.min(innerWidth / 292, innerHeight / 600);   // 세로로 든 폰에서는 글자·단추를 더 크게
     document.documentElement.style.setProperty("--u", u.toFixed(3) + "px");
-    const top = $("#top"), pn = $("#panel"), pw = side && pn.offsetHeight ? pn.offsetWidth : 0;
+    const top = $("#top"), pn = $("#panel"), pw = side && pn.offsetHeight && !document.body.classList.contains("clean") ? pn.offsetWidth : 0;   // 접으면 +/−도 오른쪽 끝으로
     document.documentElement.style.setProperty("--pr", pw + "px");
     document.documentElement.style.setProperty("--tp", (top.offsetHeight || 0) + "px");
     $("#zoom").style.bottom = (side ? 4 * u : pn.offsetHeight ? pn.offsetHeight + 8 * u : 4 * u) + "px";
