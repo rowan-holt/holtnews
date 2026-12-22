@@ -332,3 +332,95 @@ AI: The icebreaker draws, but at Magadan it appears where the map shows dark wat
 AI: The straight lines are gone, and the Arctic coast now freezes solid in winter. Next I'll check that the icebreaker appears on frozen sea.
 AI: The icebreaker drawing works: a red icebreaker sails in front of the ship. On ice, the dark channel behind it will show against the white. Now I'll check how to build the APK.
 AI: Icebreaker and ice-edge changes are committed. I'm starting the site build in the background and building the APK at the same time.
+AI: The APK contains the latest game, and an emulator is installed. I'll launch the app on it to check it works before sending.
+AI: The site update is pushed. The emulator screenshot hung, so I'll try again.
+AI: The emulator itself is broken ("Failure calling service activity"). It had resumed from a saved snapshot, so I'll restart it with a clean boot.
+AI: A lock left by the emulator I stopped is blocking it from starting, so I'll use the other emulator (trade_hand).
+AI: The app runs on the emulator, with the handle and full-screen button showing. I'll save the APK, shut down the emulator I started, and commit.
+AI: 쇄빙선을 넣었고, 사이트에 올렸고, APK(항구쟁탈전_v0.2.apk)도 만들어 보냈어요. 에뮬레이터에 깔아 보니 정상으로 열렸고, 손잡이와 전체 화면 단추도 보였어요. 앱 이름도 '항구 시험판'에서 '항구쟁탈전'으로 바꿨어요.
+
+**쇄빙선**
+- 지도에 얼음이 그려진 바다를 배가 지날 때만, 붉은 쇄빙선이 바로 앞에서 같이 가요. 뱃머리 앞에선 얼음 조각이 부서지고, 지나간 자리엔 짙은 물길이 잠깐 남았다 사라져요.
+- 얼음 사이 트인 물길이나 여름 바다에선 쇄빙선 없이 배만 다녀요. 그림만 바뀐 거라 게임 규칙과 수입은 그대로예요.
+- 확인은 반쯤만 했어요. 모든 배에 쇄빙선을 억지로 붙여 그림이 제대로 그려지는 건 봤어요. 그런데 실제 얼음 위를 지나는 배를 화면에 잡은 장면은 시험 중에 못 찍었고, 얼음 위 짙은 물길도 아직 직접 못 봤어요.
+
+**얼음 경계 (동그라미 치신 곳)**
+- 얼음 구역이 경도·위도 네모 상자로 되어 있었어요. 북극 근처에선 경도 4도가 아주 짧아서 상자 옆면이 곧은 선으로 드러났던 거예요.
+- 경계를 실제 거리로 재서 넓게 엷어지게 하고, 가장자리를 구불구불하게 바꿨어요.
+- 바렌츠해 쪽 세로 직선은 따로 원인이 있었어요. 위도가 전혀 안 겹치는 발트해 상자가 같은 경도(동경 30도)에서 끝나서 '맞닿은 이웃'으로 잘못 쳐졌던 거예요. 이것도 고쳤어요.
+- 다른 얼음 구역(오호츠크해·베링해·발트해·허드슨만 등)도 같은 방식으로 고쳐졌어요.
+- 타이미르 북쪽 연안에 물이 띠처럼 트여 있던 것도 고쳤어요. 북쪽에서 남쪽으로 갈수록 얼음을 얇게 하는 규칙이 너무 세서 그랬어요. 이제 한겨울엔 북극 연안이 꽉 얼고, 여름엔 다시 녹아요.
+
+**지도 방식**
+네, 메르카토르 도법이에요. 그래서 북쪽으로 갈수록 땅과 얼음이 실제보다 크게 늘어나 보여요. 북극 얼음이 유난히 넓어 보이는 것도 그 때문이에요. 뱃길과 거리 계산은 지도 모양과 따로 실제 지구 거리로 하고 있어요.
+
+=== 대화 Claude Code 세션 dfd4d885 ===
+예약 작업: [예약 작업 holt-error-reports 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 새 오류 제보는 없고, 새 메일은 뉴스레터 4통이에요. 단서를 적어 두었고, 이제 크롬으로 이 4통을 휴지통에 옮기고 스팸함을 확인할게요.
+AI: Exactly the 4 newsletters, account rowanholt.official. Selecting all and deleting.
+AI: Trash icon is at (122,72) half-scale → (244,144).
+AI: Trashed. Committing the notes files.
+AI: 오늘 오전 메일 점검 결과, 새 오류 제보는 없었어요.
+
+- **새 메일:** 지난 확인 뒤로 들어온 메일은 뉴스레터 4통뿐이었어요. 사람이 보낸 문의나 심사·결제 알림은 없었어요.
+- **받은편지함에 남겨 둔 메일:** 결제 영수증, 도메인 등록 기록, 사람이 쓴 메일, 이미 알려 드린 건이라 전처럼 그대로 두었어요.
+- **스팸함:** 10통을 봤는데 모두 진짜 스팸이었어요(검색 등록 대행, 백링크 권유, 투자 사기 등). 꺼낸 메일은 없어요.
+
+뉴스레터: 읽음 4·단서 4·휴지통 4·구독 확인 0·취소 0
+- 순살브리핑·어피티·데일리바이트·Semafor 내용을 `holt/newsletter_notes.md`에 단서로 적었어요. 미국 국채, 토지거래허가구역 연장, 소매판매 감소, 사모신용 점검 등이에요.
+- 14일 지난 단서는 지웠어요.
+- 휴지통으로는 크롬 Gmail 화면에서 옮겼어요. 메일 커넥터에 휴지통으로 옮기는 기능이 없었어요.
+- 단서 파일과 확인한 메일 목록은 커밋하고 푸시했어요.
+
+메일함: 챙길 것 없음
+정리: 휴지통 4건, 스팸 0건
+스팸함: 꺼낸 것 0건
+텔레그램: 보낼 것 없음
+
+=== 대화 Claude Code 세션 fe381fef ===
+예약 작업: [예약 작업 holt-issue-daily 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 대기 기사 1편(미국 IRA 필수 인출 마감)으로 이슈 파일을 썼고, 숫자 검사를 통과했어요. 지금 분리된 검토를 기다리는 중이에요.
+AI: HOLT ISSUE에 미국 IRA 필수 인출(RMD) 마감 기사(12-21)의 이슈를 올렸어요.
+
+- **처리한 기사:** `us_rmd_deadline_2026` 1편이고, 문제는 3개예요.
+  - 용어 문제: RMD가 무엇인지 묻는 문제
+  - 계산 문제: 못 채운 금액에 붙는 추가 세금(정정 기간 안에 채우면 961달러)
+  - 이해 문제: 1953년생이 첫 인출을 미루면 2027년에 두 번 꺼내야 하는 문제
+- **검사와 검토:** `--check`를 통과했고, 따로 맡긴 검토에서도 통과했어요. 검토에서 나온 의견대로 노트의 "추가 세금이 붙고"를 기사와 같은 "붙을 수 있고"로 고쳤어요.
+- **배포:** 이슈 쪽(`~/holt-issue/i/us_rmd_deadline_2026.html`)이 만들어졌고, 커밋하고 푸시했어요.
+- **남은 대기:** 0편이에요.
+- **보류된 것:** 빌드할 때 `[가림:긴문자열]`이 검토 통과 기록이 없어 발행이 보류됐어요. 이 파일은 이번 작업에서 만든 게 아니라서 건드리지 않았어요. 커밋에도 이번 이슈 파일만 넣었어요.
+
+=== 대화 Claude Code 세션 21f6aad6 ===
+예약 작업: [예약 작업 holt-insights-action 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Now scheduled tasks.
+AI: 오늘 회차에서 코드는 고치지 않았어요. 검색 숫자가 더 나빠졌고, 그 내용을 기록하고 퀘스트봇으로 알렸어요.
+
+**검색 숫자**
+- 구글 검색 상태 페이지를 보니 12월 정기 업데이트가 12/18에 끝났어요. 1월 정기 업데이트는 12/16부터 이미 진행 중이에요.
+- 지난달(11/28) 조치의 효과는 12월 업데이트가 끝난 뒤 숫자로 판단하기로 했었어요. 그런데 끝난 뒤에도 회복이 없어요. 사이트 전체 하루 노출이 전에는 5~19회였는데 12/17부터 0~1회로 더 떨어졌어요. 영문 기사, 한국어 기사, 세계 지도 쪽이 다 같이 줄어서 사이트 전체 문제로 봐요.
+- 최근 7일 노출 합은 68회예요. 가장 많던 주의 7%이고, 그 전 주(69회)와는 비슷해요. 최근 14일 클릭은 0이에요.
+- 새 글 판정은 3주째 그대로 '평가 하락 쪽'이에요(holtnews 기사, ENGLISH 모두).
+- 'holt news', '홀트뉴스' 이름 검색은 아직 10위 안에 없어요.
+
+**색인 상태**
+- 색인된 쪽 수는 칸마다 그대로예요.
+- 구글이 읽고도 색인하지 않은 쪽은 늘었어요. 영문 기사 11→14, 한국어 기사 5→7, ISSUE 하루 쪽 17→20이에요.
+- 구글이 '발견됨'으로 잡고 있던 쪽은 모두 '모르는 주소'로 바뀌었어요(전체 132쪽). 크롤링 대기 목록에서 우리 쪽을 지운 것으로 봐요. 사이트 평가가 내려간 것과 같은 흐름이에요.
+
+**조치하지 않은 이유**
+- 1월 업데이트 중에 구조를 바꾸면 무엇이 효과였는지 가를 수 없어요.
+- 12/13에 한 쪽 수 줄이기도 아직 2주가 안 됐어요.
+- 다음 후보로 정해 둔 언어판 '발견됨' 처리는 12/13에 이미 했어요. 그래서 남은 후보가 없어요.
+
+**그 밖의 점검**
+- 지난 28일 동안 노출이 있던 110쪽은 모두 정상으로 열려요.
+- 하루 20쪽 넘게 늘어난 칸은 없어요.
+- 멈추거나 대기 중인 예약 작업도 없어요.
+- 뚜렷한 주제 신호가 없어서 주제 후보는 적지 않았어요.
+
+오늘 내용은 `holt/insight_actions.md` 맨 위와 색인 상태 표에 적고 커밋·푸시했어요. 다음 회차에는 1월 업데이트가 끝났는지 상태 페이지에서 확인할게요. 끝나면 그 뒤 1~2주 숫자로 판단할 거예요.
+
+=== 대화 Claude Code 세션 4c3cfd27 ===
+예약 작업: [예약 작업 holt-thread-replies 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 새 스레드 댓글 없음
