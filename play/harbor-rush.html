@@ -232,11 +232,16 @@ body.clean #whbox { transform: translateX(calc(100% + 20px)); }
 #grip::before { content: ""; position: absolute; inset: -12px -10px 0; }   /* 누르는 자리는 그림보다 넓게 */
 #grip i { width: 0; height: 0; border-left: calc(var(--u) * 4.5) solid transparent; border-right: calc(var(--u) * 4.5) solid transparent; border-top: calc(var(--u) * 4.5) solid var(--ink); }
 body.clean #grip i { border-top: 0; border-bottom: calc(var(--u) * 4.5) solid var(--ink); }
-body.clean #grip { padding-bottom: env(safe-area-inset-bottom, 0px); box-sizing: content-box; }
+/* 접은 때도 같은 크기: 홈 막대 자리만큼 띄워 놓음(1222 사용자: 그 자리만큼 키웠더니 길쭉했음) */
+body.clean:not(.side) #grip { bottom: env(safe-area-inset-bottom, 0px) !important; border-bottom: calc(var(--u) * 1) solid var(--ink); }
 body.side #grip { left: auto; top: 50%; bottom: auto; margin: calc(var(--u) * -17) 0 0; width: calc(var(--u) * 11); min-width: 18px; height: calc(var(--u) * 34); min-height: 52px; border: calc(var(--u) * 1) solid var(--ink); border-right: 0; }
 body.side #grip::before { inset: -10px 0 -10px -12px; }
 body.side #grip i { border: 0; border-top: calc(var(--u) * 4.5) solid transparent; border-bottom: calc(var(--u) * 4.5) solid transparent; border-left: calc(var(--u) * 4.5) solid var(--ink); }
 body.side.clean #grip i { border-left: 0; border-right: calc(var(--u) * 4.5) solid var(--ink); }
+
+/* 위 띠 맨 윗줄에도 선(1222 사용자: 상태 표시줄 밑에 선이 없어 날짜·속도 단추가 떠 보였음) */
+#top .ln { border-top: calc(var(--u) * 1) solid var(--ink); }
+#card .whn { flex-basis: 100%; text-align: right; font-size: calc(var(--u) * 7.5); color: var(--sub); }
 
 </style>
 </head>
@@ -1223,17 +1228,17 @@ window.SEALINKS = {"sig":"2400x1434:293184:164","d":{"960,967>951,979":"960,967 
     // 강 항구는 강줄기를 따라 바다까지(항구 → 강어귀)
     const river = (h) => (RIVER[h.id] || []).map(([lo, la]) => [W.X(lo), W.Y(la)]);
     const far = (h, p) => { let dx = Math.abs(h.x - W.wrapX(p[0])); if (dx > WD.W / 2) dx = WD.W - dx; return Math.hypot(dx, h.y - p[1]) > 6; };
-    let pts = path.pts.slice();
+    let pts = path.pts.slice(); const orig = path.pts, diff = () => pts.length !== orig.length || pts.some((q, i) => q !== orig[i]);   // 바뀌었는지는 점 수가 아니라 점 자체로 봄(1222: 새 길이 우연히 점 수가 같으면 안 바뀐 줄 알고 버려, 몸바사–토아마시나 배가 바다 한가운데서만 오갔음)
     const join = (link, p, head) => { const off = Math.round((p[0] - (head ? link[link.length - 1][0] : link[0][0])) / WD.W) * WD.W; let px = null; return link.map(([x, y]) => { let xx = x + off; if (px != null) { while (xx - px > WD.W / 2) xx -= WD.W; while (px - xx > WD.W / 2) xx += WD.W; } px = xx; return [xx, y]; }); };
     if (far(ha, pts[0])) { const rv = river(ha), s0 = rv.length ? rv[rv.length - 1] : [ha.x, ha.y]; const l = rv.slice(0, -1).concat(seaLink(s0[0], s0[1], pts[0][0], pts[0][1])); let j = join(l.slice().reverse(), pts[0], false).reverse(); pts = j.slice(0, -1).concat(pts); }
     if (far(hb, pts[pts.length - 1])) { const e = pts[pts.length - 1], rv = river(hb), s0 = rv.length ? rv[rv.length - 1] : [hb.x, hb.y]; const l = seaLink(e[0], e[1], s0[0], s0[1]).concat(rv.slice(0, -1).reverse()); pts = pts.concat(join(l, e, false).slice(1)); }
     // 가까운 두 항구가 먼 뱃길 마디를 거쳐 돌아가면 바다로 바로 잇는 길이 더 짧음: 그 길로
-    if (pts.length !== path.pts.length && !RIVER[a] && !RIVER[b] && W.gcKm([ha.lon, ha.lat], [hb.lon, hb.lat]) < 6000) {
+    if (diff() && !RIVER[a] && !RIVER[b] && W.gcKm([ha.lon, ha.lat], [hb.lon, hb.lat]) < 6000) {
       const len = (q) => { let t = 0; for (let i = 1; i < q.length; i++) t += Math.hypot(q[i][0] - q[i - 1][0], q[i][1] - q[i - 1][1]); return t; };
       const dl = join(seaLink(ha.x, ha.y, hb.x, hb.y), [ha.x, ha.y], false);
       if (dl.length > 2 && len(dl) < len(pts) * 0.8) pts = dl;
     }
-    if (pts.length !== path.pts.length) {
+    if (diff()) {
       const L = [0]; for (let i = 1; i < pts.length; i++) L.push(L[i - 1] + Math.hypot(pts[i][0] - pts[i - 1][0], pts[i][1] - pts[i - 1][1]));
       path.nm = L[L.length - 1] * 9; path.pts = pts; path.L = L;   // 지도 한 칸 ≈ 9해리
     }
@@ -2176,7 +2181,7 @@ window.SEALINKS = {"sig":"2400x1434:293184:164","d":{"960,967>951,979":"960,967 
     slumpAll: [["경기 침체", 0.55, 0.08, 0.15, 150], ["금융 위기", 0.3, 0.2, 0.35, 200], ["감염병 대유행", 0.15, 0.5, 0.7, 120]],
     infl: 0.03,                 // 물가 상승: 해마다 수입·유지비·매입가·인수가·증설비·복구비가 모두 그만큼 오름
     strike: 1 / 3000, wage: 0.25,   // 파업: 가진 곳마다 하루 그 확률로 남. 임금을 올려 줘야 풀리고(그때까지 수입이 끊김), 올릴 때마다 그 곳 유지비가 wage만큼 더 듦
-    fix: 0.3, fixDays: 5,       // 복구비 = 입항 × buy × fix × 증설 배수 + 그 회사 하루 수입 × fixDays(회사가 클수록 비쌈. 태풍이 지나간 뒤에 내야 수입이 돌아옴)
+    fix: 0.3, fixDays: 5, fixCap: 60,       // 복구비 = 입항 × buy × fix × 증설 배수 + 그 회사 하루 수입 × fixDays(회사가 클수록 비쌈. 태풍이 지나간 뒤에 내야 수입이 돌아옴). 회사 몫은 그 곳이 fixCap일 동안 버는 돈까지만(1222: 큰 회사는 한 곳 복구가 그 곳 250일 치 수입이라 안 고치고 버려 둠)
     cut: 0.5,                   // 본거지와 끊긴 남의 곳 인수가 배수
     ai: 0.3,                    // 상대 회사가 하루에 움직일 확률
   };
@@ -2412,7 +2417,7 @@ window.SEALINKS = {"sig":"2400x1434:293184:164","d":{"960,967>951,979":"960,967 
     for (const h of HUBS) if (st.own[h.id] === tg) st.own[h.id] = who;
     st.busy[who] = st.t + P.wholeDays; st.busy0[who] = st.t; st.log.push({ t: st.t, ev: "whole", who, tg }); return true;
   };
-  R.fixPrice = (st, h) => st.dmg[h.id] === 2 ? 0 : Math.round((h.tr * BUY(st) * P.fix * P.lvl[st.lvl[h.id] - 1] + (st.own[h.id] >= 0 ? R.incomeOf(st, st.own[h.id]) * P.fixDays : 0)) / 10) * 10;
+  R.fixPrice = (st, h) => st.dmg[h.id] === 2 ? 0 : Math.round((h.tr * BUY(st) * P.fix * P.lvl[st.lvl[h.id] - 1] + (st.own[h.id] >= 0 ? Math.min(R.incomeOf(st, st.own[h.id]) * P.fixDays, h.tr * UNIT(st) * P.lvl[st.lvl[h.id] - 1] * P.fixCap) : 0)) / 10) * 10;
   R.canFix = (st, h) => st.dmg[h.id] === 2 || (!!st.dmg[h.id] && !facts(st).storm[h.id]);
   R.repair = function (st, who, h) { const c = R.fixPrice(st, h); if (st.own[h.id] !== who || !R.canFix(st, h) || st.cash[who] < c) return false; st.cash[who] -= c; if (st.dmg[h.id] === 2) { st.wage = st.wage || {}; st.wage[h.id] = (st.wage[h.id] || 0) + 1; } delete st.dmg[h.id]; return true; };
   function repairAll(st, who) { for (const h of HUBS) if (st.own[h.id] === who && st.dmg[h.id]) R.repair(st, who, h); }
@@ -2733,7 +2738,7 @@ window.SEALINKS = {"sig":"2400x1434:293184:164","d":{"960,967>951,979":"960,967 
     $("#veil").style.display = "flex";
   }
   const ranks = (act) => [0, 1, 2, 3].map((i) => [i, R.count(S.st, i)]).sort((a, b) => b[1] - a[1]).map(([i, c]) => { const wc = act && i ? R.wholePrice(S.st, 0, i) : null;
-    return `<div><i class="chip c${i}"></i>${OWNER[i]}<b class="num">${c}${L("곳", " hubs")} · ${won(R.incomeOf(S.st, i))}${L("/일", "/day")}</b>${wc != null ? `<button class="b9 wh" data-act="whole" data-tg="${i}" ${wc <= S.st.cash[0] && !R.wait(S.st, 0) ? "" : "disabled"}>${L("회사 인수", "Buy company")} <span class="num">${won(wc)}</span></button>` : ""}</div>`; }).join("");
+    return `<div><i class="chip c${i}"></i>${OWNER[i]}<b class="num">${c}${L("곳", " hubs")} · ${won(R.incomeOf(S.st, i))}${L("/일", "/day")}</b>${wc != null ? `<button class="b9 wh" data-act="whole" data-tg="${i}" ${wc <= S.st.cash[0] && !R.wait(S.st, 0) ? "" : "disabled"}>${L("회사 인수", "Buy company")} <span class="num">${won(wc)}</span></button>` : act && i && c && !R.safeLeft(S.st) ? `<small class="whn num">${L(`회사 인수 조건: 내 곳 ${R.count(S.st, 0)}/${Math.ceil(c * P.whole)}`, `To buy this company: your hubs ${R.count(S.st, 0)}/${Math.ceil(c * P.whole)}`)}</small>` : ""}</div>`; }).join("");   // 조건이 안 될 땐 몇 곳이 필요한지(1222 사용자: 오래 끌 때 어떻게 끝내는지 안 보였음)
   function menuCard() {
     S.run = false;
     $("#card").innerHTML = `<h2>${L(`${S.st.t}일째`, `Day ${S.st.t}`)}</h2><div class="rows">${ranks(true)}</div><div class="rows sum"><div>${L("수입", "Income")}<b class="num">+${won(R.incomeOf(S.st, 0))}${L("/일", "/day")}</b></div><div>${L("유지비", "Upkeep")}<b class="num">-${won(R.upkeepOf(S.st, 0))}${L("/일", "/day")}</b></div></div><button id="big" data-act="resume">${L("계속", "Continue")}</button><button class="b9" data-act="quit">${L("끝내기", "Quit")}</button>`;
