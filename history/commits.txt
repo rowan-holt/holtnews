@@ -2513,3 +2513,4 @@
 2026-12-23  feat(holt): HOLT NEWS 영어판 표현 → HOLT ENGLISH — korea_busan_incheon_hub
 2026-12-23  content(holt): HOLT ENGLISH 쪽별 표현·퀴즈 3쪽 + 점검
 2026-12-23  chore(holt): 만들어진 기록 연표 자동 갱신 — 5개 추가
+2026-12-23  content(holt): 07:30 회차, 미 반도체 수출통제법 331대 0 (유형 L)
