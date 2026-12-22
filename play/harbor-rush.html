@@ -2804,10 +2804,11 @@ window.SEALINKS = {"sig":"2400x1434:293184:164","d":{"960,967>951,979":"960,967 
     const d = !st || st.over || st.duo == null ? null : Math.max(0, st.duo + P.duoWait + P.duoCount - st.t);
     let el = $("#dday");
     if (d == null) { if (el) el.remove(); S.cdToast = 0; return; }
+    if (!S.cdToast) { S.cdToast = performance.now(); toast(L(`${d}일 뒤 거점이 많은 회사가 승리`, `In ${d} days the company with the most hubs wins`), "neg"); }
+    if (performance.now() - S.cdToast < 3200) return;   // 알림이 사라진 뒤에 딱지가 나옴(두 줄로 겹치지 않게, 1223 사용자)
     const s = L(`게임 종료 D-${d}`, `Game ends D-${d}`);
     if (!el) { el = document.createElement("div"); el.id = "dday"; el.className = "toast lost"; tbox().prepend(el); }
     if (el.textContent !== s) { el.textContent = s; tbox(); }
-    if (!S.cdToast) { S.cdToast = 1; toast(L(`${d}일 뒤 거점이 많은 회사가 승리`, `In ${d} days the company with the most hubs wins`), "neg"); }
   }
   let logSeen = 0, seenMono = {}, seenStorm = {}, seenWhole = {}, seenRisk = {};
   function watch() {

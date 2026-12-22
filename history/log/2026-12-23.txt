@@ -112,3 +112,22 @@ AI: 실제 사진 수집과 병행해서 기다리는 중입니다. 지금 상�
 - **12시 31분 이후**: 한국어 편에서 그림이 빈약한 장(기아·바트, 홍콩, 환율, 뉴욕 협상, 2001년) 위주로 그림을 더 만들고, 두 편을 최종 렌더해 올립니다.
 
 사진 수집이 끝나면 영어 편부터 다시 렌더해 화면을 확인하겠습니다.
+
+=== 대화 Claude Code 세션 5549055a ===
+예약 작업: [예약 작업 holt-thread-replies 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 새 스레드 댓글은 없어요.
+
+=== 대화 Claude Code 세션 ef3797ed ===
+AI: APK v0.17 is out and the code is pushed; the site push from the earlier build is still in its last step, so I'm waiting on that.
+AI: 승리 조건 알림이 먼저 혼자 나왔다가 사라진 뒤에 `게임 종료 D-365` 딱지가 나오도록 바꿨고, 시험판 APK v0.17로 보냈습니다. 게임을 멈춘 상태에서 알림만 → 딱지만 순서로 바뀌는 것을 확인했습니다.
+
+- **중간에 보낸 v0.16**: "알림 삭제"로 이해하고 알림을 아예 뺀 판이라 지웠습니다. v0.17만 쓰시면 됩니다.
+- **사이트판**: 한 단계 전 판(v0.15)까지만 올라가 있습니다. 디데이 딱지, 지도 고정, 날짜 창 단추 정리는 들어갔지만 알림과 딱지가 두 줄로 같이 뜹니다.
+
+코드와 사이트 고정본은 v0.17 기준으로 저장소에 커밋·푸시했습니다.
+
+What's left is to rebuild the site, register the changed game script with the site safety check, and push once more, so that the web version also shows the notice first and the D-day badge after it.
+
+=== 대화 Claude Code 세션 a54f8d4c ===
+예약 작업: [예약 작업 holt-site-publish 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Direct call instead.
