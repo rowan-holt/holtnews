@@ -1678,10 +1678,10 @@ window.SEALINKS = {"sig":"2400x1434:293184:164","d":{"960,967>951,979":"960,967 
   const szOf = (h) => [0.8, 1, 1.25][(view.tier ? view.tier[h.id] || 1 : 1) - 1];   // 값 등급이 높을수록 표지가 큼
   let spreadKey = "", spreadPos = null;
   function spreadHubs(d) {
-    const s = S(), lvOf = (h) => (view.own && view.own[h.id] ? (view.lvl && view.lvl[h.id]) || 1 : 0);
-    const sig = cam.li + "|" + d + "|" + s + "|" + W.hubs.map(lvOf).join("");
+    // 자리는 확대 단으로만 정해짐: 주인 테 자리(3점)를 늘 비워 둠(1222 사용자: 누가 곳을 살 때마다 표지 자리를 다시 펴서, 표지로 휘어 드나드는 배가 툭툭 순간이동했음)
+    const s = S(), sig = cam.li + "|" + d + "|" + s + "|" + W.hubs.map(szOf).join("");
     if (sig === spreadKey) return spreadPos;
-    const P = W.hubs.map((h) => ({ h, x: h.x, y: h.y, r: ((7.5 * szOf(h) + 1 + (lvOf(h) ? 3 : 0) + (szOf(h) > 1 ? 3 : 0)) * d) / s }));
+    const P = W.hubs.map((h) => ({ h, x: h.x, y: h.y, r: ((7.5 * szOf(h) + 1 + 3 + (szOf(h) > 1 ? 3 : 0)) * d) / s }));
     // 서로 닿을 만한 짝만 견줌(1222: 곳을 살 때마다 모든 짝을 400번씩 견줘 화면이 멈칫했음). 짝 목록은 네 바퀴마다 넉넉한 폭으로 다시 뽑고, 견주는 차례는 전과 같음
     const rmax = P.reduce((m, p) => Math.max(m, p.r), 0); let pairs = [];
     for (let it = 0; it < 400; it++) {
@@ -2133,6 +2133,7 @@ window.SEALINKS = {"sig":"2400x1434:293184:164","d":{"960,967>951,979":"960,967 
   M.dbgZone = () => { const o = { ship: [], train: [], planeHid: planes.filter((p) => p.hid).length, zones: zones.length };   // 점검용: 구역 안에 있는 것과 그 위치
     ships.forEach((s, i) => { const p = shipPos(s); if (inZone(p.x, p.y)) o.ship.push([i, Math.round(p.x * 10), Math.round(p.y * 10)]); });
     trains.forEach((t, i) => { const p = trainPos(t); if (p && inZone(p.x, p.y)) o.train.push([i, Math.round(p.x * 10), Math.round(p.y * 10)]); }); return o; };
+  M.dbgShips = () => ships.map((s, i) => { if (!lanes[s.lane].path) return null; const p = shipPos(s), l = lanes[s.lane]; return [Math.round(p.x * 10) / 10, Math.round(p.y * 10) / 10, p.dock ? 1 : 0, l.a, l.b, Math.round(p.f * 1000) / 1000]; });   // 점검용: 배마다 자리
   M.trafficList = () => ships.map((s) => [s.kind, lanes[s.lane].a, lanes[s.lane].b]);   // 점검용
   M.traffic = () => ({ ships: ships.length, planes: planes.length, lanes: lanes.length, airLanes: airs.length });
   M.isLandLL = (lon, lat) => isLand(W.X(lon), W.Y(lat));
