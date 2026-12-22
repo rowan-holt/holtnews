@@ -303,3 +303,32 @@ AI: 가로 모드에서 정보창을 접으면 +/−가 가운데에 떠 있던 
 위 띠를 얇게 하던 건 취소하셔서 되돌렸어요. 위 띠는 지금 사이트에 올라가 있는 그대로예요.
 
 사이트에 올리는 빌드가 지금 돌고 있고, 끝나면 알려 드릴게요.
+사람: 그리고 북극항로 지금 얼음 위로 배가 지나잖아 저거 앞에 쇄빙선이 얼음 깨주면서 길터주게 가능해? 그리고 여름겨울 지금 밤낮 크기 달라지지? 빙하영역도 계절 반영해줘
+AI: 쇄빙선은 만들 수 있어요. 나머지 두 가지(밤낮 길이, 얼음 범위)는 이미 계절대로 바뀌고 있어서 손댈 게 없어요. 직접 계산해서 확인했어요.
+
+**밤낮 길이**
+해 위치를 실제 날짜로 계산하고 있어요. 해가 머리 위에 오는 위도가 1월엔 남위 21도, 6월엔 북위 23도까지 오르내려요. 그래서 여름엔 북쪽 낮이 길고(북극권은 하루 종일 낮), 겨울엔 반대예요.
+
+**얼음 범위**
+이것도 달마다 바뀌어요.
+- 북극항로 동쪽(동경 140도, 북위 75도)의 얼음 두께는 2~3월이 가장 두껍고(0.85), 8월이 가장 얇아요(0.16).
+- 오호츠크해·베링해·발트해·보하이만·허드슨만은 겨울에만 얼고 여름엔 다 녹아요.
+- 지도의 얼음 그림은 게임 날짜 3일마다 새로 그려요.
+
+지금 늘 얼음 위로 배가 다니는 것처럼 보이는 이유는 게임이 1월 1일에 시작하기 때문이에요. 가장 느린 배속에서 하루가 2.5초라 1년이 약 15분이에요. 그래서 처음 몇 분은 한겨울이고, 7~8분쯤 지나야 여름이 와서 얼음이 거의 걷혀요.
+
+**쇄빙선**
+겨울 북극항로는 실제로도 쇄빙선이 앞에서 얼음을 깨 줘야 다닐 수 있어서, 넣으면 현실에도 맞아요. 이렇게 하면 돼요.
+- 배가 얼음 두께 0.55가 넘는 바다로 들어갈 때만 바로 앞에 쇄빙선이 붙어 같이 가요. 이 두께는 지금 게임에서 배가 느려지는 기준과 같아요.
+- 지나간 자리엔 깨진 물길이 짙은 물색 띠로 잠깐 남았다가 다시 얼어 사라져요.
+- 여름에 얼음이 녹으면 쇄빙선 없이 배만 다녀요.
+- 그림만 바꾸는 거라 게임 규칙과 수입은 그대로예요.
+
+쇄빙선을 만들까요?
+사람: 응응
+AI: I'm adding the icebreaker to the ship drawing. On a frozen stretch, a red icebreaker will lead the ship, and the channel it opens will trail behind.
+AI: The icebreaker code runs without errors. No ship happened to be on the frozen sea in those shots, so I'll go looking for one along the Arctic route and check the drawing.
+AI: The icebreaker draws, but at Magadan it appears where the map shows dark water with no ice. I'll make it appear only where ice is actually drawn.
+AI: The straight lines are gone, and the Arctic coast now freezes solid in winter. Next I'll check that the icebreaker appears on frozen sea.
+AI: The icebreaker drawing works: a red icebreaker sails in front of the ship. On ice, the dark channel behind it will show against the white. Now I'll check how to build the APK.
+AI: Icebreaker and ice-edge changes are committed. I'm starting the site build in the background and building the APK at the same time.
