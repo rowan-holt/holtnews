@@ -2514,3 +2514,10 @@
 2026-12-23  content(holt): HOLT ENGLISH 쪽별 표현·퀴즈 3쪽 + 점검
 2026-12-23  chore(holt): 만들어진 기록 연표 자동 갱신 — 5개 추가
 2026-12-23  content(holt): 07:30 회차, 미 반도체 수출통제법 331대 0 (유형 L)
+2026-12-23  feat(holt): 사이트 뉴스 — 원화 강세 속 11월 수출 단가, 라면 달러 +6.8%·원화 -1.8%
+2026-12-23  feat(holt): HOLT ISSUE 시사상식 문제 — korea_exports_won_unit_price, Korea Trade 라면 메모
+2026-12-23  chore(holt): 메일함 정리 기록·뉴스레터 단서(12-23)
+2026-12-23  chore(gsc): 색인 요청 기록
+2026-12-23  feat(holt): 수면용 롱폼 도구(sleep_long·sleep_charts·sleep_thumb·sleep_desc)와 원고 두 편, 영어 편 업로드. 릴스에 움직이는 도표·지도 장면(reel_motion)
+2026-12-23  feat(holt): HOLT ISSUE 시사상식 문제 — us_good_faith_estimate_dispute, korea_explained_kospi
+2026-12-23  chore(holt): 인사이트 기록 12-23

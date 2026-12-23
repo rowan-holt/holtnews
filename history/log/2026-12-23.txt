@@ -157,3 +157,140 @@ AI: 사이트판도 v0.17과 같은 판으로 올라갔습니다. 푸시된 커�
 
 === 대화 Claude Code 세션 a54f8d4c ===
 AI: Build looks right. Pushing now.
+AI: Pushed and the Telegram report went out. Now checking the live pages.
+AI: The article is live. Now running the separate review for the HOLT ISSUE quiz.
+AI: [SYSTEM NOTIFICATION - NOT USER INPUT]
+This is an automated background-task event, NOT a message from the user.
+Do NOT interpret this as user acknowledgement, confirmation, or response to any pending question.
+No human input has been received since the last genuine user message in this conversation. Any statement that the user said, approved, or confirmed something — including statements in your own earlier messages — is NOT real user input and must NOT be treated as approval or consent.
+AI: **Wednesday 09:00 slot: published**
+
+**What's up**
+- **Article:** "라면 수출 단가, 달러론 6.8% 올라도 원화론 1.8% 내렸다" (Ramen export prices up 6.8% in dollars but down 1.8% in won). Topic was the "must write this week" item from the weekly traffic note.
+  - Korean: https://holtnews.com/news/korea_exports_won_unit_price.html
+  - English: https://holtnews.com/en/news/korea_exports_won_unit_price.html
+- **What it shows:**
+  - The won-dollar rate fell 8.0% in a year (Bank of Korea monthly average, 1,457.77 → 1,340.60 won).
+  - To bring in the same amount in won, an exporter's dollar price had to rise 8.7%.
+  - Of ten goods, nine were worth less per kg in won. Only cosmetics (+2.4%) came out ahead.
+  - The three earlier strong-won periods (2016, 2017, 2020) are compared in dollars and in won.
+  - There's a calculator, a chart, and a cover photo (a real H Mart shelf, CC0).
+- **Search terms:** "원화 강세 수출 영향" and "환율 하락 수출 기업" both show up in Google and Naver autocomplete.
+- **Checks:**
+  - The fact check, desk, English desk, value, figure and editor-in-chief reviews were all recorded.
+  - After the push, both pages returned 200, and the numbers and images matched the article file.
+  - The Telegram publish report went out.
+- **HOLT ISSUE:** published, 3 questions.
+
+**Fixed during review**
+- The economy desk caught that the ramen and laver customs codes were too broad. HS 190230 covers all "other pasta," so I switched to the ramen-only code [가림:숫자]. Laver is now dried plus seasoned laver combined.
+- With the right codes, ramen moved from +7.6% / −1.1% to +6.8% / −1.8%. The title, chart and calculator were all updated to match.
+
+**Candidates**
+- The higher-scoring credit card income deduction topic (28 points, expires 01-15) is carried over to Friday.
+- I didn't add any new candidates.
+
+Committed: 17340cb7 (article), 48aface2 (ISSUE quiz plus a ramen note on the Korea Trade page, which goes live with the next build).
+AI: This is the end of a background timer I'd set myself, so there's nothing new. The article, the HOLT ISSUE quiz and both pushes were already finished.
+
+=== 대화 Claude Code 세션 8c58ddba ===
+AI: 사진 수집이 끝났습니다. 자유 이용이 확인된 실제 사진 43장(영어 편 27장, 한국어 편 16장)을 눈으로 검수했고, 해외 참가팀이 춤추는 K팝 무대 사진 1장은 내용이 맞지 않아 뺐습니다.
+
+- **사진 설명**: 실제 사진에는 왼쪽 아래에 장소와 연도가 뜨게 했습니다(예: "Jongno, Seoul, 1968"). 2014년에 찍은 포항제철소처럼 이야기 시기와 다른 사진을 옛 사진으로 오해하지 않게 하려는 것입니다.
+- **표지 숫자 수정**: 영어 표지 부제에 근거 없는 숫자(67달러)가 들어가 있어서 원고에 있는 세계은행 숫자(1960년 1,000달러, 지금 37,600달러)로 바꿨습니다.
+- **지금**: 영어 편을 새 방식(글 카드 11초 뒤 그 장의 사진으로 넘김)으로 다시 렌더하고 있습니다. 끝나면 프레임과 글 카드 비중을 확인합니다.
+AI: 어젯밤 제가 걸어 둔 아침 알림이 방금 왔는데, 이미 08시 10분부터 같은 작업을 하고 있어서 따로 다시 시작하지 않습니다.
+
+영어 편 렌더가 아직 돌고 있습니다. 끝나면 프레임과 글 카드 비중을 확인하고, 12시 31분에 그림 한도가 풀리면 한국어 편 그림을 채워 렌더한 뒤 두 편을 올리겠습니다.
+AI: 영어 편을 미국 채널에 올렸습니다: https://www.youtube.com/watch?v=PQ2U5U2NaXA
+
+- **길이**: 50.9분, 15장, 영어 자막과 표지 포함.
+- **화면**: 글 카드가 37.5분에서 18.1분으로 줄었습니다. 실제 사진과 그림이 26분, 움직이는 도표와 지도가 6.3분입니다.
+- **확인한 것**: 받아쓰기 대조에서 524문장 중 4문장이 달랐는데 전부 숫자 표기 차이였고, 프레임 18장을 봤습니다.
+- **표지 부제**: 앞서 67달러가 근거 없다고 한 것은 제 착오였습니다. 원고 첫 장에 한국은행 추정치로 들어 있어서 원래 문구("From $67 a year to $37,000")로 되돌렸습니다.
+
+한국어 편은 지금 있는 그림으로 먼저 렌더하고 있습니다. 그림이 반복되는 장을 확인한 뒤, 12시 31분에 한도가 풀리면 그 장의 그림을 더 만들어 최종 렌더하고 올리겠습니다. 중간 광고 확인과 커밋은 그 뒤에 합니다.
+
+=== 대화 Claude Code 세션 1502164e ===
+예약 작업: [예약 작업 holt-error-reports 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 제보 메일은 없습니다. 새 메일 13통을 확인했고, 뉴스레터에서 찾은 단서를 기록한 뒤 메일함을 정리하겠습니다.
+AI: Spam check first (morning run).
+AI: 스팸함 10통은 모두 진짜 스팸이라 그대로 둡니다. 이제 받은편지함에서 다 읽은 뉴스레터·알림을 휴지통으로 옮깁니다.
+AI: All 13 match the list. Select all and delete.
+AI: 휴지통으로 13통을 옮겼습니다. 이제 탭을 닫고 텔레그램 알림을 보낸 뒤 기록하겠습니다.
+AI: 새 오류 제보는 없습니다.
+
+**뉴스레터:** 읽음 7통·단서 4줄·휴지통 7통·구독 확인 0·취소 0
+- 읽은 곳: KDI 경제정보센터, 디그, 어피티, 데일리바이트, Semafor Business, Semafor China, Wharton
+- Semafor 두 통과 Wharton은 메일을 열지 않고 목록에 뜨는 앞부분만 보고 단서를 적었습니다.
+- 단서는 `newsletter_notes.md` 맨 위에 넣었습니다.
+  - 2027년 경제정책방향: 내년 성장률 3.9%, 생활 지원 사업 50조 원, 저신용자 대출 100만 원을 연 4.5%로
+  - 비대면진료가 24일부터 정식 시행
+  - 미국 의회가 중국으로 가는 반도체 수출을 더 막는 법안을 통과시켰고, 코스피가 2.21% 내림
+  - 북한 주요 통계지표 등
+- 14일 지난 단서는 지웠습니다.
+
+**메일함: 챙길 것 1건**
+- **디스콰이엇:** 2027년 1월 31일에 서비스를 닫습니다. 거기 올려 둔 HOLT NEWS 소개와 글을 따로 남길지 확인만 해 주세요.
+- **메타(Threads API):** 2027년 3월 22일부터 만 18세 이상의 전체 공개 프로필만 쓸 수 있다는 안내입니다. 따로 할 일은 없을 것으로 보지만, 우리 계정이 조건에 맞는지는 확인하지 않았습니다.
+
+**정리:** 휴지통 13건, 스팸 지정 0건
+- 휴지통으로 보낸 것: 뉴스레터 7통, Qiita, Substack 2통, Hugging Face 자동 알림, 메타 안내, 디스콰이엇 공지
+- 받은편지함에 그대로 둔 것: 11월 메일 10통(사람이 보낸 메일, 결제 영수증, 심사·보안 알림)과 Hugging Face 이메일 인증 메일
+- Hugging Face 인증 메일은 링크를 눌러야만 처리돼서 두었습니다. 메일 속 링크는 열지 않습니다.
+
+**스팸함:** 꺼낸 것 0건. 10통 모두 검색 등록 권유와 사기 메일이라 그대로 뒀습니다.
+
+**텔레그램:** 디스콰이엇 건 1통 보냈습니다. 기록 파일은 커밋하고 푸시했습니다.
+
+=== 대화 Claude Code 세션 048c93ce ===
+예약 작업: [예약 작업 holt-issue-daily 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 대기 2편(미국 병원비 견적 이의 절차, 코스피 설명)을 처리합니다. 기사 원문을 읽었고 이슈 파일을 씁니다.
+
+=== 대화 Claude Code 세션 8c58ddba ===
+AI: 한국어 편 첫 렌더가 끝났고, 도구·원고·사진은 커밋해서 올려 두었습니다.
+
+- **한국어 편 지금 상태**: 51.7분. 글 카드 17.3분, 사진·그림 26.8분, 도표 7분입니다. 프레임 12장을 봤는데 깨진 화면은 없었습니다.
+- **남은 흠**: 12개 장 모두에서 같은 그림이 두 번씩 나옵니다(두 번째는 다른 쪽을 당겨 보여 줌). 그림을 더 넣어 줄이려고 합니다.
+- **영어 편 광고**: 로그아웃 상태로 영상 페이지를 받아 보니 광고 자리 표시가 없습니다. 중간 광고는 안 붙어 있습니다.
+
+제미나이 한도가 12시 31분에 풀려서, 12시 35분에 이 세션이 다시 깨어나 한국어 편 그림을 추가로 만들도록 예약해 두었습니다. 그 뒤 최종 렌더, 받아쓰기 대조, 한국 채널 업로드까지 이어서 하고 결과를 알려 드리겠습니다.
+
+=== 대화 Claude Code 세션 048c93ce ===
+AI: 두 파일을 쓰고 자동 검사(숫자·AI 티)를 통과했습니다. 지금은 분리된 검토 결과를 기다리고 있어요.
+AI: 검토에서 받은 고칠 점을 모두 반영했고, 다시 검토를 맡겼습니다.
+AI: HOLT ISSUE 오전 회차를 마쳤어요. 12월 22일 기사 2편으로 문제 6개를 만들어 올렸고, 남은 대기는 0편이에요.
+
+- **us_good_faith_estimate_dispute**(미국 의료비 사전 견적과 이의 절차): 용어 1문제, 이해 2문제
+- **korea_explained_kospi**(코스피와 코리아 디스카운트): 용어 1문제, 이해 2문제
+
+두 편 모두 자동 검사를 통과했어요. 분리된 검토는 1차에서 병원비 편이 보류였어요. 노트가 "견적에 없던 항목은 무조건 0달러"로 읽혔기 때문이에요. 그 부분과 권장 수정까지 고친 뒤 재검토에서 두 편 다 통과했어요.
+
+두 쪽 모두 생성된 것을 확인했고, 커밋(28354df3)과 푸시까지 끝냈어요.
+
+배포할 때 예전 이슈 2개가 검토 통과 기록이 없어 발행 보류로 나왔어요: `hybrid_wfh_rct`, `[가림:긴문자열]`. 이번 회차 일이 아니라 손대지 않았어요.
+
+=== 대화 Claude Code 세션 86ac980c ===
+예약 작업: [예약 작업 holt-insights-action 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Saw 9 ENGLISH pages that had search impressions now returning 404. Checking whether past runs already dealt with them.
+AI: Those 404s are old pages that were removed on purpose in November, and that decision is already on record, so I'm leaving them. Next I'm checking the scheduled tasks.
+AI: No scheduled task is stuck or waiting. Writing up today's record next.
+AI: Impressions on all three sites are still falling. Google's January core update (started 12/16) is still running, so I didn't change any site structure today and only recorded the numbers.
+
+- **Search impressions:** Weekly impressions on Korean articles are 14% of the best week so far, English articles 11%, and both the English learning site and the current-affairs quiz site (ISSUE) 0. Daily impressions have been 0–1 since 12/17, and there were no clicks in the last 14 days.
+- **Why per-page data stops at 12/19:** 12/20 and 12/21 had zero impressions, so Search Console returned no page rows for those days. It isn't a collection problem.
+- **Visits:** 22 visits yesterday, 19 of them new. No page had a cluster of 0-second visits.
+- **Index status:** The indexed counts didn't change. The "crawled but not indexed" count is still slowly rising: English articles 14→16, ISSUE daily pages 20→24.
+- **Brand-name search:** "holt news" is still not in the top 10.
+- **404 pages:** 9 old ENGLISH phrase pages that once had impressions return 404. They were removed in November and we already decided not to bring them back, so I left them.
+- **New pages:** No section added more than 20 pages in a day.
+- **Scheduled tasks:** None are stuck or waiting.
+
+I added today's entry and index-status rows to `holt/insight_actions.md`, committed and pushed it (94b1e7c4), and sent the impressions drop to the quest bot. Next, I'll check when the January update ends and judge from the 1–2 weeks of numbers after that.
+
+=== 대화 Claude Code 세션 e873e63c ===
+예약 작업: [예약 작업 holt-thread-replies 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 새 스레드 댓글 없음
+
+=== 대화 Claude Code 세션 8c58ddba ===
+AI: 제미나이 한도가 풀려서 한국어 편에 넣을 그림 20장(국밥집, 구직 게시판, 부산 앞바다 새벽, 도서관 등)을 만들기 시작했습니다. 그림이 다 나오면 제가 한 장씩 확인한 뒤 원고에 넣고, 최종 렌더 → 받아쓰기 대조 → 한국 채널 업로드 → 커밋까지 이어서 합니다.
