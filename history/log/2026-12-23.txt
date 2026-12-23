@@ -533,3 +533,19 @@ AI: No planned item for tonight. Read the loop prompt.
 AI: Content ready. Waiting until 22:00 due.
 AI: Now retrying the Instagram reel once more.
 AI: The report went to Telegram. Instagram didn't go up: the temporary Cloudflare link used to upload the video wouldn't resolve, so the reel, story and carousel all failed. Facebook, YouTube and Threads posted.
+
+=== 대화 Claude Code 세션 10ae2ff8 ===
+예약 작업: [예약 작업 holt-post-2240 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Sent. Record log and update queue, then reply.
+AI: Reply posted (post shows "1 reply"). Close tab, write log, send report.
+AI: The 22:40 round is done, and the result went to you on Telegram.
+
+- **X:** I posted one item, the bronze Marketplace plan / HSA story, with the article's cover image. Then I replied to it with the "Full story" link. I logged it to `x_log.json`, and the X queue is now empty.
+- **Leftover item removed:** `korea_explained_kospi` was left over from yesterday's 22:30 round. The rule says not to post leftovers, so I took it off the queue without posting. It never went out on X.
+- **Bluesky:** the 22:30 post went up as planned, so I didn't need to run anything.
+- **YouTube:** nothing was waiting in the queue.
+- **TikTok:** today's and yesterday's Shorts are all already recorded as scheduled, so nothing needed a manual upload.
+
+=== 대화 Claude Code 세션 e40920c4 ===
+예약 작업: [예약 작업 holt-post-2240 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 23:30 회차에는 블루스카이 대기열이 비어 있어 아무것도 올라가지 않았고, 그래서 X에도 올리지 않았습니다. 유튜브와 틱톡은 22:40 회차에만 하는 일이라 이번에는 건너뛰었습니다. 할 일이 없었으니 텔레그램 보고는 보내지 않았고, `x_send.log`에 한 줄만 적어 두었습니다.
