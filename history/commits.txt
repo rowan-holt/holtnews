@@ -2521,3 +2521,6 @@
 2026-12-23  feat(holt): 수면용 롱폼 도구(sleep_long·sleep_charts·sleep_thumb·sleep_desc)와 원고 두 편, 영어 편 업로드. 릴스에 움직이는 도표·지도 장면(reel_motion)
 2026-12-23  feat(holt): HOLT ISSUE 시사상식 문제 — us_good_faith_estimate_dispute, korea_explained_kospi
 2026-12-23  chore(holt): 인사이트 기록 12-23
+2026-12-23  feat(holt): 수면용 롱폼 한국어 편(1997 IMF 외환위기) 그림 16장 추가·업로드
+2026-12-23  feat(holt): 미국 쇼츠 한국 라면 수출 단가 달러 +6.8%·원화 -1.8% 예약(유튜브·틱톡 12-24 09:00 KST)
+2026-12-23  content(holt): 세계 지도 나라 상세 해설 — 부르키나파소
