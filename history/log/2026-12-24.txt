@@ -327,3 +327,17 @@ AI: I checked all the community posts and none of them has a new comment, so I p
 
 === 대화 Claude Code 세션 159404ff ===
 예약 작업: [예약 작업 holt-thread-replies 실행 — 정해 둔 지시문으로 자동 시작]
+
+=== 대화 Claude Code 세션 3d3e6bc8 ===
+예약 작업: [예약 작업 holt-us-shorts 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Open the date picker.
+AI: Pick the 26th, then open the time picker.
+AI: Date is truncated; verify it is the 26th.
+AI: 26th selected, 02:00, 모두. Close picker and press 예약.
+
+=== 대화 Claude Code 세션 b650abf3 ===
+예약 작업: [예약 작업 holt-site-us 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Let me start Gemini generation now, then write the article while it renders.
+AI: Now the article file while the image generates.
+AI: Now the figure tool.
+AI: Now preparing Bluesky texts while waiting.
