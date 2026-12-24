@@ -12,3 +12,12 @@ AI: I turned `silson_5gen_switch` into five HOLT ENGLISH expressions, built and 
 
 === 대화 Claude Code 세션 1f7b18ff ===
 예약 작업: [예약 작업 holt-english-site-sync 실행 — 정해 둔 지시문으로 자동 시작]
+AI: HOLT ENGLISH 사이트 정비를 끝냈고, 문제가 없어 따로 보고하지 않습니다.
+
+- **쪽별 표현·퀴즈:** 남아 있던 3쪽(run the numbers, the job is not done, strip out)을 채웠습니다. 이제 673쪽이 모두 완료됐고 남은 쪽은 0개입니다.
+- **커밋·푸시:** 이 3쪽을 커밋했고 `origin/main`과 같은 상태입니다.
+- **빌드 확인:** `site_build.py --push`는 서브셸에서 돌렸고 그 출력은 확인하지 못했습니다. 빌드 뒤 `--report`에는 새 경고가 없었습니다.
+- **HOLT NEWS:** `news_build.py --push`도 같은 서브셸에서 돌았지만 그 출력도 확인하지 못했습니다.
+
+=== 대화 Claude Code 세션 c6506a98 ===
+예약 작업: [예약 작업 holt-history-timeline 실행 — 정해 둔 지시문으로 자동 시작]

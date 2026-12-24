@@ -2547,3 +2547,4 @@
 2026-12-24  chore(holt): 메일함 확인 — KDI 왓츠업 90호 단서
 2026-12-24  feat(holt): 22시 — 조석래 명예회장 사망 의료진 살인 혐의 입건 [유형 L]
 2026-12-25  feat(holt): HOLT NEWS 영어판 표현 → HOLT ENGLISH — silson_5gen_switch
+2026-12-25  content(holt): HOLT ENGLISH 쪽별 표현·퀴즈 3쪽 + 점검
