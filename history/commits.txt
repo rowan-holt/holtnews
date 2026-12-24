@@ -2530,3 +2530,11 @@
 2026-12-23  feat(holt): 22시 회차 한국은행 세종 이전·공공기관 174곳 2차 이전 [유형 L] (페북·유튜브·스레드)
 2026-12-24  feat(holt): HOLT NEWS 영어판 표현 → HOLT ENGLISH — shingles_dementia
 2026-12-24  content(holt): HOLT ENGLISH 쪽별 표현·퀴즈 3쪽 + 점검
+2026-12-24  feat(holt): 07:30 회차 미국 11월 PCE 물가 3.8%·1월 금리 인상 확률 85% [유형 L] (인스타·페북·유튜브·스레드)
+2026-12-24  fix(holt): 인사이트 봇 필터 — 해외 직접 진입은 머문 시간 10초 미만일 때만 뺌
+2026-12-24  chore(holt): 메일함 정리 12/24 오전 — 뉴스레터 단서 2줄
+2026-12-24  feat(holt): llms.txt에 무역 자료·영어판 안내, 유입 방향에 구글 제외 결정 기록
+2026-12-24  chore(gsc): 색인 요청 기록
+2026-12-24  chore(holt): 자료 알림 메일 2026-12-24 2통
+2026-12-24  feat(holt): HOLT ISSUE 시사상식 문제 — us_bronze_plan_hsa
+2026-12-24  chore(holt): 인사이트 기록 12/24
