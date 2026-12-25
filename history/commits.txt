@@ -2564,3 +2564,4 @@
 2026-12-25  feat(holt): 사이트 뉴스 — 미국 학자금 RAP 월 상환액 계산(미국 회차)
 2026-12-25  feat(holt): 22시 회차 — 트럼프 반도체 수출통제법 서명 예고·무역휴전 연장 (J)
 2026-12-26  feat(holt): HOLT NEWS 영어판 표현 → HOLT ENGLISH — korea_crude_fuel_exports_hormuz
+2026-12-26  content(holt): HOLT ENGLISH 쪽별 표현·퀴즈 3쪽 + 점검

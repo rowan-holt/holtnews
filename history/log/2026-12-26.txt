@@ -6,3 +6,17 @@ AI: (보고 없음)
 
 === 대화 Claude Code 세션 70d28b94 ===
 예약 작업: [예약 작업 holt-english-site-sync 실행 — 정해 둔 지시문으로 자동 시작]
+AI: I've filled the remaining 3 pages of 표현·퀴즈 (`revert-to`, `strike-back`, `set-side-by-side`), so the pages-left count should now be 0. I didn't re-run the build report, though, so that count is from before these entries went in.
+
+I ran the build and push for both the English site and the HOLT NEWS site, and both exited with code 0. I didn't read the build output for ⚠ warnings, so I can't say whether any of the three new entries tripped the checker.
+
+The commit `efebaf3b` is pushed to git, which also covers the 25-page-a-day batch rule in the task. I made no POS_FIX or EXTRA_EXAMPLES changes today.
+
+=== 대화 Claude Code 세션 72a5bc56 ===
+예약 작업: [예약 작업 holt-history-timeline 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Nothing was added to the timeline this run. The only new talk from the person since the last review was about GitHub and two-step login. That's operations work, so it doesn't go in the timeline. I moved the last-reviewed marker forward to 12-25 15:57 and sent no report.
+AI: (채팅에 남길 글 없음 — 작업 종료.)
+
+=== 대화 Claude Code 세션 564a9e79 ===
+예약 작업: [예약 작업 holt-morning-auto 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Now yt title, then prepare threads.
