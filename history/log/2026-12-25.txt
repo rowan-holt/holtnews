@@ -26,3 +26,11 @@ AI: Done.
 
 === 대화 Claude Code 세션 5271a251 ===
 예약 작업: [예약 작업 holt-morning-auto 실행 — 정해 둔 지시문으로 자동 시작]
+
+=== 대화 Claude Code 세션 17dc6d47 ===
+예약 작업: [예약 작업 holt-thread-replies 실행 — 정해 둔 지시문으로 자동 시작]
+
+=== 대화 Claude Code 세션 3413ac90 ===
+예약 작업: [예약 작업 holt-site-publish 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Now fill in formula, fix the family sentence, and add CHECKS.
+AI: Apply the small optional fixes, then record reviews.
