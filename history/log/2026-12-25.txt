@@ -35,3 +35,48 @@ AI: Done.
 AI: Now fill in formula, fix the family sentence, and add CHECKS.
 AI: Apply the small optional fixes, then record reviews.
 AI: Meanwhile, the post-publish check.
+
+=== 대화 Claude Code 세션 9fc907c8 ===
+예약 작업: [예약 작업 holt-error-reports 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Exactly 3 matching. Select all and delete.
+
+=== 대화 Claude Code 세션 38c8db7e ===
+예약 작업: [예약 작업 holt-outreach-mail 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Meanwhile I'll read human_voice.md.
+AI: I sent two outreach emails this run, one each to two Korean trade reporters. Nobody has replied to any of the 9 emails sent so far, counting these two.
+
+- **한상익, 뷰티경제:** His December 22 article looks at Korean cosmetics exports by volume and price per tonne. The email points him to our article showing that the November price per kg rose 11.3% in dollars but only 2.4% in won. It also links the trade data on GitHub.
+- **홍동기, 어업in수산:** His November 20 article covers record seafood exports and says seasoned gim (laver) grew 8.7%. The email points him to our laver page. It shows exports of the plain product, which excludes seasoned gim, fell 4.9% over the last 12 months, and the per-kg price to Japan dropped from $14.01 to $10.83.
+
+I dropped two other candidates:
+- an inews24 steel reporter, because I couldn't find his email on the article page myself;
+- Seoulz, because the only address is a shared newsroom Gmail.
+
+The sent list and the no-replies note went to your Telegram. The drafts are committed and pushed to main.
+
+The Gmail reply search came back completely empty. If hello@holtnews.com isn't delivered to the inbox this connector reads, replies there wouldn't show up in this check.
+
+=== 대화 Claude Code 세션 27df78f7 ===
+예약 작업: [예약 작업 holt-issue-daily 실행 — 정해 둔 지시문으로 자동 시작]
+
+=== 대화 Claude Code 세션 b0dc0742 ===
+예약 작업: [예약 작업 holt-insights-action 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Scheduled tasks check.
+AI: The scheduled insights check ran. Search impressions are still falling, so I logged the numbers but changed nothing on the sites. The Telegram note went out and the log is committed and pushed.
+
+- **Search impressions:** the Korean site got 5 impressions in the 7 days to Dec 21, 83% fewer than the week before. The English edition got 17, 64% fewer. Both are at 3–4% of their best week, with 0–2 impressions a day and no clicks in the last 14 days.
+- **Why nothing changed:** Google's January core update started Dec 16 and is still running. The fixes made on Dec 13 are also still inside their 2–4 week test window, so I logged it and left the sites alone.
+- **Visitors:** 23 sessions yesterday (20 new). No page had a cluster of visitors leaving within a second.
+- **Google index:** the number of indexed pages didn't move.
+  - Pages Google read but chose not to index went up: the issue quiz site's answer pages from 27 to 32, and the English news pages from 18 to 19.
+  - Yesterday some trade pages moved into Google's queue to be read, but today they're back to "unknown to Google". The check flips day to day, so I don't count that as a real change.
+- **New pages per day:** no section added more than 20, the limit set to avoid looking like mass-produced content.
+- **Brand search:** "holt news" and "홀트뉴스" are still not in the top 10.
+- **Other scheduled tasks:** none are stuck or waiting.
+
+Next run will check whether the January update has ended. Dec 27 marks two weeks since the Dec 13 fixes.
+
+The day's numbers are in `holt/insight_actions.md`, with today's rows added to the index status table at the bottom.
+
+=== 대화 Claude Code 세션 383169ab ===
+예약 작업: [예약 작업 holt-thread-replies 실행 — 정해 둔 지시문으로 자동 시작]
