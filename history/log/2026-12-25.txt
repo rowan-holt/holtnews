@@ -188,3 +188,24 @@ AI: Scheduled. Record it, then get stats for report.
 AI: Now the figure tool.
 AI: Good. Now compile, AI-tell check, fact_check.
 AI: Build and push.
+AI: Post-publish check.
+AI: Images fine. Record verification, queue Bluesky, commit.
+AI: [미국 회차] 12/25: RAP student loan calculator 기사 발행 완료. 텔레그램으로 보고 보냄.
+
+=== 대화 Claude Code 세션 d089e8d1 ===
+예약 작업: [예약 작업 holt-error-reports 실행 — 정해 둔 지시문으로 자동 시작]
+
+=== 대화 Claude Code 세션 955a3fd6 ===
+예약 작업: [예약 작업 holt-thread-replies 실행 — 정해 둔 지시문으로 자동 시작]
+
+=== 대화 Claude Code 세션 2db4562e ===
+예약 작업: [예약 작업 holt-growth-loop 실행 — 정해 둔 지시문으로 자동 시작]
+
+=== 대화 Claude Code 세션 8373ce2e ===
+예약 작업: [예약 작업 holt-post-2240 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Reply sent. Close tab and log.
+AI: ​
+
+=== 대화 Claude Code 세션 19e81939 ===
+예약 작업: [예약 작업 holt-post-2240 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Sent. Record it, then reply with link.
