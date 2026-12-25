@@ -80,3 +80,48 @@ The day's numbers are in `holt/insight_actions.md`, with today's rows added to t
 
 === 대화 Claude Code 세션 383169ab ===
 예약 작업: [예약 작업 holt-thread-replies 실행 — 정해 둔 지시문으로 자동 시작]
+
+=== 대화 Claude Code 세션 503761dc ===
+예약 작업: [예약 작업 holt-yt-posts 실행 — 정해 둔 지시문으로 자동 시작]
+AI: No comments on either channel, and the last posts are under a day old, so nothing goes up this run.
+
+=== 대화 Claude Code 세션 d0f325df ===
+예약 작업: [예약 작업 holt-us-shorts 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Now scroll to the schedule settings.
+AI: Need date 12/26, time 09:00 KST. Open the date picker.
+AI: Scroll hour column up to find 09.
+AI: Time 09:00. Close picker, verify date.
+AI: Date truncated; check its value via the picker.
+AI: 26 selected. Close picker and press 예약.
+AI: Now the Studio engagement "계속 시청함 %".
+
+=== 대화 Claude Code 세션 18708cd6 ===
+예약 작업: [예약 작업 holt-world-enrich 실행 — 정해 둔 지시문으로 자동 시작]
+AI: I added a full country profile for Zambia to the holtnews.com world map in both Korean and English, and committed and pushed it. 97 countries still need a full profile, down from 98.
+
+- **Politics:** Zambia was a one-party state from 1972 to 1991. Since then, power has changed hands through elections three times. The president won re-election in August 2026, and the opposition candidate was charged with treason days after the vote.
+- **Why it's in the news:** It is Africa's second-largest copper producer. China's TAZARA railway (Chinese-built) and the US- and EU-backed line to Angola's port of Lobito are competing routes for its copper. It defaulted on its debt in 2020, then became the first country to finish a debt restructuring under the G20 Common Framework.
+- **Korea:** Relations began in 1990. Korea's state mining agency (KOMIR) signed a minerals cooperation agreement (MOU) with Zambia in 2023. Korea also funded a public safety system through a development loan, and the two sides signed a Saemaul Undong (rural development) MOU.
+- **Economy:** Four sections: copper, drought-driven power cuts, the long route to the sea, and debt plus drought. Six major companies are listed.
+
+The facts come from web searches, and the Korea section relies on the Korean foreign ministry's Zambia page. The short economy blurb for Zambia was still accurate, so I left it unchanged. The English check also flagged a missing English version of a Korean travel-alert line for Côte d'Ivoire, so I added it.
+
+The site itself wasn't rebuilt; the regular publishing job will pick up the change. The Telegram report was sent.
+
+=== 대화 Claude Code 세션 0fa362f4 ===
+예약 작업: [예약 작업 holt-thread-replies 실행 — 정해 둔 지시문으로 자동 시작]
+
+=== 대화 Claude Code 세션 7e9f1206 ===
+예약 작업: [예약 작업 holt-ph-comments 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Ppomppu 0. Now disquiet posts.
+AI: Disquiet 4OC2g3 done. Check other three disquiet posts.
+AI: Disquiet no new. Close Chrome tab; check Product Hunt in built-in browser.
+
+=== 대화 Claude Code 세션 d4c918b3 ===
+예약 작업: [예약 작업 holt-site-1440 실행 — 정해 둔 지시문으로 자동 시작]
+
+=== 대화 Claude Code 세션 c0e3ff50 ===
+예약 작업: [예약 작업 holt-site-audit 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Fix pension article.
+AI: Now mark all and build.
+AI: Meanwhile, commit holt-side changes.

@@ -2556,3 +2556,6 @@
 2026-12-25  chore(holt): 자료 알림 메일 2026-12-25 2통
 2026-12-25  feat(holt): HOLT ISSUE 시사상식 문제 — us_reg_e_card_theft_liability
 2026-12-25  chore(holt): 인사이트 기록 12-25
+2026-12-25  chore(holt): 미국 쇼츠 — 한국 카드 소득공제 예약
+2026-12-25  content(holt): 세계 지도 나라 상세 해설 — 잠비아
+2026-12-25  fix(holt): 정기 검증 2026-12-25 — 16편, 정정 5
