@@ -107,3 +107,13 @@ The AI-tone check, the syntax check and the English check all passed. 96 countri
 AI: Now rewrite the article with all review fixes.
 AI: Status must be exactly "통과".
 AI: Good. Push.
+AI: Meanwhile, post-publish verification.
+AI: The ECON 101 Chapter 7 article (equilibrium price, using cocoa) is up in Korean and English.
+
+=== 대화 Claude Code 세션 1961deb7 ===
+예약 작업: [예약 작업 holt-log-post 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Use installed Chrome channel instead.
+AI: Now the Telegram report.
+
+=== 대화 Claude Code 세션 a83a1705 ===
+예약 작업: [예약 작업 holt-thread-replies 실행 — 정해 둔 지시문으로 자동 시작]
