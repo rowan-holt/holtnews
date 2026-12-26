@@ -2565,3 +2565,9 @@
 2026-12-25  feat(holt): 22시 회차 — 트럼프 반도체 수출통제법 서명 예고·무역휴전 연장 (J)
 2026-12-26  feat(holt): HOLT NEWS 영어판 표현 → HOLT ENGLISH — korea_crude_fuel_exports_hormuz
 2026-12-26  content(holt): HOLT ENGLISH 쪽별 표현·퀴즈 3쪽 + 점검
+2026-12-26  feat(holt): 07:30 회차 — 일타강사 이지영 이투스 인강 공급 중단 예고 (L)
+2026-12-26  chore(holt): 메일함 확인 — 뉴스레터 단서 2건, 휴지통 2건
+2026-12-26  chore(gsc): 색인 요청 기록
+2026-12-26  feat(holt): HOLT ISSUE 시사상식 문제 — us_rap_student_loan_payment, [가림:긴문자열]
+2026-12-26  chore(holt): 인사이트 회차 12-26 기록
+2026-12-26  chore(holt): 서브스택 주간 글 12-26

@@ -20,3 +20,36 @@ AI: (채팅에 남길 글 없음 — 작업 종료.)
 === 대화 Claude Code 세션 564a9e79 ===
 예약 작업: [예약 작업 holt-morning-auto 실행 — 정해 둔 지시문으로 자동 시작]
 AI: Now yt title, then prepare threads.
+AI: All succeeded. Record, tag, commit, push, Telegram.
+
+=== 대화 Claude Code 세션 b91dbf8b ===
+예약 작업: [예약 작업 holt-thread-replies 실행 — 정해 둔 지시문으로 자동 시작]
+
+=== 대화 Claude Code 세션 5346e40e ===
+예약 작업: [예약 작업 holt-error-reports 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Exactly the two newsletters. Select all and delete.
+
+=== 대화 Claude Code 세션 a762fdc3 ===
+예약 작업: [예약 작업 holt-issue-daily 실행 — 정해 둔 지시문으로 자동 시작]
+AI: This run of the holt-issue-daily task made quiz issues for both articles waiting in the queue, and they are now live on HOLT ISSUE.
+
+- **US student loan repayment plan, 2026-12-25:** a study note and three questions on income-based repayment and the payment jump at bracket lines.
+- **Korea's four social insurances, 2026-12-25:** a study note and three questions on the pension contribution rate, the pension lump-sum refund and social security agreements.
+
+Both files pass `issue_build.py --check` and the wording check. A separate reviewer flagged a few things the first time, mainly missing conditions such as "no dependents" and "at the current employment insurance rate". I fixed those, and both files passed the second review. Their pages (`i/us_rap_student_loan_payment.html` and `i/[가림:긴문자열].html`) are built, the commit is pushed, and no articles are left in the queue.
+
+The build held back two other issues, `hybrid_wfh_rct` and `[가림:긴문자열]`, because they have no review on record. I didn't touch them in this run. Nothing was sent to Telegram, since no problem needing your action came up.
+
+=== 대화 Claude Code 세션 72a23225 ===
+예약 작업: [예약 작업 holt-insights-action 실행 — 정해 둔 지시문으로 자동 시작]
+
+=== 대화 Claude Code 세션 1211f1ca ===
+예약 작업: [예약 작업 holt-thread-replies 실행 — 정해 둔 지시문으로 자동 시작]
+
+=== 대화 Claude Code 세션 e9089119 ===
+예약 작업: [예약 작업 holt-substack-weekly 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Now paste the body.
+AI: Good. Continue.
+AI: Published. Verify on the public page.
+AI: Subscribers: 1. Now Tistory.
+AI: Kakao login needed; skip Tistory. Close tab, log, commit, report.
