@@ -2571,3 +2571,5 @@
 2026-12-26  feat(holt): HOLT ISSUE 시사상식 문제 — us_rap_student_loan_payment, [가림:긴문자열]
 2026-12-26  chore(holt): 인사이트 회차 12-26 기록
 2026-12-26  chore(holt): 서브스택 주간 글 12-26
+2026-12-26  chore(holt): 미국 쇼츠 연차 15일 예약 12-27
+2026-12-26  content(holt): 세계 지도 나라 상세 해설 — 스리랑카

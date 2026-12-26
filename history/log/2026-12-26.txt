@@ -53,3 +53,57 @@ AI: Good. Continue.
 AI: Published. Verify on the public page.
 AI: Subscribers: 1. Now Tistory.
 AI: Kakao login needed; skip Tistory. Close tab, log, commit, report.
+
+=== 대화 Claude Code 세션 7032a89f ===
+예약 작업: [예약 작업 holt-yt-posts 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Now check comment counts on ko posts.
+AI: Now switch back to the Korean channel.
+AI: Back on HOLT NEWS. Closing tab and logging.
+
+=== 대화 Claude Code 세션 961adec8 ===
+예약 작업: [예약 작업 holt-us-shorts 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Comparable to previous (23.2s). Checking frames.
+AI: Now scheduling settings.
+AI: Need 2026-12-27 09:00. Opening the date picker.
+AI: 09:00 set. Click 00, close picker, verify date.
+AI: Date is truncated; checking its full value.
+AI: I made today's US short and scheduled it on YouTube and TikTok, and sent the report to Telegram. The first comment didn't go up.
+
+- **Title:** "Korea Gives Workers 15 Paid Days Off by Law. What Do You Get? #Shorts"
+- **Story:** Korea's law gives workers at firms with five or more staff 15 paid vacation days, rising to as many as 25. US federal law requires no paid vacation at all.
+- **Article:** https://holtnews.com/en/news/labor_annual_leave.html
+- **Length:** 24.9 seconds, about the same as the last short (23.2). I checked frames from the video: no text cut off and no Korean mixed in.
+
+| Where | Goes public (US East) | Goes public (KST) | Status |
+|---|---|---|---|
+| YouTube | Dec 26, 7:00 PM | Dec 27, 9:00 AM | Scheduled, vertical thumbnail confirmed (https://youtu.be/fHlhbSwWtj0) |
+| TikTok | Dec 26, 7:00 PM | Dec 27, 9:00 AM | Shows as scheduled in the post list |
+
+- **First comment:** YouTube refused it with a 403 error, most likely because the video is still private until it goes public.
+- **Recent views:** pension refund short 0 (not public yet), "Why does one missed shift cost two days' pay" 37, card tax short 34.
+- **Studio engagement:** "계속 시청함" (keep watching) reads 14.2% over the last 28 days, up from 2.8% on 12-14. I read it from the main Content tab, so I'm not sure it counts Shorts only.
+
+I committed the short's topic file and pushed it. The upload records (`site_data/yt_long.json`, `tiktok_posted.json`) are updated on the Mac but git ignores them, so they aren't in the commit.
+
+=== 대화 Claude Code 세션 cb5936bd ===
+예약 작업: [예약 작업 holt-world-enrich 실행 — 정해 둔 지시문으로 자동 시작]
+AI: I wrote the detailed world-map entry for Sri Lanka, in Korean and English, and pushed it to the repo. I didn't run the site build, since the regular publish job handles that.
+
+- **Politics:** what led up to the 2022 crisis and the president stepping down. It also covers the 2024 left-wing coalition win, with 159 of 225 seats in parliament, and today's main issues.
+- **World role:** the 99-year lease of Hambantota port to a Chinese company. It also covers the rivalry between India and China, including the 2025 India defence agreement and the ban on foreign research ships. The 2022 debt default, the end of the civil war and the 2025 cyclone are in there too.
+- **Korea:** diplomatic relations since 1977, development aid, and the April 2026 deal changing the terms on 18 Korean loans worth about $267 million. It also mentions Sri Lankan workers in Korea, about 23,000 as of 2021.
+- **Economy:** clothing and Ceylon tea, tourism and money sent home by workers abroad, Colombo port, and the debt and shortage of foreign currency. It also lists 7 major companies.
+
+The AI-tone check, the syntax check and the English check all passed. 96 countries still need a detailed entry, down from 97. The report went to Telegram only.
+
+=== 대화 Claude Code 세션 cba59bcb ===
+예약 작업: [예약 작업 holt-thread-replies 실행 — 정해 둔 지시문으로 자동 시작]
+
+=== 대화 Claude Code 세션 92522c2a ===
+예약 작업: [예약 작업 holt-ph-comments 실행 — 정해 둔 지시문으로 자동 시작]
+
+=== 대화 Claude Code 세션 1dcc5f4b ===
+예약 작업: [예약 작업 holt-site-1440 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Now rewrite the article with all review fixes.
+AI: Status must be exactly "통과".
+AI: Good. Push.
