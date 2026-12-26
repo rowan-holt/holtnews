@@ -2576,3 +2576,4 @@
 2026-12-26  feat(holt): 사이트 뉴스 — ECON 101 7장 균형 가격, 코코아 값은 왜 4배로 뛰었다가 반토막 났나
 2026-12-26  feat(holt): HOLT ISSUE 시사상식 문제 — econ_equilibrium
 2026-12-26  content(holt): holtnews.log 6편 누가 고른 게 더 잘 나왔나 제작
+2026-12-26  chore(holt): 미국 쇼츠 코코아 균형 가격 12-27 예약

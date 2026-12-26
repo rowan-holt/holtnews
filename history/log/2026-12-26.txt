@@ -117,3 +117,16 @@ AI: Now the Telegram report.
 
 === 대화 Claude Code 세션 a83a1705 ===
 예약 작업: [예약 작업 holt-thread-replies 실행 — 정해 둔 지시문으로 자동 시작]
+
+=== 대화 Claude Code 세션 38c716d0 ===
+예약 작업: [예약 작업 holt-us-shorts 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Now scroll to schedule settings.
+AI: Target: 2026-12-28 02:00 KST. Open date picker.
+AI: Reopen date picker to confirm 28 is selected.
+AI: 28 selected, 02:00, 모두. Close picker and press 예약.
+
+=== 대화 Claude Code 세션 c79c923d ===
+예약 작업: [예약 작업 holt-site-us 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Now launching the four independent reviewers in parallel.
+AI: Meanwhile I'll record the first-round review results.
+AI: Applying the remaining small fixes, then recording reviews.
