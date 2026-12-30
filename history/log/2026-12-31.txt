@@ -76,3 +76,25 @@ AI: 오늘 대기열 1편(`silson_unclaimed_deadline`)은 처리해서 배포하
 
 === 대화 Claude Code 세션 b9be0bbd ===
 예약 작업: [예약 작업 holt-english-site-sync 실행 — 정해 둔 지시문으로 자동 시작]
+
+=== 대화 Claude Code 세션 7ae8aacf ===
+예약 작업: [예약 작업 holt-history-timeline 실행 — 정해 둔 지시문으로 자동 시작]
+
+=== 대화 Claude Code 세션 b9be0bbd ===
+AI: HOLT ENGLISH 쪽별 표현·퀴즈 6쪽을 채우고 커밋·push까지 했습니다. 마지막 검사 결과는 아직 못 읽었습니다.
+
+- **채운 쪽:** in-step-with, cut-both-ways, change-hands, taken-out-of-context, top-scorer, point-out. 남은 쪽은 0개입니다.
+- **고친 것:** `rely-on`이 같은 뉴스의 표현 `count on`과 겹쳐서 `lean on`으로 바꿨습니다. `point-out`은 한국어 뜻에 괄호 보충이 있어 지웠습니다.
+- **검사 결과:** 두 고침 뒤의 최종 ⚠ 검사(`--report`)는 exit 1로 끝났고 출력이 비어 있습니다. 고치기 전 빌드에서는 ⚠가 두 줄 나왔습니다.
+- **영어 사이트 빌드·배포:** 두 고침 뒤 `site_build.py --push`는 끝났습니다. 다만 출력의 ⚠ 줄은 고치기 전 실행분이라, 고침이 반영됐는지는 확인하지 못했습니다.
+- **HOLT NEWS 빌드·배포:** `news_build.py --push`는 대기 상한(10분)을 넘겨서 결과를 못 받았습니다. HOLT NEWS 글 수와 푸시 여부도 확인하지 못했습니다.
+- **커밋:** `8fec5dc4`에 `english_extra.json`을 올렸습니다.
+
+=== 대화 Claude Code 세션 7ae8aacf ===
+AI: Last reviewed 12-30 18:53. Look at new human lines since then.
+AI: I added nothing to the timeline this run.
+
+The only new conversations since the last review were about chess game analysis and a question about why the connection dropped. Neither is a HOLT event. I moved `last_reviewed` to 2026-12-31 00:09 and did not build or push, and I sent no Telegram report.
+
+=== 대화 Claude Code 세션 fa1950a1 ===
+예약 작업: [예약 작업 holt-morning-auto 실행 — 정해 둔 지시문으로 자동 시작]

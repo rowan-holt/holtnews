@@ -2656,3 +2656,4 @@
 2026-12-30  feat(holt): 22시 회차 11월 산업활동동향 경기 선행지수 석 달 하락(유형 J) — 페북·스레드·유튜브, 인스타는 cloudflared 터널 NXDOMAIN으로 실패
 2026-12-30  fix(holt): 인스타 업로드 터널 예비 경로 — trycloudflare 주소가 DNS에 안 올라오면 pinggy로 전환, 경기선행지수 회차 인스타 올림
 2026-12-31  feat(holt): HOLT NEWS 영어판 표현 → HOLT ENGLISH — silson_unclaimed_deadline
+2026-12-31  content(holt): HOLT ENGLISH 쪽별 표현·퀴즈 6쪽 + 점검
