@@ -1,0 +1,1088 @@
+# 홀트뉴스가 만들어진 기록 — 2026-12-15 대화 원문 (KST)
+
+=== 대화 Claude Code 세션 1b69de3a ===
+예약 작업: [예약 작업 holt-news-vocab 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 새벽 단어장 작업 중이에요: K뷰티 영어판 기사에서 표현 4개를 골라 검사를 통과했고, 이제 사이트를 빌드해 올립니다.
+AI: K뷰티 영어판 기사(korea_kbeauty_buyers) 1편을 처리해 HOLT ENGLISH에 올리고 커밋·푸시했어요.
+
+| 영어 | 뜻 |
+|---|---|
+| lead time | 주문부터 납품까지 걸리는 시간 |
+| all at once | 한꺼번에 |
+| on top of | ~에 더해, ~외에 추가로 |
+| as a rough guide | 대략적인 기준으로 |
+
+- **확인:** 표현 검사는 통과했고, 빠진 해석은 0개예요. `lead time` 새 쪽이 생겼고, 그 쪽의 링크가 영어판 기사 주소인 것도 확인했어요.
+- **아직 안 열린 쪽:** `as a rough guide` 쪽은 하루 새 쪽 한도(지금 3개) 때문에 아직 생기지 않았어요. 빌드 결과로는 254개가 공개를 기다리고 있어요.
+- **남은 대기:** 기사 91편이에요.
+- **SNS 짝:** 업로드 기록에서 같은 주제를 못 찾아 `sns_id`는 넣지 않았어요.
+
+`become a fixture`는 본문에 복수형(`fixtures`)으로 나와 검사기가 못 찾아서 `lead time`으로 바꿨어요.
+
+=== 대화 Claude Code 세션 4be506e2 ===
+예약 작업: [예약 작업 holt-english-site-sync 실행 — 정해 둔 지시문으로 자동 시작]
+
+=== 대화 Claude Code 세션 ac523b33 ===
+예약 작업: [예약 작업 holt-history-timeline 실행 — 정해 둔 지시문으로 자동 시작]
+
+=== 대화 Claude Code 세션 4be506e2 ===
+AI: Checking the leftover changes my verification rebuild left in the two site folders.
+AI: Those are only build stamps from my own verification run, so I'm restoring them and committing the data file.
+
+=== 대화 Claude Code 세션 ac523b33 ===
+AI: 새 대화(12월 14일 낮부터)를 읽으며 연표에 넣을 사건을 고르고 있어요.
+
+=== 대화 Claude Code 세션 4be506e2 ===
+AI: HOLT ENGLISH의 남은 3쪽(lead time, in effect, take it seriously)에 표현·퀴즈를 채워서 **643쪽이 모두 완료**됐어요. 남은 쪽과 얇은 하위 쪽은 0개이고, 빌드에서 항목 검수 ⚠는 없었어요.
+
+- **점검:** 품사와 예문은 고친 게 없어요.
+- **HOLT NEWS:** `news` 폴더의 HTML은 116개예요. 빌드 로그에 베트남어·중국어 영상 설명 번역이 빠졌다는 줄이 남아 있는데, 이번 작업에서는 손대지 않았어요.
+- **푸시:** 두 사이트와 앱 저장소 모두 올렸고, english.holtnews.com은 새 판이 뜨는 걸 확인했어요. holtnews.com 화면은 따로 확인하지 않았어요.
+- **정리:** 확인하려고 빌드를 한 번 더 돌리면서 생긴 버전 표시·사이트맵 변경은 되돌렸어요.
+
+=== 대화 Claude Code 세션 ac523b33 ===
+AI: 12월 14일 사건을 다 골랐고(연표 5개, 논쟁 1개), 지금 한국어·영어 항목을 써 넣고 있어요.
+AI: 만들어진 기록에 12월 14일 항목 6개를 한국어와 영어로 넣어 [history.html](https://holtnews.com/history.html)에 반영했어요. 커밋 `2263c545`까지 푸시했고 텔레그램 보고도 보냈어요.
+
+1. **[오류]** 발행 회차가 이틀째 멈췄다
+2. **[원칙]** 댓글 조언을 알아서 반영하기
+3. **[사건]** 미국판 쇼츠 조회가 0
+4. **[결정]** 트래픽을 올릴 수단이 뉴스일 필요는 없다
+5. **[시작]** 서브스택과 티스토리를 열었다
+6. **[논쟁]** 인증 코드는 누가 넣나
+
+빼거나 고칠 것은 번호로 말씀해 주세요.
+
+- **뺀 후보:** 영어 표현 사이트의 80쪽이 검색에 다시 열렸던 오류는 하루 6개까지라 넣지 않았어요.
+- **일부만 인용:** 댓글 지시 중 답글을 다는 시각과 말투를 사람처럼 하라는 대목은 빼고 인용했어요. 공개 기록에 남으면 커뮤니티 계정에 불리할 수 있어서예요.
+- **빌드 경고:** 일본어·베트남어·중국어판에 영상 설명 번역 9개가 빠졌다고 나왔어요. 이번 연표 작업과는 관계없고, 손대지 않았어요.
+- **확인 범위:** 사이트 주소가 열리고 배포본에 새 항목이 들어간 것은 확인했어요. 화면에 보이는 모양은 따로 보지 않았어요.
+
+=== 대화 Claude Code 세션 c9d0e039 ===
+예약 작업: [예약 작업 holt-morning-auto 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 07:30 회차 준비 중이에요. 아침 뉴스는 접혀 있어서 다른 포맷 콘텐츠 하나를 만들고, 지금은 trends로 주제를 고르고 있어요.
+AI: AI 해킹 기사의 사실을 확인하고 있어요. 원문 두세 곳을 읽는 중이에요.
+AI: 해킹 기사 사실 확인은 끝났어요. 지금은 제작 규칙을 읽고, 최근 인용 표지(L) 주제 파일을 본보기로 원고를 쓰려고 해요.
+AI: 주제는 'AI 해킹으로 NASA 등 미국 기관 80곳 뚫림'으로 정했어요. 이제 표지 사진을 찾고 있어요.
+AI: NASA 건물 사진을 표지로 정했어요. 지금은 한국 기사로 숫자를 한 번 더 맞춰 보고 원고를 쓸 거예요.
+AI: 한국경제·연합뉴스로 숫자 확인이 끝났어요. 원고를 쓰고 있어요.
+AI: 표지가 잘 나왔어요(NASA 로고, 제목도 잘 읽혀요). 이제 본문 카드와 영상 장면을 확인하고 있어요.
+AI: 영상·카드 확인 끝났어요. 07:30 업로드 준비 중이에요(어제 아침 회차가 어느 플랫폼에 올렸는지 확인).
+AI: 업로드 준비가 끝났어요. 07:30까지 기다렸다가 인스타·페북·스레드·스토리·유튜브 순서로 올리는 작업을 뒤에서 돌려 둘게요.
+AI: 07:30 업로드 작업이 뒤에서 대기 중이에요. 끝나면 링크를 기록하고 커밋할게요.
+AI: The threads files are gitignored, so the add failed. I'll add the rest again without them.
+AI: 07:30 회차를 07:30:00에 올렸어요.
+
+**단계·목표:** 2차 목표(조회수 500회, 팔로워 200명, 기한 11/30)는 기한을 넘겼고 팔로워는 62명이에요. 아침 뉴스는 계속 접혀 있어서 콘텐츠 회차로 돌렸어요.
+
+**주제:** AI를 쓴 해커 둘이 NASA를 포함한 미국 정부기관 80여곳을 공격한 일이에요. 유형은 L(인용 표지)이고, 표지는 "100배 빨라졌다" / AI 해킹에 NASA도 예요.
+- **고른 근거:** 검색어 '미국 정부 AI 해킹'(시그널)이 떴고, 많이 본 뉴스에 18곳이 다뤘어요.
+- **뺀 것:** 한준호 장관 임명과 조희대 탄핵은 정치 공방이라 뺐어요. 평창 차량 돌진은 사고, 5.8 지진은 재난이라 뺐어요. 직전 두 회차가 한국 주제라서 이번엔 미국 주제로 갔어요.
+- **유형 판단:** 순서상 다음 유형은 M(과거 발언 소환 표지)이었어요. 그런데 이 사건엔 몇 년 전 당사자가 한 말이 없어서, 같은 계열에서 점수가 가장 높은 L로 만들었어요.
+- **특집:** 뉴스 평균 조회수(487)가 Journal 평균(274)보다 높아서 특집은 넣지 않았어요.
+- **교차확인 출처:** [연합뉴스](https://n.news.naver.com/mnews/article/001/[가림:숫자]), [한국경제](https://n.news.naver.com/mnews/article/015/[가림:숫자])를 봤어요. 둘 다 로이터 단독 기사를 바탕으로 했어요.
+- **표지 사진:** 케네디우주센터 건물의 NASA 로고 사진이에요(위키미디어 공용, CC BY 2.0).
+
+**올린 링크**
+- 인스타 릴스: https://www.instagram.com/reel/Dg8h7aBsT5Y/ (캐러셀은 1시간 뒤 자동으로 올라가요)
+- 페북 릴스: https://www.facebook.com/reel/[가림:숫자]
+- 인스타 스토리: https://www.instagram.com/stories/rowanholt_official/[가림:숫자]
+- 유튜브 쇼츠: https://youtube.com/shorts/D2sWGsow2m0 (지금은 비공개예요. 표지가 확인되면 yt-release가 공개로 바꿔요)
+- 스레드: https://www.threads.com/@[가림]/post/Dg8iGG0k5Q7 (규칙대로 인스타와 다른 뉴스인 엔비디아 칩 임대 이야기를 썼어요)
+
+**오류:** 없어요. carousel.log에도 실패 기록이 없어요. 커밋 bab8d38c을 푸시했어요.
+
+=== 대화 Claude Code 세션 13399de5 ===
+사람: 중국 방문자수가 많던데 이유가 뭘까
+AI: 중국 방문자 대부분은 사람이 아니라 자동으로 돌아가는 수집 프로그램(봇)으로 보여요. GA4에서 최근 28일 중국 방문만 따로 뽑아 봤어요.
+
+**숫자**
+- holtnews 국가 순위는 한국 95명, 중국 72명, 미국 50명이에요. 중국이 2위예요.
+- 그런데 중국 72명이 머문 시간은 다 합해 200초예요. 한 명에 3초꼴이고, 한국은 한 명에 40초쯤이에요.
+- 72명 중 41명이 12/12~12/13 이틀에 몰렸어요. 그 밖의 날은 하루 0~7명이에요.
+- HOLT ENGLISH에는 중국 방문이 없고, HOLT ISSUE에는 1명이에요.
+
+**봇으로 보는 까닭**
+- 창사·칭다오·싼야·상하이·정저우·베이징·쑤저우·다롄처럼 도시는 전국에 흩어져 있어요. 그런데 거의 다 "Windows + Chrome + 브라우저 언어 영어"로 똑같아요. 중국에서 실제로 읽는 사람이라면 언어가 중국어여야 자연스러워요.
+- 거의 다 주소를 직접 친 방문이에요. 한 명이 한 쪽만 보고 바로 나갔고, 다시 온 사람은 없어요.
+- 본 쪽도 /en/trade/, /en/, /en/audio/, /en/labor/처럼 영어판 목차 쪽을 하나씩 훑었어요. 글을 읽었다기보다 사이트를 긁어 간 모양이에요.
+- 이런 모양은 보통 중국 클라우드 서버에서 돌리는 수집기예요. AI 학습용 크롤러나 검색 수집기처럼 화면을 그리는 Chrome을 써서 GA 스크립트까지 실행하는 프로그램이에요. 다만 GA4에는 IP나 서버 정보가 없어서 어느 회사 것인지는 확인할 수 없어요.
+
+**진짜 사람으로 보이는 방문 (몇 명뿐)**
+- 바이두 모바일 검색으로 들어온 4명이 `korea_kfood_buyers` 글을 읽었어요.
+- 챗GPT 답변 링크로 들어온 3명이 있어요. 그중 선전의 맥 사용자 1명은 중국어 브라우저로 3분 가까이 읽었어요.
+- 메모해 둔 대로 중국 본토는 구글 스크립트가 막혀 있어서, 진짜 독자는 오히려 GA에 거의 잡히지 않아요.
+
+그래서 실제 중국 독자는 72명이 아니라 한 자릿수로 봐야 해요. 지금 매일 오는 방문 보고(ga_report)에는 이 봇들이 방문자로 섞여 있어요. 원하시면 "중국 + 영어 브라우저 + 머문 시간 0초" 방문은 보고에서 빼도록 고칠게요.
+
+=== 대화 Claude Code 세션 ff47ece2 ===
+예약 작업: [예약 작업 holt-thread-replies 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 새로 온 스레드 댓글이 없어서 이번에는 답글을 달지 않았어요. 대기 목록에는 유튜브 댓글 3개만 있었고, 이 작업 범위가 아니라서 그대로 두었습니다.
+
+=== 대화 Claude Code 세션 46376ba9 ===
+예약 작업: [예약 작업 holt-error-reports 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 메일 확인 결과 새 오류 제보는 없습니다. 뉴스레터 4통을 읽고 단서를 적었고, 이제 크롬으로 다 본 메일을 휴지통에 옮기고 스팸함을 확인합니다.
+AI: Delete icon at (122,72)→(244,144).
+AI: 휴지통으로 11통 옮겼고, 스팸함 새 메일 3건(나이지리아식 사기 2·검색 등록 권유 1)은 모두 진짜 스팸이라 그대로 둡니다.
+AI: 새 오류 제보는 없습니다. 지난 3일 동안 들어온 제보 메일이 0건이라 고친 기사도 없습니다.
+
+**받은편지함**
+- 새로 온 메일 12통을 모두 봤습니다. 그중 사용자가 처리할 것은 없습니다.
+- Substack 알림 7통(가입 환영, 이메일 확인, 인증 코드, 설문, 홍보 요령, 내가 올린 글 사본, 공유 이미지)은 우리가 만든 서브스택 계정에서 온 자동 메일이라 확인만 하고 정리했습니다.
+- 받은편지함에 남겨 둔 것(전에 이미 확인함): Cloudflare 청구서와 도메인 등록 확인, 사람이 보낸 초대 메일 1통, 틱톡 앱 심사 거절, 애드센스 지급 보류, 인스타그램·페이스북 로그인 알림, AWS 무료 플랜 종료 전달 메일.
+
+**뉴스레터:** 읽음 4·단서 4·휴지통 4·구독 확인 0·취소 0
+- 순살브리핑: AI 칩을 담보로 한 대출 급증, 구독 해지 방해 제재(미국 FTC와 한국 다크패턴 금지 비교)
+- 어피티: 국민연금 보험료율이 내년 10%로 오름, 11월 수출 증가분의 75%가 반도체, 미국 301조 관세안
+- 데일리바이트: AI 비서 앱 경쟁과 플랫폼의 외부 AI 차단, 현금영수증 의무 업종 확대
+- Semafor: AI가 일자리는 줄이는데 생산성은 못 올릴 수 있다는 주장, 오라클 설비투자 부담
+- 14일 지난 단서 항목은 지웠습니다. 커밋해서 푸시했습니다.
+
+메일함: 챙길 것 없음
+정리: 휴지통 11건(뉴스레터 4, Substack 알림 7), 스팸 지정 0건
+스팸함: 꺼낸 것 0건. 새로 들어온 3건은 사기 메일 2건과 검색 등록 권유 1건으로, 모두 진짜 스팸이라 그대로 뒀습니다.
+텔레그램: 보낼 것 없음
+
+=== 대화 Claude Code 세션 848d8920 ===
+예약 작업: [예약 작업 holt-issue-daily 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Q2의 숫자를 빼서 검사는 통과했고, 이제 분리된 검토를 맡깁니다.
+AI: Q2를 숫자 없는 문장으로 바꾼 뒤 issue_build.py 검사는 통과했고, 남은 건 검토 기록뿐입니다. 분리된 검토가 끝나면 그 결과를 반영해 배포하겠습니다.
+AI: 검토에서 나온 지적을 모두 고쳤습니다. 다시 검토받겠습니다.
+AI: 지적 사항을 모두 고친 파일을 같은 검토자에게 다시 맡겼습니다. 통과 판정이 나오면 검토 기록을 넣고 배포합니다.
+AI: HOLT ISSUE에 미국 건강보험 보조금 기사([가림:긴문자열], 2026-12-14)로 문제 3개를 올렸어요. 남은 대기는 0편이에요.
+
+- **문제 구성:** 세액공제 뜻을 묻는 용어 문제 1개, 이해 문제 2개예요. 이해 문제는 빈곤선 400%를 넘으면 어떻게 되는지, 선급금이 실제 소득으로 어떻게 정산되는지를 물어요.
+- **검토:** 첫 검토에서 고칠 점이 나왔어요. 3번이 기사 계산 예의 숫자를 고르는 문제였고, 지침 초안 값이라는 단서와 400% 미만에만 한도가 있었다는 범위가 빠져 있었어요. 다 고친 뒤 다시 받은 검토에서 통과했어요.
+- **배포:** i/[가림:긴문자열].html 쪽이 생긴 것을 확인했어요. 커밋 1f0d6961로 푸시했어요.
+- **발행 보류 1건:** 이번 작업과 별개로 다른 이슈 nasdaq_overnight_session_korea_daytime이 검토 기록이 없어 발행 보류로 나왔어요. 다른 회차 파일이라 손대지 않았어요.
+
+=== 대화 Claude Code 세션 5caf8c10 ===
+예약 작업: [예약 작업 holt-insights-action 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 12/15 인사이트 회차를 마쳤어요. 오늘은 고친 게 없어요. 지난 조치들이 효과를 보는 기간이라 아무것도 덧붙이지 않았어요.
+
+- **구글 검색 노출이 아직 바닥이에요.** 12/04~12/10 일주일 노출이 69회로, 그 전 주 89회보다 22% 줄었어요. 가장 많던 주(998회)의 7%예요. 최근 14일 클릭은 0이에요.
+  - 한국어 뉴스는 전 주의 절반(49→24회)이에요. 특정 쪽 문제가 아니라 모든 쪽이 고르게 줄었어요.
+  - 영어 학습 사이트와 시사상식 사이트는 노출 0이 이어지고 있어요.
+- **구글 평가 하락 판정은 14일째 그대로예요.** 업데이트 뒤 새로 낸 기사는 발행 5일 동안 노출이 글당 평균 0.3회로, 업데이트 전 1.8회보다 적어요. 영어 학습 사이트 새 쪽 54개는 모두 노출 0이에요.
+- **이름 검색은 아직 안 나와요.** 'holt news'·'홀트뉴스'는 11/15 뒤로 순위에 없어요.
+- **어제 확인하기로 한 것 두 가지는 괜찮았어요.**
+  - 영어 학습 사이트에서 구글이 거절한 쪽 80개를 검색에서 뺀 설정이 오늘 새벽 빌드 뒤에도 그대로 있어요.
+  - 뉴스 발행 작업은 어제 승인 대기로 멈춘 줄 알았는데, 실제로는 12:04에 글을 내고 정상으로 끝났어요. 지금 멈춘 예약 작업은 없어요.
+- **새 쪽은 한도 안이에요.** 어제 무역 품목 쪽이 35개 늘었는데 검색에 열린 건 한국어·영어 14개뿐이에요. 하루 20쪽 기준을 넘지 않았어요.
+
+기록은 `holt/insight_actions.md`에 적고 색인 상태 표에 오늘 줄을 더해 커밋 d23f4130으로 올렸어요. 퀘스트봇으로도 같은 내용을 알렸어요. 내일은 수요일 발행 회차가 승인 대기 없이 도는지 확인할게요.
+
+=== 대화 Claude Code 세션 72d92bce ===
+예약 작업: [예약 작업 holt-thread-replies 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 새 스레드 댓글이 없어서 이번에는 답장을 하나도 달지 않았습니다.
+
+=== 대화 Claude Code 세션 6a488666 ===
+예약 작업: [예약 작업 holt-us-shorts 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Now the topic format and an existing short topic file.
+AI: Article URL confirmed. Now rendering the video.
+AI: The video is 20.9 seconds, and the frames show no clipped text and no Korean mixed in. Uploading to YouTube now.
+AI: YouTube is done (scheduled for 02:00 KST, vertical thumbnail confirmed). Now scheduling on TikTok.
+
+=== 대화 Claude Code 세션 52c7184c ===
+사람: 국내외 사람들이 어떤 서비스나 제품이 필요한지 인터넷에 검색해볼래? 이런거 있음 좋겠다. 이런점이 불편하다 하는거 찾아봐바
+AI: 인터넷에서 찾아본 걸 불편이 큰 순서로 정리했어요. 다만 근거 수준이 고르지 않아요. 1번은 정부·국감 자료와 기사가 근거라 가장 믿을 만하고, 3·4번은 업체 조사가 많아 숫자는 참고만 하세요. 2번의 9,300건 분석은 개인이 블로그에 올린 집계라 세는 방법을 확인할 수 없어요.
+
+## 국내
+
+**1. 외국인 관광객: "한국은 로그인부터 막힌다"** (근거가 가장 강함)
+- 2026년 국감 자료를 보면 외국인 관광 불편은 앱 가입·본인인증 13.1%, 결제 11.5%, 앱 오류 10.4%, 길찾기 10.3% 순이에요. 불편을 말한 비율은 일본의 1.6배였어요.
+- 가입할 때 한국 휴대폰 번호를 요구하는 곳이 많아요. 해외 카드는 전통시장이나 개인 식당에서 결제가 자주 거절되고, 애플페이가 안 되는 곳도 있어요.
+- 네이버 지도가 6월에 여권 인증을 넣어 번호 없이 예약·결제가 되게 했어요. 하지만 지원 언어가 적어서 빈틈이 아직 남아 있어요.
+
+**2. 앱이 너무 많아서 피곤함**
+- "앱 켜서 옮기고, 중복 확인하고, 어디에 적었는지 찾느라 정작 일은 못 한다"는 글이 꾸준히 나와요.
+- 칫솔 교체나 머리 자를 때처럼 주기적으로 할 일을 알려 주는 앱을 바라는 오래된 글도 있어요.
+
+**3. 혼자 사는 노인과 그 가족**
+- 1인 가구는 824만으로 역대 최대예요. 늘어난 몫의 약 60%가 70세 이상이에요.
+- 혼자 사는 사람의 46%가 속마음을 나눌 상대가 적다고 답했어요.
+- 은퇴 뒤 가게를 연 혼자 사는 노인의 빚이 늘고 있어요. 장사가 안 되면 곧바로 생활고로 이어져요.
+
+## 해외
+
+**1. 구독 피로**
+- 미국 성인 40%가 구독을 유지하고 싶었는데 일시정지나 무료 요금제로 바꾸는 방법이 없어서 해지했다고 답했어요.
+- Z세대의 87%가 구독 피로를 느낀다고 했어요.
+- "I wish there was an app" 글 9,300건을 분석한 블로그 글에서는 요청의 약 7%가 구독 없이 내 기기에서만 도는, 인터넷 없이도 되는 앱이었어요.
+
+**2. AI 상담원에 대한 짜증**
+- 미국·영국·캐나다 성인의 29%가 가장 짜증 나는 고객 응대로 AI 상담을 꼽았어요. 통화 대기 바로 다음이에요.
+- 55%는 자동 상담에서 3분 안에 포기한다고 했어요.
+- 사람들이 원하는 건 "사람에게 바로 연결"이에요.
+
+**3. 부모 돌봄을 형제끼리 나누기**
+- 미국 AARP 보고서에서 돌보는 사람의 1/3이 일정·정보 조율을 어렵다고 했어요.
+- 단체 대화방은 금방 엉망이 되고, 정보가 한 형제에게만 쌓이는 게 흔한 불만이에요.
+
+**4. 작은 가게·프리랜서의 자잘한 도구**
+- 손님에게 지금 영업 상태를 보여 주는 화면, 계약서 양식, 행사 일정 관리 같은 단순한 도구 요청이 많아요.
+
+## 지금 하는 일과 가장 맞닿는 것
+
+Korea Trade나 holtnews 영어·중국어판으로 외국 독자를 이미 모으고 있잖아요. 그래서 1번이 가장 잘 이어져요. 예를 들면 "한국 번호 없이 되는 앱·가게 목록"이나 "해외 카드가 되는 곳과 안 되는 곳" 같은 영어 안내예요. 불편이 공식 숫자로 확인됐고, 네이버가 막 손대기 시작한 분야라 경쟁도 아직 적어요.
+
+물어보신 거라 조사만 했고, 만들지는 않았어요.
+
+Sources:
+- [머니투데이: 외국인 결제 멘붕](https://www.mt.co.kr/living/2026/05/24/[가림:숫자])
+- [스트레이트뉴스: 2026 국감 외국인 관광 불편](https://www.straightnews.co.kr/news/articleView.html?idxno=313888)
+- [네이트뉴스: 한국 여행은 로그인부터 막힌다](https://news.nate.com/view/20261025n[가림:번호])
+- [디지털 인사이트: 네이버 여권 인증](https://ditoday.com/%EB%84%A4%EC%9D%B4%EB%B2%84-%EC%99%B8%EA%B5%AD%EC%9D%B8-%EC%97%AC%EA%B6%8C-%EC%9D%B8%EC%A6%9D%EC%9C%BC%EB%A1%9C-%ED%95%9C%EA%B5%AD-%EC%97%AC%ED%96%89-%ED%8E%B8%EC%9D%98%EC%84%B1/)
+- [블라인드: 이런 앱 있으면 좋겠다](https://www.teamblind.com/kr/post/%EC%9D%B4%EB%9F%B0-%EC%95%B1app-%EC%9E%88%EC%9C%BC%EB%A9%B4-%EC%A2%8B%EA%B2%A0%EB%8B%A4-%EC%83%9D%EA%B0%81%ED%95%B4%EB%B3%B8%EC%A0%81-%EC%9E%88%EB%8A%94-%EC%82%AC%EB%9E%8C-JuxXyWRj)
+- [클리앙: 이런 앱이 있었으면](https://www.clien.net/service/board/cm_iphonien/5559554)
+- [이코노믹포스트: 1인 가구 824만](https://www.economicpost.co.kr/186629)
+- [연합뉴스: 1인 가구 46% 속마음 나눌 상대 적어](https://yonhapnews.info/2026/09/22/1%EC%9D%B8-%EA%B0%80%EA%B5%AC-46-%EC%86%8D%EB%A7%88%EC%9D%8C-%EB%82%98%EB%88%8C-%EC%83%81%EB%8C%80-%EC%A0%81%EC%96%B4%EB%8B%A4%EC%9D%B8%EA%B0%80%EA%B5%AC%EB%B3%B4%EB%8B%A4-18p%E2%86%91/)
+- [1코노미뉴스: 고령 1인 가구 빚](https://www.1conomynews.co.kr/news/articleView.html?idxno=49068)
+- [Medium: 9,300 I wish there was an app 분석](https://medium.com/write-a-catalyst/[가림:긴문자열])
+- [kurl.top: 같은 분석 요약](https://kurl.top/en/posts/micro-saas-reddit-9300-analysis/)
+- [Readless: 구독 피로 통계](https://www.readless.app/blog/[가림:긴문자열])
+- [Forbes: AI 상담 짜증](https://www.forbes.com/councils/forbesbusinesscouncil/2026/02/19/[가림:긴문자열]/)
+- [Parloa Consumer Patience Index](https://go.parloa.com/consumer-patience-index)
+- [AARP Caregiving in the U.S.](https://www.caregivingintheus.org/wp-content/uploads/2026/03/caregiving-in-us-2025.doi_.10.26419-2fppi.[가림:번호].001.pdf)
+- [PMC: CareMobi 평가](https://pmc.ncbi.nlm.nih.gov/articles/PMC13613198)
+사람: 그러한 제품이나 서비스들이 현재 있는건지 파악해볼래
+AI: 대부분 이미 나와 있어요. 다만 분야마다 빈틈이 남은 곳이 달라요.
+
+## 외국인 한국 여행: 꽤 붐비는 분야
+
+**이미 있는 것**
+- **번호 없이 쓰는 앱**
+  - 택시·교통: 카카오 T는 이메일이나 해외 번호로 가입해 탈 수 있어요. 외국인 전용 택시 앱 K-RIDE는 해외 카드로 결제돼요.
+  - 한 앱에서 다 하기: LACHA는 택시·KTX·고속버스·공항철도 예약을 한국 계정 없이 한 앱에서 한다고 내세워요.
+  - 식당: 캐치테이블 글로벌은 구글·애플로 가입하고 해외 카드로 결제해요. 네이버 지도는 6월부터 여권 인증으로 예약·결제가 돼요.
+  - 배달: SHUTTLE이 외국인 전용이에요.
+- **결제**
+  - 와우패스는 환전·결제·교통 선불카드예요. 2025년에 197만 명이 썼어요.
+  - 그 밖에 네이버페이 Npay 커넥트, 신한 Trip.PASS, BC카드 여권 연동 결제가 있어요. 업계에서는 연 30조 원 시장으로 보고 경쟁이 붙었어요.
+- **"번호 없이 되는 서비스 목록" 같은 안내 글**: LACHA, KOncierge, Korea Sorted 같은 곳에 이미 많이 있어요.
+
+**남은 빈틈**
+- 전통시장이나 개인 식당에서 해외 카드가 실제로 되는지 가게별로 알려 주는 정보는 못 찾았어요. 큰 회사들은 결제 수단을 만들 뿐, "이 가게에서 되나"를 확인해 주지는 않아요.
+- 그래서 앞에서 제안한 영어 안내는 일반 목록으로는 늦었어요. 가게 단위 확인 정보로 좁혀야 의미가 있어요.
+
+## 구독 관리: 이미 가득함
+
+- Rocket Money는 대신 해지까지 해 줘요. Hiatus, Treasury, ReSubs 같은 비슷한 앱도 많아요.
+- 은행 연동 없이 직접 적는 앱(Bobby, Subby)도 이미 있어요.
+- 다만 이 앱들은 거의 미국 은행 기준이에요. 한국 구독(쿠팡, 넷플릭스, 통신사 부가서비스 등)을 대신 찾아 주고 해지까지 해 주는 앱은 이번 검색에서는 못 찾았어요. 따로 확인이 더 필요해요.
+
+## AI 상담원 피하기: 큰 회사가 들어옴
+
+- GetHuman.com은 회사별로 사람에게 바로 가는 번호 누르는 순서를 정리해 둬요.
+- 픽셀폰은 Gemini가 대신 ARS 메뉴를 넘기고 대기해 준다고 해요. 이 기능은 독립적으로 확인되지 않았어요.
+- 구글 같은 휴대폰 회사가 직접 들어오는 분야라 작게 끼어들기 어려워요.
+
+## 혼자 사는 노인 안부 확인: 한국에도 여러 개
+
+- NHN 와플랫 AI 생활지원사: 24시간 움직임이 없으면 알림과 확인 전화를 하고, 48시간 넘으면 보안업체가 출동해요. 38개 지자체가 쓰고 있어요.
+- 서울 중랑구: AI가 전화로 안부를 물어요.
+- '오늘어때?': 대구의 60대 개발자가 만든 앱이에요. 부모와 자녀가 함께 쓰고, 보호자 최대 10명에게 알림이 가요.
+- 대부분 지자체에 파는 방식이에요. 형제끼리 부모님 병원 일정과 약을 나눠 맡는 한국어 공유 앱은 이번 검색에서 확인하지 못했어요. 미국에는 Caring Village, CircleCare 같은 앱이 있어요.
+
+## 주기적으로 할 일 알림: 있지만 작음
+
+- 칫솔 교체 알림처럼 한 가지만 하는 앱(Toothbrush Tracker 등)은 있어요. 다만 영어 앱이에요.
+- "칫솔·필터·머리 자르기·이불 빨래"를 한 번에 알려 주는 한국어 생활 주기 앱은 이번 검색에서 못 찾았어요. 그래도 휴대폰 캘린더의 반복 일정으로 대신할 수 있어서 돈을 내고 쓸 수요는 약해 보여요.
+
+## 정리
+
+| 분야 | 이미 있나 | 남은 틈 |
+|---|---|---|
+| 외국인 여행 앱·결제 | 많음, 큰 회사들이 경쟁 중 | 가게별로 해외 카드 되는지 확인 정보 |
+| 구독 관리 | 많음(미국) | 한국 구독 전용 앱은 못 찾음 |
+| 사람 상담원 연결 | 있음, 구글도 들어옴 | 거의 없음 |
+| 노인 안부 확인 | 한국에도 여러 개 | 형제끼리 부모님 돌봄 나누는 앱은 못 찾음 |
+| 생활 주기 알림 | 단일 기능 앱만 | 수요가 약함 |
+
+빈틈이 비교적 뚜렷한 곳은 세 가지예요. 형제끼리 부모님 돌봄을 나누는 한국어 앱, 한국 구독 전용 관리, 외국인용 가게별 결제 확인 정보예요. 다만 이번 조사는 검색 결과만 본 거라, 앱스토어를 직접 다 뒤진 건 아니에요.
+
+Sources:
+- [LACHA: 한국 번호 없이 쓰는 서비스](https://lacha.co.kr/korea-guide/en/[가림:긴문자열]/)
+- [LACHA: 카카오 T 외국인 가이드](https://lacha.co.kr/korea-guide/en/kakao-t-foreigner-guide/)
+- [KOncierge: 번호 없이 식당 예약](https://koncierge.kr/en/community/blog/[가림:긴문자열])
+- [Korea Sorted: 외국인 배달 앱](https://koreasorted.com/food-delivery-korea-foreigners/)
+- [이코노미스트: 외국인 결제 30조 시장](https://economist.co.kr/article/view/ecn202604010061)
+- [CB Insights: 오렌지스퀘어](https://www.cbinsights.com/company/orange-square)
+- [WalletHub: 구독 관리 앱](https://wallethub.com/best-subscription-manager-apps)
+- [Treasury: Rocket Money 대안](https://treasury.sh/alternatives/rocket-money)
+- [ReSubs: Rocket Money 대안](https://resubs.app/resources/best-rocket-money-alternatives)
+- [Komando: 사람 상담원 연결](https://www.komando.com/tips/[가림:긴문자열]/)
+- [ConsumerPro: ARS 넘기기](https://consumerpro.net/reviews/[가림:긴문자열]/)
+- [매일신문: 오늘어때?](https://www.imaeil.com/page/view/[가림:숫자])
+- [아주경제: NHN 와플랫 AI 돌봄](https://www.ajunews.com/view/[가림:숫자])
+- [경향신문: 중랑구 AI 안부 전화](https://www.khan.co.kr/article/[가림:숫자])
+- [CircleCare: 부모 돌봄 앱](https://circlecare.app/blog/[가림:긴문자열]/)
+- [Caring Village: 돌봄 앱](https://caringvillage.com/blog/caregiver-tech/[가림:긴문자열]/)
+- [Toothbrush Tracker](https://apps.apple.com/us/app/toothbrush-tracker/id1523695388)
+사람: 내가 지금하는 프로젝트와 무관한 질문이야.광범위한 영역에서 찾아봐
+AI: 분야를 넓혀서 다시 찾아봤어요. 보는 순서는 "사람들이 불편해하는 것 → 이미 나와 있는 것 → 남은 빈틈"이에요. 숫자는 업체가 직접 낸 조사가 많아서 방향만 보는 게 좋아요.
+
+## 해외
+
+**1. 병원비·진료 대기 (미국)**
+- **불편:** 3명 중 1명이 가격 때문에 진료를 미뤘어요. 94%가 "의료가 너무 복잡하다"고 답했어요. 노인의 35%가 예약 지연을 겪었고, 그중 59%는 4주 넘게 기다렸어요.
+- **이미 있는 것:** 청구서를 사진으로 찍으면 오류를 찾고 이의 제기 편지를 써 주는 앱이 많아요(IQBill, MedAdvocate, FairMedBill). Claimable은 1년 만에 환자 몫으로 약 2천만 달러를 돌려받았다고 밝혔어요.
+- **빈틈:** 병원 가는 길, 주차, 서류 작성처럼 진료 전에 겪는 번거로움은 아직 덜 다뤄졌어요.
+
+**2. 반려동물 병원비**
+- **불편:** 46%가 비용 때문에 진료를 미루거나 건너뛰었어요. 92%는 기본 진료비를 실제보다 낮게 알고 있어요. 미국 동물병원 중 홈페이지에 가격을 올린 곳은 1.9%뿐이에요.
+- **이미 있는 것:** 영국은 가격 공개가 법으로 정해져 있어서 비교 사이트가 있어요(VetHelpDirect 1,600곳 이상). 미국도 비교 서비스가 이제 막 나오기 시작했어요.
+- **빈틈:** 미국·한국에는 동물병원 가격 비교가 사실상 없어요.
+
+**3. 아이 키우는 집의 일정 관리**
+- **불편:** 시간 관리가 가장 큰 어려움이라는 답이 57%예요. 한 사람(주로 엄마)이 모든 일정을 머릿속에 들고 다녀요. 격주 등교처럼 불규칙한 일정은 보통 캘린더 앱으로 다루기 어려워요.
+- **이미 있는 것:** 이혼 가정용 공동 양육 앱은 넘칠 만큼 많아요(OurFamilyWizard, KidCal 등 10개 이상).
+- **빈틈:** 평범한 가정의 "일정 짐"을 덜어 주는 쪽은 상대적으로 비어 있어요. 엄마들의 11%만 할 일 앱을 쓰고, 손이 덜 가는 것을 원한다는 답이 많았어요. 다만 이 조사는 93명 규모예요.
+
+**4. 세입자**
+- **불편:** 수리 문제가 가장 큰 스트레스예요. 수리 자체보다 늦어지는 이유를 모르고 계속 독촉해야 하는 과정이 더 문제예요. 보증금 돌려받기도 큰 불만이에요.
+- **이미 있는 것:** RentCheck는 입주 사진에 날짜를 찍어 보증금 다툼을 줄여요. Zently는 채팅으로 수리를 요청하는 도구예요.
+- **빈틈:** 모두 집주인 쪽에서 쓰는 도구예요. 세입자 편에서 기록을 남기고 대응을 돕는 도구는 약해요.
+
+**5. 작은 가게 주인**
+- **불편:** AI 도구를 평균 5개씩 따로 구독하는 게 1위 불만이에요. 그다음은 손님 모으기, 고르지 않은 현금 흐름이에요.
+- **빈틈:** 도구가 너무 많다는 게 문제라서, 해결책은 "도구를 줄여 주는 것"이 돼야 해요.
+
+**6. 그 밖의 공통 흐름**
+- 구독 피로, AI 상담원에 대한 짜증이 있어요(앞에서 정리한 대로예요).
+- 건강 분야에서는 수면, 정신 건강, 소음 속에서 말 알아듣기가 채워지지 않은 수요로 나와요. 소음 속 대화는 에어팟 프로 보청기 기능이 이미 들어왔어요. 그래서 이 영역은 큰 회사 몫이에요.
+
+## 국내
+
+**1. 중고거래 사기**
+- **불편:** 직거래 사기 피해가 한 해 8,741억 원으로 3배 넘게 늘었어요. 가짜 안전결제 링크 수법이 가장 흔해요. 문제가 생기면 플랫폼은 당사자끼리 해결하라고 해요.
+- **이미 있는 것:** 번개장터·중고나라는 안전결제를 의무로 했어요. 더치트에서 계좌를 조회할 수 있어요. 정부도 가이드라인을 만들고 있어요.
+- **빈틈:** 당근은 안전결제를 의무로 하지 않아요. 그래서 대면 직거래의 안전을 지키는 장치가 남은 빈틈이에요.
+
+**2. 온라인 숙박 예약 피해**
+- **불편:** 피해구제 신청의 65%가 취소 위약금 다툼이에요. 아고다가 37.8%로 가장 많아요. 소비자원 신청은 한 해 7만 건에 이를 것으로 보이고, 처리 대기는 평균 31일이에요.
+- **빈틈:** 피해구제 대기가 길어지면서 혼자서 분쟁을 해결하도록 돕는 도구가 비어 있어요. 증거를 모으고, 문서를 쓰고, 카드사에 결제 취소를 요청하는 일이에요.
+
+**3. 소아과 예약**
+- **불편:** 똑닥 유료화 이후 "앱으로만 받는 병원"이 진료 거부 논란이 됐어요. 다만 찾은 기사는 2023년 것이고, 2026년 현재 상황은 확인하지 못했어요.
+
+**4. 반려동물**
+- **흐름:** 집으로 찾아오는 미용이 허용될 예정이에요. 명절·여행 때 맡기는 수요도 늘고 있어요.
+- **빈틈:** 한국도 동물병원 진료비 비교는 사실상 없어요.
+
+**5. 혼자 사는 노인·외국인 관광객:** 앞에서 정리한 대로예요.
+
+## 빈틈이 비교적 뚜렷한 곳
+
+| 분야 | 이유 |
+|---|---|
+| 동물병원 가격 비교(한국·미국) | 영국에만 있고, 다른 곳은 정보 자체가 없음 |
+| 혼자서 하는 소비자 분쟁 도우미(한국) | 피해구제 7만 건, 대기 31일 |
+| 세입자 편 수리·보증금 기록 도구 | 기존 도구는 모두 집주인용 |
+| 평범한 가정의 일정 짐 덜기 | 이혼 가정용만 넘치고 일반 가정용은 약함 |
+| 대면 직거래 안전장치 | 당근은 안전결제 의무가 아님 |
+
+반대로 구독 관리, AI 상담원 피하기, 소음 속 청력, 외국인 결제는 이미 붐비거나 큰 회사가 들어온 분야예요.
+
+이번에도 검색 결과로만 본 거예요. 각 빈틈에 경쟁 서비스가 정말 없는지는 앱스토어와 업계 기사를 따로 더 찾아봐야 확실해요.
+
+Sources:
+- [McKinsey 웰니스 조사(NutraIngredients)](https://www.nutraingredients.com/Article/2026/11/10/[가림:긴문자열]/)
+- [HearingTracker 2026 조사](https://www.hearingtracker.com/pro-news/[가림:긴문자열])
+- [SBE Council: 소상공인 AI 도구](https://topnotchaitools.com/[가림:긴문자열]/)
+- [Inolab: 소상공인 문제 2026](https://inolab.id/en/articles/small-business-problems-2026)
+- [New America 2026 부모 조사](https://www.newamerica.org/insights/2026-national-parent-survey/)
+- [Domistiq: 가족 일정 앱 불만 분석](https://domistiq.com/blog/2026/05/16/[가림:긴문자열])
+- [KidCal](https://apps.apple.com/us/app/-/id1450930204)
+- [OurFamilyWizard](https://apps.apple.com/us/app/id497405393)
+- [Buildium 2026 세입자 보고서](https://www.buildium.com/resource/2026-renters-report/)
+- [WRIF: 디트로이트 보증금](https://wrif.com/2026/10/29/[가림:긴문자열]/)
+- [TechCrunch: Zently](https://techcrunch.com/?p=1467996)
+- [Managed Healthcare Executive: 의료 접근성](https://www.managedhealthcareexecutive.com/view/[가림:긴문자열])
+- [TechTarget: 예약·청구 복잡](https://www.techtarget.com/patientengagement/news/366642762/[가림:긴문자열])
+- [노인 진료 대기 조사](https://healthtechnologynet.com/2026/11/30/[가림:긴문자열]/)
+- [GoZio 환자 기대 조사](https://www.goziohealth.com/patient-research-2026)
+- [IQBill](https://apps.apple.com/us/app/-/id6757212060)
+- [FairMedBill](https://www.pr.com/press-release/961336)
+- [The Star: 챗봇으로 병원비 다투기](https://www.thestar.com.my/tech/tech-news/2026/04/09/[가림:긴문자열])
+- [Money.com: 동물병원비](https://money.com/[가림:긴문자열]/)
+- [MyVetCandy: 진료 미루는 이유](https://www.myvetcandy.com/news/2026/7/13/[가림:긴문자열])
+- [Vet Times: 영국 동물병원 가격 비교](https://www.vettimes.com/news/business/digital/[가림:긴문자열])
+- [VetHelpDirect 가격 비교](https://vethelpdirect.com/?p=38399)
+- [HearingTracker: 에어팟 프로 3 보청기](https://www.hearingtracker.com/hearing-aids/[가림:긴문자열])
+- [데일리안: 중고거래 피해구제](https://www.dailian.co.kr/news/view/1694715/2026-%EA%B5%AD%EA%B0%90-%EC%A4%91%EA%B3%A0%EA%B1%B0%EB%9E%98-%ED%94%BC%ED%95%B4%EA%B5%AC%EC%A0%9C-3%EB%85%84-2026)
+- [네이트뉴스: 1조원대 중고거래 사기](https://news.nate.com/view/20260407n[가림:번호])
+- [전자신문: 중고거래 가이드라인](https://www.etnews.com/[가림:숫자])
+- [더퍼블릭: 아고다 피해구제 1위](https://www.thepublic.kr/news/articleView.html?idxno=323897)
+- [스트레이트뉴스: 피해구제 대기](https://www.straightnews.co.kr/news/articleView.html?idxno=312018)
+- [스트레이트뉴스: 알리 피해구제](https://www.straightnews.co.kr/news/articleView.html?idxno=312709)
+- [뉴시스: 똑닥 오픈런](https://mobile.newsis.com/view.html?ar_id=NISX20231205_0002546750)
+- [이투데이: 똑닥 진료거부](https://www.etoday.co.kr/news/view/2310811)
+- [서플: 가정방문 미용](https://supple.kr/news/cmxky7h52jqtxvrxh3im3ygce)
+- [서플: 펫 돌봄 수요](https://supple.kr/news/cmuer174f000xhw2gcucdy49l)
+사람: 커뮤니티를 돌면서 찾아바바 조사나 뉴스같은거 외에
+AI: 이번에는 조사나 뉴스는 빼고, 사람들이 직접 올린 글만 모았어요. 레딧은 이 환경에서 막혀 있어서(검색·접속 모두 거부) 못 봤어요. 해외는 해커뉴스 댓글과 Quora·Product Hunt, 국내는 클리앙·블라인드·82쿡·인스티즈·스레드 글을 봤어요.
+
+## 해외 (해커뉴스 "있었으면 하는 것" 글, 2025~2026)
+
+**돈을 내겠다는 말까지 나온 것**
+- **해외 사는 미국인의 세금 신고:** 미국 투자 소득을 사는 나라와 미국 양쪽에 신고해야 해요. 한 사람은 "TurboTax 수준이면 1년에 1~2천 달러 내겠다"고 했고, 두 글에 같은 내용이 올라왔어요.
+- **AI로 만든 글·영상 걸러내기:** 비슷한 글이 여러 개였어요. "유튜브 추천 절반이 AI 쓰레기, 걸러 주면 프리미엄보다 더 내겠다", "AI 글과 가짜 리뷰를 걸러 주는 확장 프로그램", "AI 상담원이 나한테 말 거는 걸 막는 도구라면 돈 내겠다" 같은 글이에요.
+- **배송비까지 합친 최저가 찾기:** 같은 물건을 배송비 포함 총액으로 비교해 주면 돈을 내겠다는 글이에요.
+- **대신 협상해 주는 서비스:** 통신·전기 요금 같은 계약을 대신 협상하고 챙겨 주면 돈을 내겠다는 글이에요.
+- **구독 말고 한 번 사는 앱, 개인정보를 덜 주는 결제:** "구독이면 안 산다", "전화번호 인증 없으면 유튜브 프리미엄 내겠다" 같은 글이에요.
+
+**생활 속 불편**
+- **상황에 맞춰 알려 주는 집안일 알림:** "비 예보 → 홈통 확인", "내일 가족 온다 → 청소", "어제 빨래했으니 오늘은 건너뛰기"처럼 정해진 시간이 아니라 날씨·일정에 따라 알려 주는 것이에요.
+- **집 물건 위치 기록:** 상자에 NFC 태그를 붙여 두고, 물건을 찍으면 "이 상자 안에 있음"으로 기록되는 것이에요.
+- **자전거 길 지도:** 자전거 타는 사람들이 위키처럼 직접 고칠 수 있는 지도예요. "이 구간은 죽음의 길"이라고 표시할 수 있어야 한다는 거예요.
+- **잡음 메일을 거르는 중요 메일 주소:** 해킹 알림처럼 꼭 봐야 할 메일만 받는 전용 주소예요.
+- **빚 갚는 순서를 보여 주는 화면:** 빚을 겁나지 않게 정리해서 보여 주는 것이에요.
+- **사진 찍으면 할 일이 되는 목록:** 요리책을 찍으면 재료가 장보기 목록에 들어가는 식이에요.
+- **휴대폰 덜 보게 하는 앱:** "많이 있지만 나한테는 안 통한다"는 글이에요.
+- **빨래 개는 로봇, 마당 잡초 뽑는 로봇**
+
+## 국내 (클리앙·블라인드·82쿡·스레드)
+
+- **주기적으로 할 일 알림:** 머리 자르기, 칫솔 바꾸기, 이불 빨기를 알려 주는 것이에요. 블라인드에 올라왔고, 해커뉴스의 집안일 알림과 같은 이야기예요.
+- **여러 앱 오가며 옮기는 피로:** "앱 켜서 옮기고, 중복 확인하고, 어디 적었는지 찾느라 정작 일은 안 함"이라는 글이에요(스레드).
+- **도서관 통합 검색:** 동네 도서관을 따로따로 검색해야 해서 직접 만들었다는 글이에요. 댓글에는 회원증 있는 도서관만 모아 보고 싶다는 바람도 있었어요(클리앙).
+- **노인·장애인에게 어려운 앱:** 배달 앱 음성 안내가 메뉴를 제대로 읽어 주지 않아 시각장애인이 쓸 수 없다는 글이에요. "노년층에게 스마트폰은 계륵"이라는 글도 있었어요(클리앙).
+- **국내 사이트 보안문자:** 쓰는 사람은 불편한데 봇은 못 막는다는 글이에요.
+- **물건 자체의 불편(82쿡):** 샴푸가 통 바닥까지 안 나오는 것, 빨래 개는 기계, 칫솔·치실·워터픽을 다 써도 남는 치석 같은 이야기예요.
+- **아빠가 들어갈 육아 커뮤니티가 없음:** 맘카페는 대부분 여성만 가입할 수 있어요.
+- **직접 만들어 올린 것:** 지하철 빈자리 공유 앱, 사진을 장소별로 모으는 일기 앱, 걸어갈 수 있는 식당을 무작위로 골라 주는 웹 등 불편을 겪은 사람이 직접 만든 사례가 꽤 보였어요.
+
+## 겹쳐서 여러 번 나온 것
+
+1. **AI가 만든 글·영상 걸러내기:** 해외에서 가장 강하고, 돈을 내겠다는 말도 함께 나와요.
+2. **상황에 맞춰 알려 주는 집안일·생활 주기 알림:** 국내외 모두에서 나와요.
+3. **구독 거부감:** 한 번 사는 앱, 개인정보를 덜 받는 앱을 원해요.
+4. **여러 앱·사이트를 한곳에 모아 주기:** 도서관, 메모, 최저가 같은 것들이에요.
+
+## 한계
+
+- 국내 커뮤니티 글은 검색에 걸린 게 대부분 몇 년 된 글이에요. 최근 글은 스레드 쪽에서만 조금 나왔어요.
+- 더쿠·82쿡 같은 곳은 검색으로 잘 안 걸려서, 사이트 안에서 직접 뒤져야 더 나올 거예요. 원하시면 브라우저로 직접 들어가서 최근 글을 더 모아 볼게요.
+
+Sources:
+- [Ask HN: What do you wish existed? (2025-10)](https://news.ycombinator.com/item?id=45500937)
+- [Ask HN: What could I build to make your life a little easier?](https://news.ycombinator.com/item?id=44618822)
+- [Ask HN: What software product do you wish existed](https://news.ycombinator.com/item?id=42599446)
+- [Is there anything you wish existed? (2026-07)](https://news.ycombinator.com/item?id=49068565)
+- [Ask HN: What is some software that you wish existed? (2026-08)](https://news.ycombinator.com/item?id=49259602)
+- [Ask HN: What apps or services do you wish existed (AI age)](https://news.ycombinator.com/item?id=50428804)
+- [Product Hunt: App Wish List](https://www.producthunt.com/p/general/[가림:긴문자열])
+- [Quora: What app do you want that doesn't exist](https://www.quora.com/[가림:긴문자열])
+- [블라인드: 이런 앱 있으면 좋겠다](https://www.teamblind.com/kr/post/%EC%9D%B4%EB%9F%B0-%EC%95%B1app-%EC%9E%88%EC%9C%BC%EB%A9%B4-%EC%A2%8B%EA%B2%A0%EB%8B%A4-%EC%83%9D%EA%B0%81%ED%95%B4%EB%B3%B8%EC%A0%81-%EC%9E%88%EB%8A%94-%EC%82%AC%EB%9E%8C-JuxXyWRj)
+- [클리앙: 도서관 검색 불편해서 개발한 썰](https://www.clien.net/service/board/park/18787101)
+- [클리앙: 배민, 장애인·고령자가 쓰기 불편한 앱](https://www.clien.net/service/board/news/16557395)
+- [클리앙: reCAPTCHA 도입 기원](https://www.clien.net/service/board/park/12040415)
+- [클리앙: 이런 앱 있었으면](https://www.clien.net/service/board/cm_iphonien/5559554)
+- [82쿡: 일상생활 중 불편한 거](https://www.82cook.com/entiz/read.php?bn=15&num=3183618&page=1)
+- [인스티즈: 이런 앱 있었으면](https://www.instiz.net/name/7866670)
+- [스레드: 이런 서비스 있으면 좋겠다](https://www.threads.com/@[가림]/post/DXYJ06ggT3U/%EC%9D%B4%EB%9F%B0-%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%9E%88%EC%9C%BC%EB%A9%B4-%EC%A2%8B%EA%B2%A0%EB%8B%A4-%ED%96%88%EB%8A%94%EB%8D%B0-%EB%A7%8C%EB%93%A4%EC%96%B4%EC%A4%AC%EA%B5%AC%EB%82%98-%EA%B3%A0%EB%AF%B8%EC%9B%8C-%EC%95%B1%EC%8A%A4%ED%86%A0%EC%96%B4-%EC%B6%9C%EC%8B%9C%EB%90%98%EB%A9%B4-%EC%95%8C%EB%A0%A4%EC%A4%98-%EA%BC%AD?hl=ko)
+- [스레드: 지하철 빈자리 공유 앱](https://www.threads.com/@[가림])
+- [머니투데이: 금남의 땅 맘카페](https://www.mt.co.kr/society/2025/04/26/[가림:숫자])
+
+=== 대화 Claude Code 세션 b23ced6d ===
+예약 작업: [예약 작업 holt-world-enrich 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Angola(앙골라)의 한국어·영어 해설을 모두 넣었고, 문법 검사와 영어 빠짐 검사를 통과했어요. 이제 커밋하고 푸시해요.
+AI: 오늘은 앙골라 1곳에 상세 해설을 썼어요. 한국어판과 영어판에 같이 넣었고, 문법 검사와 영어 빠짐 검사를 통과했어요. 커밋 c26d587b로 푸시까지 끝났어요. 사이트 빌드는 하지 않았고, 정기 발행 작업 때 반영돼요.
+
+넣은 핵심 내용은 이래요.
+- **정치:** 1975년 독립 뒤 MPLA가 계속 집권하고 있어요. 대통령은 따로 뽑지 않고, 총선에서 이긴 정당의 명부 1번이 맡아요. 2022년 총선은 51% 대 44%로 독립 뒤 가장 근소했어요. 대통령 임기 제한 때문에 MPLA가 2026년 12월 새 후보를 정했어요. 2025년 7월에는 연료값이 올라 폭동이 일어났고, 정부 집계로 20명 넘게 숨졌어요.
+- **국제 위치:** 2024년 1월 생산 할당량 다툼 끝에 OPEC에서 나왔어요. 아프리카에서 중국에 빚이 가장 많은 나라로 꼽혀요. 미국이 돈을 대는 로비토 철도는 콩고민주공화국과 잠비아의 광물이 대서양으로 나가는 길이에요. 콩고민주공화국과 르완다 분쟁을 중재하다 그만뒀고, 2025년에는 아프리카연합 의장국이었어요.
+- **한국 관계:** 1992년 1월 수교했어요. 대우조선해양이 토탈의 파즈플로르, 클로브 유전에서 쓰는 FPSO를 지었어요. 2024년 4월 앙골라 대통령이 한국을 공식 방문해 EDCF 차관을 비롯한 협정에 서명했어요. 2026년 5월 호르무즈 해협이 막혔을 때 주한 앙골라 대사가 한국에 원유를 우선 공급할 뜻을 밝혔어요.
+- **경제:** 깊은 바다 석유, 다이아몬드, 광물이 지나는 철도, 약점의 네 칸이에요. 대표 기업은 소낭골, 아줄레 에너지, 엔디아마, 소디암, 카토카, 우니텔, TAAG 7곳을 넣었어요.
+
+출처 두 곳이 서로 맞지 않은 내용은 넣지 않았어요. 대통령 방한이 처음인지, 파즈플로르 설비가 언제 완성됐는지 같은 것들이에요. 커피 수출 이야기도 확인하지 못해서 뺐어요. 지도 칸의 짧은 경제 글은 고칠 곳이 없어 그대로 뒀어요.
+
+남은 '상세 해설 필요'는 108곳에서 1곳 줄어 107곳이에요.
+
+출처:
+- [한국 외교부 앙골라 수교 정보](https://mar.mofa.go.kr/eng/nation/m_4902/view.do?seq=131)
+- [알자지라: 2022년 총선 결과](https://www.aljazeera.com/news/2022/8/29/[가림:긴문자열])
+- [알자지라: 2025년 연료값 시위](https://www.aljazeera.com/news/2025/7/30/[가림:긴문자열])
+- [알자지라: OPEC 탈퇴](https://www.aljazeera.com/news/2023/12/21/[가림:긴문자열])
+- [Times Live: MPLA 2027년 후보 선출](https://www.timeslive.co.za/news/africa/[가림:긴문자열]/)
+- [DFC: 로비토 철도 대출](https://dfc.gov/media/press-releases/[가림:긴문자열])
+- [IMF: 석유 의존과 경제 다각화](https://imf.org/en/Publications/selected-issues-papers/Issues/2025/05/13/[가림:긴문자열])
+- [Businessfront: 중국 석유 담보 차관](https://businessfront.com/energy/news/[가림:긴문자열]/)
+- [Africanews: 분쟁 중재를 그만둠](https://www.africanews.com/2025/03/24/[가림:긴문자열])
+- [Outlook India: 아프리카연합 의장국 교대](https://www.outlookindia.com/international/[가림:긴문자열])
+- [Offshore Energy: 클로브 FPSO](https://www.offshore-energy.biz/?p=175266)
+- [gCaptain: 파즈플로르 FPSO](https://gcaptain.com/daewoo-shipbuilding-completes)
+- [Korea Times: 원유 우선 공급](https://www.koreatimes.co.kr/amp/foreignaffairs/20260520/[가림:긴문자열])
+- [Daum: 2024년 4월 정상회담](https://v.daum.net/v/[가림:숫자]?f=p)
+- [Mining.com: 드비어스 복귀](https://www.mining.com/[가림:긴문자열]/)
+- [World Oil: 원유 생산량](https://worldoil.com/news/2025/9/22/[가림:긴문자열]/)
+
+=== 대화 Claude Code 세션 39be0d7e ===
+예약 작업: [예약 작업 holt-thread-replies 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 새로 달린 스레드 댓글은 없어서 보낸 답글도 없어요.
+
+=== 대화 Claude Code 세션 52c7184c ===
+사람: 지금까지 나온것들을 사업화할만한지 검토해봐
+AI: 지금까지 나온 아이디어를 다섯 가지 기준으로 봤어요: 수요가 실제로 확인되는지, 돈을 내겠다는 사람이 있는지, 경쟁이 얼마나 있는지, 법·데이터 장벽이 있는지, 혼자(+AI)서 만들 수 있는지. 결론부터 말하면 **해 볼 만한 건 2~3개, 나머지는 접는 게 맞아요.**
+
+## 해 볼 만한 것
+
+**1. 상황에 맞춰 알려 주는 생활 알림 앱**
+- **수요:** 해외(해커뉴스)와 국내(블라인드) 양쪽에서 따로 나왔어요. 칫솔·필터·이불 빨래 같은 주기 알림에, 비 예보면 빨래 걷기, 손님 오기 전날 청소처럼 날씨·일정에 따라 알려 주는 것이에요.
+- **경쟁:** 집안일 앱(Cozi·OurHome), 날씨 알림 앱, 칫솔 알림 앱이 각각 따로 있어요. 이걸 합친 앱은 이번 검색에서 못 찾았어요.
+- **장점:** 법이나 데이터 장벽이 없어요. 혼자 만들기 가장 쉽고, 날씨 API 정도면 충분해요.
+- **약점:** 돈을 내려는 마음이 약하고, "캘린더로 하면 되지"라는 반응이 나와요. 구독은 거부감이 커서 한 번 사는 유료 앱(몇천 원)이나 무료+광고가 현실적이에요.
+- **판단:** 큰돈보다는 작게 꾸준히 버는 앱이에요. 실패해도 비용이 적어요.
+
+**2. 혼자서 하는 소비자 분쟁 도우미 (한국)**
+- **수요:** 가장 커요. 소비자원 피해구제가 한 해 약 7만 건이고 대기는 평균 31일이에요. 숙박 취소 위약금, 해외 직구, 중고거래 분쟁이 계속 늘고 있어요.
+- **법 문제:** 2026년 대법원은 빈칸 채우기식 문서 자동 작성은 합법으로 봤어요. 하지만 생성형 AI로 사람마다 맞춤 판단을 넣거나, 유료 변호사 검토와 연결하면 변호사법 위반 소지가 있어요.
+- **현실적인 형태:** 법 판단이 아니라 절차와 양식만 다뤄요. 분야별 체크리스트, 증거 모으는 순서, 카드사 결제 취소 요청 양식, 소비자원 신청서 작성 안내 같은 것들이에요.
+- **약점:** 양식만으로는 차별성이 약하고, 리걸테크 회사들이 이미 같은 영역에 들어와 있어요.
+- **판단:** 수요는 확실하지만 규제가 정해지는 걸 보며 가야 해요. 돈을 받는 앱보다는 무료 안내 사이트+광고가 안전해요.
+
+**3. 외국인용 "이 가게 해외 카드 되나요" 정보**
+- **수요:** 국감 자료로 확인됐어요. 전통시장·개인 식당에서 해외 카드 결제가 자주 거절돼요.
+- **경쟁:** 결제 회사(와우패스·네이버페이 등)는 결제 수단을 팔 뿐, 가게마다 되는지 알려 주지는 않아요.
+- **약점:** 가게별 정보를 누가 모으느냐가 가장 큰 문제예요(처음엔 데이터가 없음). 결국 이용자 제보에 기대야 하고, 수익은 광고·제휴뿐이에요.
+- **판단:** 빈틈은 진짜인데 데이터 모으기가 어려워요. 처음부터 전국 말고 명동·광장시장처럼 한 지역에 집중하면 해 볼 만해요.
+
+## 조건이 맞으면
+
+**4. 형제끼리 부모님 돌봄 나누는 앱 (한국어)**
+- 미국에는 많지만 한국어 앱은 못 찾았어요. 고령화로 수요는 늘어요.
+- 하지만 가족이 함께 깔아야 쓸 수 있어서 퍼지기 어렵고, 돈을 내려는 마음도 약해요.
+- 장기요양기관에 파는 쪽(B2B)으로 가면 달라지지만, 그건 영업이 필요한 사업이에요.
+
+**5. 세입자용 입주·퇴거 기록 앱**
+- 집 상태 사진에 날짜를 박고, 수리 요청 기록과 보증금 분쟁 자료를 남기는 것이에요.
+- 만들기는 쉬워요. 하지만 이사할 때만 쓰는 앱이라 다시 쓰는 사람이 없어요.
+- 단독 사업보다는 2번 분쟁 도우미의 한 기능으로 넣는 게 맞아요.
+
+## 접는 게 맞는 것
+
+| 아이디어 | 이유 |
+|---|---|
+| AI 글·영상 걸러내기 | 수요는 가장 강했지만 크롬 확장이 이미 6개 넘게 있어요(AI Slop Blocker, No AI Slop, ByeAI, Slopless 등). 플랫폼이 바뀌면 바로 망가져요 |
+| 동물병원 진료비 비교(한국) | 진료비 게시가 의무이고 정부가 공개 중이에요. 펫트라슈 플러스가 영수증 10만 건 넘게 모아 11월에 나왔어요 |
+| 가족 일정 앱 | TimeTree(음력·제사까지)와 Moa(가정통신문 사진 등록)가 이미 있어요 |
+| 해외 사는 미국인 세금 | 미국 쪽 신고는 Expatfile·MyExpatTaxes가 있어요. 사는 나라 신고는 나라마다 세법 전문성이 필요하고 세무 대리 규제도 있어 혼자서는 불가능해요 |
+| 구독 관리 | 미국은 Rocket Money 등이 꽉 찼어요. 한국은 토스·뱅크샐러드 같은 금융 앱이 정기결제를 보여 주는 걸로 알고 있지만, 이번에 확인하지는 않았어요 |
+| 사람 상담원 연결, 소음 속 청력 | 구글과 애플이 이미 들어왔어요 |
+| 직거래 안전, 소아과 예약 | 당근·똑닥 같은 플랫폼이 정할 일이에요. 밖에서 끼어들 틈이 없어요 |
+| 외국인 앱 목록 안내 | LACHA, KOncierge 등이 이미 하고 있어요 |
+
+## 정리
+
+- **가장 안전한 시작:** 1번 생활 알림 앱이에요. 작게 만들어 반응을 볼 수 있어요.
+- **가장 큰 시장:** 2번 분쟁 도우미예요. 다만 규제 때문에 "안내형"으로만 가야 해요.
+- **빈틈이 가장 확실한 곳:** 3번 외국인 결제 정보예요. 데이터를 모으는 방법이 정해져야 시작할 수 있어요.
+
+이번 판단은 검색 결과를 바탕으로 한 거예요. 앱스토어 전체를 훑거나 실제 사용자 인터뷰를 한 건 아니라서, 하나를 고르면 그것만 경쟁 앱과 수익 숫자를 더 깊게 확인해 보는 게 좋아요.
+
+Sources:
+- [Chrome: AI Slop Blocker](https://chromewebstore.google.com/detail/ai-slop-blocker/[가림:긴문자열])
+- [Chrome: No AI Slop](https://chromewebstore.google.com/detail/no-ai-slop-block-ai-video/[가림:긴문자열])
+- [Slopless](https://useslopless.com/)
+- [데일리벳: 진료비 홈페이지 게시 의무화](https://www.dailyvet.co.kr/news/policy/250597)
+- [서울경제TV: 펫트라슈 플러스 출시](https://www.sentv.co.kr/article/view/sentv202611100173)
+- [YourGreenPal: 집안일 자동화 가이드](https://www.yourgreenpal.com/blog/[가림:긴문자열])
+- [Weather Reminder 앱](https://apps.apple.com/us/app/-/id6742926507)
+- [법률방송뉴스: 대법 자동작성 합법, 생성형 AI는 위법 소지](https://www.ltn.kr/news/articleView.html?idxno=50750)
+- [한국경제: 내용증명 5분 AI 변호사](https://www.hankyung.com/article/[가림:숫자])
+- [Expatfile](https://expatfile.tax/)
+- [MyExpatTaxes](https://www.myexpattaxes.com/do-it-yourself/)
+- [TimeTree](https://apps.apple.com/KR/app/id952578473)
+- [스트레이트뉴스: 피해구제 대기](https://www.straightnews.co.kr/news/articleView.html?idxno=312018)
+- [스트레이트뉴스: 외국인 관광 불편 국감](https://www.straightnews.co.kr/news/articleView.html?idxno=313888)
+
+=== 대화 Claude Code 세션 08a047e7 ===
+예약 작업: [예약 작업 holt-ph-comments 실행 — 정해 둔 지시문으로 자동 시작]
+AI: OKKY에 새 댓글 1개(록히드매튜, 어제 14:58)를 찾았어요. velog·dev.to·루리웹은 새 댓글이 없어요. 이제 브라우저로 PH·디스콰이엇·뽐뿌·Hashnode를 봅니다.
+AI: Now Chrome: 뽐뿌·디스콰이엇·Hashnode.
+AI: No comments. Next 27377, then disquiet×3, hashnode.
+AI: Submit button at zoom (1030,190) → page ≈ (325+1030*810/1098, 560+190*150/202) ≈ (1085, 701).
+AI: OKKY 답글이 붙었어요. 디스콰이엇 덧글은 같은 시각에 몰아 달지 않도록 다음 회차로 미룹니다.
+
+=== 대화 Claude Code 세션 c306c2e5 ===
+예약 작업: [예약 작업 holt-site-1440 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 오늘은 발표일이 아니어서 14:40 회차는 발행하지 않았습니다. 텔레그램으로 같은 알림을 보냈고, 명령은 오류 없이 끝났습니다.
+
+=== 대화 Claude Code 세션 52c7184c ===
+사람: 우리 사이트랑 연계할수있는것있는지 찾아봐
+AI: 우리 사이트에 붙일 만한 건 3개, 조건부 2개예요. 사이트에 이미 계산기 모음(퇴직금·주휴수당·최저임금·대출 이자), LABOR 101의 법령 조회, 생활 금융 분야, 영어판, 환율·여행경보가 있어서, 새 앱을 만들 필요 없이 이것들을 넓히는 방식이 맞아요.
+
+## 바로 붙일 만한 것
+
+**1. 분쟁 도우미 → 계산기 모음과 생활 금융에 넣기 (가장 잘 맞음)**
+- 앞서 수요가 가장 컸던 아이디어예요. 법 문제도 "법 판단은 하지 않고 정해진 기준표에 숫자만 넣는 계산기"로 만들면 비켜 갈 수 있어요.
+- 예시:
+  - 숙박·여행 취소 위약금 계산기 (공정위 소비자분쟁해결기준을 그대로 적용)
+  - 해외 결제 카드 취소(차지백) 신청 순서
+  - 중고거래 사기 대처 순서
+  - 임금체불 진정 순서 (LABOR 101과 바로 연결)
+- 지금 있는 퇴직금·주휴수당 계산기와 같은 틀이라 만들기 쉽고, "위약금 얼마"처럼 검색이 꾸준히 들어오는 주제예요. 구글 노출이 줄어든 지금 검색 유입을 되살리는 데도 맞아요.
+
+**2. 생활 알림 → '돈 챙길 날' 달력**
+- 앞서 나온 주기 알림 앱 아이디어를 돈 쪽으로 좁힌 거예요. 사이트에는 이미 경제 달력과 지표 발표 감시가 있어요.
+- 담을 날짜: 자동차세 연납(1월), 연말정산(1~2월), 종합소득세(5월), 재산세(7·9월), 근로장려금 신청, 청년 지원금 마감 같은 것들이에요.
+- 휴대폰 캘린더에 구독(ics 파일)으로 넣을 수 있게 하면 앱 없이도 알림이 가요. 그리고 날짜마다 관련 계산기로 이어져요.
+
+**3. 외국인 결제 불편 → 영어판의 'Paying in Korea' 안내 한 쪽**
+- 가게마다 해외 카드가 되는지 모으는 건 어렵다고 했죠. 대신 영어판(english.holtnews.com)에 결제 방법 정리 한 쪽만 두는 건 쉬워요.
+- 담을 내용: 해외 카드가 잘 안 되는 곳, 대안(와우패스·충전식 카드·간편결제 외국인 등록), 앱 가입 막힐 때.
+- 미국 방문자 늘리기 목표와도 맞아요. 사이트에 있는 환율 자료를 같이 보여 줄 수 있어요.
+
+## 조건부
+
+- **부모 돌봄:** 앱 대신 "장기요양 등급별 본인부담금 계산기" 하나는 생활 금융에 맞아요. 돌봄 앱 자체는 사이트와 맞지 않아요.
+- **세입자 기록:** 전월세 전환율 계산기나 중개보수 계산기는 계산기 모음에 맞아요. 다만 부동산은 쪽 수를 늘리지 않는 방향이라 계산기 1~2개까지만 하는 게 좋아요.
+
+## 맞지 않는 것
+
+AI 글 걸러내기, 동물병원 진료비, 가족 일정, 구독 관리, 해외 사는 미국인 세금이에요. 사이트의 경제·생활 금융 성격과 거리가 멀거나 이미 다른 곳이 잘하고 있어요.
+
+## 추천 순서
+
+1번 분쟁·위약금 계산기 → 2번 돈 챙길 날 달력 → 3번 영어판 결제 안내 순서예요. 모두 새 쪽을 많이 만들지 않고 계산기 모음과 기존 칸에 붙이는 방식이라, 쪽 수를 줄이는 방향과도 부딪히지 않아요.
+사람: 응 해봐. 1번2번은 한국미국 것 다 해보자
+AI: Next is the calendar section. Once the data file is ready it will render automatically.
+AI: Now I'll test that the calculators actually work in a browser.
+AI: Now I'm waiting on the three articles and the calendar dates. I'll check each result as it comes in.
+AI: 아직 진행 중이에요. 지금까지 된 것과 남은 것을 정리하면:
+
+**끝난 것**
+- **숙박 취소 위약금 계산기:**
+  - 숙박일과 취소일만 넣으면 성수기·비수기, 주말·주중을 날짜로 알아서 판단해요.
+  - 내 사정인지 숙소 사정인지, 예약 후 24시간 안에 취소했는지도 반영해요.
+  - 위약금 비율은 공정위 소비자분쟁해결기준(2025-12-18 시행) 표 그대로예요. 12가지 경우를 넣어 표와 같게 나오는 걸 확인했어요.
+- **미국 항공 환불 판정기:**
+  - 결항, 3시간(국제선 6시간) 이상 지연, 공항 변경 등에서 현금 환불 대상인지 판정해요.
+  - 환불 금액과 환불 기한(카드 영업일 7일, 그 밖 20일)도 보여 줘요.
+  - 수하물이 12·15·30시간 넘게 늦게 오면 수하물 요금 환불까지 계산해요.
+  - 미국 연방규정 원문으로 확인했고, 9가지 경우를 넣어 확인했어요.
+- **계산기 모음 쪽 정리:** '분쟁과 환불' 묶음을 새로 만들었어요. 맨 위에는 '돈 챙길 날 2027' 칸이 들어갈 자리를 만들었어요. 한국판은 한국이 먼저, 영문판은 미국이 먼저 나와요. 휴대폰 캘린더에 넣는 파일(마감 3일 전 알림)도 같이 만들어져요.
+- **정렬:** 데스크톱과 휴대폰 모두 칸이 줄에 맞게 정렬된 걸 확인했어요.
+
+**진행 중 (하위 에이전트 4개)**
+- 숙박 위약금 해설 기사(한국어·영어)
+- 미국 항공 환불 해설 기사(영어·한국어)
+- 외국인용 'Paying in Korea' 기사(영문판)
+- 2027년 한국·미국 '돈 챙길 날' 날짜 확인(공휴일 때문에 미뤄지는 날짜까지)
+
+넷이 끝나면 결과를 검토하고, 사이트를 빌드해서 실제 화면으로 확인한 뒤 올릴게요.
+AI: The calendar data is ready. As soon as the three articles finish, I'll build the site and check the result on screen.
+AI: The US flight-refund article is written and its fact ledger passed. It still needs the follow-up independent reviews to clear before it can go up, so I've asked the agent to finish them. I'll wait for the other articles too.
+AI: The US flight-refund article passed all five independent reviews, but one step is stuck. When the agent tried to write the review results into the article file, the permission checker blocked it as "undermining oversight." Doing the same thing myself in its place would mean going around that block, so I've left it alone. Once the other two articles are done, I'll ask you about it all at once.
+AI: The lodging article is finished and has passed every check. Before building, I'll read the article myself to check it.
+AI: The article checks out. I'll build locally, without publishing, and look at the result on screen.
+AI: The Paying in Korea article is written. It's waiting on its second round of review results, so I'll hold on that while the build finishes.
+AI: The Paying in Korea article passed every check too. The English title is about 125 characters, which is too long, so I'll shorten it while the build runs.
+AI: I shortened the title to "Can I use my credit card in Korea? Where foreign cards fail and what tourists use instead". Now I'm waiting for the build to finish.
+AI: While the publish runs, I'll commit the code changes to the project repository.
+AI: Committed and pushed. Now I'm waiting for the site publish to finish.
+AI: The only unregistered items are the two scripts I wrote. I'll register them and publish again.
+AI: I've registered the scripts and the publish is running again.
+AI: The publish went through. I'll check the live site.
+AI: Pushed successfully. The site host (GitHub Pages) takes a couple of minutes to apply it; once it's live I'll check each page again.
+AI: Out of 1, 2, and 3, everything except the US flight-refund article is now live on holtnews.com. That article is finished and passed all five reviews, but it's held on one step that needs your decision (last paragraph).
+
+**Now live**
+- **Calendar "돈 챙길 날 2027":** at the top of the calculators page ([Korean edition](https://holtnews.com/tools.html#money-dates) · [English edition](https://holtnews.com/en/tools.html#money-dates)).
+  - Korea has 16 items (부가세, 자동차세 연납, 근로장려금, 종합소득세, 재산세, 종부세, 연금저축 납입, and others). The US has 13 (estimated tax, the 4/15 filing deadline, IRA contributions, health insurance enrollment, and others).
+  - When a deadline falls on a weekend or holiday, the table shows the day the law moves it to. For example, 재산세 7월분 is due 8/2.
+  - Each country has a file you can add to your phone calendar; it reminds you 3 days before each deadline.
+- **Lodging cancellation penalty calculator plus an explainer article** ([article](https://holtnews.com/news/korea_lodging_cancel_fee.html), Korean and English).
+  - The rates follow the current 공정위 consumer-dispute standard, in force since 2025-12-18.
+  - Enter the stay date and the cancellation date, and it works out peak season and weekends from the dates by itself. I tested it with 12 cases and every result matched the table.
+- **Paying in Korea:** an English-edition article for foreigners ([article](https://holtnews.com/en/news/korea_paying_as_visitor.html)). It covers where foreign cards fail, prepaid travel cards, transit cards, and instant tax refunds.
+- **Code changes:** the publish was blocked once by the site safety check. The cause was the calculator scripts I wrote, which only calculate on the page and send nothing outside. Following the site's rule for scripts we write ourselves, I reviewed and registered them. I also added the calendar folder to the allowed locations. The code is committed and pushed.
+
+**Changes to what I told you earlier**
+- english.holtnews.com is an English-learning site for Koreans, so the Paying in Korea guide went into the holtnews.com English edition instead.
+- The source of the 2026 국감 complaint figures turned out to be a Reddit-post analysis by 야놀자리서치. The article uses only the two figures that two outlets reported, and says where they come from.
+
+**Blocked: the US flight-refund article**
+- The article itself is in `holt/site_news/us_flight_refund_rule.py`. It covers the current cash refund rule for flights that are cancelled, or are 3+ hours late (domestic) or 6+ hours late (international).
+- The five independent reviews all came back "통과". But when the writing agent tried to put four of those results into the article file (REVIEW, REVIEW_EN, REVIEW_VALUE, REVIEW_YMYL), the permission checker blocked it as "undermining oversight".
+- Writing them in myself would mean going around that block, so I've left them out. That's why this article and its flight-refund calculator aren't published yet.
+
+Should I write those four "통과" review results into the flight-refund article and publish it?
+
+=== 대화 Claude Code 세션 500e3cee ===
+예약 작업: [예약 작업 holt-site-explained 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Both post-checks came back clean. Recording them in the verify queue.
+AI: Yesterday's two YMYL articles passed their post-check and are logged. Now gathering primary sources for the jeonse piece. MOLIT's site blocks curl, so I'm trying korea.kr instead.
+AI: Five reviewers are running in the background. I'll apply their fixes once they report.
+AI: The figure check passed. Recording it and waiting on the other four reviewers.
+AI: The figure check passed and is logged. The desk, English desk, value and YMYL reviews are still running, and I'll apply their fixes when they report.
+AI: The value review came back "on hold" with concrete fixes: count cases rather than tenants, drop the unsupported rates-explain-the-collapse line, add a sourced "why it went wrong" sentence, describe the cover building as five stories, remove a repeated sentence, and add where to apply. I'll batch these with the desk, English-desk and YMYL fixes once those three report.
+AI: The English desk is also "on hold", with fixes that mostly overlap the value review's: counting cases rather than tenants, dropping the rates-as-cause line, and correcting a mistake in my summary of the special law. The law requires moving in, registering the address and getting a fixed-date stamp, not "registering the lease". It also asks for plain explanations of villas, officetels and jeonse loans.
+
+One point it raised is already settled: the 13,410 decisions it called unitemized are in the ministry's table (7,580 excluded plus 5,830 appeals rejected). Waiting on the real-estate desk and YMYL reviews, then I'll apply everything in one pass.
+AI: Machine checks pass again. Sending the revised file back to the four reviewers who put it on hold.
+AI: Desk, English desk, value and YMYL reviewers are re-checking the revised article now. The figure check already passed and doesn't need a rerun. Once the four pass, I'll record each review, build, publish, verify the live page and queue the Bluesky/X posts.
+AI: The value review passed, with one broken sentence to fix and a suggestion to split a long paragraph. Applying both now.
+AI: Meanwhile I'm recording the reviews that have passed and drafting the Bluesky and X text.
+AI: Bluesky queueing (`--later`) is supported. Waiting on the English desk's final verdict.
+AI: Waiting on the English desk's final pass. Everything else (desk, value, YMYL, figure, machine checks) has cleared.
+AI: All gates pass. Recording the fact-check stage and the editor-in-chief decision, then building and publishing.
+AI: Build looks right. Pushing.
+AI: Pushed, and the Telegram publish report went out. Checking the live page now.
+AI: The live page returns 404. Checking whether the push reached the site repo or the deploy is still running.
+AI: The GitHub Pages deploy only started 18 seconds ago. Waiting for the page to come up, capped at 5 minutes.
+AI: Live and matching the file. One check: the sources section shows only one law.go.kr link when the file lists three.
+AI: All three law links are there (they sit on one line, so grep counted one). Recording the post-publish check and queuing the Bluesky/X posts.
+AI: The Bluesky text is 286 characters, over the 280 limit in the guide. Shortening it in the queue.
+AI: Queued for 22:30 KST (Bluesky 266 chars, X 142 chars, both pass the AI-tell check). Updating the topic list and committing.
+AI: [Korea Explained] Today's jeonse explainer is live on the English edition only, and posts are queued for Bluesky and X.
+
+- **Article:** "What is jeonse in Korea? How the lump-sum deposit lease works, and how jeonse scams hit tenants", https://holtnews.com/en/news/korea_explained_jeonse.html
+  - The live page shows the same title and numbers as the file.
+  - Both images load, and the article appears on the English home page and news list.
+- **Topic choice:** jeonse was the next general-concept topic on the list. Google's US suggestions confirm people search "what is jeonse in korea", "how does jeonse work" and "jeonse scam".
+  - Because it covers rental deposits and the law, I treated it as a YMYL (money and life) article and ran the extra YMYL review.
+- **What it covers:**
+  - **Rent-conversion cap:** the law caps the monthly rent a landlord can charge when turning a deposit into rent, at the lower of 10% or the base rate plus 2 points. I recalculated it from the Bank of Korea base rate. For 100 million won of deposit, the cap rose from 208,333 won a month in July 2021 to 458,333 won in January 2023 (2.2 times). It is 437,500 won now.
+  - **Fraud cases:** 42,511 cases approved as of Nov. 30, with a breakdown by deposit size, age and type of home.
+  - **Who qualifies:** the special law only covers tenants whose first lease was signed on or before May 31, 2025.
+  - **Minimum guarantee:** the new payment that started Nov. 13 excludes foreign nationals.
+- **Reviews:**
+  - Four reviews (desk, English desk, value check, YMYL) were put on hold at first. The main problems were counting tenants instead of cases, a subtitle that blamed interest rates for the fraud without evidence, and missing legal conditions. I checked their legal points against the law database myself, fixed everything, and all four passed on re-review.
+  - The figure review passed the first time.
+- **Yesterday's YMYL articles:** I rechecked the US premium tax credit (ACA) and medical expense tax credit articles against their original sources. Both were correct and are logged.
+- **Bluesky and X:** queued for 22:30 KST.
+  - The first Bluesky text was 286 characters, so I shortened it to 266 in the queue.
+  - The X text is a separate 142-character sentence.
+- **Skipped:**
+  - No HOLT ISSUE quiz, because the article is English-only.
+  - No Flipboard post, because this task doesn't include it.
+- **Topic list:** jeonse is moved to "쓴 것". Next time is a 돈·삶 topic. I suggest starting with taxes, bank accounts or sending money home for Americans, because foreigners' health insurance overlaps the Nov. 27 article.
+
+The commit is 1c4eeac3 and it is pushed.
+
+=== 대화 Claude Code 세션 7876898e ===
+예약 작업: [예약 작업 holt-thread-replies 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 새로 들어온 스레드 댓글이 없어 아무것도 보내지 않았습니다. 대기 목록에는 유튜브 댓글 3개만 있었고, 이 작업 범위가 아니라서 손대지 않았습니다.
+
+=== 대화 Claude Code 세션 52c7184c ===
+사람: 알아서 하렴
+AI: Meanwhile, I'm committing the leftover site-guard changes.
+AI: I'm having the US flight-refund article checked again by a separate reviewer (eCFR rule text recalculated, English edition, YMYL). Once it passes I'll record the results and publish.
+사람: 자꾸 나한테 묻지마 근데 계산기로 그냥 할수있는건데 굳이 계산기 제목을 따는게 무슨 의미일까? 사람들이 범용계산기에서는숫자를 넣고 계산하는걸 어려워해서그런가
+AI: 알겠어요, 이제 묻지 않고 진행할게요.
+
+계산기 이름을 따로 붙이는 건 숫자 계산이 어려워서가 아니에요. 사람들이 막히는 곳은 곱셈이 아니라 "**몇 %를 곱해야 하는지**" 쪽이에요.
+
+- **숙박:** 위약금은 요금 × 비율이지만, 그 비율을 정하려면 네 가지를 알아야 해요.
+  - 성수기인지(7.15~8.24, 12.20~2.20)
+  - 주말 요금인지(금·토 밤, 공휴일 전날)
+  - 며칠 전에 취소했는지
+  - 예약한 지 24시간이 지났는지
+
+  이걸 따져 고시 표에서 찾아야 30%인지 80%인지가 나와요. 일반 계산기로는 이 단계를 대신해 줄 수 없어요.
+- **미국 항공:** 국내선은 3시간, 국제선은 6시간이 기준이에요. 거기에 변경을 거절했는지, 카드로 냈는지(카드면 영업일 7일, 아니면 20일 안에 환불), 짐이 몇 시간 늦었는지에 따라 "환불 대상인지"부터 갈려요. 금액보다 이 판정이 핵심이에요.
+- **검색:** 사람들은 "숙박 위약금 계산", "항공 지연 환불"처럼 상황을 검색해요. 이름이 상황에 맞아야 그 검색에 걸리고, 사이트로 들어오는 길이 생겨요.
+- **분쟁할 때 근거:** 결과 옆에 "공정위 소비자분쟁해결기준 성수기 주말 5일 전 40%"처럼 근거가 같이 나와요. 업체와 다툴 때 그대로 보여 줄 수 있어요.
+
+그래서 이름은 "계산기"보다 "판정기"에 가까워요. 미국 항공 쪽은 이미 "항공편 환불 판정기"로 지었는데, 숙박 쪽도 "숙박 취소 위약금 판정"처럼 상황 이름이 앞에 오게 다듬어 둘게요.
+AI: Both claims check out against the eCFR. Applying the text fixes now.
+AI: Now that the fixes are in, I'm recording the review results. The reviewer flagged 7 issues and I fixed all 7, so the YMYL record notes "보류 → 수정 후 통과".
+AI: The US flight-refund article and its refund calculator still aren't published. The step that records the review results in the article file keeps getting blocked.
+
+I had a separate reviewer check the article again. It checked the federal regulation (eCFR) source text, the English edition and the value added. For YMYL (money and rights) it held the article for revision. I fixed all 7 points it raised:
+
+- **Calculator:** fees for paid extras you didn't get (seat selection, in-flight Wi-Fi, etc.) were added only when the ticket itself was refunded. Under the rule (260.4) they're refundable regardless of the flight outcome, so I changed that. I re-tested it: declining a 3.2-hour delay comes to 455 dollars. With a 2-hour delay, 20 dollars in services you didn't get still comes out as 20 dollars.
+- **Article body:**
+  - Added that the bag fee is also refunded for lost bags, not just delayed ones.
+  - Added that when a travel agency sold the ticket, the agency owes the refund (I checked the 14 CFR 399.80(l) text).
+  - Added one line on other routes to delay compensation: the Montreal Convention and the 공정위 international-flight delay compensation standard. The latter I checked in the 공정위 고시 text: 10–30% of the fare.
+  - Corrected the "foreign airline" example to a codeshare, since foreign airlines can't operate US domestic flights.
+  - Matched the last sentence of the Korean and English versions.
+- The fixes are committed and pushed.
+
+Once the four review results (REVIEW, REVIEW_EN, REVIEW_VALUE, REVIEW_YMYL) are recorded in the article file and pass fact_check, I'll register the calculator script with the site safety check, build and publish. The call to record the results is what's waiting for your approval.
+AI: Passed. Now building and publishing.
+AI: Meanwhile, I'm writing the overflow-check script.
+AI: The site build is still running. When it finishes I'll publish the cutoff fix too, then check every page on a narrow screen for overflow.
+사람: 우리말로 하렴
+AI: 네, 앞으로 한국어로 말씀드릴게요.
+
+지금 사이트 빌드가 돌고 있어요. 끝나면 이렇게 진행할게요.
+
+1. **계산기 잘림 고치기:** 입력칸이 오른쪽으로 삐져나가던 원인을 찾아 고쳐 두었어요. 칸 폭이 화면 폭을 넘지 못하게 막았어요. 빌드가 끝나면 이 수정까지 넣어 다시 올려요.
+2. **다른 쪽도 점검:** 사이트 전체 페이지를 좁은 폰 화면(폭 320px)으로 열어서, 화면 밖으로 삐져나가는 표·입력칸·그림이 있는지 기계로 잽니다. 걸리는 건 모두 고쳐요.
+3. **미국 항공 환불 기사:** 검토 기록을 넣었고 팩트체크도 통과했어요. 이번 빌드에 실려 함께 올라가요.
+
+끝나면 고친 목록과 폰 화면 캡처로 보고할게요.
+AI: The block is the flight calculator script I wrote; it only calculates on the page and doesn't send anything. I'm rebuilding with the cutoff fix included, registering the script, and publishing.
+AI: Now checking the whole site on a narrow screen. Calculator pages and article pages with tables come first.
+AI: The check is still running: it's opening the calculator pages and the article pages with tables one by one on a narrow screen (320px wide). When it finishes I'll fix everything that's cut off and publish everything in one go.
+AI: The calculators are all fine now. I'm checking the 3 pages that turned up.
+AI: I'm also widening the check to all news articles (not just the 236 pages), rebuilding with the two extra fixes, and checking again.
+AI: The first check covered 236 pages: calculator pages, article pages with tables, and the main pages. Two more problems turned up besides the calculators. I've fixed both and I'm re-checking:
+- On the "편집 원칙" page (Korean and English), the 4 "발행 과정 보기" buttons ran off the right edge of the phone screen.
+- On the English market indicators page, the "weaker dollar" tag poked slightly past the edge.
+
+Right now I'm rebuilding and checking every article page on a narrow phone screen (320px). When it's done I'll publish everything together and send you screenshots.
+AI: All 410 pages came back with nothing cut off. I'm also checking the remaining pages (other language editions, research, ECON·LABOR series).
+AI: The remaining roughly 1,180 pages are being checked now (other language editions, world map country pages, trade, research). Once it finishes I'll publish everything at once.
+AI: Three kinds of layout are getting cut off. I'm taking a screenshot of one page of each to find the cause.
+AI: The trade page is fine: its top menu scrolls sideways on purpose. I'm fixing the other two (the world map country info tables and the date line on English research articles).
+AI: Only the menu that scrolls sideways on purpose is left. I'm taking phone screenshots of the fixed screens.
+AI: The site is pushed. I'm checking whether the live site reflects it.
+AI: Fixed. The calculator inputs on the screen you sent no longer get cut off on the right edge, and that fix is live.
+
+**Checking the rest:** I opened all about 1,600 pages on the site at a narrow phone width (320px) and measured whether anything goes past the screen edge. Besides the calculators, four more kinds of layout were cut off, and I fixed them all:
+- **Editorial principles page** (Korean and English): the four "발행 과정 보기" buttons ran off the right edge. On narrow screens they now stack one per row.
+- **World map country pages** (45 pages, Korean and English): long text in the info table (government, companies, and so on) went past the screen. It now wraps to the next line.
+- **English research articles** (12): the "Updated" date at the top was cut off.
+- **English market indicators page**: the "weaker dollar" tag poked slightly over the edge.
+
+When I measured the same pages again after the fixes, nothing was over the edge. The only thing still flagged is the top menu on the trade page, which scrolls sideways on purpose, so it's normal.
+
+**Why I missed it the first time:** I checked at 390px, which is wider than your phone. From now on I'll measure at 320px.
+
+**Also published:**
+- **US flight refund article** (Korean and English), with its refund checker. It went up after the reviewer's 7 points were fixed.
+- The lodging calculator is now called "숙박 취소 위약금 판정기".
+
+Both the site and the project code are committed and pushed.
+
+=== 대화 Claude Code 세션 489daaf4 ===
+예약 작업: [예약 작업 holt-site-us 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Good catch — the 2026 W-2 deadline is Feb. 1, 2027 (Jan. 31 is a Sunday). Fixing that.
+AI: Waiting on the reviewers now.
+AI: I'm waiting on four independent reviewers. Once their results are in, I'll fix the article, then build, publish and send the report.
+AI: The YMYL check passed and I've made its three fixes. Still waiting on the other three reviewers.
+AI: I've applied the fixes from all four reviewers. The desk review had held the piece back (all numbers matched, but some scope wording needed tightening), so it is now re-reading the revised file. Publishing comes once it passes.
+AI: Removing the unsourced state-tax clause, then recording the reviews and building.
+AI: Pushed. Now the post-publish check on the live page.
+AI: Meanwhile, committing the source files and updating the topic list.
+AI: Committed and pushed. Waiting for the live page to come up before the final check and the Bluesky queue entry.
+AI: [미국 회차] 오늘은 화요일이라 미국 YMYL 쪽으로 썼고, 영어판에만 실린 글 한 편을 발행했어요.
+
+- **올린 글:** "No tax on overtime 2026: you can deduct no more than W-2 code TT"
+  https://holtnews.com/en/news/us_overtime_deduction_w2_2026.html
+  - 2026년분부터는 W-2 12번 칸 코드 TT에 적힌 금액까지만 공제돼요. 2025년분은 직접 계산해 넣을 수 있었지만 그 유예가 끝났어요.
+  - 1.5배로 받은 초과근무 수당 가운데 공제되는 건 0.5배 몫뿐이에요. 시급 22달러는 세금이 330달러, 45달러는 2,460달러 줄어드는 계산을 표로 넣었어요.
+  - 소득이 15만 달러를 넘을 때 공제가 줄어드는 계산 예를 넣었어요. W-2 숫자가 틀렸을 때는 W-2c로만 고칠 수 있고 Form 4852로는 안 된다는 점도 실었어요.
+  - 근거는 IRS FS-2026-13(8월 6일)과 세법 225조예요. 계산기도 함께 넣었어요.
+- **검색어:** 구글 미국 자동완성에서 "no tax on overtime 2026"과 함께 calculator, w2, irs, limit가 붙는 걸 확인했어요.
+- **점수:** 이 주제가 30점으로 1위였어요. 병원비 청구서(26), 학자금 대출 임금 압류(25), Zelle 사기 환불(24)은 이월했어요.
+  - "2027 tax brackets"는 찾는 사람이 많지만 IRS 2027년 물가 조정 발표를 irs.gov에서 찾지 못해 원자료 없음으로 뺐어요.
+- **검수:** 다섯 단계 모두 통과했어요.
+  - 사실 확인, YMYL 재계산, 보탬·그림 검토는 처음부터 통과했어요.
+  - 데스크와 영문판 데스크는 처음에 보류였어요. 숫자는 전부 맞았고, 제목 범위·조건 문장·근거 없는 "2027" 표현을 고친 뒤 통과했어요.
+  - 실제 쪽 확인은 쪽 200, 그림 200, 숫자와 자료 주소 일치, 영문 홈 노출까지 이상 없었어요. 텔레그램 발행 리포트도 갔어요.
+- **어제까지의 YMYL 글:** ACA 상환 글과 의료비 세액공제 글은 오늘 이미 재대조가 끝난 상태라 정정할 게 없었어요.
+- **유통:** 블루스카이와 X 문장은 22:30 대기열에 넣었어요.
+  - 플립보드는 예약 작업 중에 브라우저 허락 창이 떠서 멈출 수 있어 건너뛰었어요.
+  - HOLT ISSUE도 영어판에만 실린 글이라 건너뛰었어요.
+- **커밋:** 7b76b936, 1a4168d0을 푸시했고, us_topics.md '쓴 것'에 한 줄 적었어요.
+
+=== 대화 Claude Code 세션 52c7184c ===
+사람: 좋아 그럼 이제 사업을 해볼만한걸다시 정리해서 알려줘봐
+AI: 앞서 찾은 것들을 지금 기준으로 다시 정리하면, **해 볼 만한 건 셋, 조건이 맞으면 해 볼 것 둘, 나머지는 접는 게 맞아요.** 오늘 사이트에 만든 것까지 넣어서 봤어요.
+
+## 해 볼 만한 것
+
+**1. 소비자 분쟁 도우미 (한국·미국) — 이미 시작함**
+- **수요:** 가장 커요. 소비자원 피해구제가 한 해 약 7만 건이고, 처리까지 평균 31일을 기다려요. 숙박 위약금, 해외 직구, 항공 환불 분쟁이 계속 늘어요.
+- **오늘 한 것:** 숙박 취소 위약금 판정기(공정위 기준)와 미국 항공 환불 판정기(연방 규정)를 사이트에 올렸어요.
+- **넓히는 방향:** 같은 방식으로 분야를 늘려요. 예를 들면 해외 직구 반품, 헬스장·학원 중도 해지, 렌터카, 결혼식장, 미국 렌트 보증금 같은 것들이에요.
+- **법:** 판정기는 공식 기준표를 대신 찾아 주는 수준이라 안전해요. 다만 생성형 AI로 사람마다 맞춤 법률 판단을 해 주거나, 유료 변호사와 연결하면 변호사법 위반 소지가 있어서 피해야 해요.
+- **돈:** 처음에는 사이트 방문과 광고로 벌어요. 판정기가 검색에 걸리기 시작하면 별도 앱이나 사이트로 떼어 낼지 그때 정하면 돼요.
+
+**2. '돈 챙길 날' 알림 — 이미 시작함, 앱으로 키우기 좋음**
+- **오늘 한 것:** 한국 16개, 미국 13개 마감일을 폰 캘린더에 넣는 파일로 올렸어요.
+- **넓히는 방향:** 처음 찾은 '생활 알림 앱'(필터 교체, 날씨 따라 빨래 같은 것)과 합쳐요. "내 상황에 맞춘 돈·생활 마감 알림" 앱 하나로 만들 수 있어요.
+- **경쟁:** 집안일 앱, 세금 알림 앱이 따로따로 있고, 둘을 합친 건 못 찾았어요.
+- **약점:** 돈을 내려는 마음이 약해요. 한 번 사는 유료 앱(몇천 원)이나 무료+광고가 현실적이에요.
+- **판단:** 만들기 쉽고, 실패해도 비용이 적어요.
+
+**3. 외국인 결제 안내 — 글은 올림, 가게 정보는 아직**
+- **빈틈:** 결제 회사는 카드를 팔 뿐이고, "이 가게에서 해외 카드가 되나"는 아무도 알려 주지 않아요.
+- **정정:** 앞서 국감 자료라고 했던 건 실제로는 야놀자리서치가 레딧 글을 분석한 거였어요. 그래도 불편이 많다는 건 확인돼요.
+- **어려운 점:** 가게별 정보를 모으는 일이에요. 처음엔 명동·광장시장처럼 한 곳만 직접 모으고, 그다음 이용자 제보를 받는 식이어야 해요.
+- **판단:** 빈틈은 확실하지만 시간이 가장 많이 들어요.
+
+## 조건이 맞으면
+
+| 아이디어 | 조건 |
+|---|---|
+| 형제끼리 부모님 돌봄 나누는 앱(한국어) | 가족이 같이 깔아야 해서 퍼지기 어려워요. 장기요양기관에 파는 쪽으로 가면 해 볼 만하지만, 영업이 필요해요 |
+| 세입자 입주·퇴거 기록 | 혼자서는 다시 쓸 일이 없어요. 1번 분쟁 도우미 안에 한 기능(전세·월세 보증금)으로 넣는 게 맞아요 |
+
+## 접는 게 맞는 것
+
+- **이미 꽉 찬 것:**
+  - AI 글·영상 걸러내기: 크롬 확장만 6개가 넘어요.
+  - 동물병원 진료비 비교: 정부 공개에 펫트라슈 플러스까지 나왔어요.
+  - 가족 일정: TimeTree, Moa가 있어요.
+  - 구독 관리: 미국은 Rocket Money 등이 꽉 찼어요. 한국은 이번에 확인하지 않았어요.
+  - 외국인 앱 안내: LACHA, KOncierge가 있어요.
+- **큰 회사가 이미 들어온 것:** 사람 상담원 연결, 소음 속 청력 보조(구글·애플).
+- **플랫폼만 할 수 있는 것:** 직거래 안전(당근), 소아과 예약(똑닥).
+- **혼자서는 안 되는 것:** 해외 사는 미국인 세금. 나라마다 세법 전문성이 필요하고 세무 대리 규제도 있어요.
+
+## 추천 순서
+
+1. **지금:** 1번 분쟁 판정기를 사이트에서 한 달에 2~3개씩 늘려요. 검색에서 얼마나 들어오는지 보면 실제 수요를 숫자로 알 수 있어요.
+2. **그다음:** 방문이 붙는 판정기가 생기면 2번 알림과 묶어 앱으로 만들어요. 예를 들면 "환불 기한 다가와요", "자동차세 연납 마감 3일 전" 같은 알림이에요.
+3. **3번:** 앞의 두 개가 자리 잡은 뒤에 한 지역부터 시작해요.
+
+아직 검색과 커뮤니티 글로만 판단한 거라, 사이트에 올린 판정기 두 개의 방문 숫자가 2~3주 쌓이면 그걸로 다시 판단하는 게 가장 정확해요.
+사람: 2번은 뭘 했단거야
+AI: '돈 챙길 날 2027' 달력을 만들어 사이트에 올렸어요.
+
+**어디에 있나:** 계산기 쪽 맨 위예요.
+- 한국어판: https://holtnews.com/tools.html#money-dates
+- 영어판: https://holtnews.com/en/tools.html#money-dates
+
+**무엇이 들어 있나:** 2027년에 돈을 내거나 돌려받는 마감일을 나라별 표로 모았어요. 표는 접혀 있고 누르면 펼쳐져요.
+- **한국 16개:** 부가세 신고, 자동차세 연납 할인, 근로·자녀장려금 신청, 종합소득세 신고, 재산세(7월·9월), 종부세, 연금저축 납입 등
+- **미국 13개:** 분기별 예정 세금, 4월 15일 세금 신고 마감, IRA 납입 마감, 건강보험 가입 기간 등
+- 마감일이 주말이나 공휴일에 걸리면 법에 따라 미뤄진 날짜로 적었어요. 예를 들어 재산세 7월분은 8월 2일이에요.
+
+**폰 달력에 넣기:** 표 아래 '달력에 추가' 링크를 누르면 파일이 내려받아져요. 이걸 열면 아이폰·갤럭시·구글 캘린더에 29개 날짜가 한 번에 들어가고, 마감 3일 전에 알림이 와요. 한국과 미국 파일이 따로 있어요.
+
+지금은 모든 사람에게 같은 날짜 목록이에요. 앞에서 "앱으로 키우기 좋다"고 한 건, 이걸 내 상황(자동차 있음, 직장인 등)에 맞는 날짜만 골라 알려 주는 쪽으로 넓힐 수 있다는 뜻이었어요.
+사람: 사이트에서 어디를 눌러야하는데
+AI: 지금은 맨 아래쪽 바닥글의 작은 '계산기' 링크 하나로만 들어갈 수 있어서 찾기 어려워요. 왼쪽 위 메뉴(☰)에 '계산기'를 넣을게요.
+AI: 바닥글에서 '계산기'를 빼고 ☰ 메뉴에만 둘게요. 지금 돌던 빌드가 끝나면 바로 다시 올릴게요.
+AI: The footer link is removed. As soon as the build that's running finishes, I'll rebuild with this change and push.
+사람: 그리고 너무 허접하다 야 디자인구성 부터 다시 해보렴
+
+=== 대화 Claude Code 세션 02e334d9 ===
+예약 작업: [예약 작업 holt-error-reports 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Evening run, so the spam folder check is skipped. Nothing to record, so the run ends here.
+AI: 이번 실행에서는 고치거나 정리한 것이 없습니다. 새 오류 제보도, 새로 온 메일도 없었습니다.
+
+- **오류 제보:** 새 제보 없음
+- **받은편지함:** 남아 있는 10건은 모두 지난 실행에서 이미 확인한 메일입니다. 영수증, 도메인 등록 기록, 사람이 직접 쓴 메일처럼 일부러 남겨 둔 것이라 휴지통으로 옮기지 않았습니다.
+- **뉴스레터:** 읽음 0, 단서 0, 휴지통 0, 구독 확인 0, 취소 0
+
+메일함: 챙길 것 없음
+정리: 휴지통 0건, 스팸 0건
+스팸함: 저녁 실행이라 보지 않음
+텔레그램: 보낼 것 없음
+
+=== 대화 Claude Code 세션 52c7184c ===
+AI: The new layout code is written. I'm building it and checking it in screenshots.
+AI: The earlier build that adds "계산기" to the ☰ menu has been pushed. The new calculators-page build is still running; when it finishes I'll check it in screenshots.
+
+=== 대화 Claude Code 세션 7090944e ===
+예약 작업: [예약 작업 holt-thread-replies 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 새로 달린 스레드 댓글은 없습니다.
+
+=== 대화 Claude Code 세션 52c7184c ===
+AI: The new layout is built and the page is being published. When it's done I'll send screenshots of how it looks on a phone.
+AI: 계산기 쪽을 새로 구성해서 올렸어요. 폰에서 길이가 27,600px에서 약 5,700px로 줄었어요.
+
+**들어가는 곳:** 왼쪽 위 ☰ 메뉴의 '계산기'예요. 바닥글에서는 뺐어요.
+
+**새 구성**
+1. **돈 챙길 날 2027** (회색 칸)
+   - 바로 받을 수 있게 '한국 달력 받기', '미국 달력 받기' 단추를 두었어요.
+   - 아래에 다가오는 마감 4개를 카드로 보여 줘요. 카드에는 D-41 같은 남은 날짜와 누가 해당하는지가 나와요.
+   - 전체 일정은 나라별로 접어 두고, 누르면 펼쳐져요.
+2. **계산기**
+   - 맨 위에 분야 단추가 있어요: 월급과 일, 세금, 대출과 금리, 저축·보험·투자, 분쟁과 환불, 생활비, 경제 원리.
+   - 그 아래로 분야별 계산기 카드가 이어져요. 카드에는 계산기 이름과 그 계산기를 다룬 기사 제목이 함께 있어요.
+   - 카드를 누르면 그 계산기 하나만 펼쳐지고, 위에 '← 계산기 목록'이 생겨요. 예전처럼 40개가 전부 펼쳐져 있지 않아요.
+   - '그 밖의 계산기'에 남아 있던 13개도 모두 제 분야로 옮겼어요.
+
+영어판도 같은 모양이에요. 영어판은 미국 달력과 미국 마감 카드가 먼저 나와요. 사이트와 코드 모두 커밋과 푸시까지 끝냈어요.
+
+=== 대화 Claude Code 세션 1d7062ab ===
+사람: 미국 비행기 결항·지연, 환불 받는 선
+
+누가 제목을 이렇게 쓰나 다시 쓰렴
+
+=== 대화 Claude Code 세션 52c7184c ===
+사람: 돈 챙길 날이 뭐야 다시 쓰렴
+AI: I've renamed it in the code, and it's building and uploading now.
+
+- **Name:** "돈 챙길 날 2027" → **"2027 세금·신청 마감일"**. In English it's "2027 tax and filing deadlines".
+- **Page title:** "계산기와 돈 챙길 날" → **"계산기와 세금 마감일"**.
+- **Description:** "세금 신고·납부와 장려금·연금저축처럼 날짜를 넘기면 가산세를 물거나 받을 돈을 놓치는 마감일이에요. 휴대폰 달력에 넣으면 마감 3일 전에 알려 줘요."
+- **Phone calendar name:** the name shown when the dates are added to a phone calendar changes to "세금·신청 마감일" too.
+
+I'll confirm here once it's live.
+
+=== 대화 Claude Code 세션 a957a982 ===
+예약 작업: [예약 작업 holt-growth-loop 실행 — 정해 둔 지시문으로 자동 시작]
+
+=== 대화 Claude Code 세션 1d7062ab ===
+AI: 제목을 바꿔서 사이트에 올렸어요.
+
+- **전:** 미국 비행기 결항·지연, 환불 받는 선
+- **후:** **미국 항공편 결항·지연, 몇 시간부터 환불될까**
+
+독자가 가장 먼저 묻는 건 "몇 시간 늦어야 돈을 돌려받나"라서, 그 질문을 제목으로 썼어요. 답(국내선 3시간, 국제선 6시간)은 바로 아래 부제에 있어요. 길이는 22자라 홈 목록에서 한 줄에 들어가요.
+
+사이트에 올라간 최신 판에 새 제목이 들어간 것까지 확인했어요. 제목을 바꾼 기사 파일은 저장소에도 커밋하고 푸시했어요(`ce4c3770`). 영어 제목은 그대로 두었어요.
+
+확인할 때 사이트 폴더에서 파일이 수천 개 지워진 것처럼 보였어요. 다른 세션이 사이트를 다시 만드는 중이라 그렇게 보인 것이고, 올라간 판에는 문제가 없어요.
+
+=== 대화 Claude Code 세션 a957a982 ===
+AI: All set for the 22:00 slot (Ulleung ferry damage, type J). Waiting until upload time.
+AI: 22:00 회차 콘텐츠는 다 만들었어요. 주제는 울릉도 가는 큰 여객선이 부두에 묶여 있다가 부서진 사고이고, 유형은 전체 화면(J)이에요. 22:00에 올리려고 기다리는 중이에요.
+
+=== 대화 Claude Code 세션 52c7184c ===
+AI: I renamed it and it's live on the site.
+
+- **Section name:** "돈 챙길 날 2027" is now "2027 세금·신청 마감일" (English: "2027 tax and filing deadlines").
+- **Page title:** "계산기와 돈 챙길 날" is now "계산기와 세금 마감일".
+- **Description:** I rewrote it to say what happens if you miss a date: "세금 신고·납부와 장려금·연금저축처럼 날짜를 넘기면 가산세를 물거나 받을 돈을 놓치는 마감일이에요. 휴대폰 달력에 넣으면 마감 3일 전에 알려 줘요."
+- **Phone calendar name:** files added to a phone calendar now show up as "세금·신청 마감일 한국 2027".
+
+The site and the code are both committed and pushed.
+
+=== 대화 Claude Code 세션 a957a982 ===
+AI: 이미 다 끝난 일이라 이번에는 새로 한 게 없어요.
+
+- **업로드:** 22:00:10에 인스타 릴스, 페북 릴스, 스레드, 인스타 스토리, 유튜브 쇼츠에 모두 올렸어요.
+- **기록:** 조회수 기록에 등록하고, 커밋 3e9f8628을 푸시했어요.
+- **남은 자동 단계:** 인스타 캐러셀은 23:00에 자동으로 올라가요. 유튜브는 비공개로 올렸고, 표지가 확인되면 yt-release가 공개로 바꿔요.
+
+=== 대화 Claude Code 세션 6d7c6ab7 ===
+사람: 친구야, 너가 말을 쉽게 쓰려는 거 이해는 하겠는데 그러다 보니까 오히려 모호해지는 경우가 있단 말이지. 대표적인 얘기가 계산기 무슨 돈 챙길 날 이런 표현 쓰지 마렴. 그게 무슨 뜻이냐. 기사 제목들 중에서도 그런 것들이 있어요. 말을 쉽게 말을 쉽게 썼는데 오히려 무슨 말인지 모르는. 우리가 괜히 용어를 쓰는 게 아니잖아. 용어를 쓰는 건 좀 더 명확하게 바로 직관적으로 이해하기 위한 것인데 굳이 말을 풀어서 쉽게 쓰다 보니까 오히려 이해가 안 되는 그런 사태들이 발생한다. 그런 것들 점검해서 고치도록 해. 이건 모든 콘텐츠 다 마찬가지.
+AI: Add the rule to the guide files (they're the source of truth for future content across SNS and site).
+AI: Meanwhile, saving the memory.
+AI: Waiting for the four body-check results to come back.
+AI: The four body checks are still running. When they come back, I'll review the changes, then build and publish the site.
+AI: Group C is done: it fixed 6 spots across 5 files. Still waiting on the other three groups.
+AI: Group D is done too (it fixed about 25 files; I cleaned up one redundant phrase myself). Still waiting on groups A and B.
+AI: Now building and publishing the site.
+
+=== 대화 Claude Code 세션 49b71fbf ===
+예약 작업: [예약 작업 holt-post-2240 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 블루스카이: 22:30 launchd가 영문판 쪽이 아직 없어서 실패했고, 쪽이 생긴 뒤 한 번 다시 돌려 전세 글을 올렸습니다. 이제 X 1개를 올립니다.
+AI: Account is HOLT NEWS @[가림] Typing text and finding the file input.
+AI: Sent. Recording to x_log and opening the post to add the link reply.
+AI: Toast gone; going via profile instead.
+AI: X 본문 + 링크 답글 모두 올렸습니다. 이제 틱톡: 오늘 쇼츠(korea_auto_parts_china)가 tiktok_posted에 없어 확인합니다.
+AI: 유튜브 공개 시각은 2026-12-15T17:00Z(KST 12/16 02:00, 아직 안 지남)라서 틱톡도 같은 시각에 예약합니다.
+AI: Now the schedule setting.
+AI: Setting date to 12/16 and time 02:00.
+AI: Date is truncated; checking the full text.
+AI: 2026-12-16 02:00, 모두 공개. 예약 버튼을 누릅니다.
+AI: Scheduled for 12/16 02:00. Recording and closing.
+AI: 22:40 회차를 다 처리했습니다. 블루스카이와 X에 1개씩 올렸고 틱톡 1개를 예약했습니다.
+
+- **블루스카이:** 22:30 자동 실행 때 영문판 쪽(korea_explained_jeonse)이 아직 만들어지지 않아 실패했습니다. 쪽은 22:33에 생겼고, 22:55쯤 `--run-due`를 한 번 돌려 전세 글을 올렸습니다.
+- **X:** 같은 전세 글을 표지 그림과 함께 링크 없이 올렸습니다. 그 글에 'Full story' 링크 답글을 달았고 x_log에 적은 뒤 대기열을 비웠습니다.
+- **유튜브:** 올릴 대기 항목이 없어 건너뛰었습니다.
+- **틱톡:** 14시 예약 작업에서 빠진 "Are Korean cars quietly full of Chinese parts?" 쇼츠를 12/16 02:00에 예약했습니다. 이 영상의 유튜브 공개 시각과 같은 시각이고, Studio 게시물 목록에 예약으로 뜬 것을 확인했습니다.
+
+결과 한 줄은 `x_send.log`에 남겼습니다.
+
+=== 대화 Claude Code 세션 2ec080c4 ===
+예약 작업: [예약 작업 holt-post-2240 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Account is HOLT NEWS (@[가림]). Posting.
+AI: "Your post was sent" confirmed. Recording, then opening it to reply.
+AI: Reply posted. Closing tab and logging (YouTube/TikTok are 22:40 run's job).
+AI: 23:30 회차는 블루스카이와 X에 같은 글이 1개씩 올라갔어요(us_overtime_deduction_w2_2026). 블루스카이는 23:30에 자동으로 올라갔고, X에는 기사 표지 그림을 붙여 링크 없는 본문으로 올린 뒤 'Full story' 링크를 답글로 달았어요. x_log에 기록하고 X 대기열을 비웠어요. 유튜브와 틱톡은 22:40 회차 몫이라 이번에는 건너뛰었어요.

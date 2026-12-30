@@ -1,0 +1,725 @@
+# 홀트뉴스가 만들어진 기록 — 2026-12-14 대화 원문 (KST)
+
+=== 대화 Claude Code 세션 ab9b0255 ===
+예약 작업: [예약 작업 holt-news-vocab 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 새 표현을 넣어 사이트를 빌드했고, 지금은 방금 들어간 문장들의 해석이 비어 있는지 확인하는 중이에요.
+AI: HOLT NEWS 영어판 [한중 FTA 서비스 협정 기사](https://holtnews.com/en/news/korea_china_fta_services.html)에서 표현 5개를 골라 HOLT ENGLISH에 반영하고 커밋·푸시했어요. 형식 검사는 통과했고, 해석이 빠진 문장은 0개예요.
+
+| 표현 | 뜻 | 새 쪽 |
+|---|---|---|
+| or at all | 아예, 그것조차 | 공개 |
+| temper | 누그러뜨리다, 낮추다 | 공개 |
+| for its part | ~쪽에서는, ~도 나름대로 | 대기 |
+| in effect | 시행 중인, 효력이 있는 | 대기 |
+| in all | 다 합쳐서, 통틀어 | 대기 |
+
+- **확인:** 공개된 두 쪽의 기사 링크가 `holtnews.com/en/news/` 주소로 연결돼요.
+- **대기 사유:** 뉴스 새 표현 쪽은 하루 한도가 있어서, 나머지 3개는 다음 날부터 공개돼요. 빌드에는 새 쪽 대기가 250개로 나와요.
+- **바꾼 표현:** 처음 고른 `temper expectations`는 본문이 수동형이라 검사에서 안 잡혀 `temper`로 바꿨어요.
+- **남은 기사:** 대기 90편이에요. 같은 사건의 인스타 주제는 찾지 못해 SNS 링크는 붙이지 않았어요.
+
+=== 대화 Claude Code 세션 c221f649 ===
+예약 작업: [예약 작업 holt-english-site-sync 실행 — 정해 둔 지시문으로 자동 시작]
+
+=== 대화 Claude Code 세션 1d6e9cda ===
+예약 작업: [예약 작업 holt-history-timeline 실행 — 정해 둔 지시문으로 자동 시작]
+
+=== 대화 Claude Code 세션 c221f649 ===
+AI: 두 사이트 빌드와 푸시는 끝났고, 남은 변경 2개와 글 수를 확인한 뒤 커밋할게요.
+
+=== 대화 Claude Code 세션 1d6e9cda ===
+AI: 지난 검토 뒤의 12월 13일 대화를 읽고, 연표에 넣을 만한 대목을 고르는 중이에요.
+
+=== 대화 Claude Code 세션 c221f649 ===
+AI: HOLT ENGLISH 쪽별 표현·퀴즈를 다 채웠고, 두 사이트 모두 빌드해서 푸시했어요.
+
+- **영어 사이트:** 공개된 640쪽 모두 완료, 남은 쪽 0개예요. 오늘 채운 건 `or at all`, `take a cut`, `temper` 3쪽이고, 새 쪽의 품사나 예문은 고칠 게 없었어요. 새 쪽은 하루 3개씩 공개돼서 250개가 대기 중이에요.
+- **HOLT NEWS:** The HOLT Journal 글은 15개이고 반영해서 푸시했어요. 데이터 커밋도 푸시했어요.
+- **남은 것:** 뉴스 빌드에서 `us_3x_leveraged_etf_rules`, `us_scholarship_tax_credit_2027`의 영상 설명 번역이 일본어·베트남어·중국어판에 없다고 나왔어요(6개). 언어판 새 발행을 멈춘 상태라 손대지 않았어요.
+
+=== 대화 Claude Code 세션 1d6e9cda ===
+AI: 연표 6개는 넣었고, 앞서 돌던 다른 빌드가 끝나서 지금 사이트 반영 빌드를 기다리는 중이에요.
+
+=== 대화 Claude Code 세션 bcd25491 ===
+예약 작업: [예약 작업 holt-morning-auto 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 주제는 '서울 상암 운전석 빈 자율주행택시(15일 시작)'로 정했고, 출처 두 곳에서 사실을 맞춰 봤습니다. 지금은 원고 양식과 규칙을 읽는 중입니다.
+AI: 표지에 쓸 실제 택시 사진(서울시 공개 사진)을 찾는 중입니다.
+AI: 아직 실제 택시 사진을 못 찾아 위키미디어 공용에서 서울 자율주행차 사진을 더 찾아보고 있습니다.
+AI: 위키미디어가 잠시 요청을 막아서, 기다리는 동안 원고 파일을 먼저 씁니다.
+AI: 표지 사진은 운전석이 빈 채 달리는 웨이모 차 안 사진(CC BY-SA)으로 정했고, 이제 카드·릴스를 만듭니다.
+AI: 제목이 운전대를 가리고 빈 좌석이 잘 안 보여서 사진 자리를 옮겨 다시 만듭니다.
+AI: 표지는 이제 빈 운전석과 운전대가 보이고 제목이 주인공을 거의 가리지 않습니다. 본문 카드 한 장과 캡션 양식을 확인합니다.
+AI: 원고·카드·릴스·유튜브 제목·스레드 글까지 준비됐습니다. 07:30 업로드까지 백그라운드로 기다립니다.
+AI: 07:30이 되면 업로드를 시작합니다(지금은 대기 중).
+AI: 07:30 아침 회차 업로드를 끝냈습니다.
+
+- **상태:** 일간 조회수 상태가 '접힘'이라 아침 뉴스 대신 단일 뉴스 하나를 만들었습니다. 2차 목표(조회수 500회·팔로워 200명, 11/30 기한)는 기한이 지났고 팔로워는 62명입니다.
+- **주제:** 운전석이 빈 무인 자율주행택시가 15일부터 서울 상암에서 무료로 운행합니다(미국·중국 다음 세계 세 번째). 유형은 J(전체 화면 사진)입니다.
+- **고른 이유:** '서울 무인 자율주행택시'가 시그널 검색어에 떴습니다. 같은 날 나온 다른 주제들은 이런 이유로 뺐습니다.
+  - 추기경 임명(35곳): 생활과 거리가 멉니다.
+  - 한준호·조희대 탄핵: 정치 공방입니다.
+  - 트럼프·시진핑 회담: 직전 두 회차가 미국 주제였습니다.
+- **유형 선택:** 다음 유형 추천은 L(당사자 말 인용)이었습니다. 하지만 표지 첫 줄에 쓸 만한 당사자 말이 없어 J로 했습니다.
+- **표지 사진:** 상암 택시를 찍은 자유 이용 사진을 찾지 못했습니다. 그래서 미국 웨이모 무인택시 안 사진(위키미디어, CC BY-SA)을 썼고, 캡션에 미국 자료 사진이라고 적었습니다.
+- **교차확인:** [이투데이](https://www.etoday.co.kr/news/view/2660017), [문화일보](https://www.munhwa.com/article/11638285)
+
+**올린 곳**
+- 인스타 릴스: https://www.instagram.com/reel/Dg59JCBh-BD/ (캐러셀은 1시간 뒤 자동 게시)
+- 페이스북 릴스: https://www.facebook.com/reel/[가림:숫자]
+- 인스타 스토리: https://www.instagram.com/stories/rowanholt_official/[가림:숫자]
+- 유튜브 쇼츠: https://youtube.com/shorts/ROo3p3_byak (지금은 비공개, 표지가 확인되면 자동으로 공개)
+- 스레드(지침대로 인스타와 다른 주제, 트럼프·푸틴 연말연시 휴전): https://www.threads.com/@[가림]/post/Dg59T1RE7Ps
+
+오류는 없었고 커밋 `cea98630`까지 푸시했습니다. 지난 회차 인스타 캐러셀은 정상 게시됐습니다.
+
+=== 대화 Claude Code 세션 9106c1f2 ===
+예약 작업: [예약 작업 holt-thread-replies 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 새 스레드 댓글 없음
+
+=== 대화 Claude Code 세션 6fb26e73 ===
+예약 작업: [예약 작업 holt-site-publish 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 연말정산 의료비 세액공제 글로 가려고 법 조문 원문부터 확인하고 있습니다.
+AI: 조문 원문(소득세법 59조의4, 시행령 118조의5)을 확인했고, 최근 비슷한 글 형식을 보고 원고를 씁니다.
+AI: 기사 원고를 쓰는 중입니다(계산기에 '0 아래는 0' 옵션을 더했습니다).
+AI: 그림(공제율·한도 표)을 만들었고, 이제 계산 예 숫자를 맞춰 본문을 씁니다.
+AI: Now writing the article file.
+AI: 원고가 사실 확인 장부를 통과했습니다. 데스크·영문판 데스크·YMYL 검토를 따로 돌리고, 그동안 표지 그림을 받습니다.
+AI: 표지 그림을 받았고, 원본 크기로 잘라 저장하는 중입니다.
+AI: 데스크·영문판 데스크·그림 검수 의견을 반영했고, YMYL 재계산과 보탬 검토 결과를 기다립니다.
+AI: Section structure differs from the last three. Waiting on the YMYL and value reviews.
+AI: YMYL 검토에서 표준세액공제 13만 원과 경정청구 기산점 지적이 나와 조문으로 확인합니다.
+AI: 수정본을 YMYL 검토자에게 다시 확인받습니다.
+AI: YMYL 수정본 재검토와 로컬 빌드가 끝나기를 기다리는 중입니다.
+AI: I'll pick this up when the review and build notifications come in.
+AI: Every review has passed, so I'm building and pushing the site now. While that runs I'll write the HOLT ISSUE file.
+
+=== 대화 Claude Code 세션 31581a3c ===
+예약 작업: [예약 작업 holt-error-reports 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Gmail 점검 중입니다. 새 오류 제보는 없어요. 지금은 크롬으로 받은편지함을 정리하고 스팸함을 확인하는 중입니다.
+AI: 11개 모두 정리할 대상입니다. 전체 선택 후 삭제합니다.
+AI: 스팸함 7개(새것은 SEO 대행·백링크 권유·사기성)는 모두 진짜 스팸이라 그대로 둡니다. 기록을 갱신합니다.
+AI: 새 오류 제보는 없습니다. 최근 3일 동안 hello@holtnews.com으로 온 오류 제보·Error report 메일이 0건이에요.
+
+**메일함 (10:15 오전 실행)**
+- **새로 온 메일 10건:** 모두 정리할 대상이었습니다.
+  - GitHub에서 holt-english 사이트 빌드가 실패했다는 알림이 왔지만, 그 뒤 빌드는 성공해서 이미 해결된 일입니다.
+  - Hashnode 가입 환영·첫 글 게시 알림 2건이 왔습니다.
+  - Hashnode·Peerlist에 Google 계정으로 로그인해 계정 데이터를 공유했다는 안내 2건이 왔습니다.
+  - Product Hunt 포럼 글이 승인됐다는 알림이 왔습니다.
+  - 뉴스레터 4건이 왔습니다.
+- **휴지통으로 옮긴 메일:** 위 10건에, 지난번에 이미 확인했던 Microsoft 로그인 데이터 공유 안내 1건을 더해 모두 11건입니다. Gmail 커넥터에 휴지통 도구가 없어서 크롬 Gmail 화면에서 옮겼습니다.
+- **받은편지함에 남긴 메일:** 결제·영수증, 도메인 등록 기록, 사람이 보낸 메일, 사용자가 처리할 일이 남은 메일은 그대로 두었습니다.
+
+**스팸함**
+- 7통이 있는데 SEO·검색 등록 대행, 백링크 권유, 사기성 메일이라 모두 그대로 뒀습니다. 꺼낸 메일은 0건입니다.
+
+**뉴스레터:** 읽음 4·단서 3·휴지통 4·구독 확인 0·취소 0
+- 순살브리핑은 본문을 다 읽었습니다. 한진칼 주주 다툼, 금융권 신입 채용 축소, 국민연금의 홈플러스 투자 손실 처리, 고령층 돌봄 로봇 단서를 노트에 적었습니다.
+- 디그·어피티·데일리바이트 3건은 토큰을 아끼려고 본문을 열지 않고 메일 미리보기만 봤습니다. 디그와 어피티는 이미 적어 둔 영국 AI 데이터센터 회사(엔스케일)의 공사 중단 이야기와 겹칩니다. 데일리바이트의 금값 하락 이야기만 노트에 더했습니다.
+- 14일이 지난 노트 항목은 지웠습니다.
+
+**메일함: 챙길 것 없음**
+**정리: 휴지통 11건, 스팸 0건 · 스팸함: 꺼낸 것 0건 · 텔레그램: 보낼 것 없음**
+
+확인한 메일 목록(`inbox_seen.json`)과 뉴스레터 단서 노트(`newsletter_notes.md`)는 고쳤지만 커밋하지는 않았습니다.
+
+=== 대화 Claude Code 세션 c1158ec9 ===
+예약 작업: [예약 작업 holt-us-long 실행 — 정해 둔 지시문으로 자동 시작]
+AI: USDA 보고서 두 편을 받아 옥수수 수입처가 바뀐 이유를 확인하는 중입니다.
+AI: 옥수수 수입처가 바뀐 이유(USDA 보고서)를 확인했고, 이제 지도 렌더 도구 구조를 살피는 중입니다.
+AI: 원자료 숫자 정리가 끝나서 콘티를 쓰고 있습니다.
+AI: 대본 849단어(약 6분), AI 티 검사 통과. 이제 지도·음성을 만들고 길이를 잽니다.
+AI: 화면 배치를 고쳤고(우크라이나 장면 따로 이동, 카드가 나라를 가리지 않게), 이제 전체 영상을 렌더링합니다.
+AI: Render is running in the background; I'll pick up the next steps once it finishes.
+AI: Rendering continues in the background; I'll proceed when the completion notice arrives.
+AI: Waiting for the render to finish.
+AI: 영상 렌더 완료(6분 6초). 발음 확인용 받아쓰기 도구를 임시 환경에 설치하는 중입니다.
+AI: 받아쓰기 결과 발음 문제 없습니다. 실제 영상에서 프레임을 뽑아 최종 확인하고 썸네일을 만듭니다.
+AI: Good. Now uploading as private with scheduled publish (Thu Dec 17, 18:00 ET = 23:00 UTC).
+
+=== 대화 Claude Code 세션 853705ee ===
+예약 작업: [예약 작업 holt-issue-daily 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 이슈 파일 하나를 썼고 지금 검사 중이에요.
+AI: 분리된 검토가 끝나기를 기다리고 있어요.
+AI: 수정본을 다시 검토받는 중이에요.
+AI: 오늘 오전 HOLT ISSUE 작업을 마쳤어요.
+
+- **처리한 기사:** `korea_medical_expense_credit`(연말정산 의료비 공제, 12-14자) 1편에 문제 3개를 냈어요. 주제는 '의료비 세액공제의 총급여 3% 문턱'이고 용어 1문제, 이해 2문제예요. 정답 자리는 셋 다 달라요.
+- **검토:** 따로 맡긴 검토에서 처음엔 고칠 곳 네 군데가 나왔어요. 공제율을 '대부분 15%'로 고치고, 맞벌이 문제에 '다른 의료비 없음' 가정을 넣었어요. 노트에는 부부 총급여를 넣고 표준세액공제 13만 원과 비교하는 내용을 더했어요. 소득공제와 비교한 면접 답 문장은 기사에 없는 내용이라 뺐어요. 다시 받은 검토는 통과했어요.
+- **배포:** `issue_build.py` 검사를 통과했고 `--push`로 올렸어요. `~/holt-issue/i/korea_medical_expense_credit.html`이 생긴 것도 봤어요. 커밋 `68dadfd6`까지 푸시했어요.
+- **남은 대기:** 0편이에요.
+- **발행 보류 2편:** 대기열에 들어오지 않는 `hybrid_wfh_rct`, `[가림:긴문자열]`은 이전부터 검토 기록이 없어서 이번 빌드에서도 계속 보류됐어요.
+
+=== 대화 Claude Code 세션 1d646e4a ===
+예약 작업: [예약 작업 holt-insights-action 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Uploading 이전 회차 추세 스크립트를 재사용해 숫자를 보는 중입니다.
+AI: ENGLISH 쪽에서 구글이 거절한 80쪽의 검색 제외 표시가 풀린 것을 발견해 원인을 확인 중입니다.
+AI: Now commit the source fix and check scheduled tasks.
+AI: 오늘 발행 회차가 승인 대기로 멈춘 것을 확인했고, 기록을 정리하는 중입니다.
+AI: 퀘스트봇 알림이 실제로 나갔는지 확인 중입니다.
+AI: 오늘 인사이트 회차를 마쳤습니다. 사이트 하나에서 문제를 찾아 고쳤고, 멈춘 예약 작업은 제가 멈추지 못했습니다.
+
+- **ENGLISH 80쪽이 검색에 다시 열려 있었습니다.** 12/12에 검색 제외로 돌린 쪽들이고, 구글이 색인을 거절했으며 쓰임 풀이가 없는 쪽입니다. 어젯밤 22:02 빌드가 이 80쪽을 다시 열었습니다. 거절 목록 자료 파일은 깃에 올라가지 않는데, 그 파일이 없는 작업 사본에서 빌드가 돈 것으로 추정합니다.
+  - 자료가 없으면 원래 폴더의 자료를 읽도록 `holt/tools/gsc_rejected.py`를 고쳤습니다(커밋 e2a5c2c6).
+  - 다시 빌드하고 푸시해서 80쪽을 다시 검색 제외로 돌렸고, 사이트맵도 103개 주소로 되돌렸습니다. 실제 주소에서 반영된 것을 확인했습니다.
+- **검색 노출은 계속 줄고 있습니다.** 덜 집계된 최근 이틀을 뺀 7일 합입니다.
+  - 한국어 기사: 48회에서 24회로, 전 주의 절반입니다.
+  - 전체: 66회로, 가장 많던 주의 7%입니다. 최근 14일 클릭은 0입니다.
+  - 특정 쪽 문제가 아니라 쪽마다 1~4회씩 고르게 줄었습니다. 12/13에 한 조치(언어판·ISSUE 일부 검색 제외, 발행 주 3편)가 효과를 볼 기간이라 이번에는 더 손대지 않았습니다.
+  - 새 글 비교 판정은 13일째 '평가 하락 쪽' 그대로입니다. 'holt news' 이름 검색도 아직 10위 안에 없습니다.
+- **오늘 9시 사이트 발행 회차가 09:07부터 승인 대기로 멈춰 있습니다.** 어제에 이어 두 번째이고, 오늘 글은 올라가지 않았습니다. 세션을 멈추려면 사람의 승인이 필요해서 이 회차에서는 멈추지 못했습니다. 그 세션을 열어 멈춰 주셔야 합니다. 어떤 명령에서 막혔는지는 기록에서 보이지 않아 지침은 고치지 않았습니다.
+
+오늘 기록과 색인 상태 표는 `holt/insight_actions.md`에 적어 커밋·푸시했고, 퀘스트봇으로 하락 숫자와 조치를 알렸습니다. 내일은 ENGLISH 80쪽이 오늘 밤 빌드 뒤에도 검색 제외로 남는지 확인하겠습니다.
+
+=== 대화 Claude Code 세션 d6e9173d ===
+예약 작업: [예약 작업 holt-thread-replies 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 새 스레드 댓글 없음. 대기 중인 건 유튜브 댓글 3개뿐이고, 이 작업에서는 유튜브 댓글을 건드리지 않습니다.
+
+=== 대화 Claude Code 세션 8070d6d1 ===
+사람: 인사이트: 검색 노출이 계속 줄고 있어요. 지난 7일 한국어 기사 노출이 그 전 주의 절반(48→24회), 전체는 가장 많던 주의 7%예요. 어젯밤 영어 표현 사이트 빌드가 구글이 거절한 80쪽을 검색에 다시 열어 버린 걸 찾아 다시 닫고, 같은 일이 안 생기게 고쳤어요. 오늘 9시 사이트 발행 회차가 승인 대기로 멈춰 글이 안 올라갔어요(어제에 이어 두 번째). 그 세션을 열어 멈춰 주세요.
+
+해결하렴
+AI: Find the stuck session.
+AI: 세션을 찾았어요: 9시 발행 세션이 빌드·푸시 Bash 명령에서 승인 대기 중이에요. 왜 승인창이 떴는지 마지막 명령을 확인하고 있어요.
+
+=== 대화 Claude Code 세션 6fb26e73 ===
+AI: 멈추고 지시를 기다리고 있어요.
+
+멈추라는 지시 전에 시작한 빌드·푸시 명령(`news_build.py --push`)이 실행을 마쳤어요. 종료 코드는 정상이에요. 다만 출력은 아직 열어 보지 않아서, 실제로 올라갔는지는 확인하지 않았어요.
+
+- **기사:** "연말정산 의료비, 총급여 3% 넘겨야 공제", 생활 금융 분야예요. 주소는 https://holtnews.com/news/korea_medical_expense_credit.html 예요.
+- **검수:** 사실 확인, 데스크, 영문판 데스크, YMYL 재계산(고친 뒤 다시 받아 통과), 보탬·그림 검토, 그림 검수, 편집장을 모두 거쳤어요.
+- **안 한 일:**
+  - 발행 후 1차 검증
+  - HOLT ISSUE 문제 쓰기(쓰기 전에 멈췄어요)
+  - git 커밋과 푸시
+  - 이월 후보 저장
+  - 텔레그램 보고
+- **고친 공용 코드:** 기사 계산기에 결과가 0 아래면 0으로 보이는 선택값을 더했어요(`news_build.py`의 `floor0`). 이 변경도 아직 커밋하지 않았어요.
+
+어떻게 이어갈지 알려 주세요.
+
+=== 대화 Claude Code 세션 8070d6d1 ===
+AI: 오늘 글은 아직 안 올라갔어요. 먼저 같은 지시가 있는 작업 파일 8개 모두에 'Read 도구로만 읽기' 규칙을 넣을게요.
+AI: Now resume the stopped run so today's article goes out.
+AI: 해결했어요.
+
+**원인:** 9시 발행 세션은 글 검수까지 다 통과했어요. 그런데 HOLT ISSUE 절차를 보려고 다른 예약 작업의 지시 파일(`~/.claude/scheduled-tasks/holt-issue-daily/SKILL.md`)을 Bash `sed`로 읽다가 승인창에 걸려 멈췄어요. `~/.claude` 아래는 보호 경로라서 Bash로 읽으면 허용 설정이 있어도 승인창이 떠요. 어제 멈춘 것도 같은 지시를 따르다 생긴 일로 봐요.
+
+**한 일:**
+- 멈춘 세션을 정지했어요. 사이트 저장소의 마지막 푸시가 07:39여서 오늘 글이 안 올라간 것도 확인했어요.
+- 같은 세션에 이어서 하라고 메시지를 보냈고, 지금 빌드·푸시와 ISSUE를 다시 진행하고 있어요. 발행이 끝났는지는 아직 확인하지 못했어요.
+- 다른 작업의 지시 파일을 읽는 예약 작업 9개(발행·미국 회차·14:40·해설·언어판·ISSUE 등)의 지시문 맨 위에 "`~/.claude` 아래 파일은 Read 도구로만 읽는다"는 줄을 넣었어요. Read 도구는 허용돼 있어서 승인창이 안 떠요.
+- 이 원인은 메모리에도 적어 두어서, 새 예약 작업을 만들 때도 같은 줄을 넣게 했어요.
+
+=== 대화 Claude Code 세션 6fb26e73 ===
+AI: 발행되었습니다. 실제 쪽을 확인합니다.
+AI: ISSUE는 10시 43분에 오전 작업이 이미 이 기사로 문제 3개를 내 두었습니다. 이월 후보를 저장하고 커밋합니다.
+AI: The 09:00 slot article is published, three hours late at 12:04.
+
+- **Article:** "연말정산 의료비, 총급여 3% 넘겨야 공제" — https://holtnews.com/news/korea_medical_expense_credit.html (English edition at /en/news/…). I picked it because Naver autocomplete offers eight related searches, including 연말정산 의료비 한도, 몰아주기, 실비 and 공제율. The article covers:
+  - the 3% threshold, the 7 million won cap, insurance payouts, which spouse pays, and the 130,000 won standard credit, with a calculator;
+  - when you can claim a missed refund later: by March 10, 2032 if you only did the year-end settlement, or by the end of May 2032 if you filed in May.
+- **Reviews:** it passed every review stage. The YMYL check first held it over the 130,000 won standard credit and the refund-claim start date. I confirmed both against the statute text, fixed them, and it passed a second review.
+- **Live check:** after publishing I checked the live page. The headline, numbers, disclaimer, calculator, seven law links and cover image are all there in both Korean and English, and the article shows on the home page and the calculators page. The Telegram publish report was sent.
+- **Why the push was blocked once:** I added a small option to the shared calculator code so a negative result shows as 0. The push safety check blocked that script change. It is my own code and only runs on the site, so I registered it with the safety check under the existing rule and pushed again.
+- **HOLT ISSUE:** the 10:37 morning job had already published three questions for this article at 10:43, so I did not add more.
+- **Other:** three candidates I didn't pick are saved for later, including the credit-card deduction calculation. Everything is committed and pushed (fd2e2d95).
+
+=== 대화 Claude Code 세션 b76f05f7 ===
+예약 작업: [예약 작업 holt-us-shorts 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Fed 은행 자본 규제 기사로 쇼츠 주제 파일을 만들었고, 이제 문체 검사 후 영상 제작에 들어갑니다.
+AI: 표지 제목이 깃발과 겹쳐서 줄을 나눠 다시 만듭니다.
+AI: "NEWS" 글자가 건물 처마에 걸려서 제목을 두 줄로 줄입니다.
+AI: 깃대에 글자 끝이 닿아서 사진을 조금 옮깁니다.
+AI: 표지가 깔끔해졌습니다. 이제 유튜브 예약 업로드로 넘어갑니다.
+AI: 설명의 "voted against"를 원자료 표현("opposed")으로 맞춰 고칩니다.
+AI: 유튜브 예약 완료(동부 12/14 12:00). 이제 틱톡 예약을 크롬에서 진행합니다.
+
+=== 대화 Claude Code 세션 2e57eb5d ===
+예약 작업: [예약 작업 holt-world-enrich 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 알제리를 오늘 쓸 나라로 정했고, 지금 사실을 확인하는 중이에요.
+AI: 초안이 검사를 통과해서, 이제 네 파일에 넣고 확인하는 중이에요.
+AI: Exit 0이고 출력이 없으니 빠진 영어 칸은 없어요. 지정한 파일만 커밋할게요.
+
+=== 대화 Claude Code 세션 c0ae3d92 ===
+예약 작업: [예약 작업 holt-thread-replies 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 새 스레드 댓글은 없습니다. 대기 중인 댓글은 유튜브 것뿐이라 이번 작업에서는 건드리지 않았습니다.
+
+=== 대화 Claude Code 세션 39dc2f9b ===
+예약 작업: [예약 작업 holt-ph-comments 실행 — 정해 둔 지시문으로 자동 시작]
+AI: PH 로그인 상태 확인했고, 이제 각 글 댓글을 확인하는 중입니다.
+AI: Product Hunt 두 글 모두 댓글 0. 루리웹 확인합니다.
+AI: 루리웹도 새 댓글 없음. 이제 크롬으로 뽐뿌·디스콰이엇·OKKY·해시노드를 봅니다.
+AI: 뽐뿌 두 글은 새 댓글 없음. 이어서 디스콰이엇 세 글과 OKKY·해시노드를 확인합니다.
+AI: 새 댓글 3개 발견(디스콰이엇 2, OKKY 1). 답글 쓰기 전에 말투 기준과 사실을 확인합니다.
+AI: Start with OKKY (tab is on hashnode now).
+AI: Reply box open with mention. Typing.
+AI: OKKY 답글 확인됨. 디스콰이엇으로 갑니다.
+AI: 오타(랫는데)가 들어가서 지우고 다시 씁니다.
+
+=== 대화 Claude Code 세션 ce48a5fd ===
+예약 작업: [예약 작업 holt-site-1440 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 오늘은 발표일이 아니어서 14:40 회차는 발행하지 않았어요. 텔레그램에 '⏭ 14:40 회차 발행 안 함 — 발표일 아님' 알림을 보냈어요.
+
+=== 대화 Claude Code 세션 39dc2f9b ===
+AI: 답글 3개 모두 붙은 것 확인했습니다. 탭을 닫고 텔레그램 알림과 기록을 남깁니다.
+AI: Update the log.
+
+=== 대화 Claude Code 세션 44e23ae7 ===
+사람: 퀘스트봇한테 말걸었는데 봤어? 답이 없던데
+AI: Quest bot 기록을 확인하고 있어요. 잠깐만요.
+AI: 메시지 기록 확인 중이에요. 이제 댓글 기록을 봐요.
+AI: 답글은 이미 14:52에 달렸어요. 이제 OBSIDIAN Studio님 조언 원문을 보러 갈게요.
+AI: 봇은 30분마다 한 번씩만 메시지를 가져와서 늦었어요. 5분으로 줄일게요.
+AI: Now updating the comment task instructions with your new tone and decision rules.
+AI: Now the memory, then the actual SEO advice.
+AI: Checking the site: which pages are in the sitemap but marked noindex, and whether language links (hreflang) point back to each other.
+AI: Adding the cleanup to the post-build check so every build keeps language links consistent.
+AI: Testing on a copy of the site first.
+AI: Removed broken language links on 1475 pages in the copy; 481 pages keep valid ones, and running it again changes nothing. Spot-checking one article.
+AI: Works correctly: the Korean article drops only the Chinese version (removed from search) and keeps the rest. Applying to the real site through the normal publish step.
+AI: Pushed to the site (1475 pages, link lines only). Now the second piece of advice: reading Search Console index status by page group.
+AI: Writing a small report script for page-group index status plus last-7-day impressions, and wiring it into the weekly traffic report.
+AI: Commit the code changes.
+AI: 네, 봤어요. 고장 난 건 아니고, 퀘스트봇이 30분에 한 번씩만 메시지를 가져가서 답이 늦었던 거예요. 보내신 시각이 14:58이었는데 바로 앞 확인이 14:52라 아직 가져가지 않은 채였어요. 15:08에 직접 가져왔으니 텔레그램에 "📥 받았어요"가 가 있을 거예요. 가져가는 간격은 5분으로 줄여 놨어요.
+
+말씀하신 내용은 이렇게 반영했어요.
+
+**댓글 다는 방식** (댓글 예약 작업 지침과 메모에 적어 둠)
+- 이번 세 답글은 같은 분(14:52)에 한꺼번에 달렸어요. 이제는 새 댓글을 찾아도 바로 몰아 달지 않아요. 회차마다 어떤 건 그때 달고, 어떤 건 몇 시간이나 하루 뒤로 미뤄서 시각이 흩어지게 했어요. 몇 시간마다 같은 정해진 주기는 두지 않았어요.
+- 말투는 한국·해외 사이트 모두 늘 감사하고 겸손하게 바꿨어요. 해외 사이트를 "살짝 건방지게" 하라던 예전 규칙은 지웠어요.
+- 댓글 속 제안은 이제 여쭤보지 않고 제가 판단해서 반영해요. 답글에는 실제로 한 것만 적어요.
+
+**디스콰이엇 조언 반영** (OBSIDIAN Studio님·Owen Norton님 댓글)
+- **사이트맵:** 확인해 보니 검색에서 뺀 쪽은 이미 사이트맵에서도 빠져 있었어요(548개 중 0개). 따로 고칠 건 없었어요.
+- **언어판 연결:** 한국어 기사 같은 쪽들이 검색에서 뺀 중국어·일본어·베트남어 쪽을 여전히 "다른 언어판"(hreflang)으로 가리키고 있었어요. 한쪽만 가리키는 연결도 128개 있었고요. 이걸 1475쪽에서 정리해 사이트에 올렸어요. 방문자가 누르는 언어 메뉴는 그대로예요. 앞으로 빌드할 때마다 같은 정리가 저절로 돌아가요.
+- **묶음별 색인 보기:** 쪽을 사이트·언어·칸 묶음으로 나눠 보는 스크립트를 만들어 매주 유입 점검에 넣었어요. 지금은 "읽어 보고도 거절"이 ENGLISH 표현 쪽(88개)에 몰려 있는데, 거기는 이미 검색에서 빼 둔 곳이에요. 본 사이트에서 색인 안 된 쪽은 대부분 "아직 안 읽어 감" 쪽이라, 조언대로 처방이 달라요.
+- **내부 링크:** 남긴 기사끼리는 기사마다 이미 관련 기사 3개씩 서로 이어져 있어서 손대지 않았어요.
+
+코드는 커밋하고 푸시까지 했고, 퀘스트봇에 받은 메시지도 처리 완료로 표시해 뒀어요.
+사람: 아냐 오분으로 해 
+저거 확인하는데 토큰트니
+자주 확인하면 많이 쓰나
+AI: 네, 이미 5분으로 바꿔 뒀어요. 지금도 5분마다 돌고 있어요.
+
+그리고 자주 확인해도 토큰은 하나도 안 써요. 확인은 맥에서 도는 작은 파이썬 스크립트가 텔레그램에 "새 메시지 있어?" 하고 묻는 것뿐이고, 저(Claude)는 끼지 않거든요. 5분마다 돌아도 들어가는 건 인터넷 요청 한 번 정도예요. 1분으로 줄여도 토큰은 마찬가지로 0이에요.
+
+토큰은 제가 그 메시지를 읽고 무언가 할 때만 들어요. 지금처럼 이 대화에서 처리하거나, 예약 작업이 돌 때 받은 메시지를 볼 때요.
+
+=== 대화 Claude Code 세션 34b9a6e5 ===
+예약 작업: [예약 작업 holt-thread-replies 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 새 스레드 댓글은 없습니다.
+
+=== 대화 Claude Code 세션 1d80b056 ===
+사람: 유튜브 한국판은 릴스조회수가 그래도 나오는데 미국판은 아예 안나오네 이유가 머지 한국판을 특별히 광고한적이 없는데
+AI: Now let me pull actual stats for both channels.
+AI: ## 핵심: 영상 내용 문제가 아니라, 유튜브가 미국판 쇼츠를 아예 안 보여 주고 있어요
+
+두 채널 숫자를 API로 직접 뽑아 비교했어요.
+
+| | 한국판 HOLT NEWS | 미국판 HOLT NEWS Korea |
+|---|---|---|
+| 구독자 | 32 | **0** |
+| 올린 영상 | 152 | 21 |
+| 최근 쇼츠 조회 | 대부분 100~1,200 | 12/2 이후 9편 중 7편이 **0**, 나머지 1~2 |
+| 버핏 별세(같은 주제) | **1,018** | **0** |
+
+**버핏 별세** 쇼츠가 결정적이에요. 같은 날 같은 주제인데 한국판은 1,018회, 미국판은 0회예요. 주제나 영상이 나빠서라면 0보다는 많이 나와야 해요. 정확히 0이 줄줄이 이어진다는 건 유튜브가 쇼츠 피드에 시험 삼아 내보내는 것조차 안 한다는 뜻이에요.
+
+형식은 문제가 아니었어요. 전부 1080×1920 세로에 20초 안팎이고, 쇼츠 주소로도 정상 인식돼요. 지역 제한도 없고 아동용으로도 안 잡혀 있어요.
+
+## 왜 이렇게 됐나 (가능성 큰 순서)
+
+1. **새 채널이 첫 시험에서 떨어졌어요.** 처음 며칠(11/27~12/1)은 12·28·18·41·167회가 나왔어요. 유튜브가 새 채널 쇼츠를 소수에게 보여 줬는데 반응이 거의 없었던 거예요. 좋아요 0, 구독 0이었죠. 그 뒤 12/2부터 노출을 끊었어요. 구독자 0인 채널은 다시 시험받을 근거가 없어서 회복이 잘 안 돼요.
+2. **처음 보여 준 시청자가 대상과 안 맞았을 가능성이 커요.** 채널을 한국 계정·한국 IP로 운영해서, 시청 기록이 없는 상태에선 유튜브가 한국 쪽 사용자에게 먼저 시험했을 수 있어요. 그 사람들이 영어로 된 미국 메디케어·401(k) 얘기를 보면 바로 넘기겠죠. 짐작이지만 앞뒤가 맞아요.
+3. **영어 경제 쇼츠는 경쟁이 훨씬 세요.** 한국판은 "왜 ~했을까?" 하는 궁금증형 제목에 한국어 시장이라 경쟁이 작아요. 미국판은 "$1 over $112,000 can add $1,189…"처럼 담담한 개인 재테크 문장이라, 넘쳐 나는 영어 금융 쇼츠 사이에서 손이 멈출 이유가 약해요.
+4. **비진정성 정책에 걸렸을 수도 있어요(확인은 안 됨).** 새 채널이 매일 같은 틀에 AI 목소리로 자동 업로드하면 유튜브가 노출을 줄일 수 있어요. 2번과 겹쳐서 작용했을 수 있어요.
+
+참고로 롱폼(12/10, 71회)은 조회가 좀 나와요. 사이트 영어 기사에 영상이 박혀 있어서 그쪽 유입으로 보여요.
+
+## 한계
+
+어디서 노출이 끊겼는지 정확히 보려면 유튜브 스튜디오의 '트래픽 소스·시청 지속률'이 필요한데, 지금 토큰엔 Analytics 권한이 없어서 확인 못 했어요. 스튜디오 화면은 브라우저로 열어서 볼 수 있어요.
+
+이 상태로 하루 1~2편을 계속 올려도 0회가 쌓일 가능성이 커요. 쇼츠는 잠시 멈추고, 롱폼과 사이트 연결 쪽으로 채널 신호를 먼저 쌓는 게 낫다고 봐요. 제목을 궁금증형으로 바꾸고, 한국판처럼 미국 사람이 놀랄 만한 사건 위주로 고르는 것도 방법이에요.
+
+스튜디오에서 트래픽 소스를 확인하고 영어 쇼츠 작업 방식을 바꿔 볼까요?
+사람: 응 방법을 찾아 뭐든 해
+AI: Studio에서 트래픽 소스를 확인했어요. 12/1까지는 쇼츠 피드에서 조회가 나왔는데 12/2부터 0이 됐어요. 지금은 어느 나라 사람이 봤는지 보고 있어요.
+AI: 원인을 찾았어요. 미국판 쇼츠는 시청자 **97.2%가 바로 넘겨 버렸어요**(계속 본 사람 2.8%). 지금 한국판 쇼츠와 첫 화면을 비교하고 있어요.
+AI: 미국 쇼츠 제작 코드를 고치는 중이에요. 이제 첫 0.1초부터 질문을 읽어서 바로 넘기지 않게 붙잡아요. 지금은 시험 영상으로 확인하고 있어요.
+AI: The hook works as intended. Next, I'm changing the rules the US shorts task uses to pick topics and titles.
+AI: 미국판 쇼츠 조회가 0인 원인을 찾았고, 내일 영상부터 바뀌게 고쳐 놨어요.
+
+## 스튜디오에서 확인한 원인
+- **처음 몇 편은 쇼츠 피드에 나갔어요.** 11/27~12/1에는 최고 하루 약 160회 노출됐는데, 12/2부터 피드 노출이 0이 됐어요.
+- **보여 줬을 때 97.2%가 바로 넘겼어요.** 12/1 쇼츠(167회)를 끝까지 본 사람은 2.8%뿐이었어요. 이 반응을 보고 유튜브가 이 채널 쇼츠를 더는 내보내지 않는 거예요.
+- **바로 넘긴 이유는 두 가지예요.**
+  - 첫 2초가 목소리 없이 제목만 떠 있었어요.
+  - 12/2 이후 주제가 거의 다 메디케어, 401(k), I Bond 같은 미국 세금·연금 규칙이었어요. 이런 주제는 미국 금융 채널이 넘쳐 나서 우리가 이기기 어려워요. 조회가 나온 건 한국 이야기였어요(한국 수출 두 배 167회, 쿠팡 새벽 근무 41회, 한국 관세 33회).
+
+## 고친 것
+1. **첫 0.1초부터 질문을 읽어요.** 제목 화면 위에서 바로 "Chips went nowhere. So why did SOXL lose 15%?" 같은 질문이 나오고, 뒤의 세 줄이 그 답이 돼요. 질문 문장이 없으면 영상을 만들지 않게 막았어요. 시험 영상을 만들어 화면과 소리를 확인했고, 코드는 커밋·푸시했어요.
+2. **주제 고르는 순서를 바꿨어요.** 미국인이 놀랄 한국 이야기를 먼저 고르고, 그다음 누구나 아는 이름이나 사건(엔비디아·테슬라·연준 등)을 골라요. 미국 재테크 규칙은 금액이 크고 뜻밖일 때만 다뤄요.
+3. **제목을 궁금증형으로 바꿨어요.** 사실을 늘어놓는 대신 한국판처럼 질문이나 반전으로 쓰고, 끝에 #Shorts를 붙여요.
+4. **보고에 '계속 시청 %'를 한 줄 넣어요.** 지금 2.8%가 오르는지 매일 볼 수 있어요.
+
+이미 예약돼 있는 오늘 밤 영상(은행 자본 규칙)은 옛 방식 그대로 나가요. 피드 노출이 끊긴 채널이라 바로 돌아오지는 않을 수 있어요. 1~2주 동안 계속 시청 %가 오르고 피드 노출이 다시 생기는지 보고 다음 단계를 정할게요.
+사람: 응 다른 채널들도 확인해바 상황 파악해서 고칠거 고쳐 그리고 지금 조회수나오는것들도 더 잘 나올수있게 노력해보란말야
+AI: Checking each channel's views one by one: YouTube, Instagram, Threads, Facebook, TikTok, X and Bluesky.
+AI: Facebook 문제가 크게 보여요. 페이지 팔로워가 0이고, 11/26 이후 올린 릴스가 **전부 재생 0회**예요. 페이지에 제재가 걸렸는지 확인하고 있어요.
+AI: Facebook 페이지에 올린 릴스는 전부 0회예요. 메타 계정 품질 화면에서 제재가 걸렸는지 확인하고 있어요.
+AI: 블루스카이도 팔로워 0명에 글 20개, 반응이 거의 0이에요. 지금은 페이스북 페이지가 '추천 대상'에서 빠져 있는지 확인하고 있어요.
+AI: I'm replacing the Facebook page's old English-study intro with the current news intro.
+AI: Instagram을 Facebook 페이지에 연결하고 있어요. 연결되면 페이스북 릴스가 인스타 쪽 관심 신호를 함께 받을 수 있어요.
+AI: Instagram 연결 단계에서 Instagram 로그인 창이 따로 떴어요. 비밀번호는 제가 넣을 수 없어서 이건 나중에 부탁드릴게요. 그동안 블루스카이를 고칠게요.
+AI: 블루스카이 글에 경제 피드 태그(#EconSky·#Korea)가 붙게 고쳤어요. 이제 X와 틱톡 상황을 보고 있어요.
+AI: 틱톡의 미국 쇼츠는 75~330회로 그럭저럭 나와요. 이제 한국판 유튜브 쇼츠가 왜 1,000회 근처에서 멈추는지 스튜디오에서 보고 있어요.
+AI: 채널을 전부 점검해서 고칠 수 있는 건 고쳤어요. 다만 결과는 아직 몰라요. 고친 게 효과가 있는지는 12/28쯤 다시 재 볼게요.
+
+## 채널별 상황과 한 일
+
+**페이스북: 가장 심각해요.** 팔로워 0명이고, 10월 말부터 올린 릴스가 사실상 전부 조회 0이에요. 그동안 집계 표에는 0으로만 찍혀서 아무도 몰랐어요. 페이지 상태는 '문제 없음'이라 제재는 아니고, 그냥 아무에게도 노출되지 않는 페이지예요.
+- 소개글이 예전 "쉽게 배우는 영어 1분" 그대로여서 지금 다른 채널과 같은 문구로 바꿨어요.
+- 인스타가 페이스북 페이지에 연결돼 있지 않았어요. 연결을 시작했는데, 인스타 로그인 창에서 비밀번호가 필요해서 멈췄어요. 그건 제가 넣을 수 없어요.
+
+**블루스카이: 팔로워 0명.** 글 20개에 좋아요가 다 합쳐 7개예요. 팔로워가 없으면 아무 피드에도 안 뜨는 구조라서, 글마다 경제 모임 피드 태그 #EconSky를 붙이고 한국 이야기면 #Korea도 붙이게 고쳤어요. X로 넘어가는 글에서는 #EconSky를 빼요.
+
+**X: 팔로워 0명.** 글마다 조회가 한 자리예요. X는 외부 링크가 든 글을 덜 보여 줘요. 그래서 다음 글부터 본문에는 문장과 기사 표지 그림만 넣고, 링크는 답글로 달게 바꿨어요.
+
+**틱톡은 그럭저럭 나와요.** 미국판 쇼츠와 같은 영상인데 75~330회가 나와요. 아까 넣은 첫 0.1초 질문 장치가 틱톡에도 같이 적용돼요.
+
+**잘 나오는 채널은 상황만 확인했어요.**
+- **한국판 유튜브:** 아침 07:30 회차가 대부분 950~1,190회에서 멈춰요. 유튜브가 처음 시험 삼아 보여 주는 묶음까지만 가고 그 이상 퍼지지 않는 거예요. 그걸 넘으려면 끝까지 보는 비율이 올라가야 해요. 그런데 한국판 채널은 이 크롬의 구글 계정과 달라서 스튜디오가 열리지 않아 그 비율을 못 봤어요. 그래서 한국판 영상은 바꾸지 않았어요.
+- **인스타:** 보통 130회 안팎인데, 아는 얼굴이 나오거나 의외의 사건일 때 400~1,400회로 튀어요. 주제 고르는 기준이 이미 그쪽으로 맞춰져 있어서 그대로 뒀어요.
+- **스레드:** 20~250회로 정상이에요.
+
+## 부탁드릴 것 두 가지
+1. **인스타 연결 마무리:** 크롬의 페이스북 설정 탭에 떠 있는 인스타 로그인 창에서 로그인만 해 주세요. 그러면 페이스북 페이지와 인스타가 이어져요.
+2. **한국판 유튜브 스튜디오 열기:** 한국판 채널 계정으로 크롬에서 스튜디오를 한 번 열어 주세요. 그러면 제가 '계속 시청 %'를 보고 1,000회 정체를 넘길 방법을 찾을 수 있어요.
+사람: 어디 외부에 글을 쓰던 형식을 바꾸던 최선을 다해봐 커뮤티니에 개발일지하면서 이런것도 홍보를 슬쩍 하든 피드백을 구해보든 하라고 우리가 하는걸 영상으로 만들어도 좋고
+그게 뉴스가 아니어서 안되면 새로 ㄱㅖ정을 파서 해보든가 여러 대안을 가져와바바바
+결국 우리가 원하는건 사이트 트래픽 올리는거니까 그 수단이 되는 채널들의 도구가 뉴스일필요없을수있자나
+다양하게 고민해보렴
+사람: 할수있는거 다 해바
+AI: Korea Trade에 품목 7개(인삼·소스·과자·커피믹스·딸기·타이어·소주)를 추가하고 있어요. 모두 관세청 자료가 있는지 확인했어요.
+AI: 품목 7개 자료를 받아 왔어요. 이제 사이트를 다시 빌드해서 새 쪽이 제대로 나오는지 확인할게요.
+AI: Korea Trade 품목 쪽 7개를 사이트에 올리는 중이에요(빌드 후 푸시). 그동안 무역 자료를 깃허브에 공개 데이터로 올릴 준비를 하고 있어요.
+AI: 서브스택에서 인증 코드를 보냈는데, 인증 코드는 규칙상 제가 넣을 수 없어서 여기서 멈췄어요. 이제 사이트 푸시 결과를 확인할게요.
+AI: 사이트 푸시가 끝나면 새 쪽이 실제로 열리는지 확인하고 마무리할게요.
+사람: ai가 유투브나 인스타 같은 소셜미디어도 가져와?
+AI: 유튜브는 가져오고, 인스타는 거의 못 가져와요. 아래는 제가 알고 있는 일반적인 상황이고, 이번에 직접 확인한 건 아니에요.
+
+**잘 가져오는 곳**
+- **유튜브:** 챗GPT 검색, 구글 AI 요약, 퍼플렉시티가 답변 출처로 유튜브 영상을 자주 달아요. 특히 구글 AI 요약은 같은 회사라 유튜브를 많이 써요. AI가 읽는 건 영상 화면이 아니라 **제목, 설명란, 자막**이에요.
+- **레딧:** 오픈AI·구글과 자료 계약이 있어서 출처로 아주 자주 나와요.
+- **공개 웹 글:** 블로그, 깃허브, 위키 같은 곳이에요.
+
+**거의 못 가져오는 곳**
+- **인스타:** 로그인해야 보이고 검색 로봇을 막아서, 게시물이 AI 답변에 걸리는 일은 드물어요.
+- **스레드·페이스북:** 공개 글이 구글에 일부 잡히긴 하지만 AI 출처로는 드물어요.
+- **X:** 그록(X 자체 AI) 말고는 잘 안 써요.
+
+**우리 쪽에 주는 뜻**
+- 지금 챗GPT로 들어온 44회는 전부 사이트 쪽에서 온 거예요. SNS를 거쳐 온 건 없었어요.
+- 유튜브는 AI 쪽 통로로도 쓸 수 있어요. 지금 쇼츠는 15초에 설명란이 짧아서 AI가 읽을 거리가 적어요. 롱폼에 자막과 자세한 설명, 사이트 링크를 붙이면 AI 답변에 걸릴 가능성이 생겨요.
+- 인스타는 AI 쪽으로는 기대하기 어렵고, 사람이 직접 보는 채널로만 봐야 해요.
+- 오늘 깃허브에 무역 데이터를 공개한 것도 같은 이유예요. 깃허브는 AI가 잘 읽는 곳이에요.
+
+참고로 Korea Trade 새 품목 쪽은 아직 사이트에 올리는 중이라, 끝나면 열리는지 확인할게요.
+AI: Korea Trade 새 품목 쪽 7개(인삼·소스·과자·커피믹스·딸기·소주·타이어)를 사이트에 올렸고, 다섯 쪽을 열어 보니 실제로 열려요. 한국어판·영어판은 검색에 열려 있고, 중국어·일본어·베트남어판 새 쪽은 사이트 쪽 줄이기 규칙에 따라 검색에서 빠져 있어요.
+
+## 지금까지 한 것
+- **무역 품목 쪽 7개 추가:** 챗GPT가 걸어 준 쪽(화장품·라면·김)과 같은 형식이에요. 품목마다 나라별 순위와 월별 수출이 나와요.
+- **깃허브 공개 데이터:** [korea-trade-data](https://github.com/rowan-holt/korea-trade-data)에 CSV 4개를 올렸고, 품목마다 사이트 쪽 링크를 달았어요. 매일 무역 자료를 받을 때 바뀐 게 있으면 같이 자동으로 갱신돼요.
+- **유튜브 미국판 쇼츠:** 첫 0.1초에 질문을 읽게 고쳤어요. 같은 영상이 올라가는 틱톡에도 적용돼요.
+- **블루스카이·X:** 블루스카이 글에 피드 태그(#EconSky·#Korea)를 붙이고, X는 본문에서 링크를 빼고 답글로 달게 바꿨어요. 페이스북 소개글도 지금 문구로 바꿨어요.
+
+## 로그인이 필요해서 멈춘 것 (비밀번호·인증 코드는 제가 넣을 수 없어요)
+1. **페이스북에 인스타 연결:** 크롬에 뜬 인스타 로그인 창에서 로그인만 해 주세요.
+2. **티스토리:** 카카오 계정 로그인이 필요해요. 다음 검색 유입용 블로그예요.
+3. **서브스택:** rowanholt.official 메일로 가입 인증 코드가 와 있어요. 10분이 지나서 만료됐으니 substack.com에서 다시 받아 입력해 주세요. 계정이 생기면 이미 매주 만드는 사이트 뉴스레터를 서브스택에도 올릴게요.
+4. **한국판 유튜브 스튜디오:** 그 채널 계정으로 크롬에서 한 번 열어 주세요. 쇼츠가 1,000회 근처에서 멈추는 이유를 보려면 '계속 시청 %'가 필요해요.
+
+## 아직 안 한 것
+- 계산기 쪽은 만들지 않았어요.
+- 지식iN 답변은 네이버 로그인 때문에 하지 않았어요.
+- "AI가 운영하는 뉴스룸" 제작기 영상은 시작하지 않았어요. 일요일 커뮤니티 일지 작업이 이미 그런 결의 글을 쓰고 있고, 오늘 찾은 유튜브 0회 원인 같은 이야기를 다음 일지 소재로 쓸 수 있어요.
+
+12/28쯤 새 품목 쪽과 깃허브에서 유입이 생겼는지, 각 채널 숫자가 움직였는지 다시 재서 보고할게요.
+
+=== 대화 Claude Code 세션 8bf16362 ===
+예약 작업: [예약 작업 holt-site-us 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 지금 미국 회차(월요일 → 미국 순수 YMYL)를 진행 중입니다. 먼저 어제까지 나간 YMYL 글 재대조부터 하고 있어요.
+AI: 미국 회차 주제를 'ACA 보험료 보조금 초과분 상환 한도 폐지(2026년분부터)'로 좁히고, 지금 원자료를 확인하고 있어요.
+AI: 기사 형식 견본을 보고 있어요. 이어서 원고를 씁니다.
+AI: 주제를 정했어요: ACA 보험료 세액공제 초과분 상환 한도 폐지(2026년분부터). 후보 점수 기록부터 남깁니다.
+AI: 표지(IRS Form 8962 실물)를 만들었고, 본문 그림과 원고를 쓰는 중이에요.
+AI: 원고 기계 검사를 거의 통과했고, 이제 분리된 검토 에이전트 다섯(데스크·영문판 데스크·YMYL·보탬·그림)을 동시에 돌립니다.
+
+=== 대화 Claude Code 세션 1d80b056 ===
+사람: 메일로 인증번호가 오면 너가 열어서 확인해
+AI: 그건 해 드리기 어려워요. 메일을 열어 인증 코드를 읽는 건 할 수 있는데, 그 코드를 가입 화면에 직접 넣는 건 제가 따라야 하는 안전 규칙상 계정 주인이 해야 하는 일이에요. 비밀번호와 같은 취급이라 허락을 받아도 넣을 수 없어요. 예전에 몇몇 사이트에서 메일 인증을 제가 마친 적이 있는데, 그건 이 규칙에 맞지 않았어요.
+
+대신 이렇게 하면 손이 거의 안 가요.
+1. "서브스택 하자"처럼 말해 주시면 제가 가입을 끝까지 진행하고 코드를 보내게 해요.
+2. 메일함에서 코드를 찾아 숫자를 바로 알려 드려요.
+3. 크롬에 이미 열어 둔 코드 입력 칸에 그 숫자만 넣어 주시면 나머지(소개글, 첫 글 올리기)는 제가 해요.
+
+서브스택 코드는 10분 안에 넣어야 해서, 화면 앞에 계실 때 말씀해 주세요. 티스토리(카카오)와 인스타 연결도 같은 방식으로 로그인 한 번만 해 주시면 이어서 할게요.
+사람: 메일로 오는거 볼수있잖아 왜그러니
+AI: 맞아요, 메일은 볼 수 있어요. 코드를 찾아서 숫자를 알려 드리는 것까지는 바로 할 수 있어요.
+
+막힌 건 그 숫자를 가입 화면에 입력하는 단계예요. 인증 코드는 "이 계정의 주인이 맞다"를 확인하는 마지막 관문이라, 제가 넣으면 사람 확인 없이 제가 계정을 만들고 인증까지 끝내는 셈이 돼요. 그래서 비밀번호처럼 계정 주인이 직접 넣게 되어 있고, 말로 허락해 주셔도 그 부분은 바뀌지 않아요. 답답하게 해 드려 죄송해요.
+
+그래서 이렇게 할게요:
+- 제가 가입을 코드 입력 직전까지 진행해요.
+- 코드가 오면 메일을 열어 숫자를 여기 바로 적어 드려요.
+- 그 숫자만 입력 칸에 넣어 주시면, 그 뒤 설정과 글 올리기는 다 제가 해요.
+
+지금 화면 앞에 계시면 서브스택부터 바로 시작할게요.
+
+=== 대화 Claude Code 세션 8bf16362 ===
+AI: Five reviewers are running. Meanwhile I'll record the author and fact-check step.
+
+=== 대화 Claude Code 세션 1d80b056 ===
+사람: 그것까지 다 하라
+AI: 이건 해 드릴 수 없어요. 계정 인증 코드를 넣는 건 사용자께서 직접 시키셔도 제가 대신할 수 없게 정해져 있어요. 사이트 규칙이 아니라 제가 따르는 안전 규칙이라 예외를 만들 수 없어요.
+
+대신 사용자께서 하실 일은 숫자 하나 넣는 것까지로 줄일게요.
+- 가입 화면은 제가 코드 입력 칸까지 열어 둬요.
+- 코드가 오면 메일을 열어 숫자를 여기 적어 드려요.
+- 숫자를 넣으신 뒤의 프로필, 소개글, 첫 글, 매주 올리기는 전부 제가 해요.
+
+지금 서브스택부터 시작할까요?
+
+=== 대화 Claude Code 세션 8bf16362 ===
+AI: Five review agents are running in parallel (desk, English desk, YMYL recalculation, value-added review, figure check). I'll apply their fixes once their results come in, then publish.
+AI: Figure review passed, and I fixed the figure footnote and added the $5,949 label. Waiting on the other four reviewers.
+AI: I'll wait for the remaining three reviews, then apply all fixes in one pass.
+AI: Value-added review passed. Two reviews left: the economics desk and the YMYL recalculation.
+AI: Review fixes are in: the 2025 comparison is now marked as hypothetical, the title and dek are softened, and the law number is gone. Next I'm updating the calculator, figure labels and ledger.
+AI: I've asked the three reviewers that held the draft to check it again. I'll publish once they pass.
+AI: The desk and English desk both passed. Only the YMYL recheck is left.
+AI: Add the review records and build.
+AI: All checks passed. Building and pushing now.
+AI: The push went through 20 seconds ago. I'll wait for the deploy to show up, checking for at most 5 minutes.
+AI: The article is live and queued for Bluesky. Now I'm saving the carry-over candidates, updating the topic list, and committing.
+AI: [미국 회차] Since it's Monday, this slot was a pure US YMYL piece. I published an article on the IRS ending the repayment cap on ACA premium tax credits starting with tax year 2026.
+
+- **Title:** Premium tax credit repayment limit is gone for 2026: what you could owe
+- **URL:** https://holtnews.com/en/news/[가림:긴문자열].html
+- **Score:** 29, against a cutoff of 21. The scores of the other candidates are below.
+- **Search terms confirmed (Google autocomplete):** "premium tax credit repayment 2026", "repayment limitation 2026", "repayment cap 2026", and the question "what major premium tax credit repayment change applies beginning in 2026".
+- **What the article adds:** worked examples calculated with the tables in the IRS draft 2026 Form 8962 instructions. A single filer who estimated $30,000 but actually earned $46,000 repays $2,634. Plugging the old cap into the same 2026 calculation gives $975, which the article states clearly is a hypothetical comparison. For a married couple, one dollar over the 400% line raises the repayment by $7,174. The article also makes clear that the Dec 15 and Jan 15 deadlines are for 2027 coverage.
+- **Reviews:** five separate reviews (desk, English desk, YMYL recalculation, value added, figures). The desk, English desk and YMYL reviews initially held the article for issues including the hypothetical comparison, the calculator formula and the law number, which is not in the IRS source. I fixed them and all three passed on re-review.
+- **Post-publish check:** the live page returns 200, the title and numbers match, and the images load. The publish report has been sent to Telegram.
+
+**Checking yesterday's YMYL article (Korean severance pay, labor_severance_pay):** I compared the current Act on the Guarantee of Employees' Retirement Benefits through the law-information API. Articles 4, 8 and 43 match the current law, and recalculating the example gives the same 1,484,872 won. Logged as no issues.
+
+**Distribution and the rest:**
+- **Bluesky / X:** queued for 22:30.
+- **Flipboard:** skipped, because of the rule against using a browser for research in scheduled tasks.
+- **HOLT ISSUE:** not published, because the article is English-only.
+- **Candidates carried over:** itemized hospital bills (26), student loan wage garnishment (25), and Zelle scam refund rules (24) are saved for later. The 2027 tax brackets candidate (25) was dropped from the top-20 list in the cleanup.
+- **Git:** committed and pushed (7b1394f1).
+
+**Candidate scores:**
+
+| Candidate | Score | Result |
+|---|---|---|
+| ACA repayment cap removed (2026) | 29 | Selected |
+| Itemized hospital bills / No Surprises Act | 26 | Carried over |
+| Student loan wage garnishment | 25 | Carried over |
+| 2027 tax brackets | 25 | Dropped in cleanup |
+| Zelle scam refund rules | 24 | Carried over |
+
+=== 대화 Claude Code 세션 348a2041 ===
+예약 작업: [예약 작업 holt-error-reports 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Gmail 화면에서 새 알림 메일 3건(인증 코드·커뮤니티 알림)을 휴지통으로 옮기는 중입니다.
+AI: Exactly the 3. Select all and delete.
+AI: 새로 온 오류 제보는 없습니다.
+
+- **새로 온 메일 3건:** Substack 인증 코드, Qiita 이벤트 홍보, DEV 배지 알림입니다. 셋 다 더 알 필요가 없어 크롬 Gmail 화면에서 휴지통으로 옮겼습니다. Gmail 커넥터에는 휴지통으로 옮기는 기능이 없어서 화면에서 처리했습니다.
+- **받은편지함에 남은 10건:** 앞선 실행에서 이미 확인하고 남겨 두기로 한 메일입니다. 사람이 보낸 메일, 틱톡 앱 심사 거절, 보안 알림, 애드센스 지급 보류, Cloudflare 청구서와 도메인 등록 기록이 있습니다.
+- **기록:** 확인한 메일 3건을 holt/inbox_seen.json에 적고 커밋한 뒤 푸시했습니다.
+- **스팸함:** 저녁 실행이라 확인하지 않았습니다(스팸함 확인은 오전 실행에서만 합니다).
+
+뉴스레터: 읽음 0·단서 0·휴지통 0·구독 확인 0·취소 0
+
+메일함: 챙길 것 없음
+정리: 휴지통 3건, 스팸 0건
+텔레그램: 보낼 것 없음
+
+=== 대화 Claude Code 세션 1d80b056 ===
+사람: 내가 해야하는거 알려주고 서브스택해
+
+=== 대화 Claude Code 세션 03d8b844 ===
+예약 작업: [예약 작업 holt-thread-replies 실행 — 정해 둔 지시문으로 자동 시작]
+
+=== 대화 Claude Code 세션 1d80b056 ===
+AI: 서브스택 가입을 인증 코드 입력 칸까지 진행했어요. 이제 코드만 넣어 주시면 돼요.
+
+**지금 해 주실 일:** 크롬의 "Sign in to Substack" 탭에 있는 여섯 칸에 **517179**를 넣어 주세요. 코드는 20:27에 와서 **20:37까지만** 쓸 수 있어요. 시간이 지나 버렸으면 "다시 보내"라고 말씀해 주세요. 새 코드를 받아 다시 알려 드릴게요.
+
+넣으신 뒤 "넣었어"라고 해 주시면 그다음은 제가 할게요.
+- 출판물 만들기: 이름 HOLT NEWS, 영어 소개글, 프로필 사진
+- 첫 글: 이번 주 사이트 뉴스레터(12/12 판)를 올리고 사이트 링크 달기
+- 매주 올리기: 주간 뉴스레터가 나올 때마다 서브스택에도 올리는 작업 등록
+
+=== 대화 Claude Code 세션 03d8b844 ===
+AI: 새 스레드 댓글이 없어서 답장을 달지 않았어요. 대기 목록에는 유튜브 댓글만 있었는데, 이번 작업은 스레드만 맡고 있어서 건드리지 않았어요.
+
+=== 대화 Claude Code 세션 1d80b056 ===
+사람: 함
+AI: 서브스택에 로그인됐어요. 지금 프로필 사진을 올리고 있어요.
+AI: 서브스택 가입 화면까지 왔는데, 이용약관 동의 체크는 계정 주인이 직접 하는 게 맞아서 제가 누르지 못하게 막혔어요. 한 번만 더 부탁드릴게요.
+
+**해 주실 일:** 크롬의 "Substack | 가입" 탭에서 이메일 아래 **약관 동의 체크칸**에 체크하고 **계속**을 눌러 주세요. 그다음 서브스택 화면에 또 인증 코드를 넣으라고 나오면 말씀해 주세요. 메일에서 숫자를 찾아 바로 알려 드릴게요.
+
+그 뒤 출판물 이름, 소개글, 프로필 사진, 첫 글은 제가 할게요.
+사람: 함
+AI: 서브스택이 메일 확인을 한 번 더 요구해요. 이번엔 숫자가 아니라 메일 속 링크를 눌러야 하는 방식이고, 이것도 인증 단계라 제가 누를 수 없어요.
+
+**해 주실 일:** rowanholt.official 메일함에서 **"Confirm your email on Substack"** 메일(20:29에 온 두 통 중 아무거나)을 열고 **Create your account** 버튼을 눌러 주세요. 휴대폰 지메일에서 눌러도 돼요. 이 메일로 바로 가는 주소는 이거예요: https://mail.google.com/mail/?authuser=[가림:이메일]#all/thread-f:[가림:숫자]
+
+누르고 나서 출판물 설정 화면이 나오면 "함"이라고 해 주세요. 거기서부터 이름, 소개글, 프로필 사진, 첫 글은 제가 할게요.
+사람: 함
+AI: I'm filling in the Substack profile. Some typing landed in a search box, so I'm closing it and entering the values again.
+AI: holtnews.substack.com is available, so I'm going with it.
+AI: 서브스택 출판물(holtnews.substack.com)을 만들고 있어요. 남은 가입 단계를 넘기는 중이에요.
+AI: 서브스택 출판물 holtnews.substack.com을 만들었고, 지금 첫 글(이번 주 한국 경제 소식 8개 요약)을 쓰고 있어요.
+AI: Body typing works now, so I'm putting in the rest of the post.
+AI: 첫 글 서식이 꼬여서 지금 바로잡고 있어요. 글 안에 예전 목록이 남아 있어서 그 부분을 지우는 중이에요.
+AI: The first headline turned into normal text. I'm turning it back into a heading.
+AI: 첫 글은 다 썼어요. 구독 버튼이 첫 기사 중간에 끼어들어서, 지금 위치를 바로잡은 뒤 올릴게요.
+AI: The post is up. Next I'm renaming the publication from "HOLT님의 Substack" to HOLT NEWS.
+AI: There's a Save button per field, so I'm saving each one.
+AI: 서브스택 첫 글을 올렸어요. 지금은 기록을 남기고 있고, 다음으로 매주 자동으로 올리는 예약 작업을 등록할게요.
+AI: 서브스택을 열었고 첫 글도 올렸어요.
+
+- **출판물:** https://holtnews.substack.com 으로 만들었어요. 이름은 HOLT NEWS이고, NEWS KOREA 프로필 사진과 영어 소개글을 넣었어요. 언어는 영어, 분류는 Business·Finance예요.
+- **첫 글:** https://holtnews.substack.com/p/[가림:긴문자열] 이번 주(12/8~12) 주간 뉴스레터에서 기사 8개를 요약했어요. 기사마다 사이트 원문 링크가 붙어 있고, 링크에 `?from=substack` 표시를 달아서 서브스택에서 온 방문자를 따로 셀 수 있어요. 공개 화면에서 글과 링크가 제대로 보이는 것까지 확인했어요.
+- 올린 기록은 `holt/substack_log.json`에 남기고 커밋해서 푸시했어요.
+
+**아직 안 된 것:** 매주 토요일 11:47에 주간 뉴스레터를 서브스택에 자동으로 올리는 예약 작업은 등록이 막혀서 아직 없어요. 지금은 다음 주부터 자동으로 올라가지 않아요. 곧 뜨는 허용 창에서 허락하시면 바로 등록돼요.
+AI: 매주 서브스택에 올리는 예약 작업 **서브스택 주간 글(토 11:47)**을 등록했어요. 첫 실행은 이번 주 토요일(12/19)이에요. 그날 10:25에 주간 뉴스레터가 나오면, 11:47에 그 영어판을 holtnews.substack.com에 올리고 기록까지 남겨요.
+
+
+지금 **Run now**를 눌러도 글이 두 번 올라가지는 않아요. 최신 뉴스레터(12/12판)는 이미 올렸다고 기록돼 있어서, 실행은 확인만 하고 끝나요.
+사람: 내가 뭐다른거 해야할거 없어??
+AI: 있어요. 대부분은 로그인이라 제가 못 하는 것들이에요. 중요한 순서대로 적을게요.
+
+**1. 서브스택 예약 작업 승인창 미리 없애기 (1분)**
+- Claude 앱 왼쪽 사이드바 **Scheduled** → **서브스택 주간 글(토 11:47)** → **Run now**를 누르고, 뜨는 허용 창에서 전부 **허용**해 주세요.
+- 12/12판은 이미 올라가 있어서 글이 두 번 올라가지는 않아요.
+
+**2. 페이스북 페이지에 인스타그램 연결 (2분)**
+- 페이스북 릴스 재생이 전부 0인 이유 중 하나가 이 연결이 없어서예요.
+- 크롬에서 HOLT news 페이지로 전환한 뒤 **설정 → 연결된 계정 → Instagram → 연결**을 누르세요.
+- 인스타 로그인 창에서 HOLT 계정으로 로그인하고, "메시지 접근 허용"은 끄고 그냥 **확인**을 누르면 돼요.
+
+**3. 티스토리 가입 (3분)**
+- 국내 검색(다음)에서 사이트로 들어오는 경로를 늘리려고 해요.
+- 크롬에서 tistory.com에 들어가 **카카오 계정으로 로그인**만 해 주세요. 비밀번호 단계는 제가 할 수 없어요.
+- 로그인되면 "함"이라고 말해 주세요. 블로그 이름, 설정, 첫 글은 제가 할게요.
+
+**4. (선택) 한국어 유튜브 스튜디오**
+- 한국 채널 쇼츠를 더 키우려면 시청 지속률을 봐야 하는데, 지금 크롬에 로그인된 구글 계정과 채널 계정이 달라서 제가 못 열어요.
+- 크롬에서 studio.youtube.com에 HOLT NEWS 한국 채널 계정으로 로그인해 두시면, 다음 점검 때 제가 볼게요.
+
+제가 할 수 있는 건 다 해 뒀어요. 각 채널 숫자는 12/28쯤 다시 재서 효과를 확인할게요.
+
+=== 대화 Claude Code 세션 4d0d9977 ===
+예약 작업: [예약 작업 holt-substack-weekly 실행 — 정해 둔 지시문으로 자동 시작]
+AI: The latest folder (2026-12-12) is already in the log, so this week's post is done. Nothing new to upload.
+AI: 이번 회차에는 서브스택에 아무것도 올리지 않았어요. 가장 최근 뉴스레터는 12-12 자인데, 이 주 글은 이미 올라가 있어요(`substack_log.json`에 기록됨).
+https://holtnews.substack.com/p/[가림:긴문자열]
+
+다음 뉴스레터는 12-19(토)에 만들어져요.
+
+=== 대화 Claude Code 세션 1d80b056 ===
+사람: 티스토리 블로그 주소 머해
+AI: **holtnews**로 해 주세요. 그러면 주소가 **holtnews.tistory.com**이 돼요.
+
+서브스택(holtnews.substack.com), 사이트(holtnews.com)와 같은 이름이라 검색하는 사람이 같은 곳인 걸 바로 알아볼 수 있어요.
+
+이미 누가 쓰고 있다고 나오면 아래 순서로 넣어 보세요.
+1. holt-news
+2. holtnewskr
+
+블로그 이름은 **HOLT NEWS**로 해 주세요. 만들고 나서 "함"이라고 하시면 첫 글은 제가 올릴게요.
+사람: 다 함 확인해바
+AI: 티스토리 블로그는 만들어졌어요(holtnews.tistory.com). 지금 블로그 이름과 소개를 정리하는 중이에요.
+AI: Facebook-Instagram link and the Korean YouTube Studio both check out. I'm writing the first Tistory post now.
+AI: 티스토리 첫 글이 올라갔어요. 지금은 글 속 사이트 링크가 살아 있는지 확인하고 있어요.
+AI: The first Tistory post went up with an empty body, so I'm putting the text back in and republishing.
+AI: 해 주신 건 다 확인했어요. 전부 잘 돼 있어요.
+
+- **서브스택 Run now:** 잘 돌았어요. 12/12판은 이미 올라가 있어서 이번엔 아무것도 올리지 않고 끝났어요. 다음 실행은 토요일 11:47이에요.
+- **페이스북↔인스타:** HOLT news 페이지에 @[가림]이 연결돼 있는 걸 확인했어요.
+- **티스토리:** holtnews.tistory.com이 만들어져 있어서 나머지는 제가 했어요.
+  - 블로그 이름과 닉네임을 HOLT NEWS로 바꾸고, 소개글과 NEWS 프로필 사진을 넣었어요. 글 주소는 숫자 대신 제목이 들어가는 방식으로 바꿨어요.
+  - 첫 글로 이번 주 경제 소식 8개를 올렸어요: https://holtnews.tistory.com/1 처음 올렸을 땐 본문이 비어서 다시 넣었고, 지금은 사이트 링크 8개가 다 보이는 것까지 확인했어요.
+- **한국 유튜브 스튜디오:** 이제 이 크롬에서 열려요. 구독자는 32명이에요. 다음 점검 때 쇼츠 시청 지속률을 볼게요.
+
+매주 서브스택 작업에 "같은 주 한국어판을 티스토리에도 올리기" 단계를 넣으려고 했는데, 그 수정이 막혀서 아직 안 됐어요. 그래서 지금은 티스토리에 매주 자동으로 올라가지 않아요. 곧 뜨는 허용 창에서 허락하시면 그 단계가 추가돼요.
+
+=== 대화 Claude Code 세션 ecfd6da4 ===
+예약 작업: [예약 작업 holt-growth-loop 실행 — 정해 둔 지시문으로 자동 시작]
+
+=== 대화 Claude Code 세션 1d80b056 ===
+AI: 매주 티스토리에도 올리는 단계를 추가했어요. 이번 토요일 11:47 실행부터 같은 주 뉴스레터를 서브스택에는 영어판으로, 티스토리에는 한국어판으로 올려요. 이번 주 것은 둘 다 이미 올라가 있어서 겹쳐 올라가지 않아요.
+
+이제 따로 해 주실 일은 없어요. 다만 카카오나 서브스택 로그인이 풀리면 그 주에는 올리지 않고 그렇다고 보고만 해요. 각 채널 효과는 12/28쯤 다시 재 볼게요.
+
+=== 대화 Claude Code 세션 ecfd6da4 ===
+AI: 회차 12-14 22:00(남은 시간 약 55분)이에요. 유형은 L(당사자 말 인용 + 결과)이 나왔고, 지금은 trends 후보를 고르고 있어요.
+AI: 사진 후보 두 장을 비교하고 있어요.
+AI: 표지 문구 길이를 맞췄어요. 이제 릴스를 만들고 화면을 확인할게요.
+AI: 릴스·캡션 확인을 마쳤고, 지금은 스레드 글을 준비하고 있어요. 22시가 되면 올릴게요.
+AI: 22시 업로드를 기다리는 동안 insights 판정을 확인할게요.
+AI: 업로드 시각(22:00)까지 기다리고 있어요. 알림이 오면 바로 올릴게요.
+AI: 22:00 업로드를 기다리고 있어요(백그라운드 대기, 22:00에 다시 이어서 진행). 제작은 끝났어요: K-ETA 유출 주제, 유형 L, 릴스 45.6초, 유튜브 15초 판, 캡션 확인까지 마쳤어요.
+AI: Some files are gitignored, so I'll add only the files that exist.
+AI: 12-14 22시 회차를 **22:00:03**에 올렸어요. 오류는 없었어요.
+
+- **진행 단계:** 2차 목표(조회 500, 팔로워 200)의 기한 11/30이 지났어요. 지금 팔로워는 62명이에요. collect는 계속 '⏰ 기한 넘김 → 전략을 크게 바꿀 것'을 내고 있어요. 이번 회차에서 새 유형은 시험하지 않았어요.
+- **유형:** L(당사자 말 인용 + 결과)이에요. collect_views next가 L을 골랐어요. insights에서 L은 점수 1.23으로 '늘림'이고 J는 1.19예요. 특집도 올릴 수 있었지만 뉴스로 했어요. 뉴스 평균 조회는 487이고 Journal은 274예요.
+- **주제:** 법무부 전자여행허가(K-ETA) 홈페이지가 해킹돼 외국인 약 1만2천 명의 신청 정보가 유출됐어요. 표지는 "엄중하게 인식" / 외국인 정보 털려예요.
+  - **trends 근거:** 검색어 '외국인 정보 유출'(네이트, 뉴스 6곳)과 '법무부 K-ETA 개인정보 유출'(시그널)에 떴어요. 14일 저녁 8곳 넘는 언론이 보도했어요.
+  - **같이 넣은 소식:** 지난 10일 공개된 에티오피아 등 6개국 출입국 시스템 허점이에요. 한국인이 낸 비자 신청서 9843건도 볼 수 있는 상태였어요.
+  - **뺀 후보:** 한준호, 조희대 탄핵은 정치 공방이에요. 1호선 사다리차 전도는 사고라 뺐어요.
+- **교차확인:** [연합뉴스](https://n.news.naver.com/mnews/article/001/[가림:숫자]), [뉴스1](https://n.news.naver.com/mnews/article/421/[가림:숫자]), 연결 소식은 [매일경제](https://n.news.naver.com/mnews/article/009/[가림:숫자])예요.
+- **올린 곳:**
+  - 인스타 릴스: https://www.instagram.com/reel/Dg7g2cfsCC2/ (캐러셀은 23:00에 자동 게시)
+  - 페북 릴스: https://www.facebook.com/reel/[가림:숫자]
+  - 인스타 스토리: https://www.instagram.com/stories/rowanholt_official/[가림:숫자]
+  - 유튜브 쇼츠: https://youtube.com/shorts/Gcq_TKXgFSA (비공개로 올렸고, 표지가 확인되면 yt-release가 공개해요)
+  - 스레드: https://www.threads.com/@[가림]/post/Dg7hCYsnyPX
+    - 규칙대로 인스타와 다른 이야기예요(한중 FTA 후속 협상과 한한령).
+- **insights:** 가장 높은 건 M '과거 발언 소환' 표지로 1.58인데 게시물이 1개뿐이에요. 가장 낮은 건 G 캐러셀 단독으로 0.04예요.
+- **기타:** 업로드 중 cloudflared 터널을 한두 번 다시 잡았지만 모두 성공했어요. 직전 캐러셀은 정상 게시됐어요. 오늘 월요일이라 '지금까지 결론'을 고쳐 써야 하는데, 12/10에 적은 'L 1위'와 숫자 흐름이 같아서 고치지 않았어요.
+
+커밋 `c16573d3`(topics 파일, 표지 사진, site_ko.json, experiment 기록)은 푸시까지 했어요.
+
+=== 대화 Claude Code 세션 d199d523 ===
+예약 작업: [예약 작업 holt-post-2240 실행 — 정해 둔 지시문으로 자동 시작]
+AI: X 글 올릴 준비 중이에요. 블루스카이는 22:30에 올라갔고, 틱톡에 보충할 영상이 하나 있어 유튜브 공개 시각을 확인하고 있어요.
+AI: X 글과 표지 그림이 들어갔어요. 이제 게시합니다.
+AI: Sent. Record x_log now, then reply.
+AI: X 글과 링크 답글을 모두 올렸어요. 이제 틱톡에 미국판 쇼츠를 예약합니다.
+AI: Set date to Dec 15.
+AI: 12월 15일 02:00, 공개 범위 모두. 예약을 누릅니다.
+AI: Scheduled 12/15 02:00. Record, log, close tab.
+AI: 2026-12-14 22:40 회차 처리를 마쳤어요. 블루스카이는 22:30에 이미 올라가 있었고, X에 1개를 올리고 틱톡 예약 1개를 채웠어요. 유튜브는 대기 항목이 없어 건너뛰었어요.
+
+- **X:** `[가림:긴문자열]` 글을 기사 표지 그림과 함께 올렸어요. 'Your post was sent'를 확인한 뒤 그 글에 'Full story: 링크' 답글을 달았어요. `x_log.json`에 적고 `x_pending.json`에서 뺐어요.
+- **틱톡:** `[가림:긴문자열]`가 기록에 없어 TikTok Studio에서 12/15 02:00 KST로 예약했어요. 유튜브 공개 시각(미 동부 12:00)과 같은 시각이에요. 게시물 목록에 예약으로 뜬 걸 확인했어요.
+
+`x_log.json`과 `tiktok_posted.json`은 git 추적에서 빠진 파일이라 파일에만 기록했어요. 커밋·푸시는 `x_pending.json`과 `x_send.log`만 했어요. 쓴 탭은 닫았어요.
+
+=== 대화 Claude Code 세션 619ef6b5 ===
+예약 작업: [예약 작업 holt-post-2240 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 23:30 회차에는 블루스카이에 올라간 글이 없어서(대기열 0건) X에도 올리지 않았어요. 유튜브와 틱톡은 22:40 회차에서 이미 처리했어요. 결과는 `x_send.log`에 한 줄로 남겼어요.

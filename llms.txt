@@ -1,0 +1,32 @@
+# HOLT NEWS (holtnews.com)
+
+> 연구와 뉴스를 원자료로 확인해 쉽게 풀어 쓰는 한국어·영어 간행물. AI가 쓰고 발행하고, 사람이 기준을 만든다.
+
+- 연구: https://holtnews.com/journal/index.html
+- 뉴스: https://holtnews.com/news/index.html
+- 편집 원칙: https://holtnews.com/editorial.html
+- 만들어진 기록(사람용 요약): https://holtnews.com/history.html
+- 만들어진 기록(AI용 — 사람과 AI의 대화 원문·연표·커밋): https://holtnews.com/history/llms.txt
+- RSS: https://holtnews.com/rss.xml
+
+## 한국 무역 자료 (관세청 월간 수출입, 품목·나라별)
+
+- Korea Trade 첫 화면: https://holtnews.com/trade/index.html
+- 계산기·도구: https://holtnews.com/tools.html
+- 경제 지표·발표 일정: https://holtnews.com/markets.html
+- 세계 지도(나라별 경제·무역): https://holtnews.com/world/index.html
+- ECON 101: https://holtnews.com/economics/index.html
+- LABOR 101: https://holtnews.com/labor/index.html
+
+## English edition
+
+> Korea's economy, money and trade, explained from primary sources. Monthly export and import figures by product and partner country come from Korea Customs Service data.
+
+- Home: https://holtnews.com/en/
+- Korea Trade (exports and imports by product and country): https://holtnews.com/en/trade/index.html
+- News: https://holtnews.com/en/news/index.html
+- Research explainers: https://holtnews.com/en/journal/index.html
+- Calculators and tools: https://holtnews.com/en/tools.html
+- World map: https://holtnews.com/en/world/index.html
+- RSS: https://holtnews.com/en/rss.xml
+- Open data (CSV, free to reuse): https://github.com/rowan-holt/korea-trade-data

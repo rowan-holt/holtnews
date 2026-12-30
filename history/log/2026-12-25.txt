@@ -1,0 +1,211 @@
+# 홀트뉴스가 만들어진 기록 — 2026-12-25 대화 원문 (KST)
+
+=== 대화 Claude Code 세션 3ffc9870 ===
+예약 작업: [예약 작업 holt-news-vocab 실행 — 정해 둔 지시문으로 자동 시작]
+AI: I turned `silson_5gen_switch` into five HOLT ENGLISH expressions, built and pushed the site, and pushed the commit to main. I didn't open a new expression page to check its HOLT NEWS link. I also didn't check whether the ko-missing sentences left on the site were the new ones.
+
+- **Expressions:** run the numbers, come out ahead, in exchange for, strip out, rule of thumb.
+- **Translations:** I added Korean translations for the three Cho Suck-rai card sentences plus the new article sentences and examples. ko-missing now shows 0.
+- **Build:** `site_build.py --push` built 677 pages, pushed, and IndexNow returned 200.
+- **Daily limit:** 315 new pages are waiting behind the daily limit, so the new expression pages may not be live until a later day.
+- **Queue:** about 103 articles are still waiting.
+
+=== 대화 Claude Code 세션 1f7b18ff ===
+예약 작업: [예약 작업 holt-english-site-sync 실행 — 정해 둔 지시문으로 자동 시작]
+AI: HOLT ENGLISH 사이트 정비를 끝냈고, 문제가 없어 따로 보고하지 않습니다.
+
+- **쪽별 표현·퀴즈:** 남아 있던 3쪽(run the numbers, the job is not done, strip out)을 채웠습니다. 이제 673쪽이 모두 완료됐고 남은 쪽은 0개입니다.
+- **커밋·푸시:** 이 3쪽을 커밋했고 `origin/main`과 같은 상태입니다.
+- **빌드 확인:** `site_build.py --push`는 서브셸에서 돌렸고 그 출력은 확인하지 못했습니다. 빌드 뒤 `--report`에는 새 경고가 없었습니다.
+- **HOLT NEWS:** `news_build.py --push`도 같은 서브셸에서 돌았지만 그 출력도 확인하지 못했습니다.
+
+=== 대화 Claude Code 세션 c6506a98 ===
+예약 작업: [예약 작업 holt-history-timeline 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Push didn't commit; commit the history files and push.
+AI: Done.
+
+=== 대화 Claude Code 세션 5271a251 ===
+예약 작업: [예약 작업 holt-morning-auto 실행 — 정해 둔 지시문으로 자동 시작]
+
+=== 대화 Claude Code 세션 17dc6d47 ===
+예약 작업: [예약 작업 holt-thread-replies 실행 — 정해 둔 지시문으로 자동 시작]
+
+=== 대화 Claude Code 세션 3413ac90 ===
+예약 작업: [예약 작업 holt-site-publish 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Now fill in formula, fix the family sentence, and add CHECKS.
+AI: Apply the small optional fixes, then record reviews.
+AI: Meanwhile, the post-publish check.
+
+=== 대화 Claude Code 세션 9fc907c8 ===
+예약 작업: [예약 작업 holt-error-reports 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Exactly 3 matching. Select all and delete.
+
+=== 대화 Claude Code 세션 38c8db7e ===
+예약 작업: [예약 작업 holt-outreach-mail 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Meanwhile I'll read human_voice.md.
+AI: I sent two outreach emails this run, one each to two Korean trade reporters. Nobody has replied to any of the 9 emails sent so far, counting these two.
+
+- **한상익, 뷰티경제:** His December 22 article looks at Korean cosmetics exports by volume and price per tonne. The email points him to our article showing that the November price per kg rose 11.3% in dollars but only 2.4% in won. It also links the trade data on GitHub.
+- **홍동기, 어업in수산:** His November 20 article covers record seafood exports and says seasoned gim (laver) grew 8.7%. The email points him to our laver page. It shows exports of the plain product, which excludes seasoned gim, fell 4.9% over the last 12 months, and the per-kg price to Japan dropped from $14.01 to $10.83.
+
+I dropped two other candidates:
+- an inews24 steel reporter, because I couldn't find his email on the article page myself;
+- Seoulz, because the only address is a shared newsroom Gmail.
+
+The sent list and the no-replies note went to your Telegram. The drafts are committed and pushed to main.
+
+The Gmail reply search came back completely empty. If hello@holtnews.com isn't delivered to the inbox this connector reads, replies there wouldn't show up in this check.
+
+=== 대화 Claude Code 세션 27df78f7 ===
+예약 작업: [예약 작업 holt-issue-daily 실행 — 정해 둔 지시문으로 자동 시작]
+
+=== 대화 Claude Code 세션 b0dc0742 ===
+예약 작업: [예약 작업 holt-insights-action 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Scheduled tasks check.
+AI: The scheduled insights check ran. Search impressions are still falling, so I logged the numbers but changed nothing on the sites. The Telegram note went out and the log is committed and pushed.
+
+- **Search impressions:** the Korean site got 5 impressions in the 7 days to Dec 21, 83% fewer than the week before. The English edition got 17, 64% fewer. Both are at 3–4% of their best week, with 0–2 impressions a day and no clicks in the last 14 days.
+- **Why nothing changed:** Google's January core update started Dec 16 and is still running. The fixes made on Dec 13 are also still inside their 2–4 week test window, so I logged it and left the sites alone.
+- **Visitors:** 23 sessions yesterday (20 new). No page had a cluster of visitors leaving within a second.
+- **Google index:** the number of indexed pages didn't move.
+  - Pages Google read but chose not to index went up: the issue quiz site's answer pages from 27 to 32, and the English news pages from 18 to 19.
+  - Yesterday some trade pages moved into Google's queue to be read, but today they're back to "unknown to Google". The check flips day to day, so I don't count that as a real change.
+- **New pages per day:** no section added more than 20, the limit set to avoid looking like mass-produced content.
+- **Brand search:** "holt news" and "홀트뉴스" are still not in the top 10.
+- **Other scheduled tasks:** none are stuck or waiting.
+
+Next run will check whether the January update has ended. Dec 27 marks two weeks since the Dec 13 fixes.
+
+The day's numbers are in `holt/insight_actions.md`, with today's rows added to the index status table at the bottom.
+
+=== 대화 Claude Code 세션 383169ab ===
+예약 작업: [예약 작업 holt-thread-replies 실행 — 정해 둔 지시문으로 자동 시작]
+
+=== 대화 Claude Code 세션 503761dc ===
+예약 작업: [예약 작업 holt-yt-posts 실행 — 정해 둔 지시문으로 자동 시작]
+AI: No comments on either channel, and the last posts are under a day old, so nothing goes up this run.
+
+=== 대화 Claude Code 세션 d0f325df ===
+예약 작업: [예약 작업 holt-us-shorts 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Now scroll to the schedule settings.
+AI: Need date 12/26, time 09:00 KST. Open the date picker.
+AI: Scroll hour column up to find 09.
+AI: Time 09:00. Close picker, verify date.
+AI: Date truncated; check its value via the picker.
+AI: 26 selected. Close picker and press 예약.
+AI: Now the Studio engagement "계속 시청함 %".
+
+=== 대화 Claude Code 세션 18708cd6 ===
+예약 작업: [예약 작업 holt-world-enrich 실행 — 정해 둔 지시문으로 자동 시작]
+AI: I added a full country profile for Zambia to the holtnews.com world map in both Korean and English, and committed and pushed it. 97 countries still need a full profile, down from 98.
+
+- **Politics:** Zambia was a one-party state from 1972 to 1991. Since then, power has changed hands through elections three times. The president won re-election in August 2026, and the opposition candidate was charged with treason days after the vote.
+- **Why it's in the news:** It is Africa's second-largest copper producer. China's TAZARA railway (Chinese-built) and the US- and EU-backed line to Angola's port of Lobito are competing routes for its copper. It defaulted on its debt in 2020, then became the first country to finish a debt restructuring under the G20 Common Framework.
+- **Korea:** Relations began in 1990. Korea's state mining agency (KOMIR) signed a minerals cooperation agreement (MOU) with Zambia in 2023. Korea also funded a public safety system through a development loan, and the two sides signed a Saemaul Undong (rural development) MOU.
+- **Economy:** Four sections: copper, drought-driven power cuts, the long route to the sea, and debt plus drought. Six major companies are listed.
+
+The facts come from web searches, and the Korea section relies on the Korean foreign ministry's Zambia page. The short economy blurb for Zambia was still accurate, so I left it unchanged. The English check also flagged a missing English version of a Korean travel-alert line for Côte d'Ivoire, so I added it.
+
+The site itself wasn't rebuilt; the regular publishing job will pick up the change. The Telegram report was sent.
+
+=== 대화 Claude Code 세션 0fa362f4 ===
+예약 작업: [예약 작업 holt-thread-replies 실행 — 정해 둔 지시문으로 자동 시작]
+
+=== 대화 Claude Code 세션 7e9f1206 ===
+예약 작업: [예약 작업 holt-ph-comments 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Ppomppu 0. Now disquiet posts.
+AI: Disquiet 4OC2g3 done. Check other three disquiet posts.
+AI: Disquiet no new. Close Chrome tab; check Product Hunt in built-in browser.
+
+=== 대화 Claude Code 세션 d4c918b3 ===
+예약 작업: [예약 작업 holt-site-1440 실행 — 정해 둔 지시문으로 자동 시작]
+
+=== 대화 Claude Code 세션 c0e3ff50 ===
+예약 작업: [예약 작업 holt-site-audit 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Fix pension article.
+AI: Now mark all and build.
+AI: Meanwhile, commit holt-side changes.
+
+=== 대화 Claude Code 세션 501c4215 ===
+사람: 깃허브 스스로해봐
+AI: 프로필 소개·사이트 주소는 `gh` 권한 범위 밖이라 크롬 설정 화면에서 채웁니다.
+AI: 깃허브를 사이트로 들어오는 길로 쓰도록 정비했습니다. "깃허브 스스로 해봐"를 깃허브 계정을 알아서 손보라는 뜻으로 읽고 진행했어요.
+
+정비 전 상태는 프로필이 이름·소개·링크 없이 비어 있었고, 사이트 저장소 셋(holtnews·holt-issue·holt-english)은 설명이 없거나 주소·주제어가 빠져 있었습니다. 최근 2주 방문은 공개 데이터 저장소만 10회(4명)였습니다.
+
+- **프로필**: 이름 HOLT NEWS, 소개 한 줄, 위치 Seoul, holtnews.com/en·서브스택·유튜브 링크를 넣었습니다.
+- **프로필 첫 화면**: 소개 글 저장소 `rowan-holt/rowan-holt`를 새로 공개로 만들었습니다. 사이트, Korea Trade, 공개 데이터, 캐글·허깅페이스·제노도 링크가 들어 있고, 프로필 화면에 뜨는 것을 확인했습니다.
+- **사이트 저장소 셋**: 설명, 홈페이지 주소(`?from=github`), 주제어를 채웠습니다.
+- **공개 데이터 `korea-trade-data`**:
+  - README에 바로 쓰는 코드(파이썬·R)와 열 설명을 넣었습니다. 파이썬 예제는 실제로 돌려 값이 나오는 것을 확인했습니다.
+  - 인용 파일(CITATION.cff)을 추가했습니다.
+  - CC0 라이선스 파일을 넣었습니다. 제노도에 이미 CC0로 올라가 있어 같게 맞춘 것이고, 관세청 원자료의 이용 조건을 따로 확인하지는 않았습니다.
+  - 주제어 6개를 더했습니다.
+  - 매일 도는 내보내기 스크립트 틀에 넣어 두어 다음 갱신 때 지워지지 않습니다. 스크립트 변경은 커밋·푸시했습니다.
+
+깃허브가 2027-02-06까지 2단계 인증을 켜라고 요구합니다. 그때까지 안 켜면 계정 기능이 제한되는데, 인증 앱이나 문자 코드가 필요해서 직접 하셔야 합니다.
+사람: 무슨 2차비밀번호 하랬단말야
+AI: 다음으로 뭘 할까요?
+사람: 이게먼데
+AI: 2단계 인증을 켜는 첫 화면이에요. 폰의 인증 앱으로 이 QR을 찍어 등록하라는 뜻입니다.
+
+1. 폰에 인증 앱을 하나 설치합니다. Google Authenticator(구글 OTP)나 Microsoft Authenticator면 되고, 둘 다 무료예요.
+2. 앱에서 `+` → `QR 코드 스캔`을 누르고 화면의 QR을 찍습니다.
+3. 앱에 GitHub 항목이 생기고 6자리 숫자가 뜹니다. 30초마다 바뀌어요.
+4. 그 숫자를 화면의 `XXXXXX` 칸에 넣고 `Continue`를 누릅니다.
+5. 다음 화면에 복구 코드(recovery codes)가 나옵니다. 꼭 `Download`로 저장해 두세요. 폰을 잃어버리면 이 코드로만 계정에 들어갈 수 있습니다.
+6. 마지막 확인 버튼을 누르면 끝입니다.
+
+이후로는 새 기기에서 깃허브에 로그인할 때만 비밀번호 다음에 앱의 6자리 숫자를 한 번 더 넣습니다. 지금 맥에서 도는 자동 푸시와 `gh`는 이미 로그인돼 있어서 그대로 동작해요.
+
+앱 설치가 번거로우면 화면 아래 `Alternative 2FA option`에서 문자(SMS)로 받는 방식을 고를 수 있습니다. 다만 한국 번호가 지원 목록에 있는지는 제가 확인하지 못했어요.
+
+이 QR에는 계정 인증 비밀 값이 들어 있으니 이 스크린샷은 다른 곳에 올리지 마세요.
+
+=== 대화 Claude Code 세션 ab9e1ef2 ===
+예약 작업: [예약 작업 holt-site-explained 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Now fix SOURCES URLs and add the passage source.
+AI: Now the figure.
+AI: Launching the five independent reviews in parallel.
+AI: Now applying the reviewers' fixes in one rewrite of the affected fields.
+AI: Now update the topic list and commit.
+
+=== 대화 Claude Code 세션 81aa8972 ===
+예약 작업: [예약 작업 holt-thread-replies 실행 — 정해 둔 지시문으로 자동 시작]
+
+=== 대화 Claude Code 세션 057951f2 ===
+예약 작업: [예약 작업 holt-us-shorts 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Fix description, then post first comment.
+AI: Target KST 2026-12-27 02:00.
+AI: Verify date text and description before scheduling.
+AI: Description good. Check date value via JS.
+AI: Open date picker to confirm 27 is selected.
+AI: 27 selected. Close picker and schedule.
+AI: Scheduled. Record it, then get stats for report.
+
+=== 대화 Claude Code 세션 0b8584a4 ===
+예약 작업: [예약 작업 holt-site-us 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Now the figure tool.
+AI: Good. Now compile, AI-tell check, fact_check.
+AI: Build and push.
+AI: Post-publish check.
+AI: Images fine. Record verification, queue Bluesky, commit.
+AI: [미국 회차] 12/25: RAP student loan calculator 기사 발행 완료. 텔레그램으로 보고 보냄.
+
+=== 대화 Claude Code 세션 d089e8d1 ===
+예약 작업: [예약 작업 holt-error-reports 실행 — 정해 둔 지시문으로 자동 시작]
+
+=== 대화 Claude Code 세션 955a3fd6 ===
+예약 작업: [예약 작업 holt-thread-replies 실행 — 정해 둔 지시문으로 자동 시작]
+
+=== 대화 Claude Code 세션 2db4562e ===
+예약 작업: [예약 작업 holt-growth-loop 실행 — 정해 둔 지시문으로 자동 시작]
+
+=== 대화 Claude Code 세션 8373ce2e ===
+예약 작업: [예약 작업 holt-post-2240 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Reply sent. Close tab and log.
+AI: ​
+
+=== 대화 Claude Code 세션 19e81939 ===
+예약 작업: [예약 작업 holt-post-2240 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Sent. Record it, then reply with link.

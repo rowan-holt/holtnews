@@ -1,0 +1,536 @@
+# 홀트뉴스가 만들어진 기록 — 2026-12-10 대화 원문 (KST)
+
+=== 대화 Claude Code 세션 34857b0e ===
+예약 작업: [예약 작업 holt-news-vocab 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Fixing the example sentence for "lump together" (the check needs the exact phrase in the English example), then re-running the check.
+AI: Check passed. Next: build, push, and commit.
+AI: 오늘은 기사 1편 `korea_meat_import_shares`(한국 닭·소·돼지고기 수입 비중)에서 표현 5개를 가져왔어요. 빌드와 푸시, 커밋까지 끝났어요.
+
+**가져간 표현**
+- slip from — ~에서 내려앉다, 조금 떨어지다
+- play a part — 한몫하다, 영향을 주다
+- lump together — 한데 묶다, 뭉뚱그리다
+- use up — 다 쓰다, 소진하다
+- edge up — 조금 오르다
+
+**확인한 것**
+- `news_vocab.py check`는 통과했어요.
+- 가져온 표현 쪽 `slip-from.html`의 기사 링크가 holtnews.com/en/news/korea_meat_import_shares 주소로 걸린 것도 열어서 봤어요.
+
+**공개 상태**
+- 하루 새 쪽 한도(3개)에 걸려 오늘 만들어진 쪽은 `slip-from`, `use-up` 둘이에요. 나머지 3개(`play a part`, `lump together`, `edge up`)는 다음 날 공개돼요.
+- 대기 중인 새 쪽은 234개로 쌓여 있어요.
+
+**그 밖에**
+- 해석이 비어 있는 문장은 0개라 site_ko.json은 건드리지 않았어요.
+- 남은 대기는 80편이에요.
+
+=== 대화 Claude Code 세션 a6e55388 ===
+예약 작업: [예약 작업 holt-english-site-sync 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Waiting for the background notification.
+AI: HOLT ENGLISH 사이트 갱신을 마쳤고, 푸시는 정상이었습니다.
+
+- **쪽 수:** 영어 사이트는 628쪽입니다.
+- **품사·예문:** 오늘 고친 품사와 예문은 0건입니다. 퀴즈가 없다고 뜬 쪽(pull a book)은 그대로 뒀습니다.
+- **쪽별 표현·퀴즈:** 오늘 3쪽(slip-from, unencrypted, use-up)을 채웠습니다. 남은 쪽은 0개이고, 빌드 출력에 english_extra ⚠는 없습니다.
+- **HOLT NEWS:** `news_build.py --push`도 끝까지 돌았습니다. 출력 끝부분만 확인해서 글 수는 따로 세지 못했습니다.
+
+고친 파일은 `holt/site_data/english_extra.json` 하나입니다. 이 파일을 "HOLT ENGLISH 쪽별 표현·퀴즈 3쪽 + 점검"으로 커밋해 푸시했습니다.
+
+=== 대화 Claude Code 세션 cdd482fb ===
+예약 작업: [예약 작업 holt-history-timeline 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 연표에 새로 넣은 항목은 없습니다. 지난 검토 시각(12-09 05:17) 이후 대화는 전부 예약 작업의 자동 회차였고, 사람이 말한 대화는 없었습니다. 자동 회차 로그에도 큰 오류나 사고는 없었습니다.
+
+`history_build.py`는 120초를 넘겨 백그라운드로 넘어갔고, 마지막으로 확인했을 때도 아직 돌고 있었습니다. 그 사이 12-09·12-10 시각 로그는 생성된 상태입니다.
+
+`auto_review.json`의 마지막 검토 시각만 2026-12-10 05:21로 고쳤습니다. 추가한 항목이 없어서 `news_build.py --push`, 커밋, 텔레그램 보고는 하지 않았습니다.
+AI: `history_build.py`가 정상 종료(exit 0)했습니다. 이번 회차에서 연표에 넣은 항목은 없고, 앞서 보고한 내용에서 달라진 것도 없습니다.
+
+=== 대화 Claude Code 세션 1c664eb7 ===
+예약 작업: [예약 작업 holt-morning-auto 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 진행 상황: 조회수 수집 결과 아침 뉴스는 '접힘' 상태라 07:30 자리에 단일 뉴스(유형 L, 인용 표지)를 만드는 중입니다. 이제 주제를 고릅니다.
+AI: 주제는 미국 연준 금리 인상으로 정했습니다(인용 표지: 워시 의장 발언). 지금 원고를 쓰고 표지 사진을 찾고 있습니다.
+AI: 표지 사진은 워시 의장 취임 선서 사진(백악관 공개, 퍼블릭 도메인)으로 정했고, 이제 주제 파일을 씁니다.
+AI: 표지 제목이 길고 인물을 가려서 고치는 중입니다.
+AI: 카드 8장 확인 끝났고, 캡션 검사와 업로드 준비 중입니다.
+AI: 준비 끝났습니다. 07:30까지 기다렸다가 올립니다. 그동안 업로드 명령을 확인합니다.
+AI: 스레드 글(테슬라·스페이스X 합병 무산, 177자)까지 준비했습니다. 07:30에 자동으로 올리도록 백그라운드로 걸어 둡니다.
+AI: Meanwhile, I'll commit the prepared files.
+AI: 07:30 업로드가 백그라운드에서 대기 중입니다. 끝나면 결과를 기록하고 푸시하겠습니다.
+AI: 07:30 회차를 07:30:25에 올렸고, 커밋·푸시까지 마쳤습니다.
+
+**상태:** 아침 뉴스는 계속 '접힘'이라 이번 회차는 콘텐츠 하나로 대신했습니다. 2차 기한(11/30)이 지났고 팔로워는 60/200입니다. collect_views가 "전략을 크게 바꿀 것"이라고 알렸는데, 이번 회차에서는 반영하지 않았습니다.
+
+**주제:** 미 연준, 트럼프 압박에도 금리 0.25%p 또 인상 (유형 L, 인용 표지)
+- 고른 근거: trends.py에서 구글 검색어 '금리'(500+), 시그널·네이트 검색어에 '기준금리 0.25%p 인상'이 떴습니다. 최근 3일 콘텐츠에 거시경제 주제가 없었고, 직전 두 회차가 한국 주제라 미국을 골랐습니다.
+- 표지: 첫 줄은 워시 의장 발언 "독립은 고립 아냐", 둘째 줄은 "트럼프 압박에도 인상"입니다. 사진은 백악관이 공개한 5월 취임 선서 사진(퍼블릭 도메인)입니다.
+- 특집은 고르지 않았습니다. 뉴스 평균 조회수 455가 Journal 274보다 높아서입니다.
+- 교차확인 출처: [CBS News](https://www.cbsnews.com/news/[가림:긴문자열]/), [CNBC](https://www.cnbc.com/2026/12/09/[가림:긴문자열].html), [StockTitan](https://www.stocktitan.net/articles/[가림:긴문자열]), [연준 발표](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm)
+- 오늘의 표현: cave to pressure (압박에 굴복하다)
+
+**올린 링크**
+- 인스타 릴스: https://www.instagram.com/reel/DgvqClYSHNL/ (캐러셀은 1시간 뒤 자동 게시)
+- 페북 릴스: https://www.facebook.com/reel/[가림:숫자]
+- 인스타 스토리: https://www.instagram.com/stories/rowanholt_official/[가림:숫자]
+- 유튜브 쇼츠: https://youtube.com/shorts/JWlrI0343Lc (지금은 비공개, 표지 확인 뒤 yt-release가 공개)
+- 스레드: https://www.threads.com/@[가림]/post/DgvqMC9E9RW (HOLT ENGLISH 쪽의 테슬라·스페이스X 합병 무산 글)
+
+**기타:** HOLT ENGLISH 해석이 빠진 영어 문장 8개(쇠고기·닭고기 수입 글)를 채워 0개로 맞췄습니다. 업로드 오류는 없었습니다. 업로드 전 carousel.log에는 이전 캐러셀의 터널 접근 실패 줄이 하나 있었습니다("다시 시도 (1/3)"로 끝남). 이 줄이 최종 실패였는지는 확인하지 않았습니다.
+
+=== 대화 Claude Code 세션 a54c44e8 ===
+사람: 새벽에 미국 기준금리 올렸는데 사이트에 반영했나
+AI: Source is `holt/site_news/global_rate_turn_2026.py`. Reading it to rewrite the Fed part with the result.
+AI: 기사 원본 파일은 찾았어요(`holt/site_news/global_rate_turn_2026.py`). 이제 연준 공식 발표문으로 결과를 확인하고 있어요.
+AI: 기사 업데이트 방식(SITE_MODIFIED 날짜)을 확인했어요. 한국어·영어 본문부터 고치고 있어요.
+AI: Now the figure and the Japanese, Vietnamese, and Chinese versions.
+AI: 5개 언어 본문과 그림을 다 고쳤어요. 그림을 확인한 다음 사이트를 빌드해요.
+AI: Short-video captions for the language editions were missing, so I'm adding them too.
+AI: Warning gone. Checking the live site, then committing.
+
+=== 대화 Claude Code 세션 819eff66 ===
+예약 작업: [예약 작업 holt-thread-replies 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 새 스레드 댓글 없음.
+
+=== 대화 Claude Code 세션 d491d517 ===
+예약 작업: [예약 작업 holt-site-publish 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 9시 회차(국내 경제·금융) 후보를 훑는 중입니다. 어제 YMYL 글 세 편 재검증은 뒤에서 따로 돌리고 있어요.
+AI: 청년미래적금 2027년 개편(가입 소득요건 폐지·우대형 15%·지방 중소기업 25%)을 1순위 후보로 원자료를 모으는 중입니다.
+AI: 주제 확정(청년미래적금 2027 개편), 선정 기록 완료. 이제 기사 형식을 보고 원고를 씁니다.
+AI: 기사 원고(한·영)를 쓰고 있습니다. 표지·본문 그림은 만들어 두었습니다.
+AI: 그림 규칙(항목 몇 개 비교는 세로 막대)에 맞춰 본문 그림을 세로 막대로 바꿉니다.
+AI: Now launching five independent reviewers (데스크·영문판·YMYL·보탬·그림) in parallel.
+AI: 검토 다섯 개가 돌아가는 동안 후보 이월과 언어판 형식을 준비합니다.
+AI: 검토 결과를 기다리는 중입니다(데스크·영문판·YMYL·보탬·그림 다섯 갈래).
+AI: 검토 서브에이전트 다섯 개가 끝나면 이어서 반영·빌드합니다.
+AI: 그림 검수는 권고 두 가지(표지 줄에 회차 표시, 표지 사유 문구)를 반영했습니다. 나머지 검토를 기다립니다.
+AI: 보탬 검토 지적(소급 범위 단정, '된다' 단정, 재정 부담 반론 누락)을 고쳤습니다. 데스크·영문판·YMYL 결과를 기다립니다.
+AI: 세 검토(데스크·영문판·YMYL) 지적을 모두 반영했고, 고친 판을 같은 검토자들에게 다시 확인받습니다.
+AI: 재검토가 도는 동안 중국어·일본어·베트남어판 원고를 씁니다.
+AI: 법 조문(조세특례제한법 제91조의25: 소득 요건, 3년 전 해지 추징·사망·해외이주 예외)을 직접 확인했습니다. 검토 기록을 적고 빌드합니다.
+
+=== 대화 Claude Code 세션 a54c44e8 ===
+사람: 경제지표는 수정했어?
+AI: 아니요, 경제 지표 쪽도 아직 '미 기준금리 3.75–4.00%, 보합'으로 나와 있어요. 어디서 값을 가져오는지 보고 고칠게요.
+AI: FED 값이 4.00~4.25%로 들어왔어요. 사이트를 다시 빌드할게요.
+
+=== 대화 Claude Code 세션 d491d517 ===
+AI: Pushed. Waiting briefly then verifying the live pages.
+AI: 기사 발행·커밋 완료. 이어서 같은 회차 HOLT ISSUE를 냅니다.
+
+=== 대화 Claude Code 세션 a54c44e8 ===
+AI: The build is still running, so I'll wait for it to finish.
+AI: Waiting for the build to finish.
+AI: 실제 사이트에는 '미 기준금리 4.00–4.25%, ▲ 0.25%p'로 올라갔어요. 빌드 프로세스가 아직 끝나지 않아서, 끝나면 사이트 저장소 상태를 확인할게요.
+AI: Clearing the output folder and rebuilding is the build's normal process, so this is expected. Waiting for it to finish.
+AI: 빌드가 끝나면 확인할게요.
+사람: 지표들은 발표일이 언제인지 알잖아 그때 맞춰서 바로바로 반영하도록 해
+
+=== 대화 Claude Code 세션 d491d517 ===
+AI: HOLT ISSUE 문제 3개를 썼고, 분리된 검토자에게 넘깁니다.
+AI: ISSUE 검토 결과를 기다리는 중입니다.
+AI: 기사는 이미 빌드·푸시와 발행 후 검증까지 끝났습니다. 남은 건 HOLT ISSUE 문제 검토 결과뿐이라, 그 알림이 오면 이어서 배포합니다.
+AI: HOLT ISSUE 문제 검토를 아직 기다리고 있습니다. 기사 쪽 일은 끝났습니다.
+
+=== 대화 Claude Code 세션 a54c44e8 ===
+AI: 감시 작업은 문제없이 실행됐어요. 예약 작업 안에서 최신 파이썬이 데스크톱 폴더를 읽을 수 있는지 따로 시험해 볼게요.
+AI: 예약 작업 안에서도 최신 파이썬(3.15)으로 데스크톱 폴더를 문제없이 읽어요. 이제 커밋할게요.
+
+=== 대화 Claude Code 세션 d491d517 ===
+AI: 09시 국내 경제·금융 회차에서 글 한 편을 발행했고, 같은 회차에 HOLT ISSUE 문제도 냈습니다.
+
+- **글:** 「청년미래적금, 내년 3차 모집부터 소득 요건 없앨 계획」, https://holtnews.com/news/korea_youth_savings_2027.html
+  - 영어·중국어·일본어·베트남어판도 함께 올렸고, 다섯 쪽 모두 정상으로 열립니다.
+  - 담은 내용:
+    - 올해 1차 모집에서 소득 기준으로 떨어진 37.6만 명이 내년 3차 모집부터 일반형 대상이 된다는 점.
+    - 매달 50만 원을 3년 넣을 때 유형별 정부 기여금: 일반형 108만 원, 예전 우대형 216만 원, 2027년 우대형 270만 원, 지방 중소기업 450만 원.
+    - 이미 가입한 우대형 가입자가 받을 소급 차액 54만 원.
+    - 발표에 아직 없는 조건: 25% 트랙도 소급되는지, '지방'이 어디까지인지, 소득이 높은 청년도 6%를 받는지.
+  - 계산 도구는 사칙연산만 받아서 상한(월 50만 원, 36개월)을 막지 못합니다. 그래서 결과 칸에 "입력이 상한 안일 때"라고 붙였습니다.
+  - 표지는 실사 대신 통장 장부 모양으로 그렸습니다. 저장된 원화 사진은 가방 속 돈다발이라 적금 글과 맞지 않고, 예약 작업에서는 생성 그림을 받을 수 없었습니다.
+- **선정:** 후보 14개를 훑어 8개에 점수를 매겼고, 이 주제가 29점으로 1위였습니다. 나머지 후보는 이월했고, 문화비 소득공제 축소 제언(24점)을 새 후보로 추가했습니다.
+- **검수:** 데스크·영문판 데스크·YMYL 재계산 검토는 두 번씩 보류됐다가 고친 뒤 통과했습니다. 보탬·그림 검토와 그림 검수는 지적을 고친 뒤 통과로 기록했습니다.
+  - 보류 사유는 계획을 확정처럼 쓴 제목, 37.6만 명이 모두 들어갈 수 있다는 단정, 소득이 높은 청년도 6%를 받는다는 단정이었습니다.
+  - 근거로 든 조세특례제한법 제91조의25(소득 요건, 3년 전 해지 시 세금 추징)는 법령 원문으로 직접 확인했습니다.
+- **HOLT ISSUE:** 문제 3개를 분리 검토로 고친 뒤 배포했습니다.
+- **어제 YMYL 글 3편 재검증:** 세 편 모두 숫자와 원자료가 맞아 '이상 없음'으로 기록했습니다. 다만 메디케어 약값 글은 CMS 보도자료 목록이 열리지 않아, 발행 뒤 새 공지가 났는지는 보지 못했습니다.
+- **알림:** 텔레그램 발행 리포트는 전송됐습니다.
+
+커밋 두 개(4b5c16bf 기사, 89bc27e2 ISSUE)를 푸시했습니다.
+
+=== 대화 Claude Code 세션 a54c44e8 ===
+AI: 경제 지표는 이제 발표 시각에 맞춰 자동으로 반영돼요. 새 감시 작업이 10분마다 경제 일정을 보다가, 발표 시각이 지나고 그 지표 값이 실제로 바뀌면 바로 사이트를 다시 만들어 올려요. 사이트 빌드에 10분 남짓 걸려서, 발표 뒤 보통 20~30분 안에 사이트에 보일 거예요. 실제 예약 작업 환경에서 한 번 돌려 오류 없이 끝나는 것은 확인했어요. 다만 실제 발표에 맞춰 반영되는지는 오늘 밤이 첫 시험이에요.
+
+**어떻게 도는지**
+- 발표 1시간 전에 지금 값을 적어 둬요.
+- 발표 뒤에는 미국 지표는 6시간, 한국 지표는 30시간 동안 다시 받아서 값이 바뀌었는지 봐요. 한국은행·통계청 자료는 늦게 올라오는 경우가 있어서 한국 쪽을 길게 잡았어요.
+- 대상은 연준·한국은행 기준금리, 미국 소비자물가·PCE 물가·성장률·고용, 한국 소비자물가·고용·산업활동이에요.
+- 첫 대상은 오늘 밤 22:30 미국 소비자물가예요.
+
+**미국 기준금리가 늦던 까닭**
+경제 지표 쪽의 '미 기준금리' 칸은 진작 고쳤어요. 이 칸은 뉴욕 연은 자료로 만드는데, 그 자료는 결정 다음 날에야 새 금리 범위를 달아요. 그래서 연준 공식 페이지의 최근 금리 변경을 바로 반영하도록 바꿨어요. 실제 사이트에 '4.00–4.25%, ▲0.25%p'로 나오는 것도 확인했어요.
+
+**같이 고친 것**
+- 하루 세 번(06:40·12:40·17:40) 사이트를 갱신하던 예약 작업이 옛 파이썬으로 돌아서, 11월 29일부터 사이트 빌드에 매번 실패하고 있었어요. 지금은 최신 파이썬으로 돌아요.
+- 경제 일정 자료도 11월 16일 뒤로 갱신이 멈춰 있었어요. 지금은 새로 받았고, 앞으로 하루 세 번 자동으로 갱신돼요.
+
+**아직 자동이 아닌 것**
+- 한국 수출입 잠정치는 무역 자료를 따로 받는 작업이 맡고 있어서 이번 감시에는 넣지 않았어요.
+- 기사 본문은 자동으로 안 바뀌어요. 금리 기사처럼 "발표한다"는 예고 문장은 지금처럼 직접 고쳐야 해요.
+
+=== 대화 Claude Code 세션 50c0dd1a ===
+예약 작업: [예약 작업 holt-error-reports 실행 — 정해 둔 지시문으로 자동 시작]
+AI: The user hasn't heard from me — 메일 확인 끝, 뉴스레터 5통 단서 적음. 이제 읽은 뉴스레터를 크롬 Gmail에서 휴지통으로 옮기겠습니다.
+AI: Exactly the 5 newsletters. Select all and delete.
+AI: Morning run — check spam folder.
+AI: 오늘 오전(12/10) 메일함 점검 결과입니다.
+
+**오류 제보:** 새로 온 것 없음.
+
+**메일함:** 새로 챙길 메일은 없습니다. 받은편지함에 남은 12통은 지난번 실행에서 이미 본 것들이라 그대로 뒀습니다.
+- 사람이 직접 보낸 메일 2통(검은망고, 드림보트)
+- 애드센스 지급 보류 안내
+- 클라우드플레어 청구서와 holtnews.com 도메인 등록 확인 메일
+- 메타·인스타그램 보안 알림, 틱톡 앱 상태 알림
+- AWS 무료 플랜 종료 전달 메일 등
+
+**뉴스레터:** 읽음 5, 단서 7, 휴지통 5, 구독 확인 0, 취소 0
+- 단서로 적은 것: EU 하이브리드차 세이프가드(한국 쿼터 6만7,924대), 삼성전자의 모덱서스 144.6억 달러 인수, 미국 하원의 중국 소유 자동차 금지 법안, 실손보험료 인상 관측, 미국 퇴직연금(401(k))에 사모펀드를 담을 수 있게 한 규칙 등
+- 14일이 지난 단서는 지웠습니다.
+
+**정리:** 휴지통 5건(위 뉴스레터), 스팸 0건(받은편지함에 스팸 없음)
+
+**스팸함:** 꺼낸 것 0건
+- 10통 모두 검색 등록 권유, 백링크 교환, 사기 메일이었습니다.
+- 새로 보인 보낸 곳 rankedcop.com과 indexregister.live를 스팸 도메인 목록에 더했습니다.
+
+**텔레그램:** 보낼 것 없음
+
+기록 파일 세 개(단서 노트, 본 메일 목록, 스팸 도메인 목록)는 커밋하고 푸시했습니다.
+
+=== 대화 Claude Code 세션 6adfbf63 ===
+예약 작업: [예약 작업 holt-issue-daily 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 대기 2편(둘 다 12/9 미국 기사)을 확인했고, 본문 전체를 읽어 이슈 노트를 쓰는 중입니다.
+AI: Two issue files pass the checks except for review; now sending them to a separate review agent.
+AI: A separate review agent is checking both issues; I'll handle deployment once its verdict is in.
+AI: I've applied the review's fixes and asked the same review agent to recheck them. I'll deploy once it replies.
+AI: 오늘 HOLT ISSUE에 12월 9일 기사 2편으로 문제 6개를 올렸어요. 남은 대기는 0편이에요.
+
+- **us_savers_match_2027**(미국 퇴직 저축 매칭): 문제 3개(용어 1·이해 2). 개념은 매칭 기여와 단계적 축소이고, 그중 1개는 계산 문제예요(2,000달러 × 35% = 700달러).
+- **us_medicare_drug_prices_2028**(메디케어 약값 협상): 문제 3개(용어 1·이해 2). 개념은 본인부담상한제와 약가 협상이고, 1인당 평균 절감액을 바르게 읽는 문제도 넣었어요.
+- **분리 검토**: 첫 검토에서 메디케어 쪽이 걸렸어요. 140만 명·12만 명을 '가입자 전체'처럼 쓴 문장이 있었는데, 실제로는 협상 대상 약을 쓰는 사람만 센 숫자예요. 이 범위를 고치고, Part B 설명의 단정 표현도 완화했어요. 다시 검토받아 두 편 모두 통과했어요.
+- **배포**: 두 페이지가 만들어진 걸 확인했고, 커밋·푸시까지 마쳤어요(8785c7c2).
+- **참고**: 빌드할 때 예전 이슈 2편(hybrid_wfh_rct, [가림:긴문자열])은 검토 통과 기록이 없어서 계속 발행 보류로 나와요. 이번 작업에서는 건드리지 않았어요.
+
+=== 대화 Claude Code 세션 681e3934 ===
+예약 작업: [예약 작업 holt-insights-action 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Build first without push to see effect.
+AI: Now verify live and compute the trend table in parallel.
+AI: 오늘 인사이트 회차를 마쳤어요. 검색 노출은 여전히 가장 많았던 주의 7% 수준이라 하락이 이어지고 있어요.
+
+**숫자**
+- 7일 검색 노출 합은 전체 83회에서 68회로 줄었어요(최고 주 998회). 날짜는 11/29~12/05이고, 덜 집계된 최근 이틀은 뺐어요.
+- 사이트별 7일 노출은 이래요.
+  - NEWS 한국어 42회 → 33회
+  - NEWS 영문 29회 → 34회
+  - ENGLISH(영어 공부 사이트) 0회 → 0회
+  - ISSUE(시사상식 사이트) 7회 → 0회
+- 클릭은 0회예요. 어제 방문은 11회였고, 머문 시간 0초인 쪽이 몰린 곳은 없었어요.
+- 새 글이 덜 노출되는지 보는 판정은 9일째 그대로예요.
+  - 기사: 업데이트 뒤 새 글은 발행 5일 동안 글당 0.4회, 업데이트 전 글은 1.8회예요.
+  - ENGLISH: 업데이트 뒤 새 쪽 39개가 모두 0회예요.
+
+**한 조치**
+- ENGLISH 판정이 12/10까지 이어져서, 미리 정해 둔 조치를 실행했어요. 새 표현 쪽을 공개 14일 동안 무조건 검색에 열던 것을 멈추고, 쓰임 풀이가 있는 쪽만 열게 바꿨어요.
+- 그래서 풀이 없는 새 쪽 133개를 검색에서 닫고 사이트맵에서도 뺐어요(사이트맵 주소 236개 → 103개). 방문자에게는 그대로 보이고, 이미 색인됐거나 노출이 있던 쪽은 손대지 않았어요.
+- 사이트에 올린 뒤 실제 주소를 열어 검색 제외 표시가 반영된 것을 확인했어요. 되돌리려면 `site_build.py`에서 이번에 넣은 한 줄만 지우면 돼요.
+
+**그 밖에 본 것**
+- ISSUE의 '구글이 읽었지만 색인 안 함' 쪽이 60개에서 63개로 늘었어요. 이 사이트는 지침상 검색에서 막지 않는 쪽이라 기록만 했어요.
+- 하루 새 쪽이 20개를 넘은 칸은 없었고, 멈춘 예약 작업도 없었어요.
+
+기록은 `insight_actions.md`(오늘 칸과 색인 상태 표)에 남겼고, 커밋해서 푸시했어요. 퀘스트봇 보고도 보냈어요.
+
+=== 대화 Claude Code 세션 3d8e8b6b ===
+예약 작업: [예약 작업 holt-thread-replies 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 새 스레드 댓글 없음
+
+=== 대화 Claude Code 세션 75563f3b ===
+예약 작업: [예약 작업 holt-us-shorts 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Saver's Match 2027 기사로 쇼츠를 만들고 있어요. 이전 쇼츠 주제 파일 형식을 확인합니다.
+AI: Description already uses `?from=yt` like prior shorts. Rendering the video now.
+AI: Frames are fine (no cut-off text, no Korean). Uploading to YouTube.
+AI: YouTube is scheduled for 12/10 12:00 ET (12/11 02:00 KST). Next, scheduling the same video on TikTok.
+
+=== 대화 Claude Code 세션 e20d2aa4 ===
+사람: 사이트 사진들 업데이트해줘 조영곤 사진 올려놨어
+
+Z:\마케팅팀 공유폴더\05. 디자인\★촬영본 A컷\00_공통\01_변호사\◆회의\11_AI생성
+AI: 사진을 가져올 수가 없어서 아직 아무것도 바꾸지 못했어요.
+
+1. **폴더에 닿지 않아요.** 말씀하신 `Z:\마케팅팀 공유폴더\…\11_AI생성`은 윈도우 PC에 연결된 공유 드라이브예요. 이 맥에는 그 드라이브가 연결돼 있지 않고(`/Volumes`에 맥 디스크만 있음), 맥 전체를 검색해도 조영곤 사진 파일은 안 나와요.
+2. **어느 사이트인지 모르겠어요.** 이 작업 폴더의 사이트는 holtnews.com 쪽뿐인데, 여기서 조영곤은 예전 뉴스 기록에 이름만 몇 번 나오고 변호사 소개 사진을 쓰는 페이지는 없어요. 회사(법무법인) 홈페이지를 말씀하시는 것 같아요.
+
+둘 중 하나로 해 주시면 바로 진행할게요.
+- 그 폴더의 사진을 이 맥 어딘가(예: 바탕화면)에 복사해 주시거나, 맥 Finder에서 그 공유 서버를 연결해 주세요(이동 → 서버에 연결).
+- 사진을 바꿀 사이트의 저장소 위치나 주소를 알려 주세요.
+
+=== 대화 Claude Code 세션 c6e255a7 ===
+예약 작업: [예약 작업 holt-world-enrich 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 세계 지도 상세 해설 작업 중이에요. 오늘 쓸 나라는 탄자니아이고, 사실을 확인하고 있어요.
+AI: 탄자니아 글을 한국어판과 영어판에 넣었어요. 지금은 점검하고 커밋하는 중이에요.
+AI: 오늘은 세계 지도에 **탄자니아** 상세 해설을 넣었어요. 한국어판과 영어판에 같이 넣었고 커밋 74d8b2aa로 푸시했어요. 사이트 빌드는 따로 돌리지 않았어요. 정기 발행 작업이 반영해요.
+
+- **정치 구도:** 1964년 탕가니카와 잔지바르가 합쳐 생긴 나라이고, 잔지바르는 따로 대통령과 의회를 둬요. 독립 뒤 같은 집권당이 한 번도 정권을 내준 적이 없어요. 2025년 10월 총선에서는 제1야당 차데마가 후보를 내지 못했고, 선거 뒤 진압으로 많은 사람이 숨졌어요. 2026년 4월 조사위원회는 국민 화해와 새 헌법 마련을 권고했어요. 11월 법원은 야당 대표의 반역 혐의는 무죄로 봤지만 선동 혐의로 징역 4년을 선고했어요.
+- **국제사회에서의 위치:** 다르에스살람 항구는 바다 없는 이웃 나라들이 바다로 나가는 문이에요. 2024년 8월 도도마까지 전기 철도를 열었고, 2023년 DP월드에 항구 일부 운영을 맡기면서 반발이 컸어요. 1970년대 중국이 지은 타자라 철도, 아루샤의 동아프리카공동체 본부도 넣었어요. 셸, 에퀴노르와 하는 액화천연가스 사업은 최종 계약을 아직 맺지 못했어요.
+- **한국과의 관계:** 1992년 4월 수교했어요. 한국 대외경제협력기금 차관으로 GS건설이 지은 셀란더 다리가 2022년 문을 열었어요. 새 전기 철도의 열차는 현대로템이 만들었어요. 2024년 6월 정상회담에서 경제동반자협정 협상을 시작하기로 하고, 핵심 광물 양해각서와 최대 25억 달러 차관 기본약정을 맺었어요.
+- **경제 칸:** 금, 관광, 길목 장사, 농업, 가스, 약점 여섯 칸을 쓰고 대표 기업 7곳을 넣었어요. CRDB 은행, 보다콤 탄자니아, 바크레사 그룹, 탄자니아 전력공사 등이에요. 지도 칸의 짧은 경제 글은 맞는 내용이라 그대로 뒀어요.
+
+출처를 하나만 찾은 내용은 뺐어요. 조사위원회가 발표한 사망자 수, 무히빌리 병원 차관, 타자라 철도 재정비 합의가 그래요.
+
+AI 티 점검, 문법 점검, 영어 칸 점검 모두 통과했어요. **상세 해설이 필요한 나라는 112곳 남았어요.**
+
+=== 대화 Claude Code 세션 b7635db6 ===
+예약 작업: [예약 작업 holt-thread-replies 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 새 스레드 댓글 없음
+
+=== 대화 Claude Code 세션 51f4e8c4 ===
+예약 작업: [예약 작업 holt-ph-comments 실행 — 정해 둔 지시문으로 자동 시작]
+AI: velog·루리웹은 새 댓글 없음. 이제 브라우저로 프로덕트헌트·뽐뿌·디스콰이엇을 확인합니다.
+AI: PH 댓글 없음. 크롬으로 뽐뿌 확인.
+AI: 뽐뿌 댓글 0(로그아웃 상태지만 읽기는 됨). 디스콰이엇 두 글 확인.
+AI: No new ones there. Second disquiet post.
+AI: All clear. Close tab and update log.
+AI: 7개 글 모두 새 댓글이 없어서 답글은 달지 않았고, 텔레그램 알림도 보내지 않았어요. 확인한 곳은 프로덕트헌트, 뽐뿌, 루리웹, 디스콰이엇 2개, velog 2개예요.
+- 뽐뿌는 로그아웃 상태였어요. 댓글은 로그인 없이도 보여서 0개인 걸 확인할 수 있었지만, 새 댓글이 오면 답글을 달려면 로그인이 필요해요.
+- 오류 제보는 없어요. 확인 시각은 `comment_log.json`에 적어 두었어요.
+
+=== 대화 Claude Code 세션 6fd80da8 ===
+예약 작업: [예약 작업 holt-site-1440 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 발표일이 아니라서 14:40 회차는 발행하지 않았어요. 텔레그램에도 같은 내용으로 알림을 보냈어요.
+
+=== 대화 Claude Code 세션 96a3e6aa ===
+예약 작업: [예약 작업 holt-lang-rollout-v2 실행 — 정해 둔 지시문으로 자동 시작]
+AI: ECON 101 1장(기회비용) 세 언어판과 목차 다섯 언어 틀을 이번 회차에 만듭니다. 원고 형식부터 봅니다.
+AI: ECON 101 목차의 세 언어 장 이름·부 이름을 쓰고, 1장 원고 세 편을 씁니다.
+AI: Ok, 중국어판 작성 끝, 일본어판 씁니다.
+AI: 빌드는 번역 빠짐 없이 끝났고, 지금 휴대폰 화면 검증을 돌리는 중입니다(설치된 크롬으로).
+AI: 안전 검사에 걸린 건 사이트 자체 코드(경제 일정 필터 스크립트, news_build.py에 있는 것)라 확인 후 승인하고 배포합니다.
+AI: Now update the progress table and commit.
+AI: 이번 회차(12/10)에 ECON 101 목차를 다섯 언어로 열고, 1장 '선택과 기회비용'을 중국어·일본어·베트남어로 공개했습니다(약 30분).
+
+**출발점**
+- 글을 날짜순으로 다시 뽑아 보니 언어판이 없는 건 ECON 101 1·2·3장뿐이었습니다. 새로 나온 LABOR 장이나 뉴스 기사는 없어서 목표 ③ ECON 101을 시작했습니다.
+
+**한 일**
+- **목차:** 10개 부와 38개 장의 이름을 세 언어로 넣었습니다. 각 언어 교과서에서 쓰는 용어를 썼습니다. 목차 쪽 안내 글과 설명도 세 언어로 붙였습니다.
+- **1장 원고 세 편:**
+  - 숫자는 한국어판 검수 숫자와 같습니다(727만 300원, 1억 3,261만 원, 22% 대 78%, 131.8 대 139.3, 193개월 등). 달러 금액은 영문판 환산 그대로입니다.
+  - 일본어판은 일본에 없는 주휴수당을 '週1日の有給休日'로, 포기한 월급을 '逸失所得'로 풀었습니다.
+  - 그 나라 대학 비용은 원자료로 확인하지 못해 쓰지 않았습니다. 대신 계산 도구에 자기 숫자를 넣어 보라는 한 줄만 넣었습니다.
+- **4장:** 이미 세 언어로 나가 있던 4장에도 장 띠와 다음 장 링크가 붙었습니다.
+
+**검증(9쪽: 1장·목차·4장 × 세 언어) — 모두 통과**
+- 휴대폰 390px에서 가로 넘침, 페이지 오류, 남은 한국어, 깨진 링크·그림 모두 0입니다.
+- 국기를 누르면 같은 글의 다른 언어판으로 갑니다.
+- 계산기 결과는 132,611,440으로 한국어판과 같습니다(베트남어판은 점 표기).
+- 목차에 보이는 영어는 아직 안 낸 2·3장이 'English' 표시와 함께 영문판으로 이어지는 것입니다. 원래 그렇게 만든 방식입니다.
+- AI 티 검사 경고 0, 빌드의 '번역 빠짐' 0입니다. 스크린샷 3장도 눈으로 확인했습니다.
+
+**배포·기록**
+- 안전 검사가 영어 홈의 경제 일정 필터 스크립트에서 한 번 걸렸습니다. 확인해 보니 news_build.py에 원래 있는 사이트 자체 코드여서 승인했습니다.
+- 공개 주소 4쪽이 모두 200으로 열립니다.
+- 커밋 `83033535`을 푸시했고, 진행표에 '다음 회차는 여기부터'를 적었습니다.
+
+**다음 회차:** ECON 2장(econ_marginal_tax), 그다음 3장(econ_incentives)을 한 회차에 1편씩 합니다. 3장까지 끝나면 목표 ④ Korea Trade 소상공인 탭으로 넘어갑니다.
+
+=== 대화 Claude Code 세션 e08f2562 ===
+예약 작업: [예약 작업 holt-thread-replies 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 새 스레드 댓글 없음
+
+=== 대화 Claude Code 세션 d179cafd ===
+예약 작업: [예약 작업 holt-site-us 실행 — 정해 둔 지시문으로 자동 시작]
+AI: YMYL 사후 대조는 오늘 아침 회차가 이미 끝냈어요(어제까지 4편 모두 '이상 없음'). 이제 목요일이라 한국 이야기로 미국 회차 주제를 고릅니다.
+AI: 삼성의 미국 Modexus(옛 Modine, 위스콘신) 145억 달러 인수를 주제로 원자료(SEC 8-K·DART 공시)를 모으는 중이에요.
+AI: Samsung DART 공시 3건과 SEC 8-K·합병계약서까지 확보했어요. 후보 점수를 기록하고 바로 기사를 씁니다.
+AI: 표지는 CC0 데이터센터 냉각 설비 사진(애리조나 메사)으로 정했어요. 3:2로 잘라 넣고 기사 파일을 씁니다.
+AI: 기사 초고가 사실 확인 기계 검사 대부분을 통과했어요. 남은 지적(되풀이 문장 등)을 고치고 데스크 검토를 맡깁니다.
+AI: Now launching four separate reviewers in parallel (desk, English desk, value check, photo check).
+AI: Four reviewers are running. Meanwhile I'm recording the fact-check and updating the candidate list.
+AI: While waiting, I'll start the Chinese, Japanese and Vietnamese editions.
+AI: 영문 데스크·그림·보탬 검토 결과가 왔어요. 지적(출처에 없는 제품 묘사, 1.8배, 제목 검색어, 위약금 조건 등)을 반영합니다.
+AI: Now the Vietnamese edition while the industry desk finishes.
+AI: 산업부 데스크 지적(합계 4천만 달러 차이 설명, 위약금 조건, 해지 단서, Gentherm 분사 맥락 등)을 영문과 세 언어판에 반영합니다.
+AI: Meanwhile, recording the value and photo reviews (both passed) in the article file.
+AI: Waiting for the two desk re-reviews to come back.
+AI: 'Oct. 1'과 'Michigan'은 합병계약서 정의 조항("consummated on October 1, 2026", "a Michigan corporation")에 실제로 있어 유지하고, 4천만 달러 문장만 완화합니다.
+AI: Every review has passed. Building and deploying now.
+AI: Deploy and live check are done. Now updating the translation log and the Bluesky queue, then committing.
+AI: [미국 회차] 오늘(목) 미국 회차 글은 **"Samsung to acquire Modexus, formerly Modine, for $267.35 a share; its Korean filings expect a Q3 2027 close"**로 발행했어요. 한국 이야기 요일이라 YMYL은 아니고 산업 분야 글이에요.
+- 영어 본판: https://holtnews.com/en/news/samsung_modexus_14b.html
+- 중국어·일본어·베트남어판도 같이 냈고 네 쪽 모두 200으로 열려요. 영어만 낸 글(EN_ONLY)이라 한국어판은 없어요.
+
+**YMYL 사후 대조:** 오늘 아침 회차가 이미 끝내 두었어요. 어제까지 나간 4편(Saver's Match, Medicare 약값, 보험 약관 개편, 코인 과세 유예) 모두 원자료와 대조해 '이상 없음'으로 기록돼 있어서 다시 하지 않았어요.
+
+**주제와 이 글에만 있는 것:**
+- **주제:** 위스콘신 라신의 데이터센터 냉각 회사 Modexus(옛 Modine)를 삼성이 주당 267.35달러, 약 145억 달러 현금으로 사는 건이에요.
+- **다른 영어 기사:** 열어 본 3곳은 가격·2027년 중반 종결·CFIUS 심사까지만 다뤘어요.
+- **한국 공시로 더한 것:** 삼성 DART 공시 3건을 읽었어요.
+  - 인수 금액 19.02조 원이 삼성 자기자본의 4.4%예요.
+  - 돈은 미국 자회사 Samsung Electronics America에 현금을 넣는 길로 가요.
+  - 종결은 '2027년 3분기 내 예정'이라, 미국 발표의 '2027년 중반'보다 늦게 잡혀 있어요.
+- **합병계약서로 더한 것:** 양쪽 위약금이 5.25억 달러예요. 위스콘신 법이라 반대 주주는 법원에 가격을 다시 정해 달라고 할 수 없어요(주식매수청구권 없음). 계약 종료일은 2027년 12월 8일이고, 조건에 따라 2028년 6월 8일로 늘어나요.
+
+**검수:**
+- 사실 확인(fact_check): 본문 숫자 33개가 모두 근거 장부와 맞았어요.
+- 산업부 데스크: 두 번 보류됐어요(공시 합계 4천만 달러 차이, 위약금 조건, Gentherm 분사 맥락, 제목의 '예정' 표현). 고친 뒤 통과했어요.
+- 영문판 데스크: 두 번 보류됐어요(제목 검색어, 출처에 없는 제품명). 고친 뒤 통과했어요.
+- 보탬·그림 검토와 그림 검수: 통과했어요. 표지는 CC0 데이터센터 옥상 냉각 설비 실사예요.
+- 발행 뒤 실제 쪽 1차 검증도 통과했어요.
+
+**후보 점수(미국 검색수요 기준, 기준점 21):**
+
+| 후보 | 점수 | 결과 |
+|---|---|---|
+| 삼성 Modexus 인수 | 26 | 선정 |
+| 미국 장학금 세액공제 FSTC | 24 | 금요일 YMYL 회차로 이월 |
+| 엔비디아 칩 중국 우회 반출 기소 | 21 | 이월 |
+| 문화비 소득공제 | 20 | 미달 |
+| 서울 전세 갱신 보증금 | 20 | 미달 |
+| 금감원 상품 설명 가이드라인 | 19 | 미달 |
+| 3분기 국민소득 | 18 | 미달 |
+
+정리한 뒤 이월 후보는 뉴스 9개, Journal 4개가 남았어요.
+
+**유통:**
+- **블루스카이·X:** 22:30 KST 발송 대기열에 넣었어요.
+- **플립보드:** 건너뛰었어요. 예약 작업에서는 브라우저를 쓰지 않는다는 멈춤 방지 규칙 때문이에요.
+- **HOLT ISSUE:** 영어로만 낸 글이라 규칙대로 내지 않았어요.
+
+**늦은 점:** 지침은 시작 후 50분 안에 발행하라고 하는데, 검수를 고치느라 그 시간을 넘겨 발행했어요.
+
+커밋 3809c9f2로 GitHub에 푸시까지 끝났어요.
+AI: A background re-check of the build just finished. It found no missing-translation or publish-hold warnings, and all four language pages still open. It reported the cover image as missing (404), but only because it checked the wrong address: the image the page actually uses (`/img/news/samsung_modexus_14b.jpg`) opened fine (200) when I checked it earlier. Nothing more to fix.
+
+=== 대화 Claude Code 세션 fc6f4495 ===
+예약 작업: [예약 작업 holt-error-reports 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Three new: Qiita (community promo → trash), KIEP, KDI newsletters (read).
+AI: Exactly 3 matching mails. Selecting all and trashing.
+AI: 새 제보는 없습니다.
+
+- **오류 제보:** 지난 3일 동안 들어온 제보가 없어서 고친 기사도 없습니다.
+- **뉴스레터:** 2통을 읽고 사이트·SNS에 쓸 만한 단서 2건을 `newsletter_notes.md`에 적은 뒤 휴지통으로 옮겼습니다. 구독 확인·취소한 곳은 없습니다.
+  - KDI 왓츠업: 주 52시간제 실증 연구입니다. 탄력적 근로시간제를 쓰는 사람은 5.02%, 선택적 근로시간제는 4.58%에 그칩니다. 노동 연재(LABOR 101)와 이어집니다.
+  - KIEP 오늘의 세계경제: 아시아 개도국의 재생에너지 교역을 다뤘습니다. 2015~24년 태양광·풍력 증설의 75.9%가 인도입니다. Korea Trade 단서로 적었습니다.
+- **메일함:** 새로 챙길 것은 없습니다. 받은편지함에 남은 12통은 모두 지난 실행에서 이미 보고 일부러 남겨 둔 것입니다(Cloudflare 청구·도메인 등록 기록, 애드센스 지급 보류, 보안 알림 등).
+- **정리:** 휴지통 3건(뉴스레터 2통과 Qiita 행사 안내 1통), 스팸 처리 0건입니다. 연 크롬 탭은 닫았습니다.
+- **스팸함:** 오전에만 보는 항목이라 이번 저녁 실행에서는 보지 않았습니다.
+- **텔레그램:** 알릴 것이 없어 보내지 않았습니다.
+
+처리 기록과 단서 노트는 커밋하고 푸시했습니다.
+
+=== 대화 Claude Code 세션 17f24ed8 ===
+예약 작업: [예약 작업 holt-thread-replies 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 새 스레드 댓글은 없습니다. 이번에는 아무 답도 달지 않았고, 대기 중인 유튜브 등 다른 플랫폼 댓글은 손대지 않았습니다.
+
+=== 대화 Claude Code 세션 2fdccad4 ===
+예약 작업: [예약 작업 holt-site-publish 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 21시 회차(국제 경제)입니다. 어젯밤 미 연준 금리 인상을 1순위 후보로 보고 원자료를 확인하고 있습니다.
+AI: 연준 원자료(성명·점도표·H.15·G.19)를 확인했고, 기사 형식을 참고 파일에서 보고 있습니다.
+AI: JPMorgan 프라임 금리 7.25%(12/10 적용)까지 원자료로 확인했습니다. 이제 후보 점수 기록과 기사 작성에 들어갑니다.
+AI: SNS 회차가 같은 사건을 '독립성' 각도로 다뤘음을 확인했고, 사이트는 '미국 가계 대출 이자 계산' 각도로 갑니다. 후보 점수를 기록합니다.
+AI: Now writing the article file.
+AI: Five independent reviewers launched in parallel (desk, English desk, value/figure, YMYL, figure check).
+AI: Reviewers running. Meanwhile I'm preparing the zh/ja/vi editions.
+AI: Desk and YMYL reviewers flagged real issues (HELOC falls outside the Reg Z exemption; "a year ago" date). Fixing now.
+AI: Main text fixed and passing the ledger check. Now carrying the same corrections into the zh/ja/vi editions, then sending the desk and YMYL reviewers back for a re-check.
+AI: All reviews passed. Building and pushing now.
+
+=== 대화 Claude Code 세션 1fe497d0 ===
+예약 작업: [예약 작업 holt-growth-loop 실행 — 정해 둔 지시문으로 자동 시작]
+
+=== 대화 Claude Code 세션 2fdccad4 ===
+AI: Live on all four language pages. Now updating carryover candidates, the language log, and committing.
+
+=== 대화 Claude Code 세션 1fe497d0 ===
+AI: 주제 파일을 다 썼고 AI 티 검사도 통과했습니다. 지금 카드와 릴스를 만드는 중입니다.
+
+=== 대화 Claude Code 세션 2fdccad4 ===
+AI: 21시 국제 회차 기사를 영문판 전용(EN_ONLY)으로 발행했어요. 중국어·일본어·베트남어판도 같이 올라갔고 네 쪽 모두 실제 주소에서 열리는 것을 확인했어요.
+
+- **글:** How much the Fed hike adds to credit card and HELOC interest
+  https://holtnews.com/en/news/fed_hike_card_heloc_2026.html
+- **내용:** 연준이 12월 9일 목표 범위를 4.00~4.25%로 올렸고, JPMorgan 프라임 금리는 10일부터 7.25%예요. 프라임 금리에 연동된 6,000달러 카드 잔액이면 이번 인상으로 1년 이자가 15달러, 2025년 말과 비교하면 30달러 늘어요. 점도표 2027년 중간값대로 두 번 더 오르면 60달러가 되고, 5만 달러 HELOC은 125·250·500달러예요. 고정금리 대출은 그대로라는 점과 계산기도 넣었어요.
+- **각도:** 같은 사건을 SNS 회차는 '연준 독립성' 쪽으로 다뤘고, 12/07 기사가 한미 금리차를 이미 다뤘어요. 그래서 이번 글은 미국 가계의 이자 계산으로 잡았어요.
+- **점수:** 선정 31점(기준 21)이었어요. 엔비디아 보수·중국 의혹 24점, 초가공식품 정의 22점, SECURE 2.0 21점, Megaspeed 기소 21점, 영국 토큰화 21점은 이월했어요.
+- **검수:** 경제부 데스크와 YMYL 재계산이 처음에 보류를 냈어요. HELOC은 Reg Z의 사전 통지 면제 대상이 아닌데 카드와 같은 것처럼 썼던 문장, 그리고 '1년 전'(실제로는 2025년 말 기준)을 고친 뒤 통과했어요. 영문판 데스크, 보탬·그림 검토, 그림 검수도 모두 통과했어요. 표지는 워시 의장 취임 선서 사진인데, 카드·HELOC 이자라는 내용과는 연결이 약하다는 의견이 남았어요.
+- **알림·커밋:** 텔레그램 발행 리포트가 나갔고 커밋·푸시도 끝냈어요.
+- **HOLT ISSUE:** 영어로만 낸 글이라 규칙대로 건너뛰었어요.
+
+=== 대화 Claude Code 세션 1fe497d0 ===
+AI: 표지·카드 확인 끝났습니다(성적통지표 사진에 '대학수학능력시험'이 보여 바로 알아볼 수 있음). 캡션 양식·사이트 연동 점검 후 22시에 올립니다.
+AI: 제작은 모두 끝났습니다. 22:00 업로드까지 기다렸다가 인스타·페북·스레드·유튜브 순서로 올리겠습니다.
+AI: Upload is scheduled for 22:00 and running in the background. I'll do the logging and commit as soon as the result comes in.
+AI: Waiting for the 22:00 upload to finish.
+AI: Instagram Reels failed because the tunnel didn't connect. It's a temporary problem with the connection, not a Meta block, so I'll try once more.
+AI: The 12-10 22:00 slot is uploaded, committed and pushed. Instagram Reels failed on the first try and went up on the retry at 22:08.
+
+**Stage and target**
+- Stage 2: target of 500 views and 200 followers. The 11/30 deadline has passed.
+- Followers are at 60. The script's call is to change strategy significantly.
+
+**Topic and format**
+- **Topic:** CSAT scoring results. English grade 1 went from 3.11% last year to 9.76%, more than 3x. 475 test-takers were excluded from scoring for cheating, and 4 got a perfect score.
+  - It appeared in 11 outlets in Naver's most-read news under "수능 만점자 4명" and in 4 outlets for cheating 475.
+- **Format:** L (quote cover). This is what `collect_views next` picked, and L also ranks first in insights (score 1.34, 6.8-second watch time).
+  - Cover: "수능 \"의도에 부합\" / 영어 1등급 3배로"
+  - Background: the 2022 CSAT score report photo (Wikimedia, CC BY-SA 4.0; name and registration number already blurred in the original)
+- **What I filtered out:**
+  - Chief Justice Jo Hee-dae impeachment passing (53 outlets): treated as politics, same as earlier slots.
+  - Han Jun-ho allegations: political back-and-forth.
+  - Celebrity and crime stories.
+- **Cross-check:** Korea Institute for Curriculum and Evaluation (KICE) briefing, as reported by Yonhap, KBS, MBC and Chosun. The 3.11% → 9.76% figure, KICE head Kim Moon-hee's quote "출제 의도에 부합" and the 475 vs 279 last year all match across sources. The previous KICE head resigned over last year's difficulty misjudgment, which several outlets confirm.
+- **Expression of the day:** "make or break"
+
+**Upload times and links**
+- Facebook Reels (22:01): https://www.facebook.com/reel/[가림:숫자]
+- Threads (22:01): https://www.threads.com/@[가림]/post/DgxOAoIH7ob
+  - Separate topic picked by threads-pick: Brazil now supplies 80% of imported frozen chicken. Topic tag "무역".
+- Instagram Story (~22:03): https://www.instagram.com/stories/rowanholt_official/[가림:숫자]
+- YouTube Shorts (~22:04): https://youtube.com/shorts/5JxvLJAbCd4
+  - Uploaded as private. yt-release makes it public once the thumbnail is confirmed.
+- Instagram Reels (22:08): https://www.instagram.com/reel/DgxOg3TPhdK/
+  - The carousel posts automatically 60 minutes later.
+
+**Errors**
+- On the first Instagram Reels attempt, the cloudflared tunnel failed to return a URL 3 times in a row. The retry at 22:08 succeeded, so Reels went up about 8 minutes late.
+- carousel.log had no failures and no 2207051 errors.
+
+**Insights**
+- Top: L (quote cover) at 1.34, "늘림" (increase).
+- Bottom: D (my-life question format) at 0.71, "줄임" (reduce).
+- Because it's Thursday, I added one line about this to the "지금까지 결론" (findings so far) section of `experiment_loop_prompt.md`.
+
+**Housekeeping**
+- I added 6 missing translations to `site_ko.json`: 3 English sentences left over from the morning Fed slot plus 3 from this topic.
+
+=== 대화 Claude Code 세션 356fb657 ===
+예약 작업: [예약 작업 holt-post-2240 실행 — 정해 둔 지시문으로 자동 시작]
+AI: X 작성 화면을 열었어요. 이제 글을 넣습니다.
+AI: Waiting for link card to appear.
+AI: Link card hasn't shown after ~20s (circle is the character counter); posting now.
+AI: "Your post was sent" confirmed (a Premium upsell popped up; ignoring it). Recording and checking TikTok/YouTube.
+AI: X 게시는 끝났고, 이제 틱톡에 오늘 쇼츠(Saver's Match)를 12/11 02:00 예약으로 올립니다.
+AI: Now the schedule setting.
+AI: Set date to Dec 11.
+AI: Now minutes 00.
+AI: 2026-12-11 02:00 KST, 모두. Click 예약 button.
+AI: Scheduled for 12/11 02:00. Recording and closing.
+AI: 22:40 회차를 처리했어요. 블루스카이는 22:30에 이미 올라가 있었어요. X에는 samsung_modexus_14b 글을 1개 올렸어요("Your post was sent" 확인). 유튜브 대기열은 비어 있어서 올리지 않았어요. 틱톡에는 us_savers_match_short를 12/11 02:00 KST에 공개되도록 예약했어요. 유튜브 공개 시각과 같아요.
+
+- **X:** 링크 카드는 20초 넘게 기다려도 안 떠서 카드 없이 올렸어요. 링크는 글에 그대로 들어 있어요. x_log.json에 적었고 X 대기열은 이제 비어 있어요.
+- **틱톡:** 오후 2시 예약이 빠져 있던 영상이에요. 게시물 목록에 12월 11일 오전 2:00 예약으로 뜨는 걸 확인했고 tiktok_posted.json에 적었어요.
+- **기록:** x_send.log에 이번 회차 결과를 한 줄 남겼어요.
+
+=== 대화 Claude Code 세션 3ffe4a94 ===
+예약 작업: [예약 작업 holt-post-2240 실행 — 정해 둔 지시문으로 자동 시작]
+AI: 이번 23:30 회차에는 아무것도 올리지 않았어요. 블루스카이 대기열이 비어 있어 이번 회차 글이 없었고, 그래서 X도 올리지 않았어요. X 대기열도 비어 있었어요. 유튜브와 틱톡은 22:40 회차 몫인데, 그 회차에 이미 끝냈어요(유튜브 대기 없음, 틱톡 us_savers_match_short는 12/11 02:00 예약). 결과는 x_send.log에 한 줄 적어 두었어요.

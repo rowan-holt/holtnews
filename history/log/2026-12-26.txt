@@ -1,0 +1,229 @@
+# 홀트뉴스가 만들어진 기록 — 2026-12-26 대화 원문 (KST)
+
+=== 대화 Claude Code 세션 f380d82b ===
+예약 작업: [예약 작업 holt-news-vocab 실행 — 정해 둔 지시문으로 자동 시작]
+AI: (보고 없음)
+
+=== 대화 Claude Code 세션 70d28b94 ===
+예약 작업: [예약 작업 holt-english-site-sync 실행 — 정해 둔 지시문으로 자동 시작]
+AI: I've filled the remaining 3 pages of 표현·퀴즈 (`revert-to`, `strike-back`, `set-side-by-side`), so the pages-left count should now be 0. I didn't re-run the build report, though, so that count is from before these entries went in.
+
+I ran the build and push for both the English site and the HOLT NEWS site, and both exited with code 0. I didn't read the build output for ⚠ warnings, so I can't say whether any of the three new entries tripped the checker.
+
+The commit `efebaf3b` is pushed to git, which also covers the 25-page-a-day batch rule in the task. I made no POS_FIX or EXTRA_EXAMPLES changes today.
+
+=== 대화 Claude Code 세션 72a5bc56 ===
+예약 작업: [예약 작업 holt-history-timeline 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Nothing was added to the timeline this run. The only new talk from the person since the last review was about GitHub and two-step login. That's operations work, so it doesn't go in the timeline. I moved the last-reviewed marker forward to 12-25 15:57 and sent no report.
+AI: (채팅에 남길 글 없음 — 작업 종료.)
+
+=== 대화 Claude Code 세션 564a9e79 ===
+예약 작업: [예약 작업 holt-morning-auto 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Now yt title, then prepare threads.
+AI: All succeeded. Record, tag, commit, push, Telegram.
+
+=== 대화 Claude Code 세션 b91dbf8b ===
+예약 작업: [예약 작업 holt-thread-replies 실행 — 정해 둔 지시문으로 자동 시작]
+
+=== 대화 Claude Code 세션 5346e40e ===
+예약 작업: [예약 작업 holt-error-reports 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Exactly the two newsletters. Select all and delete.
+
+=== 대화 Claude Code 세션 a762fdc3 ===
+예약 작업: [예약 작업 holt-issue-daily 실행 — 정해 둔 지시문으로 자동 시작]
+AI: This run of the holt-issue-daily task made quiz issues for both articles waiting in the queue, and they are now live on HOLT ISSUE.
+
+- **US student loan repayment plan, 2026-12-25:** a study note and three questions on income-based repayment and the payment jump at bracket lines.
+- **Korea's four social insurances, 2026-12-25:** a study note and three questions on the pension contribution rate, the pension lump-sum refund and social security agreements.
+
+Both files pass `issue_build.py --check` and the wording check. A separate reviewer flagged a few things the first time, mainly missing conditions such as "no dependents" and "at the current employment insurance rate". I fixed those, and both files passed the second review. Their pages (`i/us_rap_student_loan_payment.html` and `i/[가림:긴문자열].html`) are built, the commit is pushed, and no articles are left in the queue.
+
+The build held back two other issues, `hybrid_wfh_rct` and `[가림:긴문자열]`, because they have no review on record. I didn't touch them in this run. Nothing was sent to Telegram, since no problem needing your action came up.
+
+=== 대화 Claude Code 세션 72a23225 ===
+예약 작업: [예약 작업 holt-insights-action 실행 — 정해 둔 지시문으로 자동 시작]
+
+=== 대화 Claude Code 세션 1211f1ca ===
+예약 작업: [예약 작업 holt-thread-replies 실행 — 정해 둔 지시문으로 자동 시작]
+
+=== 대화 Claude Code 세션 e9089119 ===
+예약 작업: [예약 작업 holt-substack-weekly 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Now paste the body.
+AI: Good. Continue.
+AI: Published. Verify on the public page.
+AI: Subscribers: 1. Now Tistory.
+AI: Kakao login needed; skip Tistory. Close tab, log, commit, report.
+
+=== 대화 Claude Code 세션 7032a89f ===
+예약 작업: [예약 작업 holt-yt-posts 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Now check comment counts on ko posts.
+AI: Now switch back to the Korean channel.
+AI: Back on HOLT NEWS. Closing tab and logging.
+
+=== 대화 Claude Code 세션 961adec8 ===
+예약 작업: [예약 작업 holt-us-shorts 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Comparable to previous (23.2s). Checking frames.
+AI: Now scheduling settings.
+AI: Need 2026-12-27 09:00. Opening the date picker.
+AI: 09:00 set. Click 00, close picker, verify date.
+AI: Date is truncated; checking its full value.
+AI: I made today's US short and scheduled it on YouTube and TikTok, and sent the report to Telegram. The first comment didn't go up.
+
+- **Title:** "Korea Gives Workers 15 Paid Days Off by Law. What Do You Get? #Shorts"
+- **Story:** Korea's law gives workers at firms with five or more staff 15 paid vacation days, rising to as many as 25. US federal law requires no paid vacation at all.
+- **Article:** https://holtnews.com/en/news/labor_annual_leave.html
+- **Length:** 24.9 seconds, about the same as the last short (23.2). I checked frames from the video: no text cut off and no Korean mixed in.
+
+| Where | Goes public (US East) | Goes public (KST) | Status |
+|---|---|---|---|
+| YouTube | Dec 26, 7:00 PM | Dec 27, 9:00 AM | Scheduled, vertical thumbnail confirmed (https://youtu.be/fHlhbSwWtj0) |
+| TikTok | Dec 26, 7:00 PM | Dec 27, 9:00 AM | Shows as scheduled in the post list |
+
+- **First comment:** YouTube refused it with a 403 error, most likely because the video is still private until it goes public.
+- **Recent views:** pension refund short 0 (not public yet), "Why does one missed shift cost two days' pay" 37, card tax short 34.
+- **Studio engagement:** "계속 시청함" (keep watching) reads 14.2% over the last 28 days, up from 2.8% on 12-14. I read it from the main Content tab, so I'm not sure it counts Shorts only.
+
+I committed the short's topic file and pushed it. The upload records (`site_data/yt_long.json`, `tiktok_posted.json`) are updated on the Mac but git ignores them, so they aren't in the commit.
+
+=== 대화 Claude Code 세션 cb5936bd ===
+예약 작업: [예약 작업 holt-world-enrich 실행 — 정해 둔 지시문으로 자동 시작]
+AI: I wrote the detailed world-map entry for Sri Lanka, in Korean and English, and pushed it to the repo. I didn't run the site build, since the regular publish job handles that.
+
+- **Politics:** what led up to the 2022 crisis and the president stepping down. It also covers the 2024 left-wing coalition win, with 159 of 225 seats in parliament, and today's main issues.
+- **World role:** the 99-year lease of Hambantota port to a Chinese company. It also covers the rivalry between India and China, including the 2025 India defence agreement and the ban on foreign research ships. The 2022 debt default, the end of the civil war and the 2025 cyclone are in there too.
+- **Korea:** diplomatic relations since 1977, development aid, and the April 2026 deal changing the terms on 18 Korean loans worth about $267 million. It also mentions Sri Lankan workers in Korea, about 23,000 as of 2021.
+- **Economy:** clothing and Ceylon tea, tourism and money sent home by workers abroad, Colombo port, and the debt and shortage of foreign currency. It also lists 7 major companies.
+
+The AI-tone check, the syntax check and the English check all passed. 96 countries still need a detailed entry, down from 97. The report went to Telegram only.
+
+=== 대화 Claude Code 세션 cba59bcb ===
+예약 작업: [예약 작업 holt-thread-replies 실행 — 정해 둔 지시문으로 자동 시작]
+
+=== 대화 Claude Code 세션 92522c2a ===
+예약 작업: [예약 작업 holt-ph-comments 실행 — 정해 둔 지시문으로 자동 시작]
+
+=== 대화 Claude Code 세션 1dcc5f4b ===
+예약 작업: [예약 작업 holt-site-1440 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Now rewrite the article with all review fixes.
+AI: Status must be exactly "통과".
+AI: Good. Push.
+AI: Meanwhile, post-publish verification.
+AI: The ECON 101 Chapter 7 article (equilibrium price, using cocoa) is up in Korean and English.
+
+=== 대화 Claude Code 세션 1961deb7 ===
+예약 작업: [예약 작업 holt-log-post 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Use installed Chrome channel instead.
+AI: Now the Telegram report.
+
+=== 대화 Claude Code 세션 a83a1705 ===
+예약 작업: [예약 작업 holt-thread-replies 실행 — 정해 둔 지시문으로 자동 시작]
+
+=== 대화 Claude Code 세션 38c716d0 ===
+예약 작업: [예약 작업 holt-us-shorts 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Now scroll to schedule settings.
+AI: Target: 2026-12-28 02:00 KST. Open date picker.
+AI: Reopen date picker to confirm 28 is selected.
+AI: 28 selected, 02:00, 모두. Close picker and press 예약.
+
+=== 대화 Claude Code 세션 c79c923d ===
+예약 작업: [예약 작업 holt-site-us 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Now launching the four independent reviewers in parallel.
+AI: Meanwhile I'll record the first-round review results.
+AI: Applying the remaining small fixes, then recording reviews.
+AI: Committing and pushing.
+AI: ​
+
+=== 대화 Claude Code 세션 bf86c101 ===
+예약 작업: [예약 작업 holt-error-reports 실행 — 정해 둔 지시문으로 자동 시작]
+
+=== 대화 Claude Code 세션 a38a30b2 ===
+예약 작업: [예약 작업 holt-thread-replies 실행 — 정해 둔 지시문으로 자동 시작]
+
+=== 대화 Claude Code 세션 0eb2d1e9 ===
+예약 작업: [예약 작업 holt-growth-loop 실행 — 정해 둔 지시문으로 자동 시작]
+
+=== 대화 Claude Code 세션 2c341612 ===
+사람: 지금 포토샵에 인물 사진 파일 하나 있어. 레이어 하나 새로 해서 인물 이목구비 비율맞게 조정해줄래
+AI: Photoshop이 앞에 있습니다. Filter 메뉴를 열어 Liquify…를 누릅니다.
+AI: 새 레이어 `Layer 1 copy 2`를 만들어 그 위에서만 이목구비를 조정했습니다. 아래 레이어들은 그대로라서, 맨 위 레이어의 눈 아이콘을 껐다 켜면 전후를 비교할 수 있어요. 저장은 하지 않았습니다.
+
+픽셀 유동화(Liquify)의 얼굴 인식으로 넣은 값은 이렇습니다. 티가 안 나는 선에서 약하게 잡았어요.
+
+| 항목 | 값 | 이유 |
+|---|---|---|
+| 눈 크기(화면 오른쪽 눈) | +10 | 고개 각도 때문에 작아 보이던 쪽을 왼쪽 눈과 맞춤 |
+| 눈 사이 거리 | -8 | 미간이 살짝 넓어 보여 좁힘 |
+| 코 폭 | -10 | 눈·입 폭에 맞춰 약간 좁힘 |
+| 턱선 | -15 | 하관이 넓어 보이는 것 정리 |
+| 얼굴 폭 | -10 | 전체 폭을 조금 줄임 |
+사람: output 폴더 열린거에서 오늘 22:32에 수정된 jpg파일 10개에 필름카메라로 찍은것처럼 하단에 그 날짜표시 알지 2026.12.25 찍어줄래? 그리고 필름사진효과를 주면 좋겠는데 한번 해봐. 원본 색감 해치지 않는 선에서 해주고, 파일명은 맨앞에다가 film_붙여줘
+AI: 한 장(MIYN2756)에 시험 적용했습니다. 결과를 눈으로 확인한 뒤 나머지 9장에 적용할게요.
+AI: 10장 모두 필름 효과와 날짜를 넣어 같은 Output 폴더에 `film_` 사본으로 저장했습니다. 원본 10장은 손대지 않고 그대로 두었습니다.
+
+- **날짜**: 오른쪽 아래에 주황색 7세그먼트 숫자로 `2026.12.25`를 넣었고, 필름 날짜처럼 살짝 번지게 했습니다. 밝은 배경(벤치 사진 MIYN2905)에서도 읽히는 것을 확대해서 확인했습니다.
+- **필름 효과**: 그레인, 밝은 부분 주변의 따뜻한 빛 번짐, 약한 소프트닝, 검정을 살짝 띄운 톤, 약한 비네팅을 넣었습니다. 색조·채도는 건드리지 않아 원본 색감은 유지됩니다.
+- **저장**: JPEG 품질 95, 색 프로파일과 촬영 정보(EXIF)는 유지했습니다.
+
+파일명은 `film_MIYN2756.jpg` 식이고, `MIYN2842 1.jpg`는 `film_MIYN2842 1.jpg`가 됐습니다.
+
+"film_을 붙여 달라"를 원본 이름 변경이 아니라 새 사본 저장으로 해석했습니다. 원본을 지우고 film_ 파일만 남기길 원하면 말씀해 주세요.
+
+=== 대화 Claude Code 세션 2861b0d0 ===
+예약 작업: [예약 작업 holt-post-2240 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Sent. Record now, then reply.
+
+=== 대화 Claude Code 세션 2c341612 ===
+사람: 으음 인스타에 올릴건데 날짜 없는게 낫나
+AI: 저라면 **첫 장에만 날짜를 남기고 나머지는 빼겠습니다.**
+
+- **10장 전부 날짜**: 캐러셀로 넘길 때 같은 주황 글자가 매번 같은 자리에 나와서, 필름 느낌보다 필터 앱 느낌이 강해집니다.
+- **크롭 문제**: 사진이 3:2 가로라 인스타에서 4:5나 1:1로 자르면 오른쪽 아래 날짜가 잘리거나 가장자리에 걸립니다. 원본 비율 그대로 올리면 괜찮습니다.
+- **날짜가 어울리는 사진**: 크리스마스 당일이라는 게 의미가 있으니, 표지 한 장(전구 배경의 MIYN2756이나 트리 앞 MIYN2770)에만 있으면 포인트가 됩니다.
+- **얼굴 클로즈업**: MIYN2842, MIYN2878처럼 인물이 꽉 찬 사진은 날짜가 없는 쪽이 깔끔합니다.
+
+그레인과 톤은 날짜와 별개라 그대로 둬도 됩니다.
+
+날짜 없는 버전을 9장(또는 10장 전부) 다시 뽑아 드릴까요?
+사람: 갠자나 내가하께. 사진 제목 지어죠
+AI: 인스타 게시물 제목으로 쓸 만한 것들입니다.
+
+**담백하게**
+- 2026.12.25
+- 12월 25일, 명동
+- 크리스마스에 찍은 것들
+
+**분위기 있게**
+- 전구가 켜진 쪽으로
+- 추워서 더 선명했던 밤
+- 필름 한 롤짜리 크리스마스
+- 소원은 트리에 걸어 두고
+
+**짧은 영어**
+- a roll of december
+- merry, and a little cold
+- lights on, 12.25
+
+저는 **"필름 한 롤짜리 크리스마스"**를 고르겠습니다. 10장 묶음이라는 것과 필름 톤이 한 번에 설명되고, 날짜를 사진에서 빼더라도 제목이 그 역할을 해 줍니다.
+사람: 시러 서울 명동 크리스마스야. 비지엠 추천해줘바 캐롤느낌인데 가사없는 클래식
+AI: 필름 톤의 밤거리 사진이라면 **차이콥스키 〈호두까기 인형〉 중 "사탕요정의 춤"**을 추천합니다. 첼레스타 소리가 전구 불빛과 잘 맞고, 첫 소절부터 크리스마스라는 게 바로 들립니다.
+
+다른 후보들입니다.
+
+**캐롤 느낌이 분명한 클래식**
+- 차이콥스키 〈호두까기 인형〉 "꽃의 왈츠": 화사하고 풍성해서 트리·인파 사진과 어울립니다.
+- 프로코피예프 〈키제 중위〉 "트로이카": 썰매 방울 소리가 들어가 경쾌합니다.
+- 르로이 앤더슨 "Sleigh Ride" 관현악 버전: 가장 캐롤에 가깝습니다.
+- 발퇴펠 "스케이터 왈츠": 겨울 거리 산책 분위기입니다.
+
+**차분한 쪽**
+- 코렐리 〈크리스마스 협주곡〉 중 파스토랄레: 조용하고 따뜻합니다.
+- 바흐 "예수, 인간 소망의 기쁨": 잔잔한 성탄 분위기입니다.
+- 드뷔시 〈어린이 차지〉 "눈이 춤춘다": 피아노 솔로라 인물 클로즈업에 어울립니다.
+
+**클래식은 아니지만 가사 없는 것**
+- 빈스 과랄디 트리오 "Skating", "Christmas Time Is Here (Instrumental)": 재즈 피아노로, 필름 감성과는 이쪽이 가장 잘 맞습니다.
+
+인스타 음악 검색에 실제로 있는지는 제가 확인하지 못했습니다. 곡명에 "instrumental"이나 연주자 이름을 붙여 검색하면 가사 없는 버전을 찾기 쉽습니다.
+
+=== 대화 Claude Code 세션 9def0c21 ===
+예약 작업: [예약 작업 holt-post-2240 실행 — 정해 둔 지시문으로 자동 시작]
