@@ -98,3 +98,39 @@ The only new conversations since the last review were about chess game analysis 
 
 === 대화 Claude Code 세션 fa1950a1 ===
 예약 작업: [예약 작업 holt-morning-auto 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Commit and push.
+
+=== 대화 Claude Code 세션 a39a8e83 ===
+예약 작업: [예약 작업 holt-thread-replies 실행 — 정해 둔 지시문으로 자동 시작]
+
+=== 대화 Claude Code 세션 b6e42637 ===
+예약 작업: [예약 작업 holt-error-reports 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Exactly the two intended. Select all and delete.
+
+=== 대화 Claude Code 세션 9fc65e20 ===
+예약 작업: [예약 작업 holt-outreach-mail 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Waiting for the research agent.
+AI: Numbers match page values. Approving and sending.
+AI: The three outreach emails for this run were sent, and the send report went to the Telegram feedback room. I found no new replies from people we'd emailed before.
+
+**Sent (2026-12-31)**
+
+| Recipient | Article | What we added that the article didn't have |
+|---|---|---|
+| 하지현, 한스경제 | 김치 수출 (12/30) | Shares by country for the last 12 months (Japan 32.9%, US 27.5%), price per kg ($3.42), and the deficit from imports that are almost all Chinese |
+| 이예주, 뉴스투데이 | 정유 수출 (12/18) | March–October export volume down 10.4% while the price per ton rose 82.0%, plus shares by country (Australia 22.3%) |
+| 윤경진, 신아일보 | 배터리 결산 (12/28) | US share of battery exports (52.8%) and the US Section 301 tariff proposal (comment deadline 1/5) |
+
+- **Checks:** Before sending, I opened each article and confirmed the reporter's email is printed on it. I also confirmed our linked pages load, and every number in the emails matches what those pages show.
+- **Records:** Committed and pushed `holt/outreach/batch_2026-12-31.json` and the queue update.
+
+=== 대화 Claude Code 세션 d466a19c ===
+예약 작업: [예약 작업 holt-issue-daily 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Issue 파일을 고쳤고, 다시 검토받는 중이에요.
+
+=== 대화 Claude Code 세션 310b12b4 ===
+예약 작업: [예약 작업 holt-insights-action 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Now scheduled tasks check.
+
+=== 대화 Claude Code 세션 e3d75c77 ===
+예약 작업: [예약 작업 holt-thread-replies 실행 — 정해 둔 지시문으로 자동 시작]

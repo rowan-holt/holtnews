@@ -2657,3 +2657,9 @@
 2026-12-30  fix(holt): 인스타 업로드 터널 예비 경로 — trycloudflare 주소가 DNS에 안 올라오면 pinggy로 전환, 경기선행지수 회차 인스타 올림
 2026-12-31  feat(holt): HOLT NEWS 영어판 표현 → HOLT ENGLISH — silson_unclaimed_deadline
 2026-12-31  content(holt): HOLT ENGLISH 쪽별 표현·퀴즈 6쪽 + 점검
+2026-12-31  feat(holt): 07:30 회차 커피믹스 김재명 명예회장 별세(유형 J) — 인스타·페북·스레드·유튜브 쇼츠
+2026-12-31  chore(holt): 메일함 정리 1231 오전 — 오류 제보 0, 뉴스레터 1 읽음, 휴지통 2, 스팸함 구할 메일 0
+2026-12-31  chore(gsc): 색인 요청 기록
+2026-12-31  chore(holt): 자료 알림 메일 2026-12-31 3통
+2026-12-31  feat(holt): HOLT ISSUE 시사상식 문제 — us_ssi_payment_2027
+2026-12-31  chore(holt): 인사이트 기록 1231
