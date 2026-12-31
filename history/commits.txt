@@ -2671,3 +2671,4 @@
 2026-12-31  chore(holt): 메일함 정리 1231 저녁 — 오류 제보 0, 뉴스레터 1 읽음(KDI EIEC), 휴지통 2
 2026-12-31  content(holt): 22시 회차 트럼프 중국차 금지법 2042 [유형 L], 스레드 알바 주 15시간
 2027-01-01  feat(holt): HOLT NEWS 영어판 표현 → HOLT ENGLISH — korea_exports_nov20_tonnage
+2027-01-01  content(holt): HOLT ENGLISH 쪽별 표현·퀴즈 3쪽 + 점검
