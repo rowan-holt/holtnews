@@ -655,3 +655,61 @@ AI: 2026년 결산 특집을 발행했습니다. 한국어판과 영어판 모�
 AI: 제미나이가 그림을 만드는 중입니다. 차트 모양의 황동 선 조형물과 동전 더미를 어두운 남색 배경에 놓은 정물 장면으로 요청했습니다.
 AI: 그림이 잘 나왔습니다. 이제 원본 크기에 가깝게 받아서 오른쪽 아래 제미나이 별 표시를 없앱니다.
 AI: 별 표시 없이 깔끔하게 잘렸습니다. 기사의 사진 설명과 출처를 바꾸고 다시 발행합니다.
+
+=== 대화 Claude Code 세션 1d3ec6bb ===
+사람: 별이 넘길때마다 뜨네 그러지마렴 별누른거 아님 안뜨게 해줘. 그리고 개수 약간 왼쪽으로 옮겨주고, 얘도 별뜰때만 표시되게 해줘
+AI: 고쳐서 다시 설치했고 앱을 새로 띄웠습니다. 빌드는 오류 없이 됐고, 전체 화면을 열어 확인하지는 못했습니다.
+
+- **별**: 사진을 넘길 때는 안 뜹니다. 별점 키(`1`~`5`)나 색 키(`6`~`0`)를 눌렀을 때만 1초 남짓 떴다가 사라지고, 그사이 사진을 넘기면 바로 숨겨집니다.
+- **장수(1 / 42)**: 조금 왼쪽으로 옮겼고, 별이 뜰 때만 같이 보입니다.
+- **계속 보이는 것**: 오른쪽 위 선택 표시(빨간 네모)뿐입니다.
+사람: 그리드 위치조정 상시표시되게 해줘고 게시물이랑 위치 바꿔줘
+AI: 인스타 탭에서 그리드 위치 조정이 항상 보이게 하고, 게시물과 자리를 바꿔 다시 설치했습니다. 빌드는 오류 없이 됐고, 화면을 열어 확인하지는 않았습니다.
+
+- **순서**: 위에서부터 단추 줄 → 게시물 → 그리드 위치 조정.
+- **단추**: 항상 보이니 "그리드 위치 조정" 켜고 끄는 단추는 뺐습니다.
+
+게시물이 화면 높이를 거의 다 쓰기 때문에, 그리드 위치 조정은 아래로 스크롤해야 보일 수 있습니다.
+
+=== 대화 Claude Code 세션 d448f905 ===
+AI: 특집 기사 표지를 제미나이 그림으로 바꿔 다시 발행했습니다. 공개 사이트에 새 표지가 올라간 것까지 확인했습니다.
+
+- **그림**: 짙은 남색 벽 앞 어두운 돌 위에 황동 선 하나가 올라가다 뾰족하게 꺾여 내려오는 정물입니다. 아래에 동전 더미와 주황색 컨테이너 모형이 놓여 있습니다. 한 해 동안 올랐다가 내려온 환율·유가 흐름과 수출을 빗댄 구성입니다.
+- **다듬은 것**: 3:2로 자르면서 오른쪽 아래 제미나이 별 표시를 뺐습니다. 그림 안에 글자·숫자·로고는 없습니다.
+- **표기**: 사진 설명과 대체 문구를 새 그림에 맞게 고쳤고, 출처는 "이미지: Google Gemini"로 적었습니다.
+
+기사 주소는 그대로입니다: https://holtnews.com/news/korea_2026_in_numbers.html
+
+커밋과 푸시도 마쳤습니다.
+
+=== 대화 Claude Code 세션 fb4ff604 ===
+예약 작업: [예약 작업 holt-yt-posts 실행 — 정해 둔 지시문으로 자동 시작]
+
+=== 대화 Claude Code 세션 ba994990 ===
+예약 작업: [예약 작업 holt-us-shorts 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Set date to Jan 2 and time 09:00.
+AI: Set to 2027-01-02 09:00 KST. Close picker, check description, then schedule.
+AI: Scheduled. Record and close tab, then report via Telegram.
+
+=== 대화 Claude Code 세션 05e60e38 ===
+예약 작업: [예약 작업 holt-world-enrich 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Done: Cambodia's detailed notes were added, pushed and reported to Telegram.
+
+=== 대화 Claude Code 세션 338a6df2 ===
+예약 작업: [예약 작업 holt-thread-replies 실행 — 정해 둔 지시문으로 자동 시작]
+
+=== 대화 Claude Code 세션 91999e9a ===
+예약 작업: [예약 작업 holt-ph-comments 실행 — 정해 둔 지시문으로 자동 시작]
+AI: No new comments anywhere. Close tab and update last_checked.
+
+=== 대화 Claude Code 세션 96528ab6 ===
+예약 작업: [예약 작업 holt-site-1440 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Now writing the figure script.
+AI: Now launching the three independent reviews in parallel while Gemini finishes the cover.
+AI: Four reviewers are running; waiting for their verdicts before building.
+AI: Waiting on the desk, English desk and figure reviewers.
+AI: Figure review passed; still waiting on the desk and English desk.
+
+=== 대화 Claude Code 세션 83af735f ===
+예약 작업: [예약 작업 holt-site-audit 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Waiting for subagents.
