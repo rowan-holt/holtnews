@@ -13,3 +13,7 @@ AI: 이번 회차(`korea_imports_nov20_four_items`)는 표현 3개를 가져와 
 
 === 대화 Claude Code 세션 a637cfb4 ===
 예약 작업: [예약 작업 holt-english-site-sync 실행 — 정해 둔 지시문으로 자동 시작]
+
+=== 대화 Claude Code 세션 aa7ea94c ===
+예약 작업: [예약 작업 holt-history-timeline 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Still running; waiting.

@@ -2694,3 +2694,4 @@
 2027-01-01  feat(holt): 사이트 뉴스 — 캘리포니아 최저임금 2027 17.40달러·면제 연봉선 72,384달러(미국 회차)
 2027-01-01  content(holt): 22시 회차 테슬라 새해 가격 인상, 4,999만 원 모델Y만 동결
 2027-01-02  feat(holt): HOLT NEWS 영어판 표현 → HOLT ENGLISH — korea_imports_nov20_four_items
+2027-01-02  content(holt): HOLT ENGLISH 쪽별 표현·퀴즈 3쪽 + 점검
