@@ -79,3 +79,16 @@ AI: Replace "count on" with a non-overlapping item.
 === 대화 Claude Code 세션 1db279dc ===
 예약 작업: [예약 작업 holt-history-timeline 실행 — 정해 둔 지시문으로 자동 시작]
 AI: Last reviewed 12-31 00:09. Look at new human lines.
+AI: Push may not have committed history; commit them.
+AI: .
+
+=== 대화 Claude Code 세션 66eeb449 ===
+예약 작업: [예약 작업 holt-morning-auto 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Good. Rebuild the reel and check captions.
+AI: Now write the upload runner and start it in the background until 07:30.
+
+=== 대화 Claude Code 세션 593c0c60 ===
+예약 작업: [예약 작업 holt-thread-replies 실행 — 정해 둔 지시문으로 자동 시작]
+
+=== 대화 Claude Code 세션 686cfdb1 ===
+예약 작업: [예약 작업 holt-site-publish 실행 — 정해 둔 지시문으로 자동 시작]

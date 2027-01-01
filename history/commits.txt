@@ -2672,3 +2672,5 @@
 2026-12-31  content(holt): 22시 회차 트럼프 중국차 금지법 2042 [유형 L], 스레드 알바 주 15시간
 2027-01-01  feat(holt): HOLT NEWS 영어판 표현 → HOLT ENGLISH — korea_exports_nov20_tonnage
 2027-01-01  content(holt): HOLT ENGLISH 쪽별 표현·퀴즈 3쪽 + 점검
+2027-01-01  chore(holt): 만들어진 기록 연표 자동 갱신 — 1개 추가
+2027-01-01  content(holt): 07:30 회차 아이맞이지원금 첫째 1천만 원·수도권 두 돌까지 40만 원 줄어 [유형 J], 인스타·스레드 토큰 만료로 페북·유튜브만
