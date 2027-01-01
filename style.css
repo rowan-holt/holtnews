@@ -261,6 +261,37 @@ body.en .hero h2{font-family:"Jost",sans-serif;font-weight:600}
 .photo figcaption{font-size:13px;color:var(--gray);margin-top:8px}
 .more .bbc{padding-top:24px}
 .nlist{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;max-width:1400px;margin:0 auto;padding:30px 24px 10px}
+/* 0101 분야 쪽 신문식 지면(field_paper) — 세로 괘선으로 나눈 단, 칸 크기는 중요도·최신순 */
+.fp{max-width:1400px;margin:22px auto 0;padding:0 24px}
+.fp-s{display:block;color:inherit}.fp picture{display:block}
+.fp img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;background:var(--soft)}
+.fp h3{margin:0;font-size:17.5px;font-weight:700;line-height:1.4;letter-spacing:-.01em}
+.fp img+.fp-t,.fp picture+.fp-t{margin-top:12px}
+.fp p{margin:6px 0 0;font-size:14.5px;line-height:1.6;color:var(--ink2);display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}
+.fp .meta{font-size:12.5px;color:var(--gray);margin-top:8px}.fp .meta span{margin:0 4px;opacity:.6}
+.fp-s:hover h3{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
+.fp-row{display:grid;column-gap:44px;padding:26px 0;border-top:1px solid var(--ink)}
+.fp-front{border-top:3px solid var(--ink)}
+.fp-row.f3{grid-template-columns:minmax(0,1fr) minmax(0,2fr) minmax(0,1fr)}.fp-row.f2{grid-template-columns:minmax(0,2fr) minmax(0,1fr)}
+.fp-row.ra{grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr)}.fp-row.rb{grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,2fr)}
+.fp-row.r4{grid-template-columns:repeat(4,minmax(0,1fr))}.fp-row.r3{grid-template-columns:repeat(3,minmax(0,1fr))}.fp-row.r2{grid-template-columns:repeat(2,minmax(0,1fr))}.fp-row.r1{grid-template-columns:minmax(0,1fr)}
+.fp-col{position:relative;display:flex;flex-direction:column;justify-content:space-between;min-width:0}
+.fp-col+.fp-col::before,.f3 .fp-c-lead::before{content:"";position:absolute;left:-22px;top:0;bottom:0;border-left:1px solid #d9d9d9}
+.fp-col.fp-top{justify-content:flex-start}
+.f3 .fp-c-sec{order:1}.f3 .fp-c-lead{order:2}.f3 .fp-c-new{order:3}.f3 .fp-c-sec::before{display:none}
+.fp-col>.fp-s+.fp-s{border-top:1px solid #d9d9d9;margin-top:16px;padding-top:16px}
+.fp-lead h3{font-size:clamp(26px,2.5vw,38px);font-weight:800;line-height:1.27;letter-spacing:-.02em}.fp-lead img+.fp-t,.fp-lead picture+.fp-t{margin-top:18px}
+.fp-lead p{font-size:17px;margin-top:10px}.fp-lead .meta{margin-top:12px}
+.fp-feat h3,.fp-wide h3{font-size:24px;line-height:1.33;letter-spacing:-.015em}.fp-feat p,.fp-wide p{font-size:15.5px;margin-top:8px}
+.fp-wide{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:28px;align-items:center}.fp-wide .fp-t{margin-top:0!important}
+.fp-row.r2 .fp-wide{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px}
+.fp-h{margin:0 0 14px;padding-bottom:10px;border-bottom:1px solid var(--ink);font-size:15px;font-weight:800}
+.fp-brief h3{font-size:16.5px;margin-top:5px}.fp-brief .meta{margin-top:0}
+@media (max-width:900px){.fp{padding:0 16px;margin-top:16px}.fp-row{grid-template-columns:minmax(0,1fr)!important;padding:18px 0}
+.fp-col{display:block;order:0!important}.fp-col::before{display:none!important}.fp-col+.fp-col{border-top:1px solid #d9d9d9;margin-top:16px;padding-top:16px}
+.fp-pic{display:grid;grid-template-columns:minmax(0,1fr) 116px;gap:14px;align-items:start}.fp-pic>img,.fp-pic>picture{order:2}.fp-pic .fp-t{margin-top:0!important}
+.fp-wide,.fp-row.r2 .fp-wide{display:block}.fp-wide .fp-t{margin-top:12px!important}
+.fp-lead h3{font-size:25px}.fp-lead p{font-size:15.5px}.fp-feat h3,.fp-wide h3{font-size:21px}.fp-feat p,.fp-wide p{font-size:15px}}
 /* 1109 홈: 뉴스 첫 화면 → 연구 포스터 줄 → 광고 자리 → 뉴스 더 보기 */
 img.logo-img{outline:1px solid #d4d4d4;outline-offset:-1px}   /* 1109: 흰 바탕 정부기관 로고가 흰 화면에 묻히지 않게 */
 .home-journal{margin-top:40px}

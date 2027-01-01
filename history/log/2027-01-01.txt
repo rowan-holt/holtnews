@@ -92,3 +92,244 @@ AI: Now write the upload runner and start it in the background until 07:30.
 
 === 대화 Claude Code 세션 686cfdb1 ===
 예약 작업: [예약 작업 holt-site-publish 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Pushed. Now post-publish verification.
+
+=== 대화 Claude Code 세션 038da16b ===
+예약 작업: [예약 작업 holt-error-reports 실행 — 정해 둔 지시문으로 자동 시작]
+AI: All genuine spam. Close tab.
+
+=== 대화 Claude Code 세션 8f970cff ===
+예약 작업: [예약 작업 holt-outreach-mail 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Meanwhile, I'll check that our pages return 200 and read human_voice.md.
+
+=== 대화 Claude Code 세션 2a567eac ===
+예약 작업: [예약 작업 holt-issue-daily 실행 — 정해 둔 지시문으로 자동 시작]
+
+=== 대화 Claude Code 세션 cb922880 ===
+예약 작업: [예약 작업 holt-insights-action 실행 — 정해 둔 지시문으로 자동 시작]
+
+=== 대화 Claude Code 세션 1d3ec6bb ===
+사람: 머 토큰 만료된거 있다며 얘기해봐 내가 할거 어디서 어떻게 하는지 상세하게 설명해
+
+=== 대화 Claude Code 세션 cb922880 ===
+AI: I checked the insights for all three sites today and changed nothing on them, because Google's January core update is still in progress.
+
+- **Search:** impressions across the three sites were 5 for Dec 22–28, against 22 the week before. That is 77% lower, and clicks have been 0 for two weeks.
+- **Visits:** 24 in Google Analytics yesterday, with no pages showing a cluster of zero-second visits.
+- **Brand name:** 'holt news' and '홀트뉴스' are still not in the top 10.
+- **Index status:** indexed page counts are unchanged.
+  - Crawled-but-not-indexed pages went up by one in ISSUE d/ (58) and by one in English news/ (31).
+  - Most country (world/) pages moved into "discovered, not indexed": 38 in Korean and the other languages, 46 in English. This is yesterday's re-check being sorted, not new pages.
+- **Scheduled tasks:** none are stuck or waiting.
+
+I added today's entry and index table rows to `insight_actions.md`, then committed and pushed it. I sent the stats summary to the stats Telegram room.
+
+Once the update finishes, I'll use one to two weeks of numbers to judge the Dec 13 changes. I'll also look at the country pages stuck in "discovered, not indexed".
+
+=== 대화 Claude Code 세션 1d3ec6bb ===
+AI: Now patch the refresh to cover all tokens and report failures, and add a weekly launchd job so this doesn't recur.
+AI: 만료된 건 **인스타 본 계정(@[가림]) 토큰과 스레드 본 계정 토큰 두 개**입니다. 한국 시각 1/1 06:05에 끊겼고, 방금 직접 조회해 보니 둘 다 "Session has expired"로 나옵니다. 만료된 토큰은 갱신이 안 돼서 새로 받아야 하는데, 메타 로그인과 권한 허용은 제가 대신 못 합니다.
+
+- **멈춘 것:** 인스타·스레드 업로드와 댓글 답글. 오늘 07:30 회차(아기 지원금)도 인스타에는 못 올라갔습니다.
+- **멀쩡한 것:** 페이스북 페이지 토큰, 기록 계정(holtnews.log) 인스타·스레드 토큰. 유튜브·틱톡·블루스카이·X는 이번에 조회하지 않았습니다.
+
+## 할 일 1: 인스타 토큰 (약 3분)
+
+1. 크롬에서 `https://developers.facebook.com/apps/[가림:숫자]` 를 엽니다. 로그인 창이 뜨면 페이스북 계정으로 로그인합니다.
+2. 왼쪽 메뉴에서 **이용 사례**(Use cases)를 누릅니다.
+3. **Instagram API** 줄의 **맞춤 설정**(Customize)을 누릅니다.
+4. 왼쪽에서 **Instagram 로그인을 통한 API 설정**을 누릅니다.
+5. **액세스 토큰 생성** 칸에서 `rowanholt_official` 옆의 **토큰 생성**(Generate token)을 누릅니다.
+6. 인스타 로그인 창이 뜨면 @[가림]로 로그인하고 **허용**을 누릅니다.
+7. "이해합니다"에 체크하면 나오는 긴 토큰(`IGAA…`로 시작)을 **복사**합니다.
+
+## 할 일 2: 스레드 토큰 (약 3분)
+
+1. `https://developers.facebook.com/tools/explorer` 를 엽니다.
+2. 오른쪽 **Meta 앱** 칸에서 **HOLT NEWS Publisher**를 고릅니다.
+3. 맨 위 주소 줄 왼쪽의 `graph.facebook.com` 드롭다운을 **`graph.threads.net`** 으로 바꿉니다.
+4. 오른쪽 권한 칸에 `threads_basic`, `threads_content_publish`, `threads_manage_replies`, `threads_read_replies`, `threads_manage_insights`가 있는지 봅니다. 없으면 "권한 추가"에서 넣습니다.
+5. **Threads 액세스 토큰 생성**(Generate Threads Access Token)을 누릅니다.
+6. 스레드 로그인 창에서 @[가림]로 **허용**을 누릅니다.
+7. 위쪽 "액세스 토큰" 칸에 생긴 토큰(`THAA…`로 시작)을 **복사**합니다.
+
+이 토큰은 1시간짜리 단기 토큰일 수 있는데, 60일짜리로 바꾸는 건 제가 합니다. 그래서 받은 뒤 1시간 안에 넘겨주세요.
+
+## 할 일 3: 저에게 넘기기
+
+이 채팅에 아래처럼 붙여 넣으면 됩니다.
+
+```text
+IG: IGAA....
+TH: THAA....
+```
+
+받으면 제가 `.env`에 넣고, 스레드 토큰을 장기로 바꾸고, 세 계정을 확인한 뒤 오늘 못 올린 인스타 회차를 올리겠습니다.
+
+## 만료된 까닭과 조치
+
+문서에는 "매주 월요일 갱신"이라고 적혀 있었지만 실제로 돌아가는 예약이 없었습니다. 그래서 60일이 그대로 지나 만료됐습니다. 아래는 이미 고쳤습니다.
+
+- **자동 갱신 등록:** 매주 월·목 04:17에 갱신 작업(`com.holt.metarefresh`)이 돕니다. 등록만 확인했고 첫 실행은 아직입니다.
+- **갱신 범위 확대:** 본 계정만 갱신하던 것을 기록 계정 토큰까지 전부 갱신하도록 바꿨습니다.
+- **실패 알림:** 갱신이 실패하면 텔레그램 시스템 알림 방으로 알립니다.
+- **기록 계정 토큰:** 방금 갱신해서 59일 남았습니다.
+
+코드와 안내 문서 수정은 커밋하고 푸시했습니다.
+사람: ㅣ용사례가 어딨어. 야 니가 할수있는 최대한 까지 한다음에 나한테 시켜
+AI: Logged in. Opening the Instagram use case.
+AI: Switching the host to threads.net.
+AI: 로그인 직전까지는 제가 다 눌러놨습니다. 남은 건 로그인 창에서 로그인하고 **허용** 누르는 것뿐인데, 그 창은 제가 볼 수도 누를 수도 없습니다(비밀번호 입력도 제가 하면 안 되고요).
+
+지금 크롬에 제가 띄운 창이 떠 있을 겁니다.
+
+1. **인스타그램 로그인 창** (제가 두 번 눌러서 2개 떠 있을 수 있음)
+   - `@[가림]`로 로그인 → **허용**.
+   - 기록 계정(holtnews.log)으로 로그인돼 있으면 안 됩니다. 꼭 rowanholt_official이어야 합니다.
+   - 남는 창 하나는 그냥 닫으세요.
+2. **스레드 로그인 창** (그래프 API 탐색기 탭에서 띄웠는데, 실제로 떴는지는 제가 확인 못 했습니다)
+   - `@[가림]`로 로그인 → **허용**.
+   - 창이 안 보이면 그 탭의 파란 **Generate Threads Access Token** 단추를 한 번 누르세요. 주소는 이미 `threads.net`으로 바꿔 놨습니다.
+
+창이 하나도 안 보이면 주소창 오른쪽 끝의 팝업 차단 아이콘을 눌러 "항상 허용"으로 바꾸고 알려주세요. 제가 다시 띄우겠습니다.
+
+둘 다 허용하고 나면 토큰 복사는 하지 말고 **"됐어"** 한마디만 주세요. 화면에 뜬 토큰을 제가 읽어서 저장하고, 스레드 토큰을 60일짜리로 바꾸고, 세 계정 확인한 뒤 오늘 못 올린 인스타 회차까지 올리겠습니다.
+
+제가 쓰던 개발자 콘솔 탭 두 개는 닫지 말고 그대로 두세요.
+사람: 됐나바바
+AI: Threads is logged in as holtnews.log. Trying the account switcher.
+AI: Token=[가림] Ticking the box and copying.
+사람: 인스타. 사진올릴거야.
+AI: 초대는 보냈습니다(paidearvo가 테스터 목록에 "대기 중"으로 떴습니다). 이제 사이트와 분리된 폴더에 사진 업로드 도구를 만들고 있습니다.
+AI: paidearvo 쪽은 제가 할 수 있는 데까지 해 뒀고, 로그인이 필요한 두 단계만 남았습니다.
+
+## 해 둔 것
+
+- **메타 앱 초대**: paidearvo를 Instagram 테스터로 초대했습니다. 지금 "대기 중"입니다.
+- **업로드 도구**: 사이트와 무관하게 `~/paidearvo/` 폴더에 따로 만들었습니다. 홀트 저장소·기록·텔레그램과 섞이지 않습니다.
+- **자동 게시**: 매일 19:27에 `~/paidearvo/queue/`에서 이름순 맨 앞 하나를 올리고 `posted/`로 옮깁니다. 빈 대기열로 한 번 돌려 "대기 사진 없음"까지 확인했고, 실제 게시는 토큰이 없어 아직 못 해 봤습니다.
+- **토큰 자동 갱신**: 매주 화요일 04:23에 돌도록 등록했습니다.
+
+## 사진 넣는 법
+
+- **사진 한 장**(jpg·png·heic): 게시물 하나.
+- **폴더 하나**(사진 2~10장): 넘겨 보는 게시물 하나, 파일 이름 순서.
+- **캡션**: 사진과 같은 이름의 `.txt`(폴더면 안의 `caption.txt`). 없으면 캡션 없이 올라갑니다.
+
+제가 정한 기본값이 두 가지 있습니다. 바꾸고 싶으면 말씀하세요.
+
+- **하루 1개, 19:27**에 올립니다.
+- **4:5보다 긴 세로 사진**(카메라 2:3 세로 등)은 인스타 API가 안 받아서, 자르지 않고 좌우에 흰 여백을 붙여 4:5로 맞춥니다.
+
+## 남은 일
+
+1. **계정 유형 확인**: paidearvo가 프로페셔널 계정(크리에이터나 비즈니스)이어야 API로 올릴 수 있습니다. 개인 계정이면 인스타 앱 → 설정 → 계정 유형 및 도구 → 프로페셔널 계정으로 전환(무료)하세요.
+2. **초대 수락**: 크롬에서 인스타를 **paidearvo로 로그인**한 상태로 `https://www.instagram.com/accounts/manage_access/` 를 엽니다. **테스터 초대** 탭에서 HOLT NEWS Publisher **수락**을 누릅니다.
+3. 수락했으면 **"수락함"** 이라고 알려주세요. 제가 토큰 생성을 누르고, 그때 뜨는 창에서 paidearvo로 **허용**만 눌러 주시면 됩니다. 저장과 확인은 제가 합니다.
+
+앱 이름이 "HOLT NEWS Publisher"라서 수락·허용 화면에 그 이름이 보입니다. 본인에게만 보이고 게시물이나 프로필에는 드러나지 않습니다.
+사람: 다 함근데 이거 홀트뉴스에 묶어놔도 괜찮나
+AI: paidearvo가 목록에 떴습니다. 토큰 생성을 누릅니다.
+AI: paidearvo 연결까지 끝났습니다. 토큰을 저장했고, 계정 확인에서 `@[가림] OK`로 나오며 59일 유효합니다.
+
+**이제 하실 일은 사진 넣는 것뿐입니다.** `~/paidearvo/queue/` 폴더에 사진을 넣으면 매일 19:27에 이름순 맨 앞 하나가 올라가고 `posted/`로 옮겨집니다. 실제 게시는 아직 한 번도 안 해 봤으니, 첫 사진이 올라가는지는 오늘 저녁에 확인하겠습니다. 지금 바로 한 장 올려 보고 싶으면 사진을 넣고 말씀해 주세요.
+
+**크롬 정리**: 제가 연 탭은 전부 닫았습니다. 로그인·허용하느라 뜬 인스타·스레드 창이 남아 있다면 그건 제가 닫을 수 없으니 직접 닫아 주세요.
+
+크롬의 인스타는 지금 paidearvo로, 스레드는 rowanholt_official로 로그인된 상태입니다.
+사람: 바탕화면에 paidearvo 폴더 하나 만들고 거기다가 지금 x-pro2 폴더 output에 있는 흑백사진 옮겨볼래?
+
+=== 대화 Claude Code 세션 924a2b71 ===
+예약 작업: [예약 작업 holt-thread-replies 실행 — 정해 둔 지시문으로 자동 시작]
+
+=== 대화 Claude Code 세션 1d3ec6bb ===
+AI: 바탕화면 `paidearvo` 폴더에 흑백 사진 98장을 인스타용으로 줄여서 넣었습니다. 원본(`x-pro2/Output` 144장)은 그대로입니다.
+
+- **고른 기준**: 색 성분이 사실상 0인 사진만 골랐습니다. 나머지 46장은 컬러라 뺐습니다.
+- **크기**: 인스타 피드 표시 크기에 맞춰 가로 사진은 가로 1080, 세로 사진은 세로 1350으로 줄였습니다. 색 공간은 원래 전부 sRGB였습니다.
+- **용량**: 원본 그대로면 76MB인데 12MB가 됐습니다.
+
+알아 두실 점이 두 가지 있습니다.
+
+- **세로 사진 29장**(9:16, 2:3, 3:4)은 인스타 API가 받는 4:5보다 길어서, 올릴 때 좌우에 흰 여백이 붙습니다. 여백 대신 4:5로 자르는 쪽이 좋으면 말씀해 주세요.
+- **이 폴더는 자동 업로드 대기열이 아닙니다.** 매일 19:27에 올라가는 건 `~/paidearvo/queue/`에 넣은 것뿐이라, 지금은 아무것도 안 올라갑니다. 바탕화면 폴더에서 올릴 사진을 골라 주시면 제가 대기열로 옮기거나, 이 폴더 자체를 대기열로 바꿔 드릴 수 있습니다(그러면 98장이 하루 한 장씩 이름순으로 올라갑니다).
+사람: 세로는 안해 가로만 해
+AI: 세로 사진 복사본 29장을 뺐습니다. 바탕화면 `paidearvo` 폴더에는 가로 흑백 69장(6.9MB)만 남았고, `x-pro2/Output` 원본은 그대로입니다.
+
+가로 사진은 전부 인스타가 받는 비율 안이라 여백 없이 그대로 올라갑니다.
+
+이 69장을 자동 업로드 대기열(`~/paidearvo/queue/`)에 넣을지는 아직 안 정했습니다. 넣으면 매일 19:27에 이름순으로 한 장씩 올라가니, 전부 넣을지 골라서 넣을지 알려주세요.
+사람: 이거 맥 미리보기로 하니까 보면서 지우고 선택하고 하기가 어렵다. 윈도우에서 패스트스톤처럼 관리하고 싶은데 말이지 좋은방법?
+AI: 설치 없이 바로 되는 방법과 패스트스톤에 가장 가까운 앱, 두 가지를 권합니다.
+
+**1. 지금 바로: Finder 훑어보기** (69장 고르는 정도면 이걸로 충분합니다)
+1. 바탕화면 `paidearvo` 폴더를 열고 `Cmd+4`를 눌러 갤러리 보기로 바꿉니다. 큰 미리보기 아래에 썸네일 줄이 생깁니다.
+2. 첫 사진을 누르고 `스페이스`를 누르면 크게 뜹니다. `←` `→`로 넘깁니다.
+3. 버릴 사진에서 `Cmd+Delete`를 누르면 휴지통으로 가고 바로 다음 사진이 뜹니다.
+4. 잘못 지웠으면 `Cmd+Z`로 되돌립니다.
+5. 전체 화면으로 보려면 `Option+스페이스`를 누릅니다.
+
+**2. 패스트스톤처럼 쓰려면: XnView MP** (개인 사용 무료)
+- 왼쪽 폴더 트리, 가운데 썸네일, 오른쪽 미리보기로 구성이 패스트스톤과 거의 같습니다.
+- 넘기면서 `Delete`로 지우고, 별점·색 라벨을 매기고, 고른 것만 다른 폴더로 복사·이동할 수 있습니다.
+- 일괄 크기 변경·이름 변경도 됩니다.
+- 공식 사이트 xnview.com에서 받습니다.
+
+**그 밖에**
+- **ApolloOne**: 넘기는 속도가 가장 빠른 뷰어입니다. 키 하나로 버림·고름 표시를 하고 나중에 한꺼번에 처리하는 방식이라 수백 장을 솎아낼 때 좋습니다. App Store에 있고 기본 기능은 무료입니다.
+- **Capture One**: x-pro2 폴더가 캡처원 세션이라 이미 쓰고 계신 걸로 보입니다. 다만 내보낸 JPG 폴더를 가볍게 솎는 용도로는 무겁습니다.
+
+앱 이름과 가격은 제가 아는 시점 기준이라 지금은 달라졌을 수 있습니다.
+
+지금 69장은 1번으로 고르고, 앞으로 계속 사진을 관리하실 거면 XnView MP를 깔아 두는 걸 권합니다.
+사람: 지금 나 무슨 포토스페이스깔려있거든 그거 지우고 xnvew 깔아바
+
+=== 대화 Claude Code 세션 d448f905 ===
+사람: 지금 홀트뉴스 사이트보면 경제~~ 세분야 메뉴들 들어가면 모든기사가 바둑판식으로 정렬되어있잖아. 정돈된 느낌은 있는데 재미가없다. 신문처럼 역동적으로 레이아웃을 짜줄래? 기사중요도나 최신순 머 기준을 잡아서 말야
+
+=== 대화 Claude Code 세션 1d3ec6bb ===
+AI: XnView MP 1.12.4를 설치했고, 바탕화면 `paidearvo` 폴더를 열도록 실행해 뒀습니다.
+
+- **포토스케이프 X**: 앱 본체는 이미 지워져 있었습니다. 남아 있던 설정·데이터 폴더 6개만 휴지통으로 옮겼습니다.
+- **XnView MP**: `/Applications/XnViewMP.app`에 깔렸습니다. 실행 직후 맥 팝업이 하나 떴는데 내용은 제가 볼 수 없습니다. 처음 실행하는 앱 확인이나 폴더 접근 허용을 묻는 창일 가능성이 높으니 직접 보고 눌러 주세요.
+
+팝업을 넘기면 썸네일 화면이 뜹니다. 기본 조작은 이렇습니다.
+
+- 사진을 더블클릭하면 크게 보이고, `←` `→`(또는 스페이스)로 넘깁니다.
+- `Delete`를 누르면 휴지통으로 갑니다.
+- 크게 보는 화면에서 `Enter`나 `Esc`를 누르면 썸네일로 돌아옵니다.
+사람: 이거먼데 스스로해
+AI: 백그라운드 방식으로는 이 창의 OK를 누를 수 없어서, XnView 첫 실행 설정 창의 **OK 한 번**을 누르기 위해 화면 제어 승인을 요청합니다.
+AI: 설정 창은 기본값으로 OK 눌러 넘겼고, XnView가 바탕화면 `paidearvo` 폴더의 첫 사진(DSCF0001.jpg)을 띄운 상태입니다. 화면 제어는 반납했습니다.
+
+- 지금 화면은 사진 한 장 보기 탭입니다. `←` `→`로 넘기고 `Delete`로 지우면 됩니다.
+- 위쪽 **Browser** 탭을 누르면 썸네일 목록으로 갑니다.
+- 제어하는 동안 크롬과 시스템 설정 창이 잠깐 숨겨졌습니다. Dock에서 누르면 다시 나옵니다.
+- 폴더를 열 때 맥 권한 창이 하나 떴을 수 있습니다(제가 볼 수 없는 창입니다). 떠 있으면 직접 눌러 주세요.
+
+상태 표시줄에 사진이 43장으로 나오는데, 제가 넣은 건 69장입니다. 그사이 직접 지우신 거면 맞는 숫자입니다.
+사람: ㅇ거 너가 뷰어프로그램 만들순없어?
+AI: 만들 수 있습니다. 사진 고르기 전용으로 좁히면 XnView보다 훨씬 단순하게, paidearvo 업로드와 바로 이어지게 만들 수 있습니다.
+
+제가 만든다면 이런 모습입니다.
+
+- **화면**: 사진 한 장이 크게 뜨고 아래에 썸네일 줄이 있습니다. 메뉴나 패널은 없습니다.
+- **키 세 개로 분류**: `←` `→`로 넘기고, `X`는 버림(휴지통), `스페이스`는 인스타 대기열에 추가, `Z`는 되돌리기입니다.
+- **업로드 연결**: 고른 사진이 `~/paidearvo/queue/`로 바로 들어가서, 고르는 것만으로 매일 19:27 자동 게시가 됩니다. 올라갈 순서와 캡션도 그 화면에서 정할 수 있습니다.
+- **형태**: 맥에서 더블클릭으로 여는 작은 앱입니다. 폴더를 끌어다 놓으면 그 폴더를 엽니다.
+
+한계도 있습니다. RAW 현상, 색 보정, 일괄 변환 같은 XnView의 나머지 기능은 넣지 않습니다. 그런 작업은 캡처원이나 XnView를 그대로 쓰셔야 합니다.
+
+만들어 달라고 하시면 바로 시작합니다. 위 키 배치나 기능 중 바꾸고 싶은 게 있으면 같이 말씀해 주세요.
+사람: 응 해 레이아웃은 패스트스톤같은건데 보정하는 그런건 안넣어도 됨. q 선택안선택, 1~5별점, 6~0빨주노초파 색깔, delete삭제. 포토샵, 캡처원, 라이트룸 연결. 인스타 그리드에 미리 넣어보기 그런거. 인스타 캡션 넣어보기 그런거
+
+=== 대화 Claude Code 세션 d448f905 ===
+AI: Did the build finish? The tail shows only pre-existing translation warnings, so I'll check the output file and view it.
+
+=== 대화 Claude Code 세션 1d3ec6bb ===
+AI: 만들겠습니다. 맥 전용 네이티브 앱(SwiftUI)으로, 사이트와 분리된 `~/paidearvo/viewer/`에 만듭니다.
+AI: 코드를 다 썼습니다(메타데이터 패널 포함). 아이콘을 만들고 빌드합니다.
+AI: 빌드가 됐고 앱이 떴습니다. 화면이 제대로 나오는지 확인합니다.
+
+=== 대화 Claude Code 세션 d448f905 ===
+AI: 다시 빌드했습니다(경고 두 줄은 원래 있던 번역 관련). 이제 데스크톱·모바일 화면을 확인합니다.
