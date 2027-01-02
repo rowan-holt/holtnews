@@ -2706,3 +2706,5 @@
 2027-01-02  feat(holt): 사이트 뉴스 — ECON 101 8장 탄력성, 미국 휘발유 값 31% 올라도 소비는 2%만 줄어
 2027-01-02  feat(holt): HOLT ISSUE 시사상식 문제 — econ_elasticity
 2027-01-02  content(holt): holtnews.log 7편 뭐든 스스로 해 (10/23) 제작
+2027-01-02  content(holt): 영어 쇼츠 한국 퇴직금 1년에 30일분 (틱톡 예약)
+2027-01-02  feat(holt): 사이트 뉴스 — Korean won to dollar in 2026 한 해 갱신(연평균 1,430.6원·월평균 표)

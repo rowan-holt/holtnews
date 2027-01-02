@@ -334,3 +334,22 @@ AI: 293 chars, fine. Now view frames.
 
 === 대화 Claude Code 세션 66b62f2a ===
 예약 작업: [예약 작업 holt-thread-replies 실행 — 정해 둔 지시문으로 자동 시작]
+
+=== 대화 Claude Code 세션 c11e31b7 ===
+예약 작업: [예약 작업 holt-us-shorts 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Previous ones are similar length; fine. Extract frames.
+AI: Now scroll down to schedule settings.
+AI: Target: 2027-01-04 02:00 KST. Open date picker.
+AI: Click 02, then scroll minutes up to 00.
+AI: Time 02:00. Now fix date to Jan 4.
+AI: 2027-01-04 02:00, 모두. Click 예약.
+AI: Scheduled (1월 4일 오전 2:00). Record and close tab.
+
+=== 대화 Claude Code 세션 a8e45a6b ===
+예약 작업: [예약 작업 holt-site-us 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Update the cover chart tool to run through Dec 31.
+AI: Now apply the article edits.
+AI: Now launching the separate review subagents in parallel.
+AI: Record review steps, then build and push.
+AI: Record reviews properly while the build runs.
+AI: Meanwhile, commit prep: check which files changed for this work.
