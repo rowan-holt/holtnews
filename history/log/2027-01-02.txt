@@ -17,3 +17,311 @@ AI: 이번 회차(`korea_imports_nov20_four_items`)는 표현 3개를 가져와 
 === 대화 Claude Code 세션 aa7ea94c ===
 예약 작업: [예약 작업 holt-history-timeline 실행 — 정해 둔 지시문으로 자동 시작]
 AI: Still running; waiting.
+AI: Push didn't commit the history; commit it myself.
+AI: I'm leaving the chat empty, per the task rules.
+
+=== 대화 Claude Code 세션 da4f0e87 ===
+예약 작업: [예약 작업 holt-morning-auto 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Now write the topic file.
+AI: Now commit and push.
+
+=== 대화 Claude Code 세션 fade6ce6 ===
+예약 작업: [예약 작업 holt-thread-replies 실행 — 정해 둔 지시문으로 자동 시작]
+
+=== 대화 Claude Code 세션 effb2a59 ===
+사람: 너 왜 인스타 paide 사진 안올려
+AI: Now post the one that failed yesterday.
+AI: 제 실수였어요. 어제 19:27에 예약 작업이 돌긴 했는데, 사진을 인스타에 넘길 때 쓰는 `cloudflared`를 못 찾아서 실패했어요. 예약 작업(launchd)에는 홈브루 경로가 안 잡혀 있었고, 제가 그 조건으로 시험하지 않았습니다.
+
+- **고침**: paidearvo·min[가림:이름] 두 예약 작업에 경로를 넣고 다시 등록했어요.
+- **어제 몫 게시**: 같은 조건으로 돌려서 첫 사진(0001_DSCF0232)을 방금 올렸어요. https://www.instagram.com/p/DhrBb5Gk9K2/
+- **남은 대기**: paidearvo 4장. 오늘 19:27에 0002가 올라가니 오늘은 두 장이 됩니다.
+- **min[가림:이름]**: 대기 폴더가 비어 있어서 올릴 게 없었어요. 사진을 넣으면 20:27에 올라갑니다.
+
+=== 대화 Claude Code 세션 9f94d1cf ===
+예약 작업: [예약 작업 holt-error-reports 실행 — 정해 둔 지시문으로 자동 시작]
+AI: All spam. Close tab and finish.
+
+=== 대화 Claude Code 세션 263fe4c0 ===
+예약 작업: [예약 작업 holt-issue-daily 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Now writing the four files.
+AI: Re-review is still running.
+
+=== 대화 Claude Code 세션 fab2ce32 ===
+예약 작업: [예약 작업 holt-insights-action 실행 — 정해 둔 지시문으로 자동 시작]
+AI: I ran today's insights check for the three HOLT sites. Nothing needed fixing. I committed and pushed the log entry and sent the numbers to the stats Telegram room.
+
+- **Search traffic is still near zero.** Google showed the sites 5 times in the week of 12/23–29 (9 the week before), which is about 1% of the best week so far. Clicks over the last 14 days were 0.
+- **I made no changes.** Google's January 2027 core update started 12/16 and is still running, so I'm holding off on any structural changes and only recording the numbers until it ends.
+- **The new-post comparison still says the site's ranking has dropped.** Holtnews articles posted after the update got 0.2 Google showings each in their first 5 days, against 1.8 before it. New HOLT ENGLISH pages got 0.
+- **Name search:** "holt news" and "홀트뉴스" are still not in the top 10.
+- **Index status:**
+  - Indexed page counts are unchanged.
+  - Pages Google read but didn't index went up by a few: ISSUE quiz pages 58 → 60, English news pages 31 → 33.
+  - Yesterday Google put the country map pages under "discovered". Today it lists them as "unknown" again. The number of pages is the same.
+- **Other checks:** about 20 new pages were added yesterday, with no section over 20 in a day. Yesterday's site visits were 24. No scheduled task was stuck, and no topic ideas stood out.
+
+For the next run: find out when the core update ends, then use the following 1–2 weeks of numbers to judge the 12/13 changes. If the country map pages stay unindexed after the update, consider noindexing the ones that have no detailed write-up.
+
+=== 대화 Claude Code 세션 70570af0 ===
+예약 작업: [예약 작업 holt-thread-replies 실행 — 정해 둔 지시문으로 자동 시작]
+
+=== 대화 Claude Code 세션 666671aa ===
+예약 작업: [예약 작업 holt-substack-weekly 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Published. Now verify on the public site and get subscriber count.
+AI: Now Tistory.
+AI: Kakao login needed; stop Tistory. Close tab, log, commit, report.
+
+=== 대화 Claude Code 세션 effb2a59 ===
+사람: 얘 이거를 어플이나 프로그램으로 만들수 있으까? 자동으로 업로드 해주는 기능을 위해서 계정이랑 api연결만 하면 나머진 자동인거잖아 그치
+AI: 네, 만들 수 있어요. "계정이랑 API만 연결하면 나머지는 자동"이라는 이해도 맞는데, 그 API 연결이 누가 쓰느냐에 따라 난이도가 크게 달라져요.
+
+**본인만 쓰는 경우**
+지금도 사실상 프로그램이에요. PaideView(사진 고르는 맥 앱)와 업로드 스크립트가 따로 있을 뿐이라, 하나의 맥 앱으로 합치면 됩니다. 계정 추가, 사진 넣기, 시각 정하기, 올라간 기록 보기를 앱 안에서 다 하는 식이고, 이건 금방 돼요.
+
+**남도 쓰게 배포하는 경우**
+걸리는 게 세 가지예요.
+
+1. **메타 심사**: 지금은 제 메타 앱에 계정을 "테스터"로 초대해서 토큰을 받는 방식이라, 초대한 계정만 됩니다. 아무나 로그인해서 연결하게 하려면 메타 앱 심사(게시 권한)와 사업자 인증을 통과해야 해요. 몇 주 걸리고 반려도 잦아요.
+2. **사진을 둘 서버**: 인스타 API는 파일을 직접 받지 않고 공개 주소에 있는 사진을 가져가요. 지금은 맥에서 임시 터널(cloudflared)을 열어 해결하는데, 배포용이면 사진을 잠깐 올려 둘 서버가 필요하고 비용이 조금 들어요.
+3. **계정 종류**: 인스타 API 게시는 프로페셔널 계정(비즈니스·크리에이터)만 돼요. 일반 개인 계정은 전환해야 합니다.
+
+**폰 앱**
+가능하지만, 폰은 정해진 시각에 혼자 올리는 걸 잘 못 해서 예약 업로드는 서버가 대신 해야 해요. 결국 위 2번 서버가 필요해집니다.
+
+제 추천은 먼저 본인용 맥 앱으로 합치고, 남에게도 줄 생각이 확실해지면 그때 메타 심사를 넣는 순서예요. 만들라고 하시면 본인용부터 바로 합칠게요.
+사람: 아니 사용자가 자기 계정이랑 연결하는거지 각자가 자기가 가진 이미지를 자동으로 자기 계정에 업로드하게 하는거야
+AI: 네, 그 그림이 맞아요. 그런데 "자기 계정 연결"을 어떻게 하느냐가 두 갈래로 나뉘고, 거기서 난이도가 갈려요.
+
+| | 로그인 단추 방식 | 각자 토큰 방식 |
+|---|---|---|
+| 사용자가 할 일 | "인스타로 로그인" 한 번 누르기 | 메타 개발자 사이트에서 자기 앱을 만들고 토큰을 복사해 붙여넣기 |
+| 메타 심사 | 필요 (게시 권한 심사와 사업자 인증, 몇 주) | 필요 없음 |
+| 쓸 수 있는 사람 | 누구나 | 설정 20~30분을 따라 할 수 있는 사람 |
+| 토큰 갱신 | 앱이 자동으로 | 앱이 자동으로 (60일마다) |
+
+메타는 남의 계정에 글을 올리는 앱을 심사 없이 풀어 주지 않아요. 그래서 로그인 한 번으로 끝나게 하려면 심사를 받아야 하고, 심사를 피하려면 사용자가 지금 제가 paidearvo에 해 둔 설정을 각자 직접 해야 합니다.
+
+나머지는 자동으로 됩니다.
+
+- **사진 전달**: 맥·윈도우 프로그램으로 만들면 지금처럼 프로그램이 임시 터널을 열어 넘기므로 제 쪽 서버가 없어도 돼요. 사진이 남의 서버에 남지 않는 장점도 있어요.
+- **예약**: 컴퓨터가 켜져 있으면 정한 시각에 올라가요. 꺼져 있을 때도 올리려면 서버가 필요합니다.
+- **계정 조건**: 프로페셔널 계정(비즈니스·크리에이터)이어야 하는 건 어느 방식이든 같아요.
+
+제 추천은 각자 토큰 방식의 데스크톱 프로그램으로 먼저 만들어 주변 몇 명이 써 보게 하고, 쓸 만하다는 반응이 나오면 심사를 넣어 로그인 단추로 바꾸는 순서예요. 프로그램 본체는 그대로 두고 연결 화면만 바꾸면 됩니다.
+사람: 아니 왜 남의 계정에 글을 올리냐고 자기 계정에 자기 사진을 올린다고
+AI: 맞아요, 사용자는 자기 계정에 자기 사진을 올리는 거예요. 제가 말을 잘못 골랐어요. "남의 계정"은 사용자 입장이 아니라 **앱을 만든 저(개발자) 입장**에서 한 말이었어요.
+
+메타가 보는 구조는 이래요.
+
+- 사용자가 인스타 앱에서 직접 올리면 본인이 올리는 것이라 아무 제한이 없어요.
+- 우리 프로그램이 대신 올려 주면, 메타는 "이 프로그램이 이 사람 계정에 게시한다"로 봐요. 계정 주인이 본인이고 사진이 본인 것이어도 실제로 올리는 손은 프로그램이기 때문이에요.
+
+그리고 메타의 규칙은 프로그램이 게시할 수 있는 계정을 둘로 제한해요.
+
+1. 프로그램을 만든 사람 본인과 그 사람이 테스터로 초대한 계정: 심사 없이 됨 (지금 paidearvo가 이 경우)
+2. 그 밖의 모든 계정: 메타 심사를 통과한 프로그램만 됨
+
+그래서 사용자가 "내 계정에 내 사진 올릴 거야"라고 해도, 제가 만든 프로그램을 쓰는 순간 2번에 해당해요. 버퍼나 레이터 같은 예약 업로드 서비스도 전부 이 심사를 받고 운영합니다.
+
+심사 없이 가는 길은 사용자가 메타에 자기 앱을 직접 만들어 스스로 1번의 "만든 사람"이 되는 것뿐이고, 그게 앞에서 말한 각자 토큰 방식이에요.
+
+정리하면 만드는 건 가능하고, 심사를 받아서 로그인 한 번으로 끝나게 할지, 심사 없이 각자 설정하게 할지만 고르면 됩니다. 제대로 배포할 생각이면 심사를 받는 쪽이 맞아요.
+사람: 이해안됨 나는 그러한 서비스를 만드는거고 그 연결하는건 각자 하는거지
+AI: 네, 그 이해가 맞아요. 서비스는 사용자님이 만들고, 연결은 각자 자기 계정으로 합니다. 사용자는 "인스타로 로그인" 단추만 한 번 누르면 돼요.
+
+거기에 딱 하나가 더 붙어요. 그 로그인 단추를 아무나 쓸 수 있게 열려면, 서비스를 내놓기 전에 **만드는 쪽이 메타에서 허가를 한 번** 받아야 해요.
+
+- 허가 전에는 제가 메타에 직접 등록해 준 계정만 로그인 단추가 작동해요. 지금 paidearvo와 min[가림:이름]이 그렇게 돌아가고 있어요.
+- 허가 후에는 누구든 자기 계정으로 로그인해서 쓸 수 있어요.
+
+앱스토어에 앱을 올리려면 애플 심사를 한 번 받는 것과 같아요. 사용자가 심사받는 게 아니라 만든 사람이 출시 전에 한 번 받는 절차입니다. 사용자 쪽에서 달라지는 건 없어요.
+
+그러니 제가 앞에서 길게 말한 건 "만들 수 없다"가 아니라 "출시 전에 메타 허가 절차가 하나 있다"는 뜻이었어요. 허가에는 보통 몇 주가 걸리고, 그동안 프로그램은 다 만들어 두고 등록한 계정들로 먼저 써 볼 수 있습니다.
+사람: 왜 허가가 필요하냐고
+AI: 인스타그램이 메타 것이어서, 메타가 정한 규칙이 그렇기 때문이에요. 기술적으로 막혀 있는 게 아니라 메타의 정책입니다.
+
+메타가 그런 규칙을 둔 까닭은 이래요.
+
+- **계정 보호**: 사용자가 로그인 단추를 누르면, 그 서비스는 그 사람 계정에 글을 올릴 수 있는 열쇠(토큰)를 받아요. 허가가 없으면 아무나 "자동 업로드 서비스"라고 내걸고 열쇠를 모아 스팸이나 사기 글을 올릴 수 있어요.
+- **과거 사고**: 2018년 케임브리지 애널리티카 사건에서 외부 앱이 페이스북 이용자 수천만 명의 정보를 빼 갔어요. 그 뒤로 메타는 외부 서비스가 이용자 계정에 접근하는 권한을 전부 사전 심사로 바꿨어요.
+- **확인하는 내용**: 이 서비스가 실제로 무엇을 하는지, 받은 권한을 설명한 용도로만 쓰는지, 운영 주체가 실재하는 사업자인지를 봅니다.
+
+사용자가 자기 계정에 자기 사진을 올리는 서비스라도 예외가 없는 까닭은, 메타 입장에서는 심사 전에 그 서비스가 정말 그것만 하는지 알 방법이 없기 때문이에요. 그래서 좋은 서비스든 나쁜 서비스든 똑같이 한 번 거치게 합니다.
+
+허가를 받는 쪽에서 준비할 것은 대략 세 가지예요.
+
+1. 서비스가 어떻게 작동하는지 보여 주는 화면 녹화
+2. 개인정보 처리방침 페이지
+3. 사업자 인증 서류
+
+사업자 인증은 보통 사업자등록증으로 하는데, 개인 개발자에게 다른 방법이 열려 있는지는 제가 지금 확인하지 않았어요. 진행하시게 되면 메타의 현재 요건부터 확인하겠습니다.
+
+=== 대화 Claude Code 세션 27cc8e52 ===
+예약 작업: [예약 작업 holt-yt-posts 실행 — 정해 둔 지시문으로 자동 시작]
+
+=== 대화 Claude Code 세션 effb2a59 ===
+사람: 그럼 내가 지금 만들어둔건 왜 허가를 안받았어
+AI: 메타가 **만든 사람 본인과 직접 초대한 계정 몇 개**는 심사 없이 쓰게 열어 두기 때문이에요. 서비스를 내놓기 전에 만들어 보고 시험할 수 있어야 하니까요. 이걸 개발 모드라고 부릅니다.
+
+지금 만들어 둔 것이 바로 그 상태예요.
+
+- 메타에 등록된 앱은 "HOLT NEWS Publisher"이고, 주인이 사용자님이에요.
+- paidearvo와 min[가림:이름]은 그 앱에 제가 "테스터"로 초대한 계정이에요. min[가림:이름]을 추가할 때 초대 수락을 하셨던 게 이 절차였어요.
+- 주인과 테스터 계정에는 심사 없이 게시 권한이 나와요.
+
+즉 허가를 건너뛴 게 아니라, 허가가 필요 없는 범위 안에서만 쓰고 있는 거예요.
+
+이 방식이 서비스로는 안 되는 까닭은 두 가지예요.
+
+1. **초대를 일일이 해야 해요.** 쓰려는 사람마다 제가 메타 설정 화면에서 계정을 넣고, 그 사람이 수락해야 합니다. 모르는 사람이 내려받아 바로 쓰는 게 안 돼요.
+2. **초대할 수 있는 수에 한도가 있어요.** 시험용이라 메타가 인원을 제한합니다. 정확한 숫자는 제가 지금 확인하지 않았어요.
+
+그래서 가족이나 지인 몇 명이 쓰는 정도는 지금 방식 그대로 초대만 늘리면 되고, 모르는 사람 누구나 쓰는 서비스로 내놓을 때만 심사가 필요해요.
+사람: 내가 왜 그들을 초대하냐고오오오
+
+그들 각자가 개발자가 되면 되잖아
+AI: 네, 그러면 돼요. 그 방식은 허가도 초대도 필요 없습니다.
+
+각자가 메타에 자기 앱을 만들면 그 사람이 "만든 사람 본인"이 되니까, 자기 계정에는 심사 없이 게시할 수 있어요. 제가 앞에서 "각자 토큰 방식"이라고 부른 게 이거였는데, 설명을 돌려서 해서 헷갈리게 했어요.
+
+이 경우 사용자님이 만드는 것은 프로그램뿐이고, 메타와는 아무 관계가 없어요. 프로그램은 사용자가 붙여넣은 토큰으로 그 사람 계정에 올리기만 합니다.
+
+대신 사용자 각자가 처음에 한 번 해야 하는 일이 생겨요.
+
+1. 메타 개발자 사이트에 가입하기
+2. 앱 하나 만들기
+3. 그 앱에 인스타그램 기능을 붙이고 자기 계정 연결하기
+4. 토큰을 만들어 복사한 뒤 프로그램에 붙여넣기
+
+익숙하지 않은 사람에게는 20~30분쯤 걸리고 중간에 막히기 쉬운 과정이에요. 그래서 이 방식의 성패는 프로그램 안 안내에 달려 있어요. 단계마다 눌러야 할 단추를 그림으로 보여 주고, 토큰을 붙여넣으면 제대로 됐는지 바로 확인해 주는 식으로 만들면 됩니다. 그 뒤의 토큰 갱신(60일마다)과 예약 업로드는 프로그램이 알아서 해요.
+
+정리하면 이래요.
+
+- **각자 개발자가 되는 방식**: 지금 바로 만들 수 있고 허가가 필요 없어요. 사용자의 첫 설정이 번거로워요.
+- **심사받는 방식**: 사용자는 로그인 한 번이면 돼요. 출시 전에 몇 주가 걸려요.
+
+만들라고 하시면 첫 번째 방식으로, 지금 있는 PaideView와 업로드 스크립트를 합쳐서 시작할게요.
+
+=== 대화 Claude Code 세션 27cc8e52 ===
+AI: Text looks right. Find the post button.
+
+=== 대화 Claude Code 세션 effb2a59 ===
+사람: 후자로 하는게 나에게 더 이득이되는 점이 있어?
+AI: 있어요. 다만 이득은 전부 **쓰는 사람을 많이 모으거나 돈을 받을 생각일 때** 생기는 것들이에요.
+
+**심사받는 쪽의 이득**
+- **쓰는 사람이 훨씬 많아져요.** 메타 개발자 가입부터 토큰 복사까지 해낼 일반인은 적어요. 로그인 단추 하나면 내려받은 사람 대부분이 실제로 쓰게 됩니다.
+- **돈을 받을 수 있는 모양이 돼요.** 설정에 30분 걸리는 프로그램에 돈을 낼 사람은 드물어요. 유료나 구독을 붙이려면 사실상 이쪽이어야 해요.
+- **폰 앱이나 웹으로 넓힐 수 있어요.** 각자 토큰 방식은 폰에서 하기엔 너무 번거로워서 컴퓨터 프로그램에 묶여요.
+- **문의가 줄어요.** 각자 설정 방식은 "3단계에서 막혔어요" 같은 질문을 계속 받게 돼요.
+
+**대신 떠안는 것**
+- **서버가 필요해져요.** 로그인 단추 방식은 앱의 비밀 열쇠를 프로그램 안에 넣어 둘 수 없어서 작은 서버를 항상 켜 둬야 해요. 비용이 조금 들고 관리할 것이 생깁니다.
+- **책임이 생겨요.** 남의 계정 열쇠를 맡는 것이라 개인정보 처리방침이 있어야 하고, 사고가 나면 만든 쪽 책임이에요. 메타가 허가를 거둘 수도 있어요.
+- **몇 주가 걸리고 사업자 인증이 필요해요.**
+
+**알아 두실 점**
+예약 업로드는 이미 경쟁이 많아요. 메타가 직접 무료로 제공하는 기능(비즈니스 스위트)이 있고, 버퍼나 레이터 같은 서비스도 있어요. 그래서 "자동으로 올려 준다"만으로는 사람이 모이기 어렵고, 지금 PaideView에 있는 것처럼 사진을 골라 그리드를 미리 보고 순서대로 넣는 쪽이 차별점이 될 수 있어요.
+
+**제 추천**
+먼저 각자 개발자 방식으로 만들어서 내놓고, 쓰는 사람이 생기고 돈을 받을 만하다는 신호가 보이면 그때 심사를 넣는 순서예요. 프로그램 본체는 같고 연결 화면만 바뀌기 때문에 나중에 바꿔도 버리는 작업이 거의 없어요. 본인과 지인이 쓰는 정도가 목표라면 심사받는 쪽은 이득이 없습니다.
+
+=== 대화 Claude Code 세션 27cc8e52 ===
+AI: No comments. Get href, then switch back to the Korean channel.
+
+=== 대화 Claude Code 세션 bd53d781 ===
+예약 작업: [예약 작업 holt-us-shorts 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Now scroll to the schedule settings.
+AI: Target: 2027-01-03 09:00 KST. Open date picker.
+AI: Need hour 09, minute 00. Scroll hours up.
+AI: 2027-01-03 09:00, audience 모두. Close picker and schedule.
+
+=== 대화 Claude Code 세션 effb2a59 ===
+사람: 그럼 내가 개발하고 로그인만하면 되는 방식으로 고안해보자. 로그인을 하지 않으면 사진뷰어인거고 로그인하면 피드관리, 자동업로드도 되는거지
+
+=== 대화 Claude Code 세션 bd53d781 ===
+AI: Scheduled. Record and close tab, then report via Telegram.
+
+=== 대화 Claude Code 세션 effb2a59 ===
+AI: 메타의 현재 요건을 먼저 확인하고 짰어요. 로그인 한 번으로 끝나는 방식은 가능하지만, 출시 전에 **사업자 인증**이 꼭 필요합니다. 개인 신분증만으로 받던 길은 2023년에 없어진 것으로 나와요.
+
+## 제품 모습
+
+| 상태 | 되는 것 |
+|---|---|
+| 로그인 안 함 | 사진 뷰어: 폴더 열기, 넘겨 보기, 별점·표시, 촬영 정보, 크롭 |
+| 인스타 로그인 | 피드 관리: 지금 피드와 올릴 사진을 합친 그리드 미리보기, 순서 바꾸기, 캡션 |
+| | 자동 업로드: 대기열에 넣으면 정한 시각에 하나씩 게시, 계정 여러 개 |
+
+이 기능들은 지금 PaideView에 대부분 있어요. 새로 만드는 것은 로그인과 업로드 부분입니다.
+
+## 구조
+
+맥 앱 하나에 작은 서버 하나가 붙어요. 서버는 두 가지 일만 합니다.
+
+1. **로그인 처리**: 로그인 단추를 누르면 브라우저에서 인스타 로그인 화면이 열려요. 서버가 메타에서 열쇠(토큰)를 받아 앱에 넘기고, 자기는 보관하지 않아요. 열쇠는 사용자 맥의 키체인에만 남고, 60일 갱신은 앱이 직접 합니다.
+2. **사진 잠깐 맡기**: 인스타는 공개 주소에 있는 사진만 가져가요. 앱이 게시 직전에 사진을 서버에 올리고, 게시가 끝나면 바로 지웁니다.
+
+서버에 남의 열쇠나 사진이 쌓이지 않게 한 까닭은, 사고가 났을 때의 책임과 심사에서 설명할 것을 줄이기 위해서예요. 비용은 클라우드플레어 무료 구간으로 시작할 수 있을 것으로 봅니다.
+
+## 제가 정한 것
+
+- **맥 앱부터**: 지금 코드가 맥용(Swift)이라 그대로 이어 갑니다. 윈도우는 새로 짜야 해서 반응을 본 뒤로 미뤄요.
+- **업로드는 컴퓨터가 켜져 있을 때**: 꺼져 있어서 놓친 것은 켜지면 바로 올립니다. 서버가 대신 올리는 방식은 사진과 열쇠를 서버에 보관해야 해서 첫 판에서는 뺐어요.
+- **프로페셔널 계정만**: 메타의 조건이라 바꿀 수 없어요. 개인 계정이면 앱이 전환 방법을 안내합니다.
+
+## 순서
+
+1. PaideView를 배포용으로 정리: 제 맥 경로에 묶인 부분과 파이썬 스크립트를 걷어 내고, 업로드를 앱 안으로 옮기기
+2. 서버 만들기 (로그인, 사진 잠깐 맡기)
+3. 소개 페이지와 개인정보 처리방침
+4. 사업자 인증 → 메타 심사 신청 (작동 화면 녹화 첨부, 몇 주)
+5. 배포: 다른 맥에서 경고 없이 열리려면 애플 개발자 등록(연 99달러)이 필요해요
+
+1~3은 심사와 상관없이 바로 만들 수 있고, 심사 기간에는 테스터로 등록한 계정들로 써 볼 수 있어요.
+
+4번은 사업자등록증이 있어야 진행돼요. 사업자등록이 되어 있으신가요?
+
+Sources:
+- [App Review for Instagram API](https://developers.facebook.com/docs/instagram-platform/app-review)
+- [Business Login for Instagram](https://developers.facebook.com/documentation/instagram-platform/[가림:긴문자열]/business-login)
+- [Business Verification](https://developers.facebook.com/docs/development/release/business-verification)
+- [Requiring business verification for advanced access (2023)](https://developers.facebook.com/blog/post/2023/02/01/[가림:긴문자열]/)
+
+=== 대화 Claude Code 세션 abf31bc7 ===
+예약 작업: [예약 작업 holt-world-enrich 실행 — 정해 둔 지시문으로 자동 시작]
+AI: I added a detailed write-up for Zimbabwe to the world map, in Korean and English, and pushed it. 89 countries still need one. The site itself will pick it up at the next scheduled publish; I didn't build it here.
+
+- **Politics:** one party has ruled since independence in 1980. It covers the 2017 military move that forced out the first president, and the July 2026 constitutional change. That change makes terms seven years instead of five and has parliament pick the president. It also pushes the election due in 2028 back to 2030.
+- **Place in the world:** Zimbabwe has Africa's largest lithium reserves and all its working lithium mines are run by Chinese companies. The write-up also covers Western sanctions and the currency problems.
+- **Relations with South Korea:** diplomatic ties since November 1994, an embassy in Harare, and an investment protection agreement in force since April 2021. The two leaders met at a summit in June 2024, and critical minerals are now the main topic.
+- **Economy section:** gold, platinum, lithium, tobacco, money sent home from abroad and the economy's weak points. It lists six major companies.
+
+The Korean grammar and English completeness checks passed. So did the check for AI-sounding text, though I ran it on a copy of the new entry, not the saved files.
+
+**One thing to watch:** the government said it would ban lithium concentrate exports from January 2027, and in December 2026 Chinese miners asked for a nine-month delay. I couldn't confirm whether the ban actually started on January 1. The write-up only says the government announced it. If news of the outcome comes out, that sentence may need updating.
+
+I sent the publish notice to the Telegram publish/upload room.
+
+=== 대화 Claude Code 세션 2fce1656 ===
+예약 작업: [예약 작업 holt-thread-replies 실행 — 정해 둔 지시문으로 자동 시작]
+
+=== 대화 Claude Code 세션 bbfb319f ===
+예약 작업: [예약 작업 holt-ph-comments 실행 — 정해 둔 지시문으로 자동 시작]
+AI: I checked every community post and found no new comments, so no replies or Telegram messages went out.
+
+- **Posts checked:** Product Hunt, Ppomppu, Ruliweb, Disquiet, velog, OKKY, DEV and Hashnode.
+- **Logged out:** Ppomppu showed the account as logged out. Comments were still readable and there were none, so nothing was lost this time, but replying there would need a fresh login.
+- **Partly unverified:**
+  - **velog:** its post list showed comment counts for only 4 of the 5 posts, all 0. I didn't open the fifth post.
+  - **Product Hunt:** on the week-5 and week-6 posts I only saw a "1 Comment" label. On the first post that same label turned out to mean no comments yet, so I took it to mean the same on the other two without opening their comment lists.
+
+I updated the last-checked time for every site in `holt/promo/comment_log.json`.
+
+=== 대화 Claude Code 세션 115e0a7e ===
+예약 작업: [예약 작업 holt-site-1440 실행 — 정해 둔 지시문으로 자동 시작]
+AI: Now rewrite the article with all review fixes.
+AI: Good. Now round 2 reviews.
+AI: Now build and check locally.
+AI: Images are copied under img/news. Pushing.

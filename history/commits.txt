@@ -2695,3 +2695,11 @@
 2027-01-01  content(holt): 22시 회차 테슬라 새해 가격 인상, 4,999만 원 모델Y만 동결
 2027-01-02  feat(holt): HOLT NEWS 영어판 표현 → HOLT ENGLISH — korea_imports_nov20_four_items
 2027-01-02  content(holt): HOLT ENGLISH 쪽별 표현·퀴즈 3쪽 + 점검
+2027-01-02  chore(holt): 만들어진 기록 연표 자동 갱신 — 2개 추가
+2027-01-02  content(holt): 07:30 회차 영국 2009년생부터 평생 담배 판매 금지
+2027-01-02  chore(gsc): 색인 요청 기록
+2027-01-02  feat(holt): HOLT ISSUE 시사상식 문제 — us_california_minimum_wage_2027, korea_fuel_export_limits_2027, korea_explained_renting, korea_2026_in_numbers
+2027-01-02  chore(holt): 인사이트 기록 01-02
+2027-01-02  chore(holt): 서브스택 주간 글 2027-01-02
+2027-01-02  content(holt): 영어 쇼츠 한국 월세 보증금 14개월 치 (틱톡 예약)
+2027-01-02  content(holt): 세계 지도 나라 상세 해설 — 짐바브웨
